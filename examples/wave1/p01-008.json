@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-008",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "power",
+    "positions": [
+      1,
+      2,
+      1
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      1
+    ]
+  },
+  "exercise": {
+    "id": "E025",
+    "title": "Power chord arpeggio · C5",
+    "bpm": 72,
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "C5"
+  }
+}

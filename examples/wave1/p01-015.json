@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-015",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "augmented-major-seventh",
+    "positions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E031",
+    "title": "Augmented major seventh arpeggio · CaugMaj7",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "CaugMaj7"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-011",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "tonic-only",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      0,
+      2,
+      0,
+      3,
+      0,
+      4
+    ]
+  },
+  "exercise": {
+    "id": "E089",
+    "title": "Lower anchor · C major",
+    "bpm": 72,
+    "meter": [
+      8,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

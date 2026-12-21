@@ -17,7 +17,7 @@ A chord position of 3 means the fifth of a triad. A scale offset of 3 means the 
 
 ## Choose an exercise
 
-Supply an ID, title, quarter-note bpm, meter pair, duration and texture. Use scientific pitch names such as C4, Bb3 or F#4. Chords need a matching root and symbol. Supported suffixes are empty (major), m, dim, aug, maj7, 7, m7, m7b5, dim7, mMaj7, aug7 and augMaj7. The last three use the generic any rule. Scales need a tonic and scale name. Melodic minor uses its ascending form. Signatures must fit seven sharps or flats.
+Supply an ID, title, quarter-note bpm, meter pair, duration and texture. Use scientific pitch names such as C4, Bb3 or F#4. Chords need a matching root and symbol. Supported suffixes are empty (major), m, dim, aug, maj7, 7, m7, m7b5, dim7, mMaj7, aug7 and augMaj7. All 25 arpeggio qualities can be selected explicitly. Additional suffixes include sus2, sus4, majb5, 5, 7sus4, 7b5, 6, m6, 6/9, m6/9, add9, madd9 and maj9. Positions up to five index the actual chord tones, including suspensions and extensions. Scales need a tonic and scale name. Melodic minor uses its ascending form. Signatures must fit seven sharps or flats.
 
 Use broken to play tones in order and block for simultaneous notes. For a standalone rhythm, choose a pitch and cycle count. To combine patterns, supply a rhythm rule in exercise.rhythm as in [E012](examples/with-rests.json). Each hit consumes one attack. Repeat complete cells within each group. A cell must include a hit and fit without splitting across groups. The group starts on its first pulse, including any leading rest.
 
@@ -41,3 +41,10 @@ An UnsupportedTilesError indicates that a sheet would be misleading. The CLI wri
 Set `exercise.reverse` to true or run the CLI with `--reverse`. The default is forward. Reversal takes place after rhythm expansion. It reverses the order of groups and the pulses inside each group. A block chord remains one simultaneous attack. Original group IDs and scale degrees stay attached to the music, so a reversed sequence may start with group 7. Onsets and harmony markers are rebuilt from the new order.
 
 The reverse of C4 E4 G4 C5 is C5 G4 E4 C4. File names use a single suffix before the format extension, for example `score_rev.musicxml`, `sheet_rev.tiles.json` and `events_rev.json`. The Explorer can show a static pitch guide with its own playback when the first reversed note falls outside the native tile starting octave. Such a guide cannot be downloaded as a playable tile sheet.
+
+
+## Wave 1 rules
+
+For a sequence, optional `alternateOffsets` replaces the offsets on every second starting degree. Both arrays must be the same length. For instance, [P03-009](examples/wave1/p03-009.json) plays 123, 432, 345 and so on. Reversing playback reverses the finished phrase.
+
+For three-tone stacks only, optional `voicing` changes the order or register after determining the root and quality. Descending plays each chord high to low as the roots rise. Alternating changes direction on even groups. First inversion raises the root, second inversion raises the root and third, and open position moves the third above the fifth. The numbered permutations use chord degrees in the same register. An inverted C major triad still counts as C in the chord filter.

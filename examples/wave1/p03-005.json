@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P03-005",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "exercise": {
+    "id": "E055",
+    "title": "Groups of six · C major",
+    "bpm": 72,
+    "meter": [
+      6,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

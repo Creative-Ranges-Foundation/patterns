@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-024",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "minor-add-nine",
+    "positions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E040",
+    "title": "Minor add 9 arpeggio · Cmadd9",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "Cmadd9"
+  }
+}

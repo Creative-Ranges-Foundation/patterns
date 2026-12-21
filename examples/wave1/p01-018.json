@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-018",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "dominant-flat-five",
+    "positions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E034",
+    "title": "Dominant 7b5 arpeggio · C7b5",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "C7b5"
+  }
+}

@@ -2,7 +2,7 @@ import { build, preset } from '../explorer/model.js'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
 import { readFile } from 'node:fs/promises'
-import { pilot } from '../catalogue/index.js'
+import { pilot, catalogue } from '../catalogue/index.js'
 import { generate } from '../src/index.js'
 const url = process.argv[2] ?? 'http://127.0.0.1:4173'
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM })
@@ -102,6 +102,12 @@ try {
     const open = () => p.locator('.browse').click()
     await open()
     const results = p.locator('.results button')
+    assert.equal(await results.count(), catalogue.length)
+    await choose('Collection', 'wave1')
+    assert.equal(await results.count(), 86)
+    await choose('Collection', 'P01')
+    assert.equal(await results.count(), 25)
+    await choose('Collection', 'pilot')
     assert.equal(await results.count(), 12)
     await choose('Reference chord', 'Dm')
     assert.equal(await results.count(), 3)
@@ -131,6 +137,22 @@ try {
       await p.waitForSelector('.tile-slot')
       assert.equal(await p.locator('.tile-slot').count(), expectedSlots(true), row.name)
     }
+    await open()
+    await choose('Collection', '')
+    for (const id of ['P01-021', 'P02-012', 'P03-009', 'P04-009', 'P05-011', 'P06-004']) {
+      await search.fill(id)
+      assert.equal(await results.count(), 1)
+      await results.first().click()
+      const row = catalogue.find((item) => item.id === id)
+      await ready(row.reference.notes.length)
+      await p.waitForSelector('.tile-slot')
+      assert.ok((await p.locator('.track').textContent()).includes(id))
+      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width)
+      await flip.click()
+      await ready(row.reference.notes.length)
+      await open()
+    }
+    await button('Close library').click()
     assert.deepEqual(errors, [])
     console.log(width, 'passed')
     await p.close()

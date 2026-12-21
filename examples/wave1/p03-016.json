@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P03-016",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      2,
+      2
+    ]
+  },
+  "exercise": {
+    "id": "E066",
+    "title": "Repeated end · C major",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

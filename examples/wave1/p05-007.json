@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-007",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "tonic-only",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      2,
+      1
+    ]
+  },
+  "exercise": {
+    "id": "E085",
+    "title": "Rocking · C major",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

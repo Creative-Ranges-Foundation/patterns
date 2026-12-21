@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P02-001",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "any",
+    "positions": [
+      1,
+      2,
+      3
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E042",
+    "title": "Basic triad · C major",
+    "bpm": 72,
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "C"
+  }
+}

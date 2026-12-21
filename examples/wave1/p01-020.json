@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-020",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "minor-sixth",
+    "positions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E036",
+    "title": "Minor sixth arpeggio · Cm6",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "Cm6"
+  }
+}

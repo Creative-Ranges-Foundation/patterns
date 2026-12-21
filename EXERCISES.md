@@ -25,3 +25,7 @@ Keep one ID per teaching scenario. Reference the [pattern ledger](LEDGER.md). Re
 | E019 | P22-007 | Four beats of eighth triplets | Twelve equal C4 attacks in one 4/4 bar | [Example](examples/triplets.json) |
 
 See the [pilot review list](LEDGER.md#twelve-pattern-pilot) for the examples awaiting a teacher check.
+
+## Wave 1 additions
+
+E020–E096 are listed with the corresponding pattern IDs in the [generated reference table](LEDGER.md#wave-1-additions). Each [catalogue record](catalogue/wave1.json) defines its reference pulses and chord expectations. Reverse versions reuse the same exercise ID.

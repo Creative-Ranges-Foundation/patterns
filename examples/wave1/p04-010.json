@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P04-010",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      2
+    ],
+    "alternateOffsets": [
+      2,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E079",
+    "title": "Alternating thirds · C major",
+    "bpm": 72,
+    "meter": [
+      2,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

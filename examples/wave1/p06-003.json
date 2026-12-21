@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-003",
+    "input": "scale",
+    "operation": "stack",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "voicing": "alternating"
+  },
+  "exercise": {
+    "id": "E092",
+    "title": "Alternating diatonic triads · C major",
+    "bpm": 72,
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

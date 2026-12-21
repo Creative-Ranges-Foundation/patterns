@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P03-006",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "exercise": {
+    "id": "E056",
+    "title": "Groups of seven · C major",
+    "bpm": 72,
+    "meter": [
+      7,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

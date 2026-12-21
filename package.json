@@ -18,7 +18,9 @@
     "preview": "vite preview explorer",
     "test:explorer": "node scripts/explorer-browser.js",
     "catalogue": "node scripts/catalogue.js --write",
-    "pilot": "node scripts/catalogue.js && node scripts/pilot-pack.js"
+    "pilot": "node scripts/catalogue.js && node scripts/pilot-pack.js pilot",
+    "wave1": "node scripts/catalogue.js && node scripts/pilot-pack.js wave1",
+    "additions": "node scripts/catalogue.js && node scripts/pilot-pack.js added"
   },
   "dependencies": {
     "ajv": "^8.20.0"

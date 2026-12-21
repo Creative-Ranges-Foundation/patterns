@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-013",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "half-diminished",
+    "positions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E029",
+    "title": "Half diminished arpeggio · Cm7b5",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "Cm7b5"
+  }
+}

@@ -4,10 +4,19 @@ function escape(text) {
 
 function harmonyXML({ root, kind }) {
   const alter = root.alter ? `<root-alter>${root.alter}</root-alter>` : ''
-  const content =
-    kind === 'augmented-major-seventh'
-      ? '<kind>augmented</kind><degree><degree-value>7</degree-value><degree-alter>0</degree-alter><degree-type>add</degree-type></degree>'
-      : `<kind>${kind}</kind>`
+  const [base, degree, change] = {
+    'augmented-major-seventh': ['augmented', 7, 0],
+    'major-flat-five': ['major', 5, -1],
+    'dominant-flat-five': ['dominant', 5, -1],
+    'dominant-sus4': ['suspended-fourth', 7, -1],
+    'six-nine': ['major-sixth', 9, 0],
+    'minor-six-nine': ['minor-sixth', 9, 0],
+    'add-nine': ['major', 9, 0],
+    'minor-add-nine': ['minor', 9, 0],
+  }[kind] ?? [kind]
+  let content = `<kind>${base}</kind>`
+  if (degree)
+    content += `<degree><degree-value>${degree}</degree-value><degree-alter>${change}</degree-alter><degree-type>${degree === 5 ? 'alter' : 'add'}</degree-type></degree>`
   return `<harmony><root><root-step>${root.step}</root-step>${alter}</root>${content}</harmony>`
 }
 
@@ -109,7 +118,8 @@ function tileDocument({ events, exercise, root, ticksPerQuarter }, visualOnly) {
     }
     if (previous !== undefined) {
       const delta = value - previous
-      if (Math.abs(delta) > 12) throw new UnsupportedTilesError('Tile leap exceeds one octave')
+      if (!visualOnly && Math.abs(delta) > 12)
+        throw new UnsupportedTilesError('Tile leap exceeds one octave')
       const needsArrow = direction ? Math.sign(delta) !== direction : delta > 5 || delta < -6
       if (delta && (needsArrow || Math.abs(delta) === 12)) {
         direction = Math.sign(delta)

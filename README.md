@@ -8,9 +8,25 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 1
+
+Open **Pattern library** and choose Wave 1, an individual family or Original pilot. The [77 additions](LEDGER.md#wave-1-additions) join nine Wave 1 pilot entries. The other three pilot entries are diatonic sevenths and two rhythm exercises.
+
+| Family | Pilot | Added | Available | Target |
+|---|---:|---:|---:|---:|
+| Arpeggios | 3 | 22 | 25 | 25 |
+| Broken chords | 1 | 11 | 12 | 12 |
+| Scale sequences | 2 | 18 | 20 | 20 |
+| Intervals | 1 | 9 | 10 | 10 |
+| Foundations | 1 | 11 | 12 | 12 |
+| Triads | 1 | 6 | 7 | 10 |
+| Total | 9 | 77 | 86 | 89 |
+
+The [new records](catalogue/wave1.json) include concert-pitch reference notes, teaching cues and prerequisites. Use `npm run additions` for just the 77 new entries or `npm run wave1` for all 86 Wave 1 entries. Both commands accept a new output folder after `--`. Each pack contains forward and reverse exercises, events and scores. Of the 154 new versions, 109 support exact native tile playback. The other 45 use a visual pitch guide in the Explorer and include a text notice in the pack. All teaching suggestions await teacher review.
+
 ## Twelve-pattern pilot
 
-Open **Pilot library** in the Explorer to load any of the [12 reference exercises](LEDGER.md#twelve-pattern-pilot). Search by name, alias, level or instrument. The chord filter uses the starting exercise. **Contains Dm** finds the C major triads, D minor arpeggio and D minor Alberti bass. **Practises Dm** finds the latter two. Expand the teaching objective for a cue, prerequisite and a link back to the original settings.
+Choose **Original pilot** under **Pattern library** in the Explorer to load any of the [12 reference exercises](LEDGER.md#twelve-pattern-pilot). Search by name, alias, level or instrument. The chord filter uses the starting exercise. **Contains Dm** finds the C major triads, D minor arpeggio and D minor Alberti bass. **Practises Dm** finds the latter two. Expand the teaching objective for a cue, prerequisite and a link back to the original settings.
 
 The [catalogue](catalogue/pilot.json) contains the teaching metadata and independent expected performances. Each example supplies the rule, input and starting settings. Use `npm run catalogue` after editing to validate the records and refresh the browser index and ledger. Both tests and production builds check for drift. Run `npm run pilot` to create a fresh review pack in `out/pilot`, or pass a new directory after `--`. Each folder includes forward and reverse files. Eight reversed references cannot preserve the starting octave in native Tiles and include a notice instead.
 

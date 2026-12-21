@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-024",
+    "input": "scale",
+    "operation": "stack",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "voicing": "153"
+  },
+  "exercise": {
+    "id": "E096",
+    "title": "Diatonic triads · 1–5–3 · C major",
+    "bpm": 72,
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

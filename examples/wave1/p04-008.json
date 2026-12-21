@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P04-008",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      8
+    ]
+  },
+  "exercise": {
+    "id": "E077",
+    "title": "Scale in ninths · C major",
+    "bpm": 72,
+    "meter": [
+      2,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

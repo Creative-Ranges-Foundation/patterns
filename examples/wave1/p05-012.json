@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-012",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "tonic-only",
+    "overflow": "continue-up",
+    "offsets": [
+      4,
+      3,
+      4,
+      2,
+      4,
+      1,
+      4,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E090",
+    "title": "Upper anchor · C major",
+    "bpm": 72,
+    "meter": [
+      8,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

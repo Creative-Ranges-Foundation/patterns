@@ -1,22 +1,39 @@
 import React, { useRef, useState } from 'react'
 import { BookOpen, ChevronRight, X } from 'lucide-react'
-import { pilot } from '../catalogue/index.js'
+import { pilot, catalogue } from '../catalogue/index.js'
 import { generate } from '../src/index.js'
 import { preset, pretty } from './model.js'
 import './pilot.css'
 
-const examples = pilot.map((row) => {
+const categories = {
+  P01: 'Arpeggios',
+  P02: 'Broken chords',
+  P03: 'Scale sequences',
+  P04: 'Intervals',
+  P05: 'Foundations',
+  P06: 'Triads',
+  P07: 'Extended harmony',
+  P22: 'Rhythm',
+}
+const examples = catalogue.map((row) => {
   const score = generate(row.document)
   return { ...row, focus: score.focusChords, contains: score.occurrences.map((o) => o.chord) }
 })
 const chords = [...new Set(examples.flatMap((row) => row.contains))].sort()
 export function Pilot({ select }) {
   const dialog = useRef(null)
+  const [family, setFamily] = useState('')
   const [query, setQuery] = useState('')
   const [chord, setChord] = useState('')
   const [scope, setScope] = useState('contains')
   const filtered = examples.filter(
     (row) =>
+      (!family ||
+        (family === 'pilot'
+          ? pilot.some((p) => p.id === row.id)
+          : family === 'wave1'
+            ? /^P0[1-6]-/.test(row.id)
+            : row.id.startsWith(family))) &&
       (!chord || row[scope].includes(chord)) &&
       [row.id, row.name, row.level, row.document.exercise.title, ...row.aliases, ...row.instruments]
         .join(' ')
@@ -27,19 +44,42 @@ export function Pilot({ select }) {
     <>
       <button className="browse" onClick={() => dialog.current.showModal()}>
         <BookOpen size={17} />
-        Pilot library <b>{pilot.length}</b>
+        Pattern library <b>{catalogue.length}</b>
       </button>
       <dialog ref={dialog} className="library" aria-labelledby="library-title">
         <div className="library-top">
           <button className="close" aria-label="Close library" onClick={() => dialog.current.close()}>
             <X />
           </button>
-          <h2 id="library-title">Pilot library</h2>
+          <h2 id="library-title">Pattern library</h2>
           <p>Choose a starting exercise. Chord filters use the original keys.</p>
+          <div className="family">
+            <select aria-label="Collection" value={family} onChange={(e) => setFamily(e.target.value)}>
+              <option value="">All patterns</option>
+              <option value="wave1">Wave 1</option>
+              <option value="pilot">Original pilot</option>
+              {Object.entries(categories).map(([id, name]) => (
+                <option key={id} value={id}>
+                  {name}
+                </option>
+              ))}
+            </select>
+            <span role="status">{filtered.length} results</span>
+            <button
+              onClick={() => {
+                setFamily('')
+                setScope('contains')
+                setChord('')
+                setQuery('')
+              }}
+            >
+              Clear filters
+            </button>
+          </div>
           <div className="filters">
             <input
               type="search"
-              aria-label="Search pilot"
+              aria-label="Search patterns"
               placeholder="Name, alias, level or instrument"
               value={query}
               onChange={(e) => setQuery(e.target.value)}

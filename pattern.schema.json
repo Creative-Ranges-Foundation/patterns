@@ -91,7 +91,23 @@
             "minor-seventh",
             "half-diminished",
             "diminished-seventh",
-            "any"
+            "any",
+            "major-minor",
+            "augmented-major-seventh",
+            "augmented-seventh",
+            "suspended-second",
+            "suspended-fourth",
+            "major-flat-five",
+            "power",
+            "dominant-sus4",
+            "dominant-flat-five",
+            "major-sixth",
+            "minor-sixth",
+            "six-nine",
+            "minor-six-nine",
+            "add-nine",
+            "minor-add-nine",
+            "major-ninth"
           ]
         },
         "positions": {
@@ -99,7 +115,7 @@
           "items": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 4
+            "maximum": 5
           },
           "minItems": 1,
           "maxItems": 32
@@ -141,6 +157,9 @@
             [0, 2, 4],
             [0, 2, 4, 6]
           ]
+        },
+        "voicing": {
+          "enum": ["descending", "alternating", "first", "second", "open", "153", "315", "351", "513"]
         }
       }
     },
@@ -165,6 +184,16 @@
           "const": "sequence"
         },
         "offsets": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 14
+          },
+          "minItems": 1,
+          "maxItems": 32
+        },
+        "alternateOffsets": {
           "type": "array",
           "items": {
             "type": "integer",
@@ -235,7 +264,7 @@
         },
         "chord": {
           "type": "string",
-          "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7)?$"
+          "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7|sus2|sus4|majb5|5|7sus4|7b5|6|m6|6/9|m6/9|add9|madd9|maj9)?$"
         },
         "rhythm": {
           "$ref": "#/definitions/rhythmRule"
@@ -400,7 +429,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7)?$"
+        "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7|sus2|sus4|majb5|5|7sus4|7b5|6|m6|6/9|m6/9|add9|madd9|maj9)?$"
       },
       "minItems": 1,
       "maxItems": 32

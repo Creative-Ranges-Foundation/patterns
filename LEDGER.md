@@ -38,29 +38,29 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 |---|---|---|---|
 | P01-001 | Major | `1 3 5 8` | [example](examples/arpeggio.json) |
 | P01-002 | Minor | `1 b3 5 8` | [example](examples/minor-arpeggio.json) |
-| P01-003 | Diminished | `1 b3 b5 8` | proposed |
-| P01-004 | Augmented | `1 3 #5 8` | proposed |
-| P01-005 | Sus2 | `1 2 5 8` | proposed |
-| P01-006 | Sus4 | `1 4 5 8` | proposed |
-| P01-007 | Major flat five | `1 3 b5 8` | proposed |
-| P01-008 | Power chord | `1 5 8` | proposed |
-| P01-009 | Major seventh | `1 3 5 7` | proposed |
+| P01-003 | Diminished | `1 b3 b5 8` | [example](examples/wave1/p01-003.json) |
+| P01-004 | Augmented | `1 3 #5 8` | [example](examples/wave1/p01-004.json) |
+| P01-005 | Sus2 | `1 2 5 8` | [example](examples/wave1/p01-005.json) |
+| P01-006 | Sus4 | `1 4 5 8` | [example](examples/wave1/p01-006.json) |
+| P01-007 | Major flat five | `1 3 b5 8` | [example](examples/wave1/p01-007.json) |
+| P01-008 | Power chord | `1 5 8` | [example](examples/wave1/p01-008.json) |
+| P01-009 | Major seventh | `1 3 5 7` | [example](examples/wave1/p01-009.json) |
 | P01-010 | Dominant seventh | `1 3 5 b7` | [example](examples/dominant-seventh.json) |
-| P01-011 | Minor seventh | `1 b3 5 b7` | proposed |
-| P01-012 | Minor major seventh | `1 b3 5 7` | proposed |
-| P01-013 | Half diminished | `1 b3 b5 b7` | proposed |
-| P01-014 | Diminished seventh | `1 b3 b5 bb7` | proposed |
-| P01-015 | Augmented major seventh | `1 3 #5 7` | proposed |
-| P01-016 | Augmented seventh | `1 3 #5 b7` | proposed |
-| P01-017 | Dominant 7sus4 | `1 4 5 b7` | proposed |
-| P01-018 | Dominant 7b5 | `1 3 b5 b7` | proposed |
-| P01-019 | Major sixth |  | proposed |
-| P01-020 | Minor sixth |  | proposed |
-| P01-021 | Major 6/9 |  | proposed |
-| P01-022 | Minor 6/9 |  | proposed |
-| P01-023 | Add 9 |  | proposed |
-| P01-024 | Minor add 9 |  | proposed |
-| P01-025 | Major ninth |  | proposed |
+| P01-011 | Minor seventh | `1 b3 5 b7` | [example](examples/wave1/p01-011.json) |
+| P01-012 | Minor major seventh | `1 b3 5 7` | [example](examples/wave1/p01-012.json) |
+| P01-013 | Half diminished | `1 b3 b5 b7` | [example](examples/wave1/p01-013.json) |
+| P01-014 | Diminished seventh | `1 b3 b5 bb7` | [example](examples/wave1/p01-014.json) |
+| P01-015 | Augmented major seventh | `1 3 #5 7` | [example](examples/wave1/p01-015.json) |
+| P01-016 | Augmented seventh | `1 3 #5 b7` | [example](examples/wave1/p01-016.json) |
+| P01-017 | Dominant 7sus4 | `1 4 5 b7` | [example](examples/wave1/p01-017.json) |
+| P01-018 | Dominant 7b5 | `1 3 b5 b7` | [example](examples/wave1/p01-018.json) |
+| P01-019 | Major sixth |  | [example](examples/wave1/p01-019.json) |
+| P01-020 | Minor sixth |  | [example](examples/wave1/p01-020.json) |
+| P01-021 | Major 6/9 |  | [example](examples/wave1/p01-021.json) |
+| P01-022 | Minor 6/9 |  | [example](examples/wave1/p01-022.json) |
+| P01-023 | Add 9 |  | [example](examples/wave1/p01-023.json) |
+| P01-024 | Minor add 9 |  | [example](examples/wave1/p01-024.json) |
+| P01-025 | Major ninth |  | [example](examples/wave1/p01-025.json) |
 | P01-026 | Dominant ninth |  | proposed |
 | P01-027 | Minor ninth |  | proposed |
 | P01-028 | Minor major ninth |  | proposed |
@@ -83,19 +83,19 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P02-001 | Basic triad | `1 3 5` | proposed |
-| P02-002 | Descending triad | `5 3 1` | proposed |
-| P02-003 | Rolling triad | `1 3 5 3` | proposed |
-| P02-004 | Reverse roll | `5 3 1 3` | proposed |
+| P02-001 | Basic triad | `1 3 5` | [example](examples/wave1/p02-001.json) |
+| P02-002 | Descending triad | `5 3 1` | [example](examples/wave1/p02-002.json) |
+| P02-003 | Rolling triad | `1 3 5 3` | [example](examples/wave1/p02-003.json) |
+| P02-004 | Reverse roll | `5 3 1 3` | [example](examples/wave1/p02-004.json) |
 | P02-005 | Alberti bass | `1 5 3 5` | [example](examples/alberti.json) |
-| P02-006 | Reverse Alberti | `5 1 3 1` | proposed |
-| P02-007 | Root fifth third | `1 5 3` | proposed |
-| P02-008 | Third root fifth | `3 1 5` | proposed |
+| P02-006 | Reverse Alberti | `5 1 3 1` | [example](examples/wave1/p02-006.json) |
+| P02-007 | Root fifth third | `1 5 3` | [example](examples/wave1/p02-007.json) |
+| P02-008 | Third root fifth | `3 1 5` | [example](examples/wave1/p02-008.json) |
 | P02-009 | Broken octave triad | `1 3 5 8` | proposed |
-| P02-010 | Pendulum (six-note broken chord) | `1 3 5 8 5 3` | proposed |
-| P02-011 | Open fifth | `1 5 8 5` | proposed |
-| P02-012 | Extended roll | `1 5 8 10 8 5` | proposed |
-| P02-013 | Broken tenth | `1 5 10 5` | proposed |
+| P02-010 | Pendulum (six-note broken chord) | `1 3 5 8 5 3` | [example](examples/wave1/p02-010.json) |
+| P02-011 | Open fifth | `1 5 8 5` | [example](examples/wave1/p02-011.json) |
+| P02-012 | Extended roll | `1 5 8 10 8 5` | [example](examples/wave1/p02-012.json) |
+| P02-013 | Broken tenth | `1 5 10 5` | [example](examples/wave1/p02-013.json) |
 | P02-014 | Alternating root | `1 3 1 5` | proposed |
 | P02-015 | Alternating octave | `8 3 8 5` | proposed |
 | P02-016 | Broken seventh | `1 3 5 7` | proposed |
@@ -105,26 +105,26 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P03-001 | Groups of two | `12 23 34` | proposed |
+| P03-001 | Groups of two | `12 23 34` | [example](examples/wave1/p03-001.json) |
 | P03-002 | Groups of three | `123 234 345` | [example](examples/groups-three.json) |
 | P03-003 | Groups of four | `1234 2345` | [example](examples/groups-four.json) |
-| P03-004 | Groups of five | `12345 23456` | proposed |
-| P03-005 | Groups of six | `123456 234567` | proposed |
-| P03-006 | Groups of seven | `1234567 2345678` | proposed |
-| P03-007 | Descending triples moving up | `321 432 543` | proposed |
-| P03-008 | Descending fours moving up | `4321 5432` | proposed |
-| P03-009 | Alternating triples | `123 432 345 654` | proposed |
-| P03-010 | Alternating fours | `1234 5432 3456` | proposed |
-| P03-011 | Three up one back | `1232 2343` | proposed |
-| P03-012 | Four up two back | `123432 234543` | proposed |
-| P03-013 | Five-note arch | `12321 23432` | proposed |
-| P03-014 | Seven-note arch | `1234321 2345432` | proposed |
-| P03-015 | Repeated start | `1123 2234` | proposed |
-| P03-016 | Repeated end | `1233 2344` | proposed |
-| P03-017 | Repeated middle | `1223 2334` | proposed |
-| P03-018 | Skip and fill | `132 243` | proposed |
-| P03-019 | Skip and extend | `1324 2435` | proposed |
-| P03-020 | Alternating direction | `132 423 354 645` | proposed |
+| P03-004 | Groups of five | `12345 23456` | [example](examples/wave1/p03-004.json) |
+| P03-005 | Groups of six | `123456 234567` | [example](examples/wave1/p03-005.json) |
+| P03-006 | Groups of seven | `1234567 2345678` | [example](examples/wave1/p03-006.json) |
+| P03-007 | Descending triples moving up | `321 432 543` | [example](examples/wave1/p03-007.json) |
+| P03-008 | Descending fours moving up | `4321 5432` | [example](examples/wave1/p03-008.json) |
+| P03-009 | Alternating triples | `123 432 345 654` | [example](examples/wave1/p03-009.json) |
+| P03-010 | Alternating fours | `1234 5432 3456` | [example](examples/wave1/p03-010.json) |
+| P03-011 | Three up one back | `1232 2343` | [example](examples/wave1/p03-011.json) |
+| P03-012 | Four up two back | `123432 234543` | [example](examples/wave1/p03-012.json) |
+| P03-013 | Five-note arch | `12321 23432` | [example](examples/wave1/p03-013.json) |
+| P03-014 | Seven-note arch | `1234321 2345432` | [example](examples/wave1/p03-014.json) |
+| P03-015 | Repeated start | `1123 2234` | [example](examples/wave1/p03-015.json) |
+| P03-016 | Repeated end | `1233 2344` | [example](examples/wave1/p03-016.json) |
+| P03-017 | Repeated middle | `1223 2334` | [example](examples/wave1/p03-017.json) |
+| P03-018 | Skip and fill | `132 243` | [example](examples/wave1/p03-018.json) |
+| P03-019 | Skip and extend | `1324 2435` | [example](examples/wave1/p03-019.json) |
+| P03-020 | Alternating direction | `132 423 354 645` | [example](examples/wave1/p03-020.json) |
 | P03-021 | Expanding | `12 123 1234` | proposed |
 | P03-022 | Contracting | `12345 1234 123` | proposed |
 | P03-023 | Displaced triples | `123 345 567` | proposed |
@@ -134,16 +134,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P04-001 | Seconds |  | proposed |
+| P04-001 | Seconds |  | [example](examples/wave1/p04-001.json) |
 | P04-002 | Thirds | `13 24 35 46` | [example](examples/thirds.json) |
-| P04-003 | Fourths |  | proposed |
-| P04-004 | Fifths |  | proposed |
-| P04-005 | Sixths |  | proposed |
-| P04-006 | Sevenths |  | proposed |
-| P04-007 | Octaves |  | proposed |
-| P04-008 | Ninths |  | proposed |
-| P04-009 | Tenths |  | proposed |
-| P04-010 | Alternating direction |  | proposed |
+| P04-003 | Fourths |  | [example](examples/wave1/p04-003.json) |
+| P04-004 | Fifths |  | [example](examples/wave1/p04-004.json) |
+| P04-005 | Sixths |  | [example](examples/wave1/p04-005.json) |
+| P04-006 | Sevenths |  | [example](examples/wave1/p04-006.json) |
+| P04-007 | Octaves |  | [example](examples/wave1/p04-007.json) |
+| P04-008 | Ninths |  | [example](examples/wave1/p04-008.json) |
+| P04-009 | Tenths |  | [example](examples/wave1/p04-009.json) |
+| P04-010 | Alternating direction |  | [example](examples/wave1/p04-010.json) |
 | P04-011 | Harmonic intervals |  | proposed |
 | P04-012 | Compound intervals |  | proposed |
 | P04-013 | Parallel motion |  | proposed |
@@ -167,18 +167,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P05-001 | Three-note walk | `12321` | proposed |
-| P05-002 | Four-note walk | `1234321` | proposed |
+| P05-001 | Three-note walk | `12321` | [example](examples/wave1/p05-001.json) |
+| P05-002 | Four-note walk | `1234321` | [example](examples/wave1/p05-002.json) |
 | P05-003 | Five-note walk | `123454321` | [example](examples/walk.json) |
-| P05-004 | Five-note ascent | `12345` | proposed |
-| P05-005 | Five-note descent | `54321` | proposed |
-| P05-006 | Neighbours | `12121` | proposed |
-| P05-007 | Rocking | `1232` | proposed |
-| P05-008 | Skips | `13531` | proposed |
-| P05-009 | Step and skip | `12435` | proposed |
-| P05-010 | Independence | `132435` | proposed |
-| P05-011 | Lower anchor | `12131415` | proposed |
-| P05-012 | Upper anchor | `54535251` | proposed |
+| P05-004 | Five-note ascent | `12345` | [example](examples/wave1/p05-004.json) |
+| P05-005 | Five-note descent | `54321` | [example](examples/wave1/p05-005.json) |
+| P05-006 | Neighbours | `12121` | [example](examples/wave1/p05-006.json) |
+| P05-007 | Rocking | `1232` | [example](examples/wave1/p05-007.json) |
+| P05-008 | Skips | `13531` | [example](examples/wave1/p05-008.json) |
+| P05-009 | Step and skip | `12435` | [example](examples/wave1/p05-009.json) |
+| P05-010 | Independence | `132435` | [example](examples/wave1/p05-010.json) |
+| P05-011 | Lower anchor | `12131415` | [example](examples/wave1/p05-011.json) |
+| P05-012 | Upper anchor | `54535251` | [example](examples/wave1/p05-012.json) |
 | P05-013 | Middle anchor | `31323435` | proposed |
 | P05-014 | Repeated pairs | `11 22 33 44 55` | proposed |
 | P05-015 | Repeated triples | `111 222 333` | proposed |
@@ -193,10 +193,10 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | ID | Idea | Sketch | State |
 |---|---|---|---|
 | P06-001 | Diatonic ascent |  | [example](examples/triads.json) |
-| P06-002 | Diatonic descent |  | proposed |
-| P06-003 | Alternating directions |  | proposed |
-| P06-004 | Diatonic first inversions |  | proposed |
-| P06-005 | Diatonic second inversions |  | proposed |
+| P06-002 | Diatonic descent |  | [example](examples/wave1/p06-002.json) |
+| P06-003 | Alternating directions |  | [example](examples/wave1/p06-003.json) |
+| P06-004 | Diatonic first inversions |  | [example](examples/wave1/p06-004.json) |
+| P06-005 | Diatonic second inversions |  | [example](examples/wave1/p06-005.json) |
 | P06-006 | Inversion cycle |  | proposed |
 | P06-007 | Closest inversion |  | proposed |
 | P06-008 | Parallel major |  | proposed |
@@ -208,14 +208,14 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P06-014 | Relative pairs |  | proposed |
 | P06-015 | Parallel pairs |  | proposed |
 | P06-016 | Alternating qualities |  | proposed |
-| P06-017 | Open |  | proposed |
+| P06-017 | Open |  | [example](examples/wave1/p06-017.json) |
 | P06-018 | Closed |  | proposed |
 | P06-019 | Spread |  | proposed |
 | P06-020 | Triad pairs |  | proposed |
 | P06-021 | Upper structures |  | proposed |
 | P06-022 | Pedal note |  | proposed |
 | P06-023 | Permutation A | `135` | proposed |
-| P06-024 | Permutation B | `153` | proposed |
+| P06-024 | Permutation B | `153` | [example](examples/wave1/p06-024.json) |
 | P06-025 | Permutation C | `315` | proposed |
 | P06-026 | Permutation D | `351` | proposed |
 | P06-027 | Permutation E | `513` | proposed |
@@ -990,4 +990,86 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P07-001 · Diatonic sevenths | [E018 · Diatonic sevenths in C major](examples/sevenths.json) | Intermediate | Awaiting teacher |
 | P22-007 · Eighth-note triplets | [E019 · Four beats of eighth-note triplets](examples/triplets.json) | Beginner | Awaiting teacher |
 | P22-034 · Notes and rests | [E011 · Alternating eighths and rests](examples/rhythm.json) | Beginner | Awaiting teacher |
+
+## Wave 1 additions
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P01-003 · Diminished arpeggio | [E020 · Diminished arpeggio · Cdim](examples/wave1/p01-003.json) | Intermediate | Awaiting teacher |
+| P01-004 · Augmented arpeggio | [E021 · Augmented arpeggio · Caug](examples/wave1/p01-004.json) | Intermediate | Awaiting teacher |
+| P01-005 · Sus2 arpeggio | [E022 · Sus2 arpeggio · Csus2](examples/wave1/p01-005.json) | Intermediate | Awaiting teacher |
+| P01-006 · Sus4 arpeggio | [E023 · Sus4 arpeggio · Csus4](examples/wave1/p01-006.json) | Intermediate | Awaiting teacher |
+| P01-007 · Major flat five arpeggio | [E024 · Major flat five arpeggio · Cmajb5](examples/wave1/p01-007.json) | Intermediate | Awaiting teacher |
+| P01-008 · Power chord arpeggio | [E025 · Power chord arpeggio · C5](examples/wave1/p01-008.json) | Intermediate | Awaiting teacher |
+| P01-009 · Major seventh arpeggio | [E026 · Major seventh arpeggio · Cmaj7](examples/wave1/p01-009.json) | Intermediate | Awaiting teacher |
+| P01-011 · Minor seventh arpeggio | [E027 · Minor seventh arpeggio · Cm7](examples/wave1/p01-011.json) | Intermediate | Awaiting teacher |
+| P01-012 · Minor major seventh arpeggio | [E028 · Minor major seventh arpeggio · CmMaj7](examples/wave1/p01-012.json) | Advanced | Awaiting teacher |
+| P01-013 · Half diminished arpeggio | [E029 · Half diminished arpeggio · Cm7b5](examples/wave1/p01-013.json) | Advanced | Awaiting teacher |
+| P01-014 · Diminished seventh arpeggio | [E030 · Diminished seventh arpeggio · Bdim7](examples/wave1/p01-014.json) | Advanced | Awaiting teacher |
+| P01-015 · Augmented major seventh arpeggio | [E031 · Augmented major seventh arpeggio · CaugMaj7](examples/wave1/p01-015.json) | Advanced | Awaiting teacher |
+| P01-016 · Augmented seventh arpeggio | [E032 · Augmented seventh arpeggio · Daug7](examples/wave1/p01-016.json) | Advanced | Awaiting teacher |
+| P01-017 · Dominant 7sus4 arpeggio | [E033 · Dominant 7sus4 arpeggio · C7sus4](examples/wave1/p01-017.json) | Advanced | Awaiting teacher |
+| P01-018 · Dominant 7b5 arpeggio | [E034 · Dominant 7b5 arpeggio · C7b5](examples/wave1/p01-018.json) | Advanced | Awaiting teacher |
+| P01-019 · Major sixth arpeggio | [E035 · Major sixth arpeggio · C6](examples/wave1/p01-019.json) | Intermediate | Awaiting teacher |
+| P01-020 · Minor sixth arpeggio | [E036 · Minor sixth arpeggio · Cm6](examples/wave1/p01-020.json) | Intermediate | Awaiting teacher |
+| P01-021 · Major 6/9 arpeggio | [E037 · Major 6/9 arpeggio · C6/9](examples/wave1/p01-021.json) | Advanced | Awaiting teacher |
+| P01-022 · Minor 6/9 arpeggio | [E038 · Minor 6/9 arpeggio · Cm6/9](examples/wave1/p01-022.json) | Advanced | Awaiting teacher |
+| P01-023 · Add 9 arpeggio | [E039 · Add 9 arpeggio · Cadd9](examples/wave1/p01-023.json) | Intermediate | Awaiting teacher |
+| P01-024 · Minor add 9 arpeggio | [E040 · Minor add 9 arpeggio · Cmadd9](examples/wave1/p01-024.json) | Intermediate | Awaiting teacher |
+| P01-025 · Major ninth arpeggio | [E041 · Major ninth arpeggio · Cmaj9](examples/wave1/p01-025.json) | Advanced | Awaiting teacher |
+| P02-001 · Basic triad | [E042 · Basic triad · C major](examples/wave1/p02-001.json) | Beginner | Awaiting teacher |
+| P02-002 · Descending triad | [E043 · Descending triad · C major](examples/wave1/p02-002.json) | Beginner | Awaiting teacher |
+| P02-003 · Rolling triad | [E044 · Rolling triad · C major](examples/wave1/p02-003.json) | Beginner | Awaiting teacher |
+| P02-004 · Reverse roll | [E045 · Reverse roll · C major](examples/wave1/p02-004.json) | Beginner | Awaiting teacher |
+| P02-006 · Reverse Alberti | [E046 · Reverse Alberti · C major](examples/wave1/p02-006.json) | Beginner | Awaiting teacher |
+| P02-007 · Root fifth third | [E047 · Root fifth third · C major](examples/wave1/p02-007.json) | Beginner | Awaiting teacher |
+| P02-008 · Third root fifth | [E048 · Third root fifth · C major](examples/wave1/p02-008.json) | Beginner | Awaiting teacher |
+| P02-010 · Pendulum (six-note broken chord) | [E049 · Pendulum (six-note broken chord) · C major](examples/wave1/p02-010.json) | Intermediate | Awaiting teacher |
+| P02-011 · Open fifth | [E050 · Open fifth · C major](examples/wave1/p02-011.json) | Intermediate | Awaiting teacher |
+| P02-012 · Extended roll | [E051 · Extended roll · C major](examples/wave1/p02-012.json) | Intermediate | Awaiting teacher |
+| P02-013 · Broken tenth | [E052 · Broken tenth · C major](examples/wave1/p02-013.json) | Intermediate | Awaiting teacher |
+| P03-001 · Groups of two | [E053 · Groups of two · C major](examples/wave1/p03-001.json) | Beginner | Awaiting teacher |
+| P03-004 · Groups of five | [E054 · Groups of five · C major](examples/wave1/p03-004.json) | Intermediate | Awaiting teacher |
+| P03-005 · Groups of six | [E055 · Groups of six · C major](examples/wave1/p03-005.json) | Intermediate | Awaiting teacher |
+| P03-006 · Groups of seven | [E056 · Groups of seven · C major](examples/wave1/p03-006.json) | Intermediate | Awaiting teacher |
+| P03-007 · Descending triples moving up | [E057 · Descending triples moving up · C major](examples/wave1/p03-007.json) | Intermediate | Awaiting teacher |
+| P03-008 · Descending fours moving up | [E058 · Descending fours moving up · C major](examples/wave1/p03-008.json) | Intermediate | Awaiting teacher |
+| P03-009 · Alternating triples | [E059 · Alternating triples · C major](examples/wave1/p03-009.json) | Intermediate | Awaiting teacher |
+| P03-010 · Alternating fours | [E060 · Alternating fours · C major](examples/wave1/p03-010.json) | Intermediate | Awaiting teacher |
+| P03-011 · Three up one back | [E061 · Three up one back · C major](examples/wave1/p03-011.json) | Intermediate | Awaiting teacher |
+| P03-012 · Four up two back | [E062 · Four up two back · C major](examples/wave1/p03-012.json) | Intermediate | Awaiting teacher |
+| P03-013 · Five-note arch | [E063 · Five-note arch · C major](examples/wave1/p03-013.json) | Intermediate | Awaiting teacher |
+| P03-014 · Seven-note arch | [E064 · Seven-note arch · C major](examples/wave1/p03-014.json) | Intermediate | Awaiting teacher |
+| P03-015 · Repeated start | [E065 · Repeated start · C major](examples/wave1/p03-015.json) | Intermediate | Awaiting teacher |
+| P03-016 · Repeated end | [E066 · Repeated end · C major](examples/wave1/p03-016.json) | Intermediate | Awaiting teacher |
+| P03-017 · Repeated middle | [E067 · Repeated middle · C major](examples/wave1/p03-017.json) | Intermediate | Awaiting teacher |
+| P03-018 · Skip and fill | [E068 · Skip and fill · C major](examples/wave1/p03-018.json) | Intermediate | Awaiting teacher |
+| P03-019 · Skip and extend | [E069 · Skip and extend · C major](examples/wave1/p03-019.json) | Intermediate | Awaiting teacher |
+| P03-020 · Alternating direction | [E070 · Alternating direction · C major](examples/wave1/p03-020.json) | Intermediate | Awaiting teacher |
+| P04-001 · Scale in seconds | [E071 · Scale in seconds · C major](examples/wave1/p04-001.json) | Beginner | Awaiting teacher |
+| P04-003 · Scale in fourths | [E072 · Scale in fourths · C major](examples/wave1/p04-003.json) | Intermediate | Awaiting teacher |
+| P04-004 · Scale in fifths | [E073 · Scale in fifths · C major](examples/wave1/p04-004.json) | Intermediate | Awaiting teacher |
+| P04-005 · Scale in sixths | [E074 · Scale in sixths · C major](examples/wave1/p04-005.json) | Intermediate | Awaiting teacher |
+| P04-006 · Scale in sevenths | [E075 · Scale in sevenths · C major](examples/wave1/p04-006.json) | Intermediate | Awaiting teacher |
+| P04-007 · Scale in octaves | [E076 · Scale in octaves · C major](examples/wave1/p04-007.json) | Intermediate | Awaiting teacher |
+| P04-008 · Scale in ninths | [E077 · Scale in ninths · C major](examples/wave1/p04-008.json) | Intermediate | Awaiting teacher |
+| P04-009 · Scale in tenths | [E078 · Scale in tenths · C major](examples/wave1/p04-009.json) | Intermediate | Awaiting teacher |
+| P04-010 · Alternating thirds | [E079 · Alternating thirds · C major](examples/wave1/p04-010.json) | Intermediate | Awaiting teacher |
+| P05-001 · Three-note walk | [E080 · Three-note walk · C major](examples/wave1/p05-001.json) | Beginner | Awaiting teacher |
+| P05-002 · Four-note walk | [E081 · Four-note walk · C major](examples/wave1/p05-002.json) | Beginner | Awaiting teacher |
+| P05-004 · Five-note ascent | [E082 · Five-note ascent · C major](examples/wave1/p05-004.json) | Beginner | Awaiting teacher |
+| P05-005 · Five-note descent | [E083 · Five-note descent · C major](examples/wave1/p05-005.json) | Beginner | Awaiting teacher |
+| P05-006 · Neighbours | [E084 · Neighbours · C major](examples/wave1/p05-006.json) | Beginner | Awaiting teacher |
+| P05-007 · Rocking | [E085 · Rocking · C major](examples/wave1/p05-007.json) | Beginner | Awaiting teacher |
+| P05-008 · Skips | [E086 · Skips · C major](examples/wave1/p05-008.json) | Beginner | Awaiting teacher |
+| P05-009 · Step and skip | [E087 · Step and skip · C major](examples/wave1/p05-009.json) | Beginner | Awaiting teacher |
+| P05-010 · Independence | [E088 · Independence · C major](examples/wave1/p05-010.json) | Beginner | Awaiting teacher |
+| P05-011 · Lower anchor | [E089 · Lower anchor · C major](examples/wave1/p05-011.json) | Beginner | Awaiting teacher |
+| P05-012 · Upper anchor | [E090 · Upper anchor · C major](examples/wave1/p05-012.json) | Beginner | Awaiting teacher |
+| P06-002 · Descending diatonic triads | [E091 · Descending diatonic triads · C major](examples/wave1/p06-002.json) | Intermediate | Awaiting teacher |
+| P06-003 · Alternating diatonic triads | [E092 · Alternating diatonic triads · C major](examples/wave1/p06-003.json) | Intermediate | Awaiting teacher |
+| P06-004 · First-inversion triads | [E093 · First-inversion triads · C major](examples/wave1/p06-004.json) | Intermediate | Awaiting teacher |
+| P06-005 · Second-inversion triads | [E094 · Second-inversion triads · C major](examples/wave1/p06-005.json) | Intermediate | Awaiting teacher |
+| P06-017 · Open diatonic triads | [E095 · Open diatonic triads · C major](examples/wave1/p06-017.json) | Intermediate | Awaiting teacher |
+| P06-024 · Diatonic triads · 1–5–3 | [E096 · Diatonic triads · 1–5–3 · C major](examples/wave1/p06-024.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

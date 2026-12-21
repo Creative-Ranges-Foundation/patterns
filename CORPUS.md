@@ -8,6 +8,10 @@ Take 12 contrasting items through the complete process before authoring in bulk.
 
 Move the Explorer's hand-coded choices into a validated catalogue. Each record should identify its ledger ID, names and aliases, learning objective, prerequisites, compatible instruments and inputs, rule or exercise reference, suggested starting settings, example and review state. Generate the browser index and ledger summary from these records so the two cannot drift. Keep catalogue metadata separate from the v1 rule schema.
 
+## Wave 1 progress
+
+The 77-entry batch brings categories 01–06 to 86 examples. Nine pilot entries belong to those categories. Three pilot entries belong to 07 and 22. The remaining proposed triads to reach the allocation of 89 are P06-025 (3 1 5), P06-026 (3 5 1) and P06-027 (5 1 3). Keep these queued until selected. [Wave 1 reference list](LEDGER.md#wave-1-additions).
+
 ## Work through the queue
 
 | Wave | Ledger categories | Initial allocation | Work needed |

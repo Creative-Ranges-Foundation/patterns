@@ -146,3 +146,27 @@
     padding: 14px;
   }
 }
+.family {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 8px;
+  color: #625e78;
+}
+.family select {
+  width: auto;
+  max-width: 49%;
+  appearance: auto;
+  padding: 7px;
+  height: 40px;
+  font-size: 14px;
+}
+.family button {
+  color: #5034bc;
+  margin-left: auto;
+  font-weight: 650;
+}
+.results button {
+  scroll-margin-top: 260px;
+}

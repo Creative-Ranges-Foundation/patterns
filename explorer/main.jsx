@@ -158,8 +158,8 @@ function Preview({ result, player }) {
         </h2>
         {result.preview && (
           <p className="tile-guide">
-            Pitch guide only. Playback uses the score because Note·Tiles would start in a different
-            octave. Tile export is unavailable.
+            Pitch guide only. Playback uses the score because Note·Tiles cannot preserve every octave.
+            Tile export is unavailable.
           </p>
         )}
         {sheet ? (
@@ -228,8 +228,8 @@ function App() {
   const groups = Array.from(new Set(result?.score.events.map((e) => e.group)))
   function choose(k, v) {
     if (k === 'pattern' && entries[v]) return change(preset(entries[v]))
-    if (k === 'pattern' && v === 'other') return change({ pattern: v, chord: 'diminished' })
-    if (k === 'chord' && s.pattern !== 'alberti') return change({ pattern: 'arpeggio', chord: v })
+    if (k === 'chord' && entries[s.pattern].id.startsWith('P01-'))
+      return change({ pattern: 'arpeggio', chord: v })
     change({ [k]: v })
   }
   const field = (label, k, items) => (

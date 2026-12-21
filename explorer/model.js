@@ -1,6 +1,6 @@
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
-import { pilot } from '../catalogue/index.js'
+import { catalogue } from '../catalogue/index.js'
 import { staticTilePreview } from '../src/outputs.js'
 
 export const defaults = {
@@ -13,13 +13,9 @@ export const defaults = {
   block: false,
   reverse: false,
 }
-export const entries = Object.fromEntries(pilot.map((row) => [row.slug, row]))
-export const patterns = {
-  ...Object.fromEntries(pilot.map((row) => [row.slug, row.name])),
-  fourths: 'Scale in fourths',
-  other: 'Other arpeggios',
-}
-
+export const entries = Object.fromEntries(catalogue.map((row) => [row.slug, row]))
+export const patterns = Object.fromEntries(catalogue.map((row) => [row.slug, row.name]))
+const arpeggios = catalogue.filter((row) => row.id.startsWith('P01-'))
 export function preset(row) {
   const { pattern, exercise } = row.document
   return normalize({
@@ -47,17 +43,12 @@ export const scales = {
   'major-pentatonic': 'Major pentatonic',
   'minor-pentatonic': 'Minor pentatonic',
 }
-export const qualities = {
-  major: ['Major', '', 1],
-  minor: ['Minor', 'm', 2],
-  diminished: ['Diminished', 'dim', 3],
-  augmented: ['Augmented', 'aug', 4],
-  'major-seventh': ['Major 7', 'maj7', 9],
-  dominant: ['Dominant 7', '7', 10],
-  'minor-seventh': ['Minor 7', 'm7', 11],
-  'half-diminished': ['Half diminished', 'm7b5', 13],
-  'diminished-seventh': ['Diminished 7', 'dim7', 14],
-}
+export const qualities = Object.fromEntries(
+  arpeggios.map(({ document: { pattern, exercise }, name }) => [
+    pattern.quality,
+    [name.replace(/ arpeggio$/, ''), exercise.chord.slice(exercise.root.length - 1)],
+  ]),
+)
 export const rhythms = {
   half: 'Half notes',
   quarter: 'Quarter notes',
@@ -70,14 +61,19 @@ export const pretty = (name) => name.replace(/([A-G])b/g, '$1♭').replaceAll('#
 export function choices(s) {
   const rule = entries[s.pattern]?.document.pattern
   const stack = rule?.operation === 'stack'
-  const chord = rule?.input === 'chord' || s.pattern === 'other'
+  const chord = rule?.input === 'chord'
   const pulse = rule?.input === 'rhythm'
   const allowedScales = Object.fromEntries(
-    Object.entries(scales).filter(([k]) => !stack || !k.endsWith('pentatonic')),
+    Object.entries(scales).filter(
+      ([k]) => !(stack || rule?.id.startsWith('P04-')) || !k.endsWith('pentatonic'),
+    ),
   )
   const quality = Object.fromEntries(
     Object.entries(qualities)
-      .filter(([, v]) => s.pattern !== 'alberti' || v[2] < 5)
+      .filter(
+        ([key]) =>
+          rule?.quality !== 'any' || ['major', 'minor', 'diminished', 'augmented'].includes(key),
+      )
       .map(([k, v]) => [k, v[0]]),
   )
   const triple = !s.block && rule?.offsets?.length % 3 === 0
@@ -106,11 +102,11 @@ export function normalize(input) {
   s.reverse = input.reverse === true || input.reverse === 'true'
   s.block = (input.block === true || input.block === 'true') && choices(s).stack
   if (s.pattern === 'triplets') s.rhythm = 'eighth-triplet'
-  if (s.pattern === 'other' && !input.chord) s.chord = 'diminished'
-  if (s.pattern === 'minor' || s.pattern === 'dominant') s.chord = s.pattern
-  if (s.pattern === 'other' || s.pattern === 'arpeggio') {
-    s.pattern = pilot.find((row) => row.document.pattern.quality === s.chord)?.slug ?? 'other'
+  if (input.pattern === 'other' || s.pattern === 'arpeggio') {
+    s.pattern = arpeggios.find((row) => row.document.pattern.quality === s.chord).slug
   }
+  const quality = entries[s.pattern].document.pattern.quality
+  if (quality && quality !== 'any') s.chord = quality
   const allowed = choices(s)
   if (!allowed.scale[s.scale]) s.scale = 'major'
   if (!allowed.quality[s.chord]) s.chord = 'major'
@@ -142,7 +138,7 @@ export function keysFor(s) {
 }
 
 export function build(s) {
-  const { chord, pulse, stack } = choices(s)
+  const { chord, pulse } = choices(s)
   const root = s.key + '4'
   const exercise = {
     id: 'explorer',
@@ -152,41 +148,24 @@ export function build(s) {
     duration: s.rhythm === 'rests' ? 'eighth' : s.rhythm,
     texture: s.block ? 'block' : 'broken',
   }
-  const source = entries[s.pattern]?.document
-  let pattern = source?.pattern
+  const source = entries[s.pattern].document
+  const pattern = source.pattern
   if (pulse) {
     Object.assign(exercise, { pitch: root, cycles: source.exercise.cycles })
   } else if (chord) {
-    const [label, suffix, n] = qualities[s.chord]
+    const [label, suffix] = qualities[s.chord]
     Object.assign(exercise, { root, chord: s.key + suffix })
-    if (!pattern) {
-      pattern = {
-        id: 'P01-' + String(n).padStart(3, '0'),
-        input: 'chord',
-        operation: 'chord-tones',
-        quality: s.chord,
-        positions: [1, 2, 3, n > 4 ? 4 : 1],
-        octaveOffsets: [0, 0, 0, +(n <= 4)],
-      }
-      exercise.title = label + ' arpeggio · ' + pretty(s.key)
-    } else if (pattern.quality === 'any') exercise.title += ' ' + label
+    if (pattern.quality === 'any') exercise.title += ' ' + label
   } else {
-    pattern ??= {
-      id: 'P04-003',
-      input: 'scale',
-      operation: 'sequence',
-      offsets: [0, 3],
-      starts: 'each-degree-once',
-      overflow: 'continue-up',
-    }
     Object.assign(exercise, { tonic: root, scale: s.scale })
-    if (s.pattern === 'thirds' && s.scale.endsWith('pentatonic'))
-      exercise.title = 'Pentatonic skips · ' + pretty(s.key)
     exercise.title += ' ' + scales[s.scale]
   }
   if (s.rhythm === 'rests')
     exercise.rhythm = { ...entries.pulse.document.pattern, steps: ['hit', 'rest'] }
-  const count = s.block ? 1 : pattern.starts === 'tonic-only' ? 3 : (pattern.offsets?.length ?? 4)
+  const count =
+    pattern.starts === 'tonic-only'
+      ? source.exercise.meter[0]
+      : (pattern.offsets?.length ?? pattern.positions?.length ?? 4)
   if (s.rhythm === 'eighth-triplet' && !pulse)
     exercise.meter = [pattern.starts === 'tonic-only' ? 3 : s.scale.endsWith('pentatonic') ? 5 : 7, 4]
   else if (!s.block && !pulse)
@@ -214,7 +193,7 @@ export function build(s) {
   } catch (error) {
     if (!(error instanceof UnsupportedTilesError)) throw error
     result.reason = error.message
-    if (s.reverse && error.message.includes('register')) {
+    if (/register|leap/.test(error.message)) {
       try {
         result.preview = staticTilePreview(score)
       } catch (previewError) {

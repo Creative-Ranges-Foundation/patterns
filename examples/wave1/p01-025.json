@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-025",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "major-ninth",
+    "positions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E041",
+    "title": "Major ninth arpeggio · Cmaj9",
+    "bpm": 72,
+    "meter": [
+      5,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "Cmaj9"
+  }
+}

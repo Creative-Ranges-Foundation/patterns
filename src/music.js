@@ -13,9 +13,22 @@ const scales = {
   'minor-pentatonic': [[0, 3, 5, 7, 10], -3, [0, 2, 3, 4, 6]],
 }
 
-// MusicXML kind, symbol suffix and semitone distances in stacked thirds.
+// Chord suffix, semitones and optional diatonic steps for non-tertian spellings.
 const chords = {
   major: ['', [0, 4, 7]],
+  'suspended-second': ['sus2', [0, 2, 7], [0, 1, 4]],
+  'suspended-fourth': ['sus4', [0, 5, 7], [0, 3, 4]],
+  'major-flat-five': ['majb5', [0, 4, 6]],
+  power: ['5', [0, 7], [0, 4]],
+  'dominant-sus4': ['7sus4', [0, 5, 7, 10], [0, 3, 4, 6]],
+  'dominant-flat-five': ['7b5', [0, 4, 6, 10]],
+  'major-sixth': ['6', [0, 4, 7, 9], [0, 2, 4, 5]],
+  'minor-sixth': ['m6', [0, 3, 7, 9], [0, 2, 4, 5]],
+  'six-nine': ['6/9', [0, 4, 7, 9, 14], [0, 2, 4, 5, 8]],
+  'minor-six-nine': ['m6/9', [0, 3, 7, 9, 14], [0, 2, 4, 5, 8]],
+  'add-nine': ['add9', [0, 4, 7, 14], [0, 2, 4, 8]],
+  'minor-add-nine': ['madd9', [0, 3, 7, 14], [0, 2, 4, 8]],
+  'major-ninth': ['maj9', [0, 4, 7, 11, 14]],
   minor: ['m', [0, 3, 7]],
   diminished: ['dim', [0, 3, 6]],
   augmented: ['aug', [0, 4, 8]],
@@ -73,7 +86,7 @@ export function material(pattern, exercise) {
         ? Object.keys(chords).find((k) => root.name + chords[k][0] === exercise.chord)
         : pattern.quality
     if (!quality) throw new Error('Chord and root do not agree')
-    const intervals = chords[quality][1]
+    const [, intervals, steps] = chords[quality]
     const chord = harmony(root, quality)
     if (exercise.chord !== chord.symbol) throw new Error('Expected chord ' + chord.symbol)
     if (pattern.positions.length !== pattern.octaveOffsets.length)
@@ -81,7 +94,7 @@ export function material(pattern, exercise) {
     const notes = pattern.positions.map((position, i) => {
       if (position > intervals.length) throw new Error('Position exceeds chord size')
       const offset = pattern.octaveOffsets[i]
-      const tone = transpose(root, (position - 1) * 2, intervals[position - 1])
+      const tone = transpose(root, steps?.[position - 1] ?? (position - 1) * 2, intervals[position - 1])
       return note(letters.indexOf(tone.step), tone.octave + offset, tone.midi + offset * 12)
     })
     return { root, fifths: 0, groups: [{ notes, chord }] }
@@ -91,9 +104,14 @@ export function material(pattern, exercise) {
   const fifths = [0, 2, 4, -1, 1, 3, 5][letters.indexOf(root.step)] + root.alter * 7 + shift
   if (Math.abs(fifths) > 7) throw new Error('Key signature requires more than seven accidentals')
   if (pattern.operation === 'stack' && spelling) throw new Error('Stacks require seven scale degrees')
+  if (pattern.voicing && pattern.offsets.length !== 3)
+    throw new Error('Triad voicing requires three tones')
+  if (pattern.alternateOffsets && pattern.alternateOffsets.length !== pattern.offsets.length)
+    throw new Error('Alternating cells must have equal length')
   const starts = pattern.starts === 'tonic-only' ? [0] : intervals
   const groups = starts.map((_, start) => {
-    const notes = pattern.offsets.map((offset) => {
+    const offsets = start % 2 && pattern.alternateOffsets ? pattern.alternateOffsets : pattern.offsets
+    const notes = offsets.map((offset) => {
       const degree = (start + offset) % intervals.length
       const octave = Math.floor((start + offset) / intervals.length)
       return transpose(
@@ -103,6 +121,25 @@ export function material(pattern, exercise) {
       )
     })
     const chord = pattern.operation === 'stack' ? analyseStack(notes) : undefined
+    // Analyse the root-position tones before changing their register or order.
+    if (pattern.voicing) {
+      const [r, t, f] = notes
+      const up = (n) => transpose(n, 7, 12)
+      switch (pattern.voicing) {
+        case 'descending':
+          return { notes: [f, t, r], chord }
+        case 'alternating':
+          return { notes: start % 2 ? [f, t, r] : notes, chord }
+        case 'first':
+          return { notes: [t, f, up(r)], chord }
+        case 'second':
+          return { notes: [f, up(r), up(t)], chord }
+        case 'open':
+          return { notes: [r, f, up(t)], chord }
+        default:
+          return { notes: [...pattern.voicing].map((n) => notes[(Number(n) - 1) / 2]), chord }
+      }
+    }
     return { notes, chord }
   })
   return { root, fifths, groups }

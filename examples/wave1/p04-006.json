@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P04-006",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      6
+    ]
+  },
+  "exercise": {
+    "id": "E075",
+    "title": "Scale in sevenths · C major",
+    "bpm": 72,
+    "meter": [
+      2,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-002",
+    "input": "scale",
+    "operation": "stack",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "voicing": "descending"
+  },
+  "exercise": {
+    "id": "E091",
+    "title": "Descending diatonic triads · C major",
+    "bpm": 72,
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

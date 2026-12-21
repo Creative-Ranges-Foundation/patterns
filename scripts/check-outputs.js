@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot } from '../catalogue/index.js'
+import { pilot, catalogue } from '../catalogue/index.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 const [, , tileBuild, verovioDist] = process.argv
@@ -79,3 +79,12 @@ console.log({
   pilotRendered: rendered - 104,
   pilotPlayable: playable - baseline,
 })
+
+const beforeWave = playable
+for (const row of catalogue.slice(pilot.length)) {
+  check(row.example)
+  check(row.example, { reverse: true })
+}
+assert.equal(rendered - 128, 154)
+assert.equal(playable - beforeWave, 109)
+console.log({ addedScores: rendered - 128, addedPlayable: playable - beforeWave, skipped })

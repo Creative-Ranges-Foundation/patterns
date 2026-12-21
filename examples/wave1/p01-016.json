@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-016",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "augmented-seventh",
+    "positions": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E032",
+    "title": "Augmented seventh arpeggio · Daug7",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "D4",
+    "chord": "Daug7"
+  }
+}

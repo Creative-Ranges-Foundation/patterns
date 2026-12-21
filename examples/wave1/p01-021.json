@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-021",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "six-nine",
+    "positions": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E037",
+    "title": "Major 6/9 arpeggio · C6/9",
+    "bpm": 72,
+    "meter": [
+      5,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "C6/9"
+  }
+}

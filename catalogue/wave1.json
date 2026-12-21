@@ -1,0 +1,3201 @@
+[
+  {
+    "id": "P01-003",
+    "slug": "p01-003",
+    "example": "wave1/p01-003",
+    "name": "Diminished arpeggio",
+    "aliases": [
+      "Diminished",
+      "dim"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Hear two stacked minor thirds.",
+    "instruction": "Sing the flat fifth before completing the octave.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "Gb4",
+        "C5"
+      ],
+      "chords": [
+        "Cdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-004",
+    "slug": "p01-004",
+    "example": "wave1/p01-004",
+    "name": "Augmented arpeggio",
+    "aliases": [
+      "Augmented",
+      "aug"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Hear the raised fifth against the root.",
+    "instruction": "Compare the third leap with the first two major thirds.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G#4",
+        "C5"
+      ],
+      "chords": [
+        "Caug"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-005",
+    "slug": "p01-005",
+    "example": "wave1/p01-005",
+    "name": "Sus2 arpeggio",
+    "aliases": [
+      "Sus2",
+      "sus2"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Replace the third with a second.",
+    "instruction": "Keep the second close to the root and sing the leap to the fifth.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "G4",
+        "C5"
+      ],
+      "chords": [
+        "Csus2"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-006",
+    "slug": "p01-006",
+    "example": "wave1/p01-006",
+    "name": "Sus4 arpeggio",
+    "aliases": [
+      "Sus4",
+      "sus4"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Locate the fourth beside the fifth.",
+    "instruction": "After playing, resolve the suspended fourth down to the third.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "F4",
+        "G4",
+        "C5"
+      ],
+      "chords": [
+        "Csus4"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-007",
+    "slug": "p01-007",
+    "example": "wave1/p01-007",
+    "name": "Major flat five arpeggio",
+    "aliases": [
+      "Major flat five",
+      "majb5"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Distinguish a lowered fifth from a minor third.",
+    "instruction": "Hold the major third in mind as you lower the fifth.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "Gb4",
+        "C5"
+      ],
+      "chords": [
+        "Cmajb5"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-008",
+    "slug": "p01-008",
+    "example": "wave1/p01-008",
+    "name": "Power chord arpeggio",
+    "aliases": [
+      "Power chord",
+      "5"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Keep an open fifth in tune without a third.",
+    "instruction": "Listen for the fourth between the fifth and upper root.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "C5"
+      ],
+      "chords": [
+        "C5"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-009",
+    "slug": "p01-009",
+    "example": "wave1/p01-009",
+    "name": "Major seventh arpeggio",
+    "aliases": [
+      "Major seventh",
+      "maj7"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Place the major seventh just below the octave.",
+    "instruction": "Sing the octave silently and aim one semitone below it.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "B4"
+      ],
+      "chords": [
+        "Cmaj7"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-011",
+    "slug": "p01-011",
+    "example": "wave1/p01-011",
+    "name": "Minor seventh arpeggio",
+    "aliases": [
+      "Minor seventh",
+      "m7"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Combine a minor third with a flat seventh.",
+    "instruction": "Compare the two minor thirds on either side of the middle leap.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "G4",
+        "Bb4"
+      ],
+      "chords": [
+        "Cm7"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-012",
+    "slug": "p01-012",
+    "example": "wave1/p01-012",
+    "name": "Minor major seventh arpeggio",
+    "aliases": [
+      "Minor major seventh",
+      "mMaj7"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Hear a major seventh over a minor triad.",
+    "instruction": "Alternate the final note with the flat seventh after each pass.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "G4",
+        "B4"
+      ],
+      "chords": [
+        "CmMaj7"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-013",
+    "slug": "p01-013",
+    "example": "wave1/p01-013",
+    "name": "Half diminished arpeggio",
+    "aliases": [
+      "Half diminished",
+      "m7b5"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Place a minor seventh above a diminished triad.",
+    "instruction": "Listen for the larger final leap after the two minor thirds.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "Gb4",
+        "Bb4"
+      ],
+      "chords": [
+        "Cm7b5"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-014",
+    "slug": "p01-014",
+    "example": "wave1/p01-014",
+    "name": "Diminished seventh arpeggio",
+    "aliases": [
+      "Diminished seventh",
+      "dim7"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Divide an octave into minor thirds.",
+    "instruction": "Count three semitones between each attack. Compare the top note with a minor seventh above the root.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "B4",
+        "D5",
+        "F5",
+        "Ab5"
+      ],
+      "chords": [
+        "Bdim7"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-015",
+    "slug": "p01-015",
+    "example": "wave1/p01-015",
+    "name": "Augmented major seventh arpeggio",
+    "aliases": [
+      "Augmented major seventh",
+      "augMaj7"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Combine a raised fifth and major seventh.",
+    "instruction": "Sing the minor third between the raised fifth and seventh.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G#4",
+        "B4"
+      ],
+      "chords": [
+        "CaugMaj7"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-016",
+    "slug": "p01-016",
+    "example": "wave1/p01-016",
+    "name": "Augmented seventh arpeggio",
+    "aliases": [
+      "Augmented seventh",
+      "aug7"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Outline an augmented triad with a flat seventh.",
+    "instruction": "Narrow the last leap to a whole tone without rushing it.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "D4",
+        "F#4",
+        "A#4",
+        "C5"
+      ],
+      "chords": [
+        "Daug7"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-017",
+    "slug": "p01-017",
+    "example": "wave1/p01-017",
+    "name": "Dominant 7sus4 arpeggio",
+    "aliases": [
+      "Dominant 7sus4",
+      "7sus4"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Hear a suspended dominant seventh.",
+    "instruction": "Play the fourth and fifth as adjacent steps and finish on the flat seventh.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "F4",
+        "G4",
+        "Bb4"
+      ],
+      "chords": [
+        "C7sus4"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-018",
+    "slug": "p01-018",
+    "example": "wave1/p01-018",
+    "name": "Dominant 7b5 arpeggio",
+    "aliases": [
+      "Dominant 7b5",
+      "7b5"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Recognise the two tritones in an altered dominant.",
+    "instruction": "Pair the root with the fifth and the third with the seventh before joining them.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "Gb4",
+        "Bb4"
+      ],
+      "chords": [
+        "C7b5"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-019",
+    "slug": "p01-019",
+    "example": "wave1/p01-019",
+    "name": "Major sixth arpeggio",
+    "aliases": [
+      "Major sixth",
+      "6"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Add a major sixth above a major triad.",
+    "instruction": "Land a whole step above the fifth and leave space before repeating.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "A4"
+      ],
+      "chords": [
+        "C6"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-020",
+    "slug": "p01-020",
+    "example": "wave1/p01-020",
+    "name": "Minor sixth arpeggio",
+    "aliases": [
+      "Minor sixth",
+      "m6"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Keep the natural sixth above a minor third.",
+    "instruction": "Compare the sixth with the flat sixth of natural minor.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "G4",
+        "A4"
+      ],
+      "chords": [
+        "Cm6"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-021",
+    "slug": "p01-021",
+    "example": "wave1/p01-021",
+    "name": "Major 6/9 arpeggio",
+    "aliases": [
+      "Major 6/9",
+      "6/9"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Connect a major sixth to the ninth.",
+    "instruction": "Sing the fourth from the sixth to the ninth before playing.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "A4",
+        "D5"
+      ],
+      "chords": [
+        "C6/9"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-022",
+    "slug": "p01-022",
+    "example": "wave1/p01-022",
+    "name": "Minor 6/9 arpeggio",
+    "aliases": [
+      "Minor 6/9",
+      "m6/9"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Hear a minor triad with natural sixth and ninth.",
+    "instruction": "Practise the upper three notes before adding the root and minor third.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "G4",
+        "A4",
+        "D5"
+      ],
+      "chords": [
+        "Cm6/9"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-023",
+    "slug": "p01-023",
+    "example": "wave1/p01-023",
+    "name": "Add 9 arpeggio",
+    "aliases": [
+      "Add 9",
+      "add9"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Move from the fifth directly to the ninth.",
+    "instruction": "Leave out the seventh and sing the final perfect fifth.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "D5"
+      ],
+      "chords": [
+        "Cadd9"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-024",
+    "slug": "p01-024",
+    "example": "wave1/p01-024",
+    "name": "Minor add 9 arpeggio",
+    "aliases": [
+      "Minor add 9",
+      "madd9"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Keep a minor third under a natural ninth.",
+    "instruction": "Compare the ninth to the minor third an octave higher.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "G4",
+        "D5"
+      ],
+      "chords": [
+        "Cmadd9"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P01-025",
+    "slug": "p01-025",
+    "example": "wave1/p01-025",
+    "name": "Major ninth arpeggio",
+    "aliases": [
+      "Major ninth",
+      "maj9"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find the root and sing a major triad.",
+    "objective": "Extend a major seventh chord by one more third.",
+    "instruction": "Isolate the top three notes and then play all five evenly.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "B4",
+        "D5"
+      ],
+      "chords": [
+        "Cmaj9"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-001",
+    "slug": "p02-001",
+    "example": "wave1/p02-001",
+    "name": "Basic triad",
+    "aliases": [
+      "Basic triad",
+      "1 3 5"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Connect the three chord tones in order.",
+    "instruction": "Play the triad together first, then release one note at a time.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-002",
+    "slug": "p02-002",
+    "example": "wave1/p02-002",
+    "name": "Descending triad",
+    "aliases": [
+      "Descending triad",
+      "5 3 1"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Find the root from above.",
+    "instruction": "Hear the third between the fifth and the root before playing.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "E4",
+        "C4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-003",
+    "slug": "p02-003",
+    "example": "wave1/p02-003",
+    "name": "Rolling triad",
+    "aliases": [
+      "Rolling triad",
+      "1 3 5 3"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Keep a rolling figure even across the turn.",
+    "instruction": "Let the third lead back to the root without an extra accent.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "E4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-004",
+    "slug": "p02-004",
+    "example": "wave1/p02-004",
+    "name": "Reverse roll",
+    "aliases": [
+      "Reverse roll",
+      "5 3 1 3"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Start a rocking accompaniment on the fifth.",
+    "instruction": "Keep the lowest note light and return to the third.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "E4",
+        "C4",
+        "E4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-006",
+    "slug": "p02-006",
+    "example": "wave1/p02-006",
+    "name": "Reverse Alberti",
+    "aliases": [
+      "Reverse Alberti",
+      "5 1 3 1"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Maintain the low note on alternate pulses.",
+    "instruction": "Repeat the root at the same volume after both upper notes.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "C4",
+        "E4",
+        "C4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-007",
+    "slug": "p02-007",
+    "example": "wave1/p02-007",
+    "name": "Root fifth third",
+    "aliases": [
+      "Root fifth third",
+      "1 5 3"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Land on the third after a leap of a fifth.",
+    "instruction": "Sing the last note before playing the first two.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "E4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-008",
+    "slug": "p02-008",
+    "example": "wave1/p02-008",
+    "name": "Third root fifth",
+    "aliases": [
+      "Third root fifth",
+      "3 1 5"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Start away from the root and recover the fifth.",
+    "instruction": "Pause on the root in slow practice, then remove the pause.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "C4",
+        "G4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-010",
+    "slug": "p02-010",
+    "example": "wave1/p02-010",
+    "name": "Pendulum (six-note broken chord)",
+    "aliases": [
+      "Pendulum (six-note broken chord)",
+      "1 3 5 8 5 3"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Join the two sides of a broken chord.",
+    "instruction": "Turn on the octave once and let the next cycle supply the root.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "C5",
+        "G4",
+        "E4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-011",
+    "slug": "p02-011",
+    "example": "wave1/p02-011",
+    "name": "Open fifth",
+    "aliases": [
+      "Open fifth",
+      "1 5 8 5"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Balance an open fifth and octave.",
+    "instruction": "Keep the two fifths equally quiet beneath the octave.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "C5",
+        "G4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-012",
+    "slug": "p02-012",
+    "example": "wave1/p02-012",
+    "name": "Extended roll",
+    "aliases": [
+      "Extended roll",
+      "1 5 8 10 8 5"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Carry a roll across an octave into the tenth.",
+    "instruction": "Prepare the upper third as the octave sounds.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "C5",
+        "E5",
+        "C5",
+        "G4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P02-013",
+    "slug": "p02-013",
+    "example": "wave1/p02-013",
+    "name": "Broken tenth",
+    "aliases": [
+      "Broken tenth",
+      "1 5 10 5"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the three notes of a triad separately.",
+    "objective": "Reach a tenth through a middle fifth.",
+    "instruction": "Move between positions instead of holding a stretched hand.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "E5",
+        "G4"
+      ],
+      "chords": [
+        "C"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-001",
+    "slug": "p03-001",
+    "example": "wave1/p03-001",
+    "name": "Groups of two",
+    "aliases": [
+      "Groups of two",
+      "12"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Connect overlapping two-note cells.",
+    "instruction": "Rearticulate the shared note rather than holding it across the boundary.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "D4",
+        "E4",
+        "E4",
+        "F4",
+        "F4",
+        "G4",
+        "G4",
+        "A4",
+        "A4",
+        "B4",
+        "B4",
+        "C5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-004",
+    "slug": "p03-004",
+    "example": "wave1/p03-004",
+    "name": "Groups of five",
+    "aliases": [
+      "Groups of five",
+      "12345"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Maintain five equal notes per cell.",
+    "instruction": "Count five and land the next beginning one scale step higher.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "F5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-005",
+    "slug": "p03-005",
+    "example": "wave1/p03-005",
+    "name": "Groups of six",
+    "aliases": [
+      "Groups of six",
+      "123456"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Group six consecutive degrees evenly.",
+    "instruction": "Feel two sets of three without changing the speed.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "F5",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "F5",
+        "G5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-006",
+    "slug": "p03-006",
+    "example": "wave1/p03-006",
+    "name": "Groups of seven",
+    "aliases": [
+      "Groups of seven",
+      "1234567"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Traverse seven degrees before shifting one step.",
+    "instruction": "Name each starting pitch and prepare the large return leap.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "F5",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "F5",
+        "G5",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "F5",
+        "G5",
+        "A5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-007",
+    "slug": "p03-007",
+    "example": "wave1/p03-007",
+    "name": "Descending triples moving up",
+    "aliases": [
+      "Descending triples moving up",
+      "321"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Descend in threes while the sequence rises.",
+    "instruction": "After the bottom note aim a fourth higher to begin the next group.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "D4",
+        "C4",
+        "F4",
+        "E4",
+        "D4",
+        "G4",
+        "F4",
+        "E4",
+        "A4",
+        "G4",
+        "F4",
+        "B4",
+        "A4",
+        "G4",
+        "C5",
+        "B4",
+        "A4",
+        "D5",
+        "C5",
+        "B4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-008",
+    "slug": "p03-008",
+    "example": "wave1/p03-008",
+    "name": "Descending fours moving up",
+    "aliases": [
+      "Descending fours moving up",
+      "4321"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Keep descending fours distinct from the rising starts.",
+    "instruction": "Mark each high note lightly and listen for its upward step.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "F4",
+        "E4",
+        "D4",
+        "C4",
+        "G4",
+        "F4",
+        "E4",
+        "D4",
+        "A4",
+        "G4",
+        "F4",
+        "E4",
+        "B4",
+        "A4",
+        "G4",
+        "F4",
+        "C5",
+        "B4",
+        "A4",
+        "G4",
+        "D5",
+        "C5",
+        "B4",
+        "A4",
+        "E5",
+        "D5",
+        "C5",
+        "B4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-009",
+    "slug": "p03-009",
+    "example": "wave1/p03-009",
+    "name": "Alternating triples",
+    "aliases": [
+      "Alternating triples",
+      "123/321"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Change direction after every three attacks.",
+    "instruction": "Move one step further up after the first three, then turn down.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "G4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "B4",
+        "A4",
+        "B4",
+        "C5",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-010",
+    "slug": "p03-010",
+    "example": "wave1/p03-010",
+    "name": "Alternating fours",
+    "aliases": [
+      "Alternating fours",
+      "1234/4321"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Change direction in four-note cells.",
+    "instruction": "Count four through each turn and avoid repeating the peak.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "F4",
+        "E4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "A4",
+        "G4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "C5",
+        "B4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-011",
+    "slug": "p03-011",
+    "example": "wave1/p03-011",
+    "name": "Three up one back",
+    "aliases": [
+      "Three up one back",
+      "1232"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Step back once after three rising tones.",
+    "instruction": "Play the last and next first notes as two separate pulses.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "D4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "E4",
+        "F4",
+        "G4",
+        "F4",
+        "F4",
+        "G4",
+        "A4",
+        "G4",
+        "G4",
+        "A4",
+        "B4",
+        "A4",
+        "A4",
+        "B4",
+        "C5",
+        "B4",
+        "B4",
+        "C5",
+        "D5",
+        "C5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-012",
+    "slug": "p03-012",
+    "example": "wave1/p03-012",
+    "name": "Four up two back",
+    "aliases": [
+      "Four up two back",
+      "123432"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Balance the rise and fall of a six-note figure.",
+    "instruction": "Keep the peak on count four, then return two steps.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "D4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "F4",
+        "E4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "G4",
+        "F4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "A4",
+        "G4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "B4",
+        "A4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "C5",
+        "B4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "D5",
+        "C5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-013",
+    "slug": "p03-013",
+    "example": "wave1/p03-013",
+    "name": "Five-note arch",
+    "aliases": [
+      "Five-note arch",
+      "12321"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Shape a small arch from every degree.",
+    "instruction": "Begin and end each group on the same pitch.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "D4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "F4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "G4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "A4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "B4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "C5",
+        "B4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-014",
+    "slug": "p03-014",
+    "example": "wave1/p03-014",
+    "name": "Seven-note arch",
+    "aliases": [
+      "Seven-note arch",
+      "1234321"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Make a seven-note arch without lingering at the top.",
+    "instruction": "Tap the pulse and place the turning point on count four.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "D4",
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "F4",
+        "E4",
+        "D4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "G4",
+        "F4",
+        "E4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "A4",
+        "G4",
+        "F4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "B4",
+        "A4",
+        "G4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "C5",
+        "B4",
+        "A4",
+        "B4",
+        "C5",
+        "D5",
+        "E5",
+        "D5",
+        "C5",
+        "B4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-015",
+    "slug": "p03-015",
+    "example": "wave1/p03-015",
+    "name": "Repeated start",
+    "aliases": [
+      "Repeated start",
+      "1123"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Repeat the beginning of each ascending cell.",
+    "instruction": "Give both starting notes a clear attack before moving on.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "D4",
+        "E4",
+        "D4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "E4",
+        "F4",
+        "G4",
+        "F4",
+        "F4",
+        "G4",
+        "A4",
+        "G4",
+        "G4",
+        "A4",
+        "B4",
+        "A4",
+        "A4",
+        "B4",
+        "C5",
+        "B4",
+        "B4",
+        "C5",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-016",
+    "slug": "p03-016",
+    "example": "wave1/p03-016",
+    "name": "Repeated end",
+    "aliases": [
+      "Repeated end",
+      "1233"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Repeat the high note of a rising cell.",
+    "instruction": "Keep both top notes short enough to prepare the next start.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "E4",
+        "D4",
+        "E4",
+        "F4",
+        "F4",
+        "E4",
+        "F4",
+        "G4",
+        "G4",
+        "F4",
+        "G4",
+        "A4",
+        "A4",
+        "G4",
+        "A4",
+        "B4",
+        "B4",
+        "A4",
+        "B4",
+        "C5",
+        "C5",
+        "B4",
+        "C5",
+        "D5",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-017",
+    "slug": "p03-017",
+    "example": "wave1/p03-017",
+    "name": "Repeated middle",
+    "aliases": [
+      "Repeated middle",
+      "1223"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Rearticulate the middle of a three-note span.",
+    "instruction": "Count four attacks even though there are only three pitches.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "D4",
+        "E4",
+        "D4",
+        "E4",
+        "E4",
+        "F4",
+        "E4",
+        "F4",
+        "F4",
+        "G4",
+        "F4",
+        "G4",
+        "G4",
+        "A4",
+        "G4",
+        "A4",
+        "A4",
+        "B4",
+        "A4",
+        "B4",
+        "B4",
+        "C5",
+        "B4",
+        "C5",
+        "C5",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-018",
+    "slug": "p03-018",
+    "example": "wave1/p03-018",
+    "name": "Skip and fill",
+    "aliases": [
+      "Skip and fill",
+      "132"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Fill a skipped note from above.",
+    "instruction": "Sing the missing second degree before playing the third.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "D4",
+        "D4",
+        "F4",
+        "E4",
+        "E4",
+        "G4",
+        "F4",
+        "F4",
+        "A4",
+        "G4",
+        "G4",
+        "B4",
+        "A4",
+        "A4",
+        "C5",
+        "B4",
+        "B4",
+        "D5",
+        "C5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-019",
+    "slug": "p03-019",
+    "example": "wave1/p03-019",
+    "name": "Skip and extend",
+    "aliases": [
+      "Skip and extend",
+      "1324"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Alternate forward thirds and a backward step.",
+    "instruction": "Practise the two rising pairs, then connect them.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "D4",
+        "F4",
+        "D4",
+        "F4",
+        "E4",
+        "G4",
+        "E4",
+        "G4",
+        "F4",
+        "A4",
+        "F4",
+        "A4",
+        "G4",
+        "B4",
+        "G4",
+        "B4",
+        "A4",
+        "C5",
+        "A4",
+        "C5",
+        "B4",
+        "D5",
+        "B4",
+        "D5",
+        "C5",
+        "E5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P03-020",
+    "slug": "p03-020",
+    "example": "wave1/p03-020",
+    "name": "Alternating direction",
+    "aliases": [
+      "Alternating direction",
+      "132/312"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a scale through the next octave.",
+    "objective": "Alternate the direction of the opening skip.",
+    "instruction": "Play the outer notes first, then fill in the centre.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "D4",
+        "F4",
+        "D4",
+        "E4",
+        "E4",
+        "G4",
+        "F4",
+        "A4",
+        "F4",
+        "G4",
+        "G4",
+        "B4",
+        "A4",
+        "C5",
+        "A4",
+        "B4",
+        "B4",
+        "D5",
+        "C5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-001",
+    "slug": "p04-001",
+    "example": "wave1/p04-001",
+    "name": "Scale in seconds",
+    "aliases": [
+      "Seconds",
+      "12"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Recognise neighbouring notes in a key.",
+    "instruction": "Listen for half steps between degrees three and four and seven and eight.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "D4",
+        "E4",
+        "E4",
+        "F4",
+        "F4",
+        "G4",
+        "G4",
+        "A4",
+        "A4",
+        "B4",
+        "B4",
+        "C5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-003",
+    "slug": "fourths",
+    "example": "wave1/p04-003",
+    "name": "Scale in fourths",
+    "aliases": [
+      "Fourths",
+      "14"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Find a fourth above each degree.",
+    "instruction": "Compare the fourth on degree four with the one on the tonic.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "F4",
+        "D4",
+        "G4",
+        "E4",
+        "A4",
+        "F4",
+        "B4",
+        "G4",
+        "C5",
+        "A4",
+        "D5",
+        "B4",
+        "E5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-004",
+    "slug": "p04-004",
+    "example": "wave1/p04-004",
+    "name": "Scale in fifths",
+    "aliases": [
+      "Fifths",
+      "15"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Locate each diatonic fifth.",
+    "instruction": "Listen for the narrower final fifth above the leading note.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "D4",
+        "A4",
+        "E4",
+        "B4",
+        "F4",
+        "C5",
+        "G4",
+        "D5",
+        "A4",
+        "E5",
+        "B4",
+        "F5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-005",
+    "slug": "p04-005",
+    "example": "wave1/p04-005",
+    "name": "Scale in sixths",
+    "aliases": [
+      "Sixths",
+      "16"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Prepare wide leaps of a sixth.",
+    "instruction": "Imagine the note a third below the upper octave.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "A4",
+        "D4",
+        "B4",
+        "E4",
+        "C5",
+        "F4",
+        "D5",
+        "G4",
+        "E5",
+        "A4",
+        "F5",
+        "B4",
+        "G5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-006",
+    "slug": "p04-006",
+    "example": "wave1/p04-006",
+    "name": "Scale in sevenths",
+    "aliases": [
+      "Sevenths",
+      "17"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Distinguish major and minor sevenths.",
+    "instruction": "Sing the octave first, then step down one scale note.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "B4",
+        "D4",
+        "C5",
+        "E4",
+        "D5",
+        "F4",
+        "E5",
+        "G4",
+        "F5",
+        "A4",
+        "G5",
+        "B4",
+        "A5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-007",
+    "slug": "p04-007",
+    "example": "wave1/p04-007",
+    "name": "Scale in octaves",
+    "aliases": [
+      "Octaves",
+      "18"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Match the same note in two registers.",
+    "instruction": "Keep the upper pitch centred and as quiet as the lower one.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C5",
+        "D4",
+        "D5",
+        "E4",
+        "E5",
+        "F4",
+        "F5",
+        "G4",
+        "G5",
+        "A4",
+        "A5",
+        "B4",
+        "B5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-008",
+    "slug": "p04-008",
+    "example": "wave1/p04-008",
+    "name": "Scale in ninths",
+    "aliases": [
+      "Ninths",
+      "19"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Place a ninth across an octave break.",
+    "instruction": "Think of an octave plus the next scale step.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D5",
+        "D4",
+        "E5",
+        "E4",
+        "F5",
+        "F4",
+        "G5",
+        "G4",
+        "A5",
+        "A4",
+        "B5",
+        "B4",
+        "C6"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-009",
+    "slug": "p04-009",
+    "example": "wave1/p04-009",
+    "name": "Scale in tenths",
+    "aliases": [
+      "Tenths",
+      "1,10"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Hear a third displaced by an octave.",
+    "instruction": "Check each top note against the simple third below it.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E5",
+        "D4",
+        "F5",
+        "E4",
+        "G5",
+        "F4",
+        "A5",
+        "G4",
+        "B5",
+        "A4",
+        "C6",
+        "B4",
+        "D6"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P04-010",
+    "slug": "p04-010",
+    "example": "wave1/p04-010",
+    "name": "Alternating thirds",
+    "aliases": [
+      "Alternating direction",
+      "13/31"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify consecutive scale degrees.",
+    "objective": "Alternate rising and falling thirds.",
+    "instruction": "Join adjacent pairs by a single step at the top or bottom.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "F4",
+        "D4",
+        "E4",
+        "G4",
+        "A4",
+        "F4",
+        "G4",
+        "B4",
+        "C5",
+        "A4",
+        "B4",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-001",
+    "slug": "p05-001",
+    "example": "wave1/p05-001",
+    "name": "Three-note walk",
+    "aliases": [
+      "Three-note walk",
+      "12321"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Turn after three consecutive notes.",
+    "instruction": "Sing the first three notes and retrace them without repeating the peak.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "D4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-002",
+    "slug": "p05-002",
+    "example": "wave1/p05-002",
+    "name": "Four-note walk",
+    "aliases": [
+      "Four-note walk",
+      "1234321"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Return home after reaching the fourth.",
+    "instruction": "Let the top note take exactly one pulse.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "D4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-004",
+    "slug": "p05-004",
+    "example": "wave1/p05-004",
+    "name": "Five-note ascent",
+    "aliases": [
+      "Five-note ascent",
+      "12345"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Climb five steps steadily.",
+    "instruction": "Name each degree and finish without speeding up.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "F4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-005",
+    "slug": "p05-005",
+    "example": "wave1/p05-005",
+    "name": "Five-note descent",
+    "aliases": [
+      "Five-note descent",
+      "54321"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Settle on the tonic from the fifth.",
+    "instruction": "Find the fifth first and give all five notes equal time.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "F4",
+        "E4",
+        "D4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-006",
+    "slug": "p05-006",
+    "example": "wave1/p05-006",
+    "name": "Neighbours",
+    "aliases": [
+      "Neighbours",
+      "12121"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Move to a neighbour and return.",
+    "instruction": "Keep the home note steady as the second note comes and goes.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "C4",
+        "D4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-007",
+    "slug": "p05-007",
+    "example": "wave1/p05-007",
+    "name": "Rocking",
+    "aliases": [
+      "Rocking",
+      "1232"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Rock between the outside notes through the middle.",
+    "instruction": "Keep the middle note light on counts two and four.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "D4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-008",
+    "slug": "p05-008",
+    "example": "wave1/p05-008",
+    "name": "Skips",
+    "aliases": [
+      "Skips",
+      "13531"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Hear two stacked skips inside five notes.",
+    "instruction": "Sing the skipped notes silently and turn once on the fifth.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "E4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-009",
+    "slug": "p05-009",
+    "example": "wave1/p05-009",
+    "name": "Step and skip",
+    "aliases": [
+      "Step and skip",
+      "12435"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Join steps and skips in a five-note range.",
+    "instruction": "Move from two to four, return to three and finish on five.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "F4",
+        "E4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-010",
+    "slug": "p05-010",
+    "example": "wave1/p05-010",
+    "name": "Independence",
+    "aliases": [
+      "Independence",
+      "132435"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Link three pairs of rising thirds.",
+    "instruction": "Play each pair separately before joining all six notes.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "D4",
+        "F4",
+        "E4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-011",
+    "slug": "p05-011",
+    "example": "wave1/p05-011",
+    "name": "Lower anchor",
+    "aliases": [
+      "Lower anchor",
+      "12131415"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Keep a low anchor under expanding intervals.",
+    "instruction": "Return to the same low note before each wider leap.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "C4",
+        "E4",
+        "C4",
+        "F4",
+        "C4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P05-012",
+    "slug": "p05-012",
+    "example": "wave1/p05-012",
+    "name": "Upper anchor",
+    "aliases": [
+      "Upper anchor",
+      "54535251"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the first five notes of the scale.",
+    "objective": "Keep a high anchor above widening intervals.",
+    "instruction": "Listen for the same top note on every odd pulse.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "F4",
+        "G4",
+        "E4",
+        "G4",
+        "D4",
+        "G4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-002",
+    "slug": "p06-002",
+    "example": "wave1/p06-002",
+    "name": "Descending diatonic triads",
+    "aliases": [
+      "Diatonic descent",
+      "531"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Descend within each triad as the roots rise.",
+    "instruction": "Sing the fifth first, then move down to the third and root.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "E4",
+        "C4",
+        "A4",
+        "F4",
+        "D4",
+        "B4",
+        "G4",
+        "E4",
+        "C5",
+        "A4",
+        "F4",
+        "D5",
+        "B4",
+        "G4",
+        "E5",
+        "C5",
+        "A4",
+        "F5",
+        "D5",
+        "B4"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-003",
+    "slug": "p06-003",
+    "example": "wave1/p06-003",
+    "name": "Alternating diatonic triads",
+    "aliases": [
+      "Alternating directions",
+      "135/531"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Connect rising and falling triads.",
+    "instruction": "Move a step between successive peaks and successive roots.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "A4",
+        "F4",
+        "D4",
+        "E4",
+        "G4",
+        "B4",
+        "C5",
+        "A4",
+        "F4",
+        "G4",
+        "B4",
+        "D5",
+        "E5",
+        "C5",
+        "A4",
+        "B4",
+        "D5",
+        "F5"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-004",
+    "slug": "p06-004",
+    "example": "wave1/p06-004",
+    "name": "First-inversion triads",
+    "aliases": [
+      "Diatonic first inversions",
+      "358"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Hear the third as the lowest tone of a triad.",
+    "instruction": "Name the root even though it sounds last.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "G4",
+        "C5",
+        "F4",
+        "A4",
+        "D5",
+        "G4",
+        "B4",
+        "E5",
+        "A4",
+        "C5",
+        "F5",
+        "B4",
+        "D5",
+        "G5",
+        "C5",
+        "E5",
+        "A5",
+        "D5",
+        "F5",
+        "B5"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-005",
+    "slug": "p06-005",
+    "example": "wave1/p06-005",
+    "name": "Second-inversion triads",
+    "aliases": [
+      "Diatonic second inversions",
+      "5810"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Hear the fifth as the lowest tone of a triad.",
+    "instruction": "Identify the root in the middle of each group.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "C5",
+        "E5",
+        "A4",
+        "D5",
+        "F5",
+        "B4",
+        "E5",
+        "G5",
+        "C5",
+        "F5",
+        "A5",
+        "D5",
+        "G5",
+        "B5",
+        "E5",
+        "A5",
+        "C6",
+        "F5",
+        "B5",
+        "D6"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-017",
+    "slug": "p06-017",
+    "example": "wave1/p06-017",
+    "name": "Open diatonic triads",
+    "aliases": [
+      "Open",
+      "1510"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Space the third above the octave.",
+    "instruction": "Hear the fifth in the middle and move the third up an octave.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "E5",
+        "D4",
+        "A4",
+        "F5",
+        "E4",
+        "B4",
+        "G5",
+        "F4",
+        "C5",
+        "A5",
+        "G4",
+        "D5",
+        "B5",
+        "A4",
+        "E5",
+        "C6",
+        "B4",
+        "F5",
+        "D6"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-024",
+    "slug": "p06-024",
+    "example": "wave1/p06-024",
+    "name": "Diatonic triads · 1–5–3",
+    "aliases": [
+      "Permutation B",
+      "153"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Land on the third after the fifth of each triad.",
+    "instruction": "Practise the outer leap before adding the middle note.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "E4",
+        "D4",
+        "A4",
+        "F4",
+        "E4",
+        "B4",
+        "G4",
+        "F4",
+        "C5",
+        "A4",
+        "G4",
+        "D5",
+        "B4",
+        "A4",
+        "E5",
+        "C5",
+        "B4",
+        "F5",
+        "D5"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  }
+]

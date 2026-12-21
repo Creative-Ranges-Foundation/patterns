@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-007",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "major-flat-five",
+    "positions": [
+      1,
+      2,
+      3,
+      1
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "exercise": {
+    "id": "E024",
+    "title": "Major flat five arpeggio · Cmajb5",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "Cmajb5"
+  }
+}

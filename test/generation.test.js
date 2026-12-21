@@ -171,3 +171,52 @@ test('reverse keeps source degrees, group harmony and simultaneous voicings', ()
   )
   assert.throws(() => make('triads', { reverse: 'false' }))
 })
+
+test('non-tertian spellings and upper extensions transpose diatonically', () => {
+  assert.deepEqual(pitches(make('wave1/p01-005', { root: 'F#4', chord: 'F#sus2' })), [
+    'F#4',
+    'G#4',
+    'C#5',
+    'F#5',
+  ])
+  assert.deepEqual(pitches(make('wave1/p01-021', { root: 'Bb4', chord: 'Bb6/9' })), [
+    'Bb4',
+    'D5',
+    'F5',
+    'G5',
+    'C6',
+  ])
+  assert.deepEqual(pitches(make('wave1/p01-025', { root: 'Eb4', chord: 'Ebmaj9' })), [
+    'Eb4',
+    'G4',
+    'Bb4',
+    'D5',
+    'F5',
+  ])
+  assert.match(musicXML(make('wave1/p01-018')), /<degree-value>5<\/degree-value><degree-alter>-1/)
+})
+
+test('inversions retain their chord roots and alternating cells reverse exactly', () => {
+  const first = make('wave1/p06-004', { tonic: 'G4', texture: 'block' })
+  assert.deepEqual(
+    first.events[0].pitches.map((p) => p.pitch),
+    ['B4', 'D5', 'G5'],
+  )
+  assert.deepEqual(symbols(first), ['G', 'Am', 'Bm', 'C', 'D', 'Em', 'F#dim'])
+  assert.deepEqual(pitches(make('wave1/p03-020')).slice(0, 12), [
+    'C4',
+    'E4',
+    'D4',
+    'F4',
+    'D4',
+    'E4',
+    'E4',
+    'G4',
+    'F4',
+    'A4',
+    'F4',
+    'G4',
+  ])
+  assert.throws(() => make('triads', {}, { voicing: 'first', offsets: [0, 2, 4, 6] }), /three tones/)
+  assert.throws(() => make('thirds', {}, { alternateOffsets: [1] }), /equal length/)
+})

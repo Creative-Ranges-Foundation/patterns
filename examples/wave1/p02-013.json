@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P02-013",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "any",
+    "positions": [
+      1,
+      3,
+      2,
+      3
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E052",
+    "title": "Broken tenth · C major",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "C"
+  }
+}

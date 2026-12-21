@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-004",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "tonic-only",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "exercise": {
+    "id": "E082",
+    "title": "Five-note ascent · C major",
+    "bpm": 72,
+    "meter": [
+      5,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

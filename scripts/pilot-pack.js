@@ -1,20 +1,22 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { pilot } from '../catalogue/index.js'
+import { pilot, wave1, catalogue } from '../catalogue/index.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
-const dest = process.argv[2] ?? 'out/pilot'
+const [group = 'pilot', destination] = process.argv.slice(2)
+const rows = group === 'wave1' ? wave1 : group === 'added' ? catalogue.slice(pilot.length) : pilot
+const dest = destination ?? join('out', group)
 mkdirSync('out', { recursive: true })
 mkdirSync(dest)
 const json = (data) => JSON.stringify(data, null, 2) + '\n'
 const summary = [
-  '# Pattern pilot',
+  '# Practice patterns · ' + group,
   '',
   'Teacher review copy. Open MusicXML for the full register. Each _rev file plays the exercise in reverse. A text notice replaces any tile export that would change the music.',
   '',
 ]
-for (const row of pilot) {
-  const folder = join(dest, row.id + '-' + row.example)
+for (const row of rows) {
+  const folder = join(dest, row.id + '-' + row.slug)
   mkdirSync(folder)
   const { exercise, pattern } = row.document
   summary.push(

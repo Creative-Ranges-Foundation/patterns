@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P02-004",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "any",
+    "positions": [
+      3,
+      2,
+      1,
+      2
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E045",
+    "title": "Reverse roll · C major",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "root": "C4",
+    "chord": "C"
+  }
+}

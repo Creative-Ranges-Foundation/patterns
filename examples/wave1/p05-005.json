@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-005",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "tonic-only",
+    "overflow": "continue-up",
+    "offsets": [
+      4,
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E083",
+    "title": "Five-note descent · C major",
+    "bpm": 72,
+    "meter": [
+      5,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}
