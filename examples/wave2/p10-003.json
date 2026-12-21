@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-003",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "1",
+      "7",
+      "1"
+    ],
+    "octaveOffsets": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E118",
+    "title": "Lower chromatic neighbour · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      3,
+      4
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P11-005",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "3",
+      "2",
+      "1",
+      "5"
+    ]
+  },
+  "exercise": {
+    "id": "E130",
+    "title": "Digital cell · 3–2–1–5 · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

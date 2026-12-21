@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-006",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "7",
+      "1"
+    ],
+    "octaveOffsets": [
+      -1,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E121",
+    "title": "Approach from below · F",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "F4",
+    "duration": "quarter",
+    "meter": [
+      2,
+      4
+    ]
+  }
+}

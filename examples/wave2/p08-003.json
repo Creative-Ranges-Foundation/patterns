@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-003",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "allowedScales": [
+      "major-pentatonic",
+      "minor-pentatonic"
+    ]
+  },
+  "exercise": {
+    "id": "E102",
+    "title": "Pentatonic groups of five · C major pentatonic",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major-pentatonic",
+    "meter": [
+      5,
+      4
+    ],
+    "duration": "quarter"
+  }
+}

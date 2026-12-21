@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P11-012",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "1",
+      "b3",
+      "4",
+      "5"
+    ]
+  },
+  "exercise": {
+    "id": "E133",
+    "title": "Minor pentatonic digital cell · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

@@ -10,7 +10,11 @@ Move the Explorer's hand-coded choices into a validated catalogue. Each record s
 
 ## Wave 1 progress
 
-All 89 planned Wave 1 examples are available for teacher review. The [80 additions](LEDGER.md#wave-1-additions) join nine entries from the original pilot in categories 01–06. The final three permutations are P06-025 (3–1–5), P06-026 (3–5–1) and P06-027 (5–1–3). The other three pilot entries belong to categories 07 and 22, bringing the full library to 92.
+All 89 planned Wave 1 examples are available for teacher review. The [80 additions](LEDGER.md#wave-1-additions) join nine entries from the original pilot in categories 01–06. The final three permutations are P06-025 (3–1–5), P06-026 (3–5–1) and P06-027 (5–1–3). The other three pilot entries belong to categories 07 and 22, bringing the library to 92 before Wave 2.
+
+## Wave 2 progress
+
+The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs pending teacher review. The selection covers pentatonic groups and skips (P08-001–008), blues sequences, third inflections, a bass figure and triplets (P09-001–006, 015, 020), chromatic approaches and neighbours (P10-001–010) and digital cells (P11-001–006, 011–014). The last four digital cells add pentatonic, quartal and suspended sounds. P11-007–010 remain in the backlog because their chord-tone formulas overlap the arpeggio collection.
 
 ## Work through the queue
 

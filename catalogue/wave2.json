@@ -1,0 +1,1285 @@
+[
+  {
+    "id": "P08-001",
+    "slug": "p08-001",
+    "example": "wave2/p08-001",
+    "name": "Pentatonic groups of three",
+    "aliases": [
+      "1 2 3",
+      "major pentatonic"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Keep the pulse even across the gaps in a five-note scale.",
+    "instruction": "Play three notes from each starting point. Sing the larger steps before playing them.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "D4",
+        "E4",
+        "G4",
+        "E4",
+        "G4",
+        "A4",
+        "G4",
+        "A4",
+        "C5",
+        "A4",
+        "C5",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P08-002",
+    "slug": "p08-002",
+    "example": "wave2/p08-002",
+    "name": "Pentatonic groups of four",
+    "aliases": [
+      "1 2 3 4",
+      "minor pentatonic"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Carry a four-note figure across the octave.",
+    "instruction": "Count four steady attacks. Return to the second note of the last group to begin the next.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "D4",
+        "F4",
+        "G4",
+        "A4",
+        "F4",
+        "G4",
+        "A4",
+        "C5",
+        "G4",
+        "A4",
+        "C5",
+        "D5",
+        "A4",
+        "C5",
+        "D5",
+        "F5",
+        "C5",
+        "D5",
+        "F5",
+        "G5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P08-003",
+    "slug": "p08-003",
+    "example": "wave2/p08-003",
+    "name": "Pentatonic groups of five",
+    "aliases": [
+      "1 2 3 4 5",
+      "major pentatonic"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Hear all five scale tones from each starting note.",
+    "instruction": "Count five aloud. Check that no note name repeats inside one group.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "G4",
+        "A4",
+        "D4",
+        "E4",
+        "G4",
+        "A4",
+        "C5",
+        "E4",
+        "G4",
+        "A4",
+        "C5",
+        "D5",
+        "G4",
+        "A4",
+        "C5",
+        "D5",
+        "E5",
+        "A4",
+        "C5",
+        "D5",
+        "E5",
+        "G5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P08-004",
+    "slug": "p08-004",
+    "example": "wave2/p08-004",
+    "name": "Pentatonic groups of six",
+    "aliases": [
+      "1 2 3 4 5 6",
+      "major pentatonic"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Recognise an octave across six pentatonic attacks.",
+    "instruction": "Sing the first and last notes together as a pair. Fill in the four middle notes.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "G4",
+        "A4",
+        "C5",
+        "D4",
+        "E4",
+        "G4",
+        "A4",
+        "C5",
+        "D5",
+        "E4",
+        "G4",
+        "A4",
+        "C5",
+        "D5",
+        "E5",
+        "G4",
+        "A4",
+        "C5",
+        "D5",
+        "E5",
+        "G5",
+        "A4",
+        "C5",
+        "D5",
+        "E5",
+        "G5",
+        "A5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P08-005",
+    "slug": "p08-005",
+    "example": "wave2/p08-005",
+    "name": "Pentatonic skips",
+    "aliases": [
+      "1 3",
+      "minor pentatonic"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Skip one pentatonic member without assuming a fixed interval.",
+    "instruction": "Name the omitted note between each pair. Compare the sizes of the first two leaps.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "A4",
+        "D5",
+        "C5",
+        "E5",
+        "D5",
+        "G5",
+        "E5",
+        "A5",
+        "G5",
+        "C6"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P08-006",
+    "slug": "p08-006",
+    "example": "wave2/p08-006",
+    "name": "Alternating pentatonic skips",
+    "aliases": [
+      "1 3",
+      "major pentatonic"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Change the direction of every second skip.",
+    "instruction": "Play the first pair upwards and the next downwards. Make the change without an extra pulse.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "D4",
+        "E4",
+        "A4",
+        "C5",
+        "G4",
+        "A4",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P08-007",
+    "slug": "p08-007",
+    "example": "wave2/p08-007",
+    "name": "Pentatonic double skips",
+    "aliases": [
+      "1 4",
+      "major pentatonic"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Aim across two omitted scale members.",
+    "instruction": "Sing the two silent notes in slow practice and then take each leap directly.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "D4",
+        "A4",
+        "E4",
+        "C5",
+        "G4",
+        "D5",
+        "A4",
+        "E5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P08-008",
+    "slug": "p08-008",
+    "example": "wave2/p08-008",
+    "name": "Ascending pentatonic pairs",
+    "aliases": [
+      "1 2",
+      "minor pentatonic"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the five notes of a pentatonic scale.",
+    "objective": "Hear the unequal steps inside a pentatonic octave.",
+    "instruction": "Give the shared pitch a fresh attack at the start of each pair.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "A4",
+        "C5",
+        "C5",
+        "D5",
+        "D5",
+        "E5",
+        "E5",
+        "G5",
+        "G5",
+        "A5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-001",
+    "slug": "p09-001",
+    "example": "wave2/p09-001",
+    "name": "Minor blues sequence",
+    "aliases": [
+      "1 2 3",
+      "minor blues"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Locate the lowered fifth within a six-note minor blues scale.",
+    "instruction": "Isolate the group beginning on the fourth. Play its two semitone moves in time.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "F4",
+        "Eb4",
+        "F4",
+        "Gb4",
+        "F4",
+        "Gb4",
+        "G4",
+        "Gb4",
+        "G4",
+        "Bb4",
+        "G4",
+        "Bb4",
+        "C5",
+        "Bb4",
+        "C5",
+        "Eb5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-002",
+    "slug": "p09-002",
+    "example": "wave2/p09-002",
+    "name": "Major blues sequence",
+    "aliases": [
+      "1 2 3",
+      "major blues"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Hear both forms of the third in major blues.",
+    "instruction": "Sing the group that moves from the second through the lowered third to the major third.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "Eb4",
+        "D4",
+        "Eb4",
+        "E4",
+        "Eb4",
+        "E4",
+        "G4",
+        "E4",
+        "G4",
+        "A4",
+        "G4",
+        "A4",
+        "C5",
+        "A4",
+        "C5",
+        "D5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-003",
+    "slug": "p09-003",
+    "example": "wave2/p09-003",
+    "name": "Blues major and minor interchange",
+    "aliases": [
+      "1 3 5 6 1 b3 5 b7",
+      "13561b35b7"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Contrast major and minor pentatonic colours on one root.",
+    "instruction": "Play two groups of four. Keep the root and fifth steady while the other notes change.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G4",
+        "A4",
+        "C4",
+        "Eb4",
+        "G4",
+        "Bb4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-004",
+    "slug": "p09-004",
+    "example": "wave2/p09-004",
+    "name": "Blues flat fifth passing tone",
+    "aliases": [
+      "4 b5 5 4",
+      "4b554"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Connect the fourth to the fifth through the blue note.",
+    "instruction": "Let the lowered fifth lead into the fifth. Keep all four attacks equally spaced.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "F4",
+        "Gb4",
+        "G4",
+        "F4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-005",
+    "slug": "p09-005",
+    "example": "wave2/p09-005",
+    "name": "Blues minor to major third",
+    "aliases": [
+      "1 b3 3 5",
+      "1b335"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Resolve a minor third upwards by a semitone.",
+    "instruction": "Play the two thirds as distinct pitches before trying a slide on your instrument.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "E4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-006",
+    "slug": "p09-006",
+    "example": "wave2/p09-006",
+    "name": "Blues major to minor third",
+    "aliases": [
+      "5 3 b3 1",
+      "53b31"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Hear the third fall from major to minor.",
+    "instruction": "Sing the two middle notes and land on the root without slowing down.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "E4",
+        "Eb4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-015",
+    "slug": "p09-015",
+    "example": "wave2/p09-015",
+    "name": "Blues root, fifth, sixth and flat seventh",
+    "aliases": [
+      "1 5 6 b7",
+      "156b7"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Build a bass figure from a leap followed by steps.",
+    "instruction": "Tap a steady beat under the opening fifth. Let the last two notes climb towards the next root.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "A4",
+        "Bb4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P09-020",
+    "slug": "p09-020",
+    "example": "wave2/p09-020",
+    "name": "Repeated blues triplets",
+    "aliases": [
+      "b3 4 5",
+      "b345"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale and find the third and fifth.",
+    "objective": "Repeat a blues cell three notes to a beat.",
+    "instruction": "Tap four beats and place the lowered third on every tap.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "Eb4",
+        "F4",
+        "G4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Eb4",
+        "F4",
+        "G4",
+        "Eb4",
+        "F4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 4
+    }
+  },
+  {
+    "id": "P10-001",
+    "slug": "p10-001",
+    "example": "wave2/p10-001",
+    "name": "Chromatic ascent",
+    "aliases": [
+      "1 #1 2 #2 3",
+      "1#12#23"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Climb a major third in semitones.",
+    "instruction": "Keep the raised notes as long as the natural notes.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C#4",
+        "D4",
+        "D#4",
+        "E4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-002",
+    "slug": "p10-002",
+    "example": "wave2/p10-002",
+    "name": "Chromatic descent",
+    "aliases": [
+      "3 b3 2 b2 1",
+      "3b32b21"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Descend a major third in semitones.",
+    "instruction": "Name the two flats before playing the whole descent.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "Eb4",
+        "D4",
+        "Db4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-003",
+    "slug": "p10-003",
+    "example": "wave2/p10-003",
+    "name": "Lower chromatic neighbour",
+    "aliases": [
+      "1 7 1",
+      "171"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Return to a target from a semitone below.",
+    "instruction": "Sustain the first note in your imagination while dipping below it.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "B3",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-004",
+    "slug": "p10-004",
+    "example": "wave2/p10-004",
+    "name": "Upper chromatic neighbour",
+    "aliases": [
+      "1 b2 1",
+      "1b21"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Return to a target from a semitone above.",
+    "instruction": "Match the last note to the first and avoid stretching the upper step.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Db4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-005",
+    "slug": "p10-005",
+    "example": "wave2/p10-005",
+    "name": "Double chromatic neighbour",
+    "aliases": [
+      "1 7 b2 1",
+      "17b21"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Surround a target with both neighbours.",
+    "instruction": "Keep the middle leap a whole tone wide and finish on the starting pitch.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "B3",
+        "Db4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-006",
+    "slug": "p10-006",
+    "example": "wave2/p10-006",
+    "name": "Approach from below",
+    "aliases": [
+      "7 1",
+      "71"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Resolve a leading tone into the target.",
+    "instruction": "Sing the target first and approach it from one semitone below.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "F4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-007",
+    "slug": "p10-007",
+    "example": "wave2/p10-007",
+    "name": "Approach from above",
+    "aliases": [
+      "b2 1",
+      "b21"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Resolve a lowered second into the target.",
+    "instruction": "Keep the first note light and settle on the second.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "Db4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-008",
+    "slug": "p10-008",
+    "example": "wave2/p10-008",
+    "name": "Double approach from below",
+    "aliases": [
+      "b7 7 1",
+      "b771"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Place two ascending semitones before a target.",
+    "instruction": "Aim at the final note and avoid leaning on the raised middle pitch.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "F4",
+        "F#4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-009",
+    "slug": "p10-009",
+    "example": "wave2/p10-009",
+    "name": "Double approach from above",
+    "aliases": [
+      "2 b2 1",
+      "2b21"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Place two descending semitones before a target.",
+    "instruction": "Sing the first and last pitches a whole tone apart and fill in the middle.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "D4",
+        "Db4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P10-010",
+    "slug": "p10-010",
+    "example": "wave2/p10-010",
+    "name": "Chromatic enclosure",
+    "aliases": [
+      "b2 7 1",
+      "b271"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hear a semitone above and below a target note.",
+    "objective": "Resolve to a target after crossing it.",
+    "instruction": "Start a semitone above the target, jump to the semitone below and resolve upwards.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "Gb4",
+        "E4",
+        "F4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-001",
+    "slug": "p11-001",
+    "example": "wave2/p11-001",
+    "name": "Major digital cell",
+    "aliases": [
+      "1 2 3 5",
+      "1235"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Hear the major third before skipping to the fifth.",
+    "instruction": "Say one two three five and leave out the fourth.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-002",
+    "slug": "p11-002",
+    "example": "wave2/p11-002",
+    "name": "Minor digital cell",
+    "aliases": [
+      "1 2 b3 5",
+      "12b35"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Distinguish the minor cell by its third.",
+    "instruction": "Play the major version first, then lower only the third.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "Eb4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-003",
+    "slug": "p11-003",
+    "example": "wave2/p11-003",
+    "name": "Digital cell · 1–3–2–5",
+    "aliases": [
+      "1 3 2 5",
+      "1325"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Change the order of the middle two degrees.",
+    "instruction": "Leap to the third, step down and prepare the fourth from two to five.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "D4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-004",
+    "slug": "p11-004",
+    "example": "wave2/p11-004",
+    "name": "Digital cell · 1–5–3–2",
+    "aliases": [
+      "1 5 3 2",
+      "1532"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Start with a fifth and finish on the second.",
+    "instruction": "Hear the opening fifth before playing the two descending intervals.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "E4",
+        "D4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-005",
+    "slug": "p11-005",
+    "example": "wave2/p11-005",
+    "name": "Digital cell · 3–2–1–5",
+    "aliases": [
+      "3 2 1 5",
+      "3215"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Find the tonic from above before a rising fifth.",
+    "instruction": "Keep the first three notes connected and land the last note on time.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "D4",
+        "C4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-006",
+    "slug": "p11-006",
+    "example": "wave2/p11-006",
+    "name": "Digital cell · 5–3–2–1",
+    "aliases": [
+      "5 3 2 1",
+      "5321"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Resolve a four-note cell to the root.",
+    "instruction": "Sing the third under the opening fifth and walk down to the tonic.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "E4",
+        "D4",
+        "C4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-011",
+    "slug": "p11-011",
+    "example": "wave2/p11-011",
+    "name": "Major pentatonic digital cell",
+    "aliases": [
+      "1 2 3 6",
+      "1236"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Extend a three-note run to the major sixth.",
+    "instruction": "Check the leap from three to six by singing it separately.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "A4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-012",
+    "slug": "p11-012",
+    "example": "wave2/p11-012",
+    "name": "Minor pentatonic digital cell",
+    "aliases": [
+      "1 b3 4 5",
+      "1b345"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Hear the minor third followed by two whole steps.",
+    "instruction": "Compare the first leap with the two smaller steps that follow.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "Eb4",
+        "F4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-013",
+    "slug": "p11-013",
+    "example": "wave2/p11-013",
+    "name": "Quartal digital cell",
+    "aliases": [
+      "1 4 b7 b10",
+      "14b7b10"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Stack three perfect fourths across the octave.",
+    "instruction": "Sing each new note a fourth above the last and check the upper minor tenth.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "F4",
+        "Bb4",
+        "Eb5"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P11-014",
+    "slug": "p11-014",
+    "example": "wave2/p11-014",
+    "name": "Suspended digital cell",
+    "aliases": [
+      "1 2 4 5",
+      "1245"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the tonic, third and fifth by ear.",
+    "objective": "Move through the second and fourth without a third.",
+    "instruction": "Hear the matching whole steps at the start and finish.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin",
+      "Voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "F4",
+        "G4"
+      ],
+      "chords": [],
+      "ticks": 12
+    }
+  }
+]

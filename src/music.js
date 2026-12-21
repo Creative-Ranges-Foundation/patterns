@@ -3,6 +3,8 @@ const natural = [0, 2, 4, 5, 7, 9, 11]
 const major = natural
 const minor = [0, 2, 3, 5, 7, 8, 10]
 const scales = {
+  'major-blues': [[0, 2, 3, 4, 7, 9], 0, [0, 1, 2, 2, 4, 5]],
+  'minor-blues': [[0, 3, 5, 6, 7, 10], -3, [0, 2, 3, 4, 4, 6]],
   major: [major, 0],
   'natural-minor': [minor, -3],
   'harmonic-minor': [[0, 2, 3, 5, 7, 8, 11], -3],
@@ -80,6 +82,19 @@ export function material(pattern, exercise) {
     const notes = pattern.steps.map((step) => (step === 'hit' ? root : null))
     return { fifths: 0, groups: Array.from({ length: exercise.cycles }, () => ({ notes })) }
   }
+  if (pattern.input === 'tonic') {
+    if (pattern.octaveOffsets && pattern.octaveOffsets.length !== pattern.degrees.length)
+      throw new Error('Each degree requires an octave offset when offsets are supplied')
+    // A degree retains its letter even when a neighbouring pitch is enharmonic.
+    const notes = pattern.degrees.map((token, i) => {
+      const step = Number(token.replace(/^[b#]/, '')) - 1
+      const alteration = token.startsWith('b') ? -1 : token.startsWith('#') ? 1 : 0
+      const degree = transpose(root, step, 12 * Math.floor(step / 7) + major[step % 7] + alteration)
+      const shift = pattern.octaveOffsets?.[i] ?? 0
+      return note(letters.indexOf(degree.step), degree.octave + shift, degree.midi + 12 * shift)
+    })
+    return { root, fifths: 0, groups: Array.from({ length: exercise.cycles ?? 1 }, () => ({ notes })) }
+  }
   if (pattern.input === 'chord') {
     const quality =
       pattern.quality === 'any'
@@ -100,6 +115,8 @@ export function material(pattern, exercise) {
     return { root, fifths: 0, groups: [{ notes, chord }] }
   }
 
+  if (pattern.allowedScales && !pattern.allowedScales.includes(exercise.scale))
+    throw new Error('Scale is incompatible with this sequence')
   const [intervals, shift, spelling] = scales[exercise.scale]
   const fifths = [0, 2, 4, -1, 1, 3, 5][letters.indexOf(root.step)] + root.alter * 7 + shift
   if (Math.abs(fifths) > 7) throw new Error('Key signature requires more than seven accidentals')

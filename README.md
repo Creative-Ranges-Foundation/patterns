@@ -8,6 +8,19 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 2
+
+Open **Pattern library → Wave 2** to browse [36 new exercises](LEDGER.md#wave-2) in the 128-pattern library. Choose a family or search for a formula such as `1235`. Use the flip button to practise the passage backwards.
+
+| Family | Count | Try this |
+|---|---:|---|
+| Pentatonic | 8 | Switch [groups of four](examples/wave2/p08-002.json) between major and minor |
+| Blues | 8 | Play [four beats of repeated triplets](examples/wave2/p09-020.json) |
+| Chromatic | 10 | Change the target of an [enclosure](examples/wave2/p10-010.json) |
+| Digital cells | 10 | Compare [1235](examples/wave2/p11-001.json) with [1325](examples/wave2/p11-003.json) |
+
+Run `npm run wave2` to create a teacher review pack in `out/wave2`, or supply a new folder after `--`. All 72 versions include exercise JSON, events and MusicXML. Native Note·Tiles supports every forward example and 25 reverse versions. The other 11 begin above the supported starting octave. They include a notice in the pack and use a visual guide with Explorer playback. The [teaching notes and reference pitches](catalogue/wave2.json) await teacher review.
+
 ## Wave 1
 
 Open **Pattern library** and choose Wave 1, an individual family or Original pilot. The [80 additions](LEDGER.md#wave-1-additions) join nine Wave 1 pilot entries. The other three pilot entries are diatonic sevenths and two rhythm exercises.

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P11-013",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "1",
+      "4",
+      "b7",
+      "b10"
+    ]
+  },
+  "exercise": {
+    "id": "E134",
+    "title": "Quartal digital cell · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

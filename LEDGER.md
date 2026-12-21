@@ -255,14 +255,14 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P08-001 | Groups of three |  | proposed |
-| P08-002 | Groups of four |  | proposed |
-| P08-003 | Groups of five |  | proposed |
-| P08-004 | Groups of six |  | proposed |
-| P08-005 | Skips |  | proposed |
-| P08-006 | Alternating skips |  | proposed |
-| P08-007 | Double skips |  | proposed |
-| P08-008 | Ascending pairs |  | proposed |
+| P08-001 | Groups of three |  | [example](examples/wave2/p08-001.json) |
+| P08-002 | Groups of four |  | [example](examples/wave2/p08-002.json) |
+| P08-003 | Groups of five |  | [example](examples/wave2/p08-003.json) |
+| P08-004 | Groups of six |  | [example](examples/wave2/p08-004.json) |
+| P08-005 | Skips |  | [example](examples/wave2/p08-005.json) |
+| P08-006 | Alternating skips |  | [example](examples/wave2/p08-006.json) |
+| P08-007 | Double skips |  | [example](examples/wave2/p08-007.json) |
+| P08-008 | Ascending pairs |  | [example](examples/wave2/p08-008.json) |
 | P08-009 | Descending pairs |  | proposed |
 | P08-010 | Triplet sequences |  | proposed |
 | P08-011 | Four-note cells |  | proposed |
@@ -282,12 +282,12 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P09-001 | Minor blues sequences |  | proposed |
-| P09-002 | Major blues sequences |  | proposed |
-| P09-003 | Major minor interchange |  | proposed |
-| P09-004 | Flat fifth passing |  | proposed |
-| P09-005 | Minor third to major third |  | proposed |
-| P09-006 | Major third to minor third |  | proposed |
+| P09-001 | Minor blues sequences |  | [example](examples/wave2/p09-001.json) |
+| P09-002 | Major blues sequences |  | [example](examples/wave2/p09-002.json) |
+| P09-003 | Major minor interchange |  | [example](examples/wave2/p09-003.json) |
+| P09-004 | Flat fifth passing |  | [example](examples/wave2/p09-004.json) |
+| P09-005 | Minor third to major third |  | [example](examples/wave2/p09-005.json) |
+| P09-006 | Major third to minor third |  | [example](examples/wave2/p09-006.json) |
 | P09-007 | Blues curl |  | proposed |
 | P09-008 | Turnaround |  | proposed |
 | P09-009 | Descending chromatic turnaround |  | proposed |
@@ -296,12 +296,12 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P09-012 | Boogie bass |  | proposed |
 | P09-013 | Shuffle bass |  | proposed |
 | P09-014 | Walking blues |  | proposed |
-| P09-015 | Root fifth sixth flat seventh |  | proposed |
+| P09-015 | Root fifth sixth flat seventh |  | [example](examples/wave2/p09-015.json) |
 | P09-016 | Dominant seventh fills |  | proposed |
 | P09-017 | Double stops |  | proposed |
 | P09-018 | Sixths |  | proposed |
 | P09-019 | Thirds |  | proposed |
-| P09-020 | Repeated triplets |  | proposed |
+| P09-020 | Repeated triplets |  | [example](examples/wave2/p09-020.json) |
 | P09-021 | Question and answer |  | proposed |
 | P09-022 | Chord-tone targeting |  | proposed |
 | P09-023 | Sequences over changes |  | proposed |
@@ -312,16 +312,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P10-001 | Ascent | `C C# D D# E` | proposed |
-| P10-002 | Descent | `E Eb D Db C` | proposed |
-| P10-003 | Lower neighbour | `C B C` | proposed |
-| P10-004 | Upper neighbour | `C Db C` | proposed |
-| P10-005 | Double neighbour | `C B Db C` | proposed |
-| P10-006 | Approach below | `B C` | proposed |
-| P10-007 | Approach above | `Db C` | proposed |
-| P10-008 | Double below | `Bb B C` | proposed |
-| P10-009 | Double above | `D Db C` | proposed |
-| P10-010 | Enclosure | `Db B C` | proposed |
+| P10-001 | Ascent | `C C# D D# E` | [example](examples/wave2/p10-001.json) |
+| P10-002 | Descent | `E Eb D Db C` | [example](examples/wave2/p10-002.json) |
+| P10-003 | Lower neighbour | `C B C` | [example](examples/wave2/p10-003.json) |
+| P10-004 | Upper neighbour | `C Db C` | [example](examples/wave2/p10-004.json) |
+| P10-005 | Double neighbour | `C B Db C` | [example](examples/wave2/p10-005.json) |
+| P10-006 | Approach below | `B C` | [example](examples/wave2/p10-006.json) |
+| P10-007 | Approach above | `Db C` | [example](examples/wave2/p10-007.json) |
+| P10-008 | Double below | `Bb B C` | [example](examples/wave2/p10-008.json) |
+| P10-009 | Double above | `D Db C` | [example](examples/wave2/p10-009.json) |
+| P10-010 | Enclosure | `Db B C` | [example](examples/wave2/p10-010.json) |
 | P10-011 | Reverse enclosure | `B Db C` | proposed |
 | P10-012 | Passing | `C C# D` | proposed |
 | P10-013 | Side-slip | `C E G / Db F Ab / C E G` | proposed |
@@ -342,20 +342,20 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P11-001 | Major | `1235` | proposed |
-| P11-002 | Minor | `1 2 b3 5` | proposed |
-| P11-003 | Permutation A | `1325` | proposed |
-| P11-004 | Permutation B | `1532` | proposed |
-| P11-005 | Permutation C | `3215` | proposed |
-| P11-006 | Permutation D | `5321` | proposed |
+| P11-001 | Major | `1235` | [example](examples/wave2/p11-001.json) |
+| P11-002 | Minor | `1 2 b3 5` | [example](examples/wave2/p11-002.json) |
+| P11-003 | Permutation A | `1325` | [example](examples/wave2/p11-003.json) |
+| P11-004 | Permutation B | `1532` | [example](examples/wave2/p11-004.json) |
+| P11-005 | Permutation C | `3215` | [example](examples/wave2/p11-005.json) |
+| P11-006 | Permutation D | `5321` | [example](examples/wave2/p11-006.json) |
 | P11-007 | Triad with ninth | `1359` | proposed |
 | P11-008 | Seventh | `1357` | proposed |
 | P11-009 | Dominant | `1 3 5 b7` | proposed |
 | P11-010 | Minor seventh | `1 b3 5 b7` | proposed |
-| P11-011 | Major pentatonic | `1236` | proposed |
-| P11-012 | Minor pentatonic | `1 b3 4 5` | proposed |
-| P11-013 | Quartal | `1 4 b7 b10` | proposed |
-| P11-014 | Suspended | `1245` | proposed |
+| P11-011 | Major pentatonic | `1236` | [example](examples/wave2/p11-011.json) |
+| P11-012 | Minor pentatonic | `1 b3 4 5` | [example](examples/wave2/p11-012.json) |
+| P11-013 | Quartal | `1 4 b7 b10` | [example](examples/wave2/p11-013.json) |
+| P11-014 | Suspended | `1245` | [example](examples/wave2/p11-014.json) |
 | P11-015 | Ascending neighbour | `1213` | proposed |
 | P11-016 | Descending neighbour | `3231` | proposed |
 | P11-017 | Leap and resolve | `1543` | proposed |
@@ -1075,4 +1075,45 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P06-025 · Diatonic triads · 3–1–5 | [E097 · Diatonic triads · 3–1–5 · C major](examples/wave1/p06-025.json) | Intermediate | Awaiting teacher |
 | P06-026 · Diatonic triads · 3–5–1 | [E098 · Diatonic triads · 3–5–1 · C major](examples/wave1/p06-026.json) | Intermediate | Awaiting teacher |
 | P06-027 · Diatonic triads · 5–1–3 | [E099 · Diatonic triads · 5–1–3 · C major](examples/wave1/p06-027.json) | Intermediate | Awaiting teacher |
+
+## Wave 2
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P08-001 · Pentatonic groups of three | [E100 · Pentatonic groups of three · C major pentatonic](examples/wave2/p08-001.json) | Beginner | Awaiting teacher |
+| P08-002 · Pentatonic groups of four | [E101 · Pentatonic groups of four · D minor pentatonic](examples/wave2/p08-002.json) | Beginner | Awaiting teacher |
+| P08-003 · Pentatonic groups of five | [E102 · Pentatonic groups of five · C major pentatonic](examples/wave2/p08-003.json) | Intermediate | Awaiting teacher |
+| P08-004 · Pentatonic groups of six | [E103 · Pentatonic groups of six · C major pentatonic](examples/wave2/p08-004.json) | Intermediate | Awaiting teacher |
+| P08-005 · Pentatonic skips | [E104 · Pentatonic skips · A minor pentatonic](examples/wave2/p08-005.json) | Intermediate | Awaiting teacher |
+| P08-006 · Alternating pentatonic skips | [E105 · Alternating pentatonic skips · C major pentatonic](examples/wave2/p08-006.json) | Intermediate | Awaiting teacher |
+| P08-007 · Pentatonic double skips | [E106 · Pentatonic double skips · C major pentatonic](examples/wave2/p08-007.json) | Intermediate | Awaiting teacher |
+| P08-008 · Ascending pentatonic pairs | [E107 · Ascending pentatonic pairs · A minor pentatonic](examples/wave2/p08-008.json) | Beginner | Awaiting teacher |
+| P09-001 · Minor blues sequence | [E108 · Minor blues sequence · C minor blues](examples/wave2/p09-001.json) | Intermediate | Awaiting teacher |
+| P09-002 · Major blues sequence | [E109 · Major blues sequence · C major blues](examples/wave2/p09-002.json) | Intermediate | Awaiting teacher |
+| P09-003 · Blues major and minor interchange | [E110 · Blues major and minor interchange · C](examples/wave2/p09-003.json) | Intermediate | Awaiting teacher |
+| P09-004 · Blues flat fifth passing tone | [E111 · Blues flat fifth passing tone · C](examples/wave2/p09-004.json) | Intermediate | Awaiting teacher |
+| P09-005 · Blues minor to major third | [E112 · Blues minor to major third · C](examples/wave2/p09-005.json) | Intermediate | Awaiting teacher |
+| P09-006 · Blues major to minor third | [E113 · Blues major to minor third · C](examples/wave2/p09-006.json) | Intermediate | Awaiting teacher |
+| P09-015 · Blues root, fifth, sixth and flat seventh | [E114 · Blues root, fifth, sixth and flat seventh · C](examples/wave2/p09-015.json) | Intermediate | Awaiting teacher |
+| P09-020 · Repeated blues triplets | [E115 · Repeated blues triplets · C](examples/wave2/p09-020.json) | Intermediate | Awaiting teacher |
+| P10-001 · Chromatic ascent | [E116 · Chromatic ascent · C](examples/wave2/p10-001.json) | Beginner | Awaiting teacher |
+| P10-002 · Chromatic descent | [E117 · Chromatic descent · C](examples/wave2/p10-002.json) | Beginner | Awaiting teacher |
+| P10-003 · Lower chromatic neighbour | [E118 · Lower chromatic neighbour · C](examples/wave2/p10-003.json) | Intermediate | Awaiting teacher |
+| P10-004 · Upper chromatic neighbour | [E119 · Upper chromatic neighbour · C](examples/wave2/p10-004.json) | Intermediate | Awaiting teacher |
+| P10-005 · Double chromatic neighbour | [E120 · Double chromatic neighbour · C](examples/wave2/p10-005.json) | Intermediate | Awaiting teacher |
+| P10-006 · Approach from below | [E121 · Approach from below · F](examples/wave2/p10-006.json) | Beginner | Awaiting teacher |
+| P10-007 · Approach from above | [E122 · Approach from above · C](examples/wave2/p10-007.json) | Beginner | Awaiting teacher |
+| P10-008 · Double approach from below | [E123 · Double approach from below · G](examples/wave2/p10-008.json) | Intermediate | Awaiting teacher |
+| P10-009 · Double approach from above | [E124 · Double approach from above · C](examples/wave2/p10-009.json) | Intermediate | Awaiting teacher |
+| P10-010 · Chromatic enclosure | [E125 · Chromatic enclosure · F](examples/wave2/p10-010.json) | Intermediate | Awaiting teacher |
+| P11-001 · Major digital cell | [E126 · Major digital cell · C](examples/wave2/p11-001.json) | Intermediate | Awaiting teacher |
+| P11-002 · Minor digital cell | [E127 · Minor digital cell · C](examples/wave2/p11-002.json) | Intermediate | Awaiting teacher |
+| P11-003 · Digital cell · 1–3–2–5 | [E128 · Digital cell · 1–3–2–5 · C](examples/wave2/p11-003.json) | Intermediate | Awaiting teacher |
+| P11-004 · Digital cell · 1–5–3–2 | [E129 · Digital cell · 1–5–3–2 · C](examples/wave2/p11-004.json) | Intermediate | Awaiting teacher |
+| P11-005 · Digital cell · 3–2–1–5 | [E130 · Digital cell · 3–2–1–5 · C](examples/wave2/p11-005.json) | Intermediate | Awaiting teacher |
+| P11-006 · Digital cell · 5–3–2–1 | [E131 · Digital cell · 5–3–2–1 · C](examples/wave2/p11-006.json) | Intermediate | Awaiting teacher |
+| P11-011 · Major pentatonic digital cell | [E132 · Major pentatonic digital cell · C](examples/wave2/p11-011.json) | Intermediate | Awaiting teacher |
+| P11-012 · Minor pentatonic digital cell | [E133 · Minor pentatonic digital cell · C](examples/wave2/p11-012.json) | Intermediate | Awaiting teacher |
+| P11-013 · Quartal digital cell | [E134 · Quartal digital cell · C](examples/wave2/p11-013.json) | Intermediate | Awaiting teacher |
+| P11-014 · Suspended digital cell | [E135 · Suspended digital cell · C](examples/wave2/p11-014.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

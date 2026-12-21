@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-006",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "5",
+      "3",
+      "b3",
+      "1"
+    ]
+  },
+  "exercise": {
+    "id": "E113",
+    "title": "Blues major to minor third · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

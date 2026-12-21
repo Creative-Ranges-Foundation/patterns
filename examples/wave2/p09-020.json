@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-020",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "b3",
+      "4",
+      "5"
+    ]
+  },
+  "exercise": {
+    "id": "E115",
+    "title": "Repeated blues triplets · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "eighth-triplet",
+    "meter": [
+      4,
+      4
+    ],
+    "cycles": 4
+  }
+}

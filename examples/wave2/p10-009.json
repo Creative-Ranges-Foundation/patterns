@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-009",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "2",
+      "b2",
+      "1"
+    ]
+  },
+  "exercise": {
+    "id": "E124",
+    "title": "Double approach from above · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      3,
+      4
+    ]
+  }
+}

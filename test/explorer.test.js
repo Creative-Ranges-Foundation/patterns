@@ -7,7 +7,8 @@ test('all selectable pattern, key, texture and rhythm combinations resolve', () 
     for (const block of choices(normalize({ pattern })).stack ? [true, false] : [false]) {
       const settings = normalize({ pattern, block })
       const opts = choices(settings)
-      const variants = opts.pulse ? ['major'] : Object.keys(opts.chord ? opts.quality : opts.scale)
+      const variants =
+        opts.pulse || opts.tonic ? ['major'] : Object.keys(opts.chord ? opts.quality : opts.scale)
       for (const selected of variants) {
         for (const rhythm of Object.keys(opts.rhythm)) {
           const state = normalize({ ...settings, [opts.chord ? 'chord' : 'scale']: selected, rhythm })
@@ -51,4 +52,20 @@ test('changing texture or rhythm never leaves a stale tile sheet', () => {
   const fast = build(normalize({ tempo: 170, rhythm: 'eighth' }))
   assert.match(fast.reason, /tempo/)
   assert.equal(build(normalize({ tempo: 120, rhythm: 'eighth' })).sheet.bpm, 240)
+})
+
+test('transposing repeated blues triplets preserves four beats and four groups', () => {
+  const state = normalize({ pattern: 'p09-020', key: 'D', rhythm: 'eighth-triplet', tempo: 90 })
+  const { score } = build(state)
+  assert.deepEqual(score.exercise.meter, [4, 4])
+  assert.equal(score.events.length, 12)
+  assert.deepEqual(
+    score.events.filter((e) => e.onset % 12 === 0).map((e) => [e.group, e.pitches[0].pitch]),
+    [
+      [1, 'F4'],
+      [2, 'F4'],
+      [3, 'F4'],
+      [4, 'F4'],
+    ],
+  )
 })

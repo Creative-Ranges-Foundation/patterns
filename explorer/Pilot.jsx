@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react'
 import { BookOpen, ChevronRight, X } from 'lucide-react'
-import { pilot, catalogue } from '../catalogue/index.js'
+import { pilot, catalogue, wave2 } from '../catalogue/index.js'
 import { generate } from '../src/index.js'
 import { preset, pretty } from './model.js'
 import './pilot.css'
@@ -13,6 +13,10 @@ const categories = {
   P05: 'Foundations',
   P06: 'Triads',
   P07: 'Extended harmony',
+  P08: 'Pentatonic',
+  P09: 'Blues',
+  P10: 'Chromatic',
+  P11: 'Digital cells',
   P22: 'Rhythm',
 }
 const examples = catalogue.map((row) => {
@@ -33,7 +37,9 @@ export function Pilot({ select }) {
           ? pilot.some((p) => p.id === row.id)
           : family === 'wave1'
             ? /^P0[1-6]-/.test(row.id)
-            : row.id.startsWith(family))) &&
+            : family === 'wave2'
+              ? wave2.some((p) => p.id === row.id)
+              : row.id.startsWith(family))) &&
       (!chord || row[scope].includes(chord)) &&
       [row.id, row.name, row.level, row.document.exercise.title, ...row.aliases, ...row.instruments]
         .join(' ')
@@ -57,6 +63,7 @@ export function Pilot({ select }) {
             <select aria-label="Collection" value={family} onChange={(e) => setFamily(e.target.value)}>
               <option value="">All patterns</option>
               <option value="wave1">Wave 1</option>
+              <option value="wave2">Wave 2</option>
               <option value="pilot">Original pilot</option>
               {Object.entries(categories).map(([id, name]) => (
                 <option key={id} value={id}>

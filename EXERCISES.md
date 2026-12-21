@@ -29,3 +29,7 @@ See the [pilot review list](LEDGER.md#twelve-pattern-pilot) for the examples awa
 ## Wave 1 additions
 
 E020–E099 are listed with the corresponding pattern IDs in the [generated reference table](LEDGER.md#wave-1-additions). Each [catalogue record](catalogue/wave1.json) defines its reference pulses and chord expectations. Reverse versions reuse the same exercise ID.
+
+## Wave 2
+
+[E100–E135](LEDGER.md#wave-2) have [independent pitch and timing references](catalogue/wave2.json). E101 uses D minor pentatonic so all four-note groups fit the native tile range. E006 remains a separate guitar exercise with picking and backing requirements. Try E125 in C to hear D♭4, B3, C4, then flip it to hear C4, B3, D♭4.

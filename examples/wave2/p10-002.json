@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-002",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "3",
+      "b3",
+      "2",
+      "b2",
+      "1"
+    ]
+  },
+  "exercise": {
+    "id": "E117",
+    "title": "Chromatic descent · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      5,
+      4
+    ]
+  }
+}

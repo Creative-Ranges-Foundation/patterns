@@ -35,6 +35,8 @@ export function preset(row) {
 }
 export const scales = {
   major: 'Major',
+  'major-blues': 'Major blues',
+  'minor-blues': 'Minor blues',
   'natural-minor': 'Natural minor',
   'harmonic-minor': 'Harmonic minor',
   'melodic-minor': 'Melodic minor',
@@ -64,8 +66,10 @@ export function choices(s) {
   const chord = rule?.input === 'chord'
   const pulse = rule?.input === 'rhythm'
   const allowedScales = Object.fromEntries(
-    Object.entries(scales).filter(
-      ([k]) => !(stack || rule?.id.startsWith('P04-')) || !k.endsWith('pentatonic'),
+    Object.entries(scales).filter(([k]) =>
+      rule?.allowedScales
+        ? rule.allowedScales.includes(k)
+        : !k.endsWith('blues') && (!(stack || rule?.id.startsWith('P04-')) || !k.endsWith('pentatonic')),
     ),
   )
   const quality = Object.fromEntries(
@@ -76,7 +80,7 @@ export function choices(s) {
       )
       .map(([k, v]) => [k, v[0]]),
   )
-  const triple = !s.block && rule?.offsets?.length % 3 === 0
+  const triple = !s.block && (rule?.offsets?.length ?? rule?.degrees?.length) % 3 === 0
   const rhythm = Object.fromEntries(
     Object.entries(rhythms).filter(([k]) =>
       s.pattern === 'triplets'
@@ -84,7 +88,7 @@ export function choices(s) {
         : (triple || k !== 'eighth-triplet') && (!pulse || k !== 'rests'),
     ),
   )
-  return { chord, pulse, stack, scale: allowedScales, quality, rhythm }
+  return { tonic: rule?.input === 'tonic', chord, pulse, stack, scale: allowedScales, quality, rhythm }
 }
 
 export function normalize(input) {
@@ -108,7 +112,8 @@ export function normalize(input) {
   const quality = entries[s.pattern].document.pattern.quality
   if (quality && quality !== 'any') s.chord = quality
   const allowed = choices(s)
-  if (!allowed.scale[s.scale]) s.scale = 'major'
+  if (allowed.tonic) s.scale = defaults.scale
+  else if (!allowed.scale[s.scale]) s.scale = entries[s.pattern].document.exercise.scale ?? 'major'
   if (!allowed.quality[s.chord]) s.chord = 'major'
   if (!allowed.rhythm[s.rhythm]) s.rhythm = 'quarter'
   // Use the common enharmonic spelling that fits the key signature.
@@ -152,6 +157,9 @@ export function build(s) {
   const pattern = source.pattern
   if (pulse) {
     Object.assign(exercise, { pitch: root, cycles: source.exercise.cycles })
+  } else if (pattern.input === 'tonic') {
+    exercise.tonic = root
+    if (source.exercise.cycles) exercise.cycles = source.exercise.cycles
   } else if (chord) {
     const [label, suffix] = qualities[s.chord]
     Object.assign(exercise, { root, chord: s.key + suffix })
@@ -165,9 +173,20 @@ export function build(s) {
   const count =
     pattern.starts === 'tonic-only'
       ? source.exercise.meter[0]
-      : (pattern.offsets?.length ?? pattern.positions?.length ?? 4)
+      : (pattern.offsets?.length ?? pattern.positions?.length ?? pattern.degrees?.length ?? 4)
   if (s.rhythm === 'eighth-triplet' && !pulse)
-    exercise.meter = [pattern.starts === 'tonic-only' ? 3 : s.scale.endsWith('pentatonic') ? 5 : 7, 4]
+    exercise.meter = [
+      pattern.degrees
+        ? (count * (exercise.cycles ?? 1)) / 3
+        : pattern.starts === 'tonic-only'
+          ? 3
+          : s.scale.endsWith('pentatonic')
+            ? 5
+            : s.scale.endsWith('blues')
+              ? 6
+              : 7,
+      4,
+    ]
   else if (!s.block && !pulse)
     exercise.meter = [count, { half: 2, quarter: 4, eighth: 8, '16th': 8, rests: 4 }[s.rhythm]]
   if (source) {

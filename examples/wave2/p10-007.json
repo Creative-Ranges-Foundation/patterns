@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-007",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "b2",
+      "1"
+    ]
+  },
+  "exercise": {
+    "id": "E122",
+    "title": "Approach from above · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      2,
+      4
+    ]
+  }
+}

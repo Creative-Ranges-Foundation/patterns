@@ -270,7 +270,7 @@ function App() {
             'key',
             Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
           )}
-          {options.pulse
+          {options.pulse || options.tonic
             ? null
             : options.chord
               ? field('Chord', 'chord', options.quality)

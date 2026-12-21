@@ -105,6 +105,10 @@ try {
     assert.equal(await results.count(), catalogue.length)
     await choose('Collection', 'wave1')
     assert.equal(await results.count(), 89)
+    for (const [name, count] of Object.entries({ wave2: 36, P08: 8, P09: 8, P10: 10, P11: 10 })) {
+      await choose('Collection', name)
+      assert.equal(await results.count(), count)
+    }
     await choose('Collection', 'P06')
     assert.equal(await results.count(), 10)
     await choose('Collection', 'P01')
@@ -151,6 +155,10 @@ try {
       'P06-025',
       'P06-026',
       'P06-027',
+      'P08-002',
+      'P09-020',
+      'P10-010',
+      'P11-013',
     ]) {
       await search.fill(id)
       assert.equal(await results.count(), 1)

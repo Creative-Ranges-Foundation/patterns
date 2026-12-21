@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-008",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "b7",
+      "7",
+      "1"
+    ],
+    "octaveOffsets": [
+      -1,
+      -1,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E123",
+    "title": "Double approach from below · G",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "G4",
+    "duration": "quarter",
+    "meter": [
+      3,
+      4
+    ]
+  }
+}

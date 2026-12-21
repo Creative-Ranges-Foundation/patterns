@@ -9,6 +9,7 @@ Each rule has a stable ledger ID. Keep the ID when changing the key, tempo or ex
 | Input | Operation | Meaning | Example |
 |---|---|---|---|
 | chord | chord-tones | One-based positions within a spelled chord, with a signed octave offset for each tone. Set quality to any for a reusable ordering or require a specific quality | [Alberti bass](examples/alberti.json) |
+| tonic | degrees | Spell a melodic cell relative to a single tonic | [Chromatic enclosure](examples/wave2/p10-010.json) |
 | scale | stack | Start on each degree once and stack zero-based offsets 0,2,4 or 0,2,4,6. Derive chord identities from the spelled intervals | [Diatonic triads](examples/triads.json) |
 | scale | sequence | Apply ordered zero-based offsets at each degree, or use `starts: "tonic-only"` to play the [five-note walk](examples/walk.json) once. This does not assert harmony | [Thirds](examples/thirds.json) |
 | rhythm | pulse | Repeat a grid of hit and rest steps on a reference pitch | [Rhythm cell](examples/rhythm.json) |
@@ -48,3 +49,11 @@ The reverse of C4 E4 G4 C5 is C5 G4 E4 C4. File names use a single suffix before
 For a sequence, optional `alternateOffsets` replaces the offsets on every second starting degree. Both arrays must be the same length. For instance, [P03-009](examples/wave1/p03-009.json) plays 123, 432, 345 and so on. Reversing playback reverses the finished phrase.
 
 For three-tone stacks only, optional `voicing` changes the order or register after determining the root and quality. Descending plays each chord high to low as the roots rise. Alternating changes direction on even groups. First inversion raises the root, second inversion raises the root and third, and open position moves the third above the fifth. The numbered permutations use chord degrees in the same register. An inverted C major triad still counts as C in the chord filter.
+
+## Wave 2 rules
+
+A sequence can restrict its scale choices with `allowedScales`. Offsets index the ordered notes of the chosen scale. The major blues scale uses 1, 2, ♭3, 3, 5, 6 and minor blues uses 1, ♭3, 4, ♭5, 5, ♭7. Both repeat at offset six. The pentatonic sequences repeat at offset five.
+
+For a fixed melodic formula use `input: "tonic"`, `operation: "degrees"` and an array of strings. Degrees 1–15 refer to the major scale of the exercise tonic. Prefix a degree with `b` or `#` to lower or raise it by a semitone. For example, [P11-013](examples/wave2/p11-013.json) uses `["1", "4", "b7", "b10"]` to spell C4, F4, B♭4, E♭5. Optional `octaveOffsets` supplies one shift per degree, from −2 to 2. A seventh shifted down one octave approaches the tonic from below.
+
+Use broken texture and supply a tonic without a scale or chord. Optional `cycles` repeats the cell 1–16 times, once by default. [P09-020](examples/wave2/p09-020.json) uses four cycles of three eighth-note triplets for one bar of 4/4. A melodic formula creates no chord occurrences.

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-004",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "4",
+      "b5",
+      "5",
+      "4"
+    ]
+  },
+  "exercise": {
+    "id": "E111",
+    "title": "Blues flat fifth passing tone · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

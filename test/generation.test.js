@@ -220,3 +220,20 @@ test('inversions retain their chord roots and alternating cells reverse exactly'
   assert.throws(() => make('triads', {}, { voicing: 'first', offsets: [0, 2, 4, 6] }), /three tones/)
   assert.throws(() => make('thirds', {}, { alternateOffsets: [1] }), /equal length/)
 })
+
+test('blues spelling and pentatonic membership follow the selected scale', () => {
+  assert.deepEqual(pitches(make('wave2/p09-001', { tonic: 'D4' })).slice(6, 9), ['G4', 'Ab4', 'A4'])
+  assert.deepEqual(pitches(make('wave2/p09-002', { tonic: 'A4' })).slice(3, 6), ['B4', 'C5', 'C#5'])
+  assert.throws(() => make('wave2/p08-001', { scale: 'major' }), /incompatible/)
+  assert.throws(() => make('wave2/p09-002', { scale: 'minor-blues' }), /incompatible/)
+})
+
+test('tonic cells preserve the target register and compound interval spelling', () => {
+  const enclosure = make('wave2/p10-010', { tonic: 'C4' })
+  assert.deepEqual(pitches(enclosure), ['Db4', 'B3', 'C4'])
+  assert.deepEqual(enclosure.occurrences, [])
+  assert.deepEqual(pitches(make('wave2/p11-013', { tonic: 'Bb4' })), ['Bb4', 'Eb5', 'Ab5', 'Db6'])
+  assert.throws(() => make('wave2/p10-010', {}, { octaveOffsets: [-1] }), /octave offset/)
+  assert.throws(() => make('wave2/p10-010', {}, { degrees: ['b0', '7', '1'] }), TypeError)
+  assert.throws(() => make('wave2/p10-010', { scale: 'major' }), TypeError)
+})

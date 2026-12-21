@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-015",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "1",
+      "5",
+      "6",
+      "b7"
+    ]
+  },
+  "exercise": {
+    "id": "E114",
+    "title": "Blues root, fifth, sixth and flat seventh · C",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "duration": "quarter",
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

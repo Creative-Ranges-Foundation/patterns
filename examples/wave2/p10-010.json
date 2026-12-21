@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-010",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "b2",
+      "7",
+      "1"
+    ],
+    "octaveOffsets": [
+      0,
+      -1,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E125",
+    "title": "Chromatic enclosure · F",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "F4",
+    "duration": "quarter",
+    "meter": [
+      3,
+      4
+    ]
+  }
+}

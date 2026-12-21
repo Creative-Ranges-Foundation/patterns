@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-001",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      1,
+      2
+    ],
+    "allowedScales": [
+      "major-pentatonic",
+      "minor-pentatonic"
+    ]
+  },
+  "exercise": {
+    "id": "E100",
+    "title": "Pentatonic groups of three · C major pentatonic",
+    "bpm": 72,
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major-pentatonic",
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter"
+  }
+}
