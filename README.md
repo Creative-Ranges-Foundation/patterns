@@ -7,6 +7,21 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Pattern Explorer
+
+Run `npm ci` and `npm run dev` with Node 22.12 or newer. Open the local URL Vite prints. For a static build, run `npm run build` and serve `explorer/dist` at the site root. Use `npm run preview` to check it locally.
+
+Start with the seven diatonic triads of C major. Select a different key or scale to see the derived chords. Click a chord to hear its group, or press Play for the whole exercise. Loop repeats the current selection. Playback uses a browser synthesizer shared by the PepperScore and Note·Tiles highlights. Changing a setting stops playback.
+
+- Choose triads, sevenths, arpeggios, Alberti bass, thirds, fourths, groups of three or four, or a pattern of notes and rests. The selectors offer compatible settings from the v1 rules. Starting pitches use octave 4.
+- Block chords, certain accidentals, high registers and some tempos cannot be reproduced in Note·Tiles. The page explains the restriction and keeps the score available.
+- Copy link stores the settings in the URL. On browsers without clipboard access, copy from the prompt. Links require access to the same running site.
+- Export the exercise definition for the CLI, the timed events, MusicXML or an available native tile sheet. No account or database is required.
+
+### Explorer verification
+
+Run `npm test` for generator and selector tests. After building, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`. In another terminal run `npx playwright install chromium` if needed and `npm run test:explorer`. Set CHROMIUM to a local executable to use an installed browser, or pass another preview URL after `--`. The browser test checks both viewers, playback highlights, looping, unavailable sheets, downloads and URL restoration at desktop and phone widths. It does not check physical audio quality.
+
 ## Generate an exercise
 
 Use Node 22.12 or newer. In a clean checkout run
@@ -38,7 +53,7 @@ const sheet = tiles(result)
 | C major arpeggio | [Four notes](examples/arpeggio.json) | [MusicXML](examples/arpeggio.musicxml) | [Sheet JSON](examples/arpeggio.tiles.json) |
 | Diatonic triads in C major | [Seven broken chords](examples/triads.json) | [MusicXML](examples/triads.musicxml) | [Sheet JSON](examples/triads.tiles.json) |
 
-Download the raw MusicXML for a score reader or import the raw tiles JSON into Note·Tiles. Both examples use one note per beat at 80 bpm. They are reference files for the v1 generator. No database, runtime integration or teacher sign-off is included.
+Download the raw MusicXML for a score reader or import the raw tiles JSON into Note·Tiles. Both examples use one note per beat at 80 bpm. They are reference files for the v1 generator. The Explorer uses both viewers locally. Database integration and teacher sign-off remain open.
 
 ## Build order
 

@@ -1,0 +1,45 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { build, choices, keysFor, normalize, patterns } from '../explorer/model.js'
+
+test('all selectable pattern, key, texture and rhythm combinations resolve', () => {
+  for (const pattern of Object.keys(patterns)) {
+    for (const block of choices(normalize({ pattern })).stack ? [true, false] : [false]) {
+      const settings = normalize({ pattern, block })
+      const opts = choices(settings)
+      const variants = opts.pulse ? ['major'] : Object.keys(opts.chord ? opts.quality : opts.scale)
+      for (const selected of variants) {
+        for (const rhythm of Object.keys(opts.rhythm)) {
+          const state = normalize({ ...settings, [opts.chord ? 'chord' : 'scale']: selected, rhythm })
+          for (const key of keysFor(state)) {
+            const config = { ...state, key }
+            const result = build(config)
+            assert.equal(result.score.root?.name ?? result.input.exercise.pitch.slice(0, -1), key)
+            assert.ok(result.xml.includes('<score-partwise'))
+            assert.ok(Boolean(result.sheet) !== Boolean(result.reason))
+            assert.deepEqual(normalize(Object.fromEntries(new URLSearchParams(config))), config)
+          }
+        }
+      }
+    }
+  }
+})
+test('invalid share settings cannot inject arbitrary rules or tempo', () => {
+  const config = normalize({
+    pattern: '__proto__',
+    key: 'X',
+    tempo: '1234',
+    rhythm: 'toString',
+    scale: 'minor-pentatonic',
+  })
+  assert.deepEqual(config, normalize({}))
+})
+test('changing texture or rhythm never leaves a stale tile sheet', () => {
+  const block = build(normalize({ block: true }))
+  assert.equal(block.sheet, undefined)
+  assert.equal(block.score.events.length, 7)
+  assert.match(block.reason, /single line/)
+  const fast = build(normalize({ tempo: 170, rhythm: 'eighth' }))
+  assert.match(fast.reason, /tempo/)
+  assert.equal(build(normalize({ tempo: 120, rhythm: 'eighth' })).sheet.bpm, 240)
+})

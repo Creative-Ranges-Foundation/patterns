@@ -1,0 +1,352 @@
+import React, { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react'
+import { createRoot } from 'react-dom/client'
+import {
+  ChevronDown,
+  RotateCcw,
+  Download,
+  Link2,
+  Play,
+  Square,
+  Repeat2,
+  Music2,
+  LayoutGrid,
+  Minus,
+  Plus,
+  AudioLines,
+  CircleAlert,
+  Check,
+} from 'lucide-react'
+import '@fontsource-variable/dm-sans'
+import '@fontsource-variable/space-grotesk'
+import 'pepperscore/style.css'
+import 'crftiles/style.css'
+import './style.css'
+import { patterns, choices, defaults, normalize, build, pretty, keysFor } from './model.js'
+import { usePlayback } from './playback.js'
+
+const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.PepperScore })))
+const CrfTiles = lazy(() => import('crftiles').then((m) => ({ default: m.CrfTiles })))
+const engrave = { barsPerLine: 4, chordSymbols: true, noteNames: false }
+const verovioBaseUrl = new URL('verovio/', location.href).href
+const initial = normalize(Object.fromEntries(new URLSearchParams(location.search)))
+
+function Field({ label, value, options, onChange }) {
+  return (
+    <label className="field">
+      {label}
+      <span>
+        <select value={value} onChange={(e) => onChange(e.target.value)}>
+          {Object.entries(options).map(([id, text]) => (
+            <option key={id} value={id}>
+              {text}
+            </option>
+          ))}
+        </select>
+        <ChevronDown size={16} />
+      </span>
+    </label>
+  )
+}
+
+function Export({ result }) {
+  const menu = useRef()
+  const files = [
+    ['MusicXML', 'musicxml', result?.xml],
+    ['Note·Tiles', 'tiles.json', result?.sheet],
+    ['Exercise JSON', 'json', result?.input],
+    ['Timed events', 'events.json', result?.score],
+  ]
+  function download(name, data) {
+    const url = URL.createObjectURL(
+      new Blob([typeof data === 'string' ? data : JSON.stringify(data, null, 2)], {
+        type: name === 'musicxml' ? 'application/xml' : 'application/json',
+      }),
+    )
+    const a = document.createElement('a')
+    a.href = url
+    a.download = result.input.pattern.id + '-' + (result.score.root?.name ?? 'rhythm') + '.' + name
+    a.click()
+    setTimeout(() => URL.revokeObjectURL(url), 1000)
+    menu.current.open = false
+  }
+  return (
+    <details
+      ref={menu}
+      onKeyDown={(e) => {
+        if (e.key === 'Escape') menu.current.open = false
+      }}
+      onBlur={(e) => {
+        if (!e.currentTarget.contains(e.relatedTarget)) menu.current.open = false
+      }}
+    >
+      <summary className="btn">
+        <Download size={17} /> Export <ChevronDown size={15} />
+      </summary>
+      <div className="menu">
+        {files.map(([text, name, data]) => (
+          <button key={name} disabled={!data} onClick={() => download(name, data)}>
+            {text}
+          </button>
+        ))}
+      </div>
+    </details>
+  )
+}
+
+function Preview({ result, player }) {
+  const [failure, setFailure] = useState('')
+  const { xml, sheet, reason } = result
+  const tilesPane = useRef(null)
+  const event = player.position?.event
+  useEffect(() => {
+    if (!sheet || event == null) return
+    // Direction arrows occupy slots but consume no playback time.
+    const item = sheet.items.map((it, i) => (it.type === 'arrow' ? null : i)).filter((i) => i !== null)[
+      event
+    ]
+    const slot = tilesPane.current?.querySelectorAll('.tile-slot')[item]
+    slot?.classList.add('pulse-now')
+    return () => slot?.classList.remove('pulse-now')
+  }, [event, sheet])
+  return (
+    <div className="panes">
+      <section className="panel">
+        <h2>
+          <Music2 />
+          PepperScore <small>Notation</small>
+        </h2>
+        <Suspense fallback={<p>Loading notation…</p>}>
+          {failure === 'score' ? (
+            <p role="alert">Unable to load notation. Try reloading this page.</p>
+          ) : (
+            <PepperScore
+              musicXml={xml}
+              clock={player.clock}
+              chrome="none"
+              persist={false}
+              audio={false}
+              settings={engrave}
+              verovioBaseUrl={verovioBaseUrl}
+              onError={() => setFailure('score')}
+            />
+          )}
+        </Suspense>
+      </section>
+      <section className="panel" ref={tilesPane}>
+        <h2>
+          <LayoutGrid />
+          Note·Tiles <small>{sheet ? sheet.bpm + ' pulses/min' : 'Unavailable'}</small>
+        </h2>
+        {sheet ? (
+          <Suspense fallback={<p>Loading tiles…</p>}>
+            {failure === 'tiles' ? (
+              <p role="alert">Unable to load this tile sheet.</p>
+            ) : (
+              <CrfTiles
+                doc={sheet}
+                mode="static"
+                chrome="none"
+                tileSize={result.input.pattern.id === 'P06-001' ? 108 : 96}
+                onError={() => setFailure('tiles')}
+              />
+            )}
+          </Suspense>
+        ) : (
+          <div className="notice" role="status">
+            <CircleAlert />
+            <strong>{reason}</strong>
+            <span>
+              {reason.includes('single line')
+                ? 'Choose Broken to show one note at a time.'
+                : reason.includes('tempo')
+                  ? 'Try a slower tempo or a longer note value.'
+                  : 'Try C major or a shorter pattern. The full exercise is available in PepperScore.'}
+            </span>
+          </div>
+        )}
+      </section>
+    </div>
+  )
+}
+
+function App() {
+  const [s, set] = useState(initial)
+  const [copied, copy] = useState(false)
+  const { result, error } = useMemo(() => {
+    try {
+      return { result: build(s) }
+    } catch (e) {
+      return { error: e.message }
+    }
+  }, [s])
+  const player = usePlayback(result?.score)
+  const { position } = player
+  const options = choices(s)
+  function change(patch) {
+    player.stop()
+    const next = normalize({ ...s, ...patch })
+    const url = new URL(location.href)
+    url.search = new URLSearchParams(next)
+    history.replaceState(null, '', url)
+    set(next)
+    copy(false)
+  }
+  async function share() {
+    try {
+      await navigator.clipboard.writeText(location.href)
+      copy(true)
+      setTimeout(() => copy(false), 1800)
+    } catch {
+      window.prompt('Copy this exercise link', location.href)
+    }
+  }
+  const groups = Array.from(new Set(result?.score.events.map((e) => e.group)))
+  const field = (label, k, items) => (
+    <Field label={label} value={s[k]} options={items} onChange={(v) => change({ [k]: v })} />
+  )
+  return (
+    <>
+      <header>
+        <div className="wrap bar">
+          <div className="brand">
+            <span className="mark">
+              <AudioLines />
+            </span>
+            <strong>Creative Ranges</strong>
+            <span>Foundation</span>
+          </div>
+          <div className="actions">
+            <button className="btn link" onClick={share} aria-label="Copy link">
+              {copied ? <Check size={17} /> : <Link2 size={17} />}
+              <span>{copied ? 'Copied' : 'Copy link'}</span>
+            </button>
+            <Export result={result} />
+          </div>
+        </div>
+      </header>
+      <main className="wrap">
+        <div className="headline">
+          <h1>Pattern Explorer</h1>
+          <button className="reset" onClick={() => change(defaults)}>
+            <RotateCcw size={15} /> Reset
+          </button>
+        </div>
+        <section aria-label="Exercise settings" className="settings">
+          {field('Pattern', 'pattern', patterns)}
+          {field(
+            options.chord || options.pulse ? 'Root' : 'Key',
+            'key',
+            Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
+          )}
+          {options.pulse
+            ? null
+            : options.chord
+              ? field('Chord', 'chord', options.quality)
+              : field('Scale', 'scale', options.scale)}
+          {field('Rhythm', 'rhythm', options.rhythm)}
+          {options.stack && (
+            <Field
+              label="Texture"
+              options={{ broken: 'Broken', block: 'Block' }}
+              value={s.block ? 'block' : 'broken'}
+              onChange={(v) => change({ block: v === 'block' })}
+            />
+          )}
+          <div className="tempo">
+            Tempo
+            <div>
+              <button
+                aria-label="Slower"
+                disabled={s.tempo <= 40}
+                onClick={() => change({ tempo: Math.max(40, s.tempo - 5) })}
+              >
+                <Minus size={16} />
+              </button>
+              <label>
+                <input
+                  type="number"
+                  aria-label="Tempo"
+                  key={s.tempo}
+                  defaultValue={s.tempo}
+                  min={40}
+                  max={180}
+                  onKeyDown={(e) => {
+                    if (e.key === 'Enter') e.target.blur()
+                  }}
+                  onBlur={(e) => {
+                    const value = Math.max(40, Math.min(180, Math.round(+e.target.value || s.tempo)))
+                    e.target.value = value
+                    if (value !== s.tempo) change({ tempo: value })
+                  }}
+                />{' '}
+                bpm
+              </label>
+              <button
+                aria-label="Faster"
+                disabled={s.tempo >= 180}
+                onClick={() => change({ tempo: Math.min(180, s.tempo + 5) })}
+              >
+                <Plus size={16} />
+              </button>
+            </div>
+          </div>
+        </section>
+        {error ? (
+          <p role="alert">{error}</p>
+        ) : (
+          <>
+            <section className="transport" aria-label="Playback">
+              <div className="playrow">
+                <button
+                  className="play"
+                  aria-label={position ? 'Stop' : 'Play exercise'}
+                  onClick={() => (position ? player.stop() : player.play())}
+                >
+                  {position ? <Square fill="currentColor" /> : <Play fill="currentColor" />}
+                </button>
+                <div className="track">
+                  <strong>{result.input.exercise.title}</strong>
+                  <span>
+                    {result.score.exercise.meter.join('/')} time <b>·</b> {result.score.events.length}{' '}
+                    pulses <b>·</b> {result.input.pattern.id}
+                  </span>
+                </div>
+                <button className="loop" aria-pressed={player.loop} onClick={player.toggleLoop}>
+                  <Repeat2 size={19} /> Loop
+                </button>
+              </div>
+              <div className="groups">
+                {groups.map((g) => {
+                  const events = result.score.events.filter((e) => e.group === g)
+                  const harmony = events[0].harmony
+                  const notes = events
+                    .flatMap((e) => (e.pitches.length ? e.pitches.map((n) => pretty(n.name)) : ['–']))
+                    .join(' ')
+                  return (
+                    <button
+                      key={g}
+                      className={position?.group === g ? 'current' : ''}
+                      onClick={() => player.play(g)}
+                      title={'Play group ' + g}
+                    >
+                      <strong>{harmony ? pretty(harmony.symbol) : 'Group ' + g}</strong>
+                      <span>{notes}</span>
+                    </button>
+                  )
+                })}
+              </div>
+              <div
+                className="progress"
+                style={{ width: position ? (100 * position.index) / position.total + '%' : '0%' }}
+              />
+            </section>
+            {player.error && <p role="alert">{player.error}</p>}
+            <Preview key={JSON.stringify(s)} result={result} player={player} />
+          </>
+        )}
+      </main>
+    </>
+  )
+}
+
+createRoot(document.getElementById('root')).render(<App />)
