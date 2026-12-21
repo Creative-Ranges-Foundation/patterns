@@ -1,0 +1,65 @@
+// Optional integration check using external copies of Note·Tiles and Verovio.
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { createRequire } from 'node:module'
+import { resolve } from 'node:path'
+import { pathToFileURL } from 'node:url'
+import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
+
+const [, , tileBuild, verovioDist] = process.argv
+if (!tileBuild || !verovioDist)
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory')
+const require = createRequire(import.meta.url)
+const { parseSheetJson, deriveMidi } = require(resolve(tileBuild, 'designer/json.js'))
+const { itemsToPlayback } = require(resolve(tileBuild, 'audio/pitch.js'))
+const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
+const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
+const toolkit = new VerovioToolkit(await create())
+let rendered = 0
+let playable = 0
+const skipped = new Map()
+
+function check(name, exercise = {}, pattern = {}) {
+  const doc = JSON.parse(readFileSync(new URL('../examples/' + name + '.json', import.meta.url)))
+  Object.assign(doc.exercise, exercise)
+  Object.assign(doc.pattern, pattern)
+  const score = generate(doc)
+  assert.ok(toolkit.loadData(musicXML(score)))
+  const pages = Array.from({ length: toolkit.getPageCount() }, (_, i) => toolkit.renderToSVG(i + 1))
+  assert.equal(
+    (pages.join('').match(/class="note"/g) || []).length,
+    score.events.flatMap((e) => e.pitches).length,
+  )
+  rendered++
+  try {
+    const sheet = tiles(score)
+    const parsed = parseSheetJson(JSON.stringify(sheet))
+    assert.deepEqual(deriveMidi(parsed), sheet.midi)
+    assert.deepEqual(
+      itemsToPlayback(parsed.items).map((e) => e.midi),
+      score.events.map((e) => e.pitches[0]?.midi ?? null),
+    )
+    playable++
+  } catch (error) {
+    if (!(error instanceof UnsupportedTilesError)) throw error
+    const reason = error.message.split(' at ')[0]
+    skipped.set(reason, (skipped.get(reason) ?? 0) + 1)
+  }
+}
+
+for (const name of ['arpeggio', 'triads', 'block', 'alberti', 'thirds', 'rhythm', 'with-rests'])
+  check(name)
+check('triads', { duration: 'eighth-triplet' })
+for (const tonic of 'C Db D Eb E F F# G Ab A Bb B'.split(' ')) {
+  for (const scale of ['major', 'natural-minor', 'melodic-minor', 'harmonic-minor']) {
+    const key = scale !== 'major' && tonic === 'Db' ? 'C#' : tonic
+    for (const offsets of [
+      [0, 2, 4],
+      [0, 2, 4, 6],
+    ])
+      check('triads', { tonic: key + '4', scale }, { offsets })
+  }
+}
+console.log({ rendered, playable, skipped })
+assert.equal(rendered, 104)
+assert.ok(playable >= 42, 'Fewer compatible sheets than the v1 baseline')

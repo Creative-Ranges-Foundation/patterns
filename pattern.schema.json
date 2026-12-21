@@ -1,0 +1,416 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CRF Patterns v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "pattern", "exercise"],
+  "properties": {
+    "version": {
+      "const": 1
+    },
+    "pattern": {
+      "$ref": "#/definitions/pattern"
+    },
+    "exercise": {
+      "type": "object"
+    },
+    "expected": {
+      "$ref": "#/definitions/expected"
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "pattern": {
+          "type": "object",
+          "properties": {
+            "input": {
+              "const": "chord"
+            }
+          }
+        },
+        "exercise": {
+          "$ref": "#/definitions/chordExercise"
+        }
+      }
+    },
+    {
+      "properties": {
+        "pattern": {
+          "type": "object",
+          "properties": {
+            "input": {
+              "const": "scale"
+            }
+          }
+        },
+        "exercise": {
+          "$ref": "#/definitions/scaleExercise"
+        }
+      }
+    },
+    {
+      "properties": {
+        "pattern": {
+          "type": "object",
+          "properties": {
+            "input": {
+              "const": "rhythm"
+            }
+          }
+        },
+        "exercise": {
+          "$ref": "#/definitions/rhythmExercise"
+        }
+      }
+    }
+  ],
+  "definitions": {
+    "chordRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "input", "operation", "quality", "positions", "octaveOffsets"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "chord"
+        },
+        "operation": {
+          "const": "chord-tones"
+        },
+        "quality": {
+          "enum": [
+            "major",
+            "minor",
+            "diminished",
+            "augmented",
+            "major-seventh",
+            "dominant",
+            "minor-seventh",
+            "half-diminished",
+            "diminished-seventh",
+            "any"
+          ]
+        },
+        "positions": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 4
+          },
+          "minItems": 1,
+          "maxItems": 32
+        },
+        "octaveOffsets": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": -2,
+            "maximum": 2
+          },
+          "minItems": 1,
+          "maxItems": 32
+        }
+      }
+    },
+    "stackRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "input", "starts", "overflow", "operation", "offsets"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "scale"
+        },
+        "starts": {
+          "const": "each-degree-once"
+        },
+        "overflow": {
+          "const": "continue-up"
+        },
+        "operation": {
+          "const": "stack"
+        },
+        "offsets": {
+          "enum": [
+            [0, 2, 4],
+            [0, 2, 4, 6]
+          ]
+        }
+      }
+    },
+    "sequenceRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "input", "starts", "overflow", "operation", "offsets"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "scale"
+        },
+        "starts": {
+          "const": "each-degree-once"
+        },
+        "overflow": {
+          "const": "continue-up"
+        },
+        "operation": {
+          "const": "sequence"
+        },
+        "offsets": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 14
+          },
+          "minItems": 1,
+          "maxItems": 32
+        }
+      }
+    },
+    "rhythmRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "input", "operation", "steps"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "rhythm"
+        },
+        "operation": {
+          "const": "pulse"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "enum": ["hit", "rest"]
+          },
+          "minItems": 1,
+          "maxItems": 64,
+          "contains": {
+            "const": "hit"
+          }
+        }
+      }
+    },
+    "chordExercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "bpm", "meter", "duration", "texture", "root", "chord"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "title": {
+          "$ref": "#/definitions/title"
+        },
+        "bpm": {
+          "$ref": "#/definitions/bpm"
+        },
+        "meter": {
+          "$ref": "#/definitions/meter"
+        },
+        "duration": {
+          "$ref": "#/definitions/duration"
+        },
+        "texture": {
+          "enum": ["broken", "block"]
+        },
+        "focusChords": {
+          "$ref": "#/definitions/focusChords"
+        },
+        "root": {
+          "type": "string",
+          "pattern": "^[A-G][b#]?[0-8]$"
+        },
+        "chord": {
+          "type": "string",
+          "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7)?$"
+        },
+        "rhythm": {
+          "$ref": "#/definitions/rhythmRule"
+        }
+      }
+    },
+    "scaleExercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "bpm", "meter", "duration", "texture", "tonic", "scale"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "title": {
+          "$ref": "#/definitions/title"
+        },
+        "bpm": {
+          "$ref": "#/definitions/bpm"
+        },
+        "meter": {
+          "$ref": "#/definitions/meter"
+        },
+        "duration": {
+          "$ref": "#/definitions/duration"
+        },
+        "texture": {
+          "enum": ["broken", "block"]
+        },
+        "focusChords": {
+          "$ref": "#/definitions/focusChords"
+        },
+        "tonic": {
+          "type": "string",
+          "pattern": "^[A-G][b#]?[0-8]$"
+        },
+        "scale": {
+          "enum": [
+            "major",
+            "natural-minor",
+            "harmonic-minor",
+            "melodic-minor",
+            "dorian",
+            "mixolydian",
+            "major-pentatonic",
+            "minor-pentatonic"
+          ]
+        },
+        "rhythm": {
+          "$ref": "#/definitions/rhythmRule"
+        }
+      }
+    },
+    "rhythmExercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "bpm", "meter", "duration", "texture", "pitch", "cycles"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "title": {
+          "$ref": "#/definitions/title"
+        },
+        "bpm": {
+          "$ref": "#/definitions/bpm"
+        },
+        "meter": {
+          "$ref": "#/definitions/meter"
+        },
+        "duration": {
+          "$ref": "#/definitions/duration"
+        },
+        "texture": {
+          "const": "broken"
+        },
+        "focusChords": {
+          "$ref": "#/definitions/focusChords"
+        },
+        "pitch": {
+          "type": "string",
+          "pattern": "^[A-G][b#]?[0-8]$"
+        },
+        "cycles": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 32
+        }
+      }
+    },
+    "expected": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["degree", "chord", "pitches"],
+        "properties": {
+          "degree": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 32
+          },
+          "chord": {
+            "type": ["string", "null"]
+          },
+          "pitches": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1,
+            "maxItems": 64
+          }
+        }
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9_-]{0,63}$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200,
+      "pattern": "\\S"
+    },
+    "meter": {
+      "type": "array",
+      "items": [
+        {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        {
+          "enum": [2, 4, 8]
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "bpm": {
+      "type": "integer",
+      "minimum": 20,
+      "maximum": 300
+    },
+    "duration": {
+      "enum": ["half", "quarter", "eighth", "16th", "eighth-triplet"]
+    },
+    "focusChords": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7)?$"
+      },
+      "minItems": 1,
+      "maxItems": 32
+    },
+    "pattern": {
+      "oneOf": [
+        {
+          "$ref": "#/definitions/chordRule"
+        },
+        {
+          "$ref": "#/definitions/sequenceRule"
+        },
+        {
+          "$ref": "#/definitions/stackRule"
+        },
+        {
+          "$ref": "#/definitions/rhythmRule"
+        }
+      ]
+    }
+  }
+}

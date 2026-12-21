@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-034",
+    "input": "rhythm",
+    "operation": "pulse",
+    "steps": [
+      "hit",
+      "rest",
+      "hit",
+      "rest"
+    ]
+  },
+  "exercise": {
+    "id": "E011",
+    "title": "Alternating eighths and rests",
+    "pitch": "C4",
+    "cycles": 2,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "eighth",
+    "texture": "broken",
+    "bpm": 80
+  }
+}

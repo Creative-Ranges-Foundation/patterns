@@ -1,0 +1,37 @@
+# Patterns v1
+
+[JSON Schema draft 7](pattern.schema.json) describes a portable exercise document. Validate a reusable pattern on its own against `#/definitions/pattern`. Use `generate(document)` for complete validation, including musical constraints that depend on multiple fields. Unknown fields are errors. The document version is independent of the npm package version.
+
+## Write a rule
+
+Each rule has a stable ledger ID. Keep the ID when changing the key, tempo or exercise title. Position numbers and scale offsets have deliberately different meanings.
+
+| Input | Operation | Meaning | Example |
+|---|---|---|---|
+| chord | chord-tones | One-based positions within a spelled chord, with a signed octave offset for each tone. Set quality to any for a reusable ordering or require a specific quality | [Alberti bass](examples/alberti.json) |
+| scale | stack | Start on each degree once and stack zero-based offsets 0,2,4 or 0,2,4,6. Derive chord identities from the spelled intervals | [Diatonic triads](examples/triads.json) |
+| scale | sequence | Apply any ordered zero-based offsets at each degree, continuing above the octave. This does not assert harmony | [Thirds](examples/thirds.json) |
+| rhythm | pulse | Repeat a grid of hit and rest steps on a reference pitch | [Rhythm cell](examples/rhythm.json) |
+
+A chord position of 3 means the fifth of a triad. A scale offset of 3 means the fourth member starting from the current degree. For a pentatonic sequence the octave repeats after five members. Stacks require seven degrees.
+
+## Choose an exercise
+
+Supply an ID, title, quarter-note bpm, meter pair, duration and texture. Use scientific pitch names such as C4, Bb3 or F#4. Chords need a matching root and symbol. Supported suffixes are empty (major), m, dim, aug, maj7, 7, m7, m7b5, dim7, mMaj7, aug7 and augMaj7. The last three use the generic any rule. Scales need a tonic and scale name. Melodic minor uses its ascending form. Signatures must fit seven sharps or flats.
+
+Use broken to play tones in order and block for simultaneous notes. For a standalone rhythm, choose a pitch and cycle count. To combine patterns, supply a rhythm rule in exercise.rhythm as in [E012](examples/with-rests.json). Each hit consumes one attack. Repeat complete cells within each group. A cell must include a hit and fit without splitting across groups. The group starts on its first pulse, including any leading rest.
+
+The time unit is 12 ticks per quarter note. Pulses may be half, quarter, eighth, 16th or eighth-triplet. One pulse size applies throughout. Pulses must divide the bar and triplets must be complete. A short final measure ends with the exercise. V1 does not split notes across barlines, mix durations or combine independent parts.
+
+## Read the result
+
+- events contain zero-based onset, duration, one-based group and an array of spelled pitches with MIDI numbers. An empty array is a rest. Multiple pitches sound together.
+- occurrences preserve chord, degree, onset and duration for every harmonic group. Search these for exercises containing a chord. No incidental chord inference occurs in sequences.
+- focusChords defaults to the explicitly supplied chord or an empty list. An explicit list overrides this. Use this for learning objectives. Compatibility comes from the pattern input and quality.
+- expected is optional fixture data. Generation ignores it. The tests compare independently generated groups and pitches against the original references.
+
+## Export
+
+Use musicXML(result) for a single treble staff in concert pitch, with a piano part, tempo, optional harmony and exact pulse durations. Use tiles(result) for native SheetDoc JSON. Tile bpm is pulses per minute. Playback requires a starting pitch in C4–B4, all pitches within C3–C6, steps no larger than an octave, a supported accidental style and integral pulse tempo from 20 to 300. Note labels use native pitch classes. Meter, chord annotations and group boundaries stay in the score and event data.
+
+An UnsupportedTilesError indicates that a sheet would be misleading. The CLI writes the reason beside the other outputs. Other errors fail the command. No files are sent to a server.

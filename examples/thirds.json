@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P04-002",
+    "input": "scale",
+    "operation": "sequence",
+    "offsets": [
+      0,
+      2
+    ],
+    "starts": "each-degree-once",
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E010",
+    "title": "G major in thirds",
+    "scale": "major",
+    "tonic": "G4",
+    "bpm": 80,
+    "meter": [
+      2,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-001",
+    "input": "chord",
+    "quality": "major",
+    "operation": "chord-tones",
+    "positions": [
+      1,
+      2,
+      3,
+      1
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "exercise": {
+    "id": "E012",
+    "title": "C major with rests",
+    "chord": "C",
+    "root": "C4",
+    "bpm": 80,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "eighth",
+    "texture": "broken",
+    "rhythm": {
+      "id": "P22-034",
+      "input": "rhythm",
+      "operation": "pulse",
+      "steps": [
+        "hit",
+        "rest",
+        "hit",
+        "rest"
+      ]
+    }
+  }
+}

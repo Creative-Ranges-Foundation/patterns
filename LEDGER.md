@@ -87,7 +87,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P02-002 | Descending triad | `5 3 1` | proposed |
 | P02-003 | Rolling triad | `1 3 5 3` | proposed |
 | P02-004 | Reverse roll | `5 3 1 3` | proposed |
-| P02-005 | Alberti bass | `1 5 3 5` | proposed |
+| P02-005 | Alberti bass | `1 5 3 5` | [example](examples/alberti.json) |
 | P02-006 | Reverse Alberti | `5 1 3 1` | proposed |
 | P02-007 | Root fifth third | `1 5 3` | proposed |
 | P02-008 | Third root fifth | `3 1 5` | proposed |
@@ -135,7 +135,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | ID | Idea | Sketch | State |
 |---|---|---|---|
 | P04-001 | Seconds |  | proposed |
-| P04-002 | Thirds | `13 24 35 46` | proposed |
+| P04-002 | Thirds | `13 24 35 46` | [example](examples/thirds.json) |
 | P04-003 | Fourths |  | proposed |
 | P04-004 | Fifths |  | proposed |
 | P04-005 | Sixths |  | proposed |
@@ -822,7 +822,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P22-031 | Offbeat sixteenths |  | proposed |
 | P22-032 | Anticipation |  | proposed |
 | P22-033 | Delay |  | proposed |
-| P22-034 | Notes and rests |  | proposed |
+| P22-034 | Notes and rests |  | [example](examples/rhythm.json) |
 | P22-035 | Groups of two |  | proposed |
 | P22-036 | Groups of three |  | proposed |
 | P22-037 | Groups of four |  | proposed |

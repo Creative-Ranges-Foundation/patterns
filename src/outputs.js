@@ -1,0 +1,135 @@
+function escape(text) {
+  return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
+}
+
+function harmonyXML({ root, kind }) {
+  const alter = root.alter ? `<root-alter>${root.alter}</root-alter>` : ''
+  const content =
+    kind === 'augmented-major-seventh'
+      ? '<kind>augmented</kind><degree><degree-value>7</degree-value><degree-alter>0</degree-alter><degree-type>add</degree-type></degree>'
+      : `<kind>${kind}</kind>`
+  return `<harmony><root><root-step>${root.step}</root-step>${alter}</root>${content}</harmony>`
+}
+
+function noteXML(pitch, index, duration, type, phase) {
+  const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
+  const sound = pitch
+    ? `<pitch><step>${pitch.step}</step>${alter}<octave>${pitch.octave}</octave></pitch>`
+    : '<rest/>'
+  let timing = ''
+  if (type === 'eighth-triplet') {
+    type = 'eighth'
+    timing =
+      '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>'
+    if (!index && phase !== 1)
+      timing += `<notations><tuplet type="${phase ? 'stop' : 'start'}"/></notations>`
+  }
+  return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration><type>${type}</type>${timing}</note>`
+}
+
+export function musicXML({ exercise, events, fifths, bar, ticksPerQuarter }) {
+  const {
+    title,
+    bpm,
+    meter: [beats, unit],
+    duration,
+  } = exercise
+  const lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<score-partwise version="4.0">',
+    `  <work><work-title>${escape(title)}</work-title></work>`,
+    '  <part-list><score-part id="P1"><part-name>Piano</part-name></score-part></part-list>',
+    '  <part id="P1">',
+  ]
+  for (const [i, e] of events.entries()) {
+    if (e.onset % bar === 0) {
+      const partial = events.length * e.duration - e.onset < bar
+      lines.push(`    <measure number="${1 + e.onset / bar}"${partial ? ' implicit="yes"' : ''}>`)
+      if (!i)
+        lines.push(
+          `      <attributes><divisions>${ticksPerQuarter}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>`,
+          `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
+        )
+    }
+    if (e.harmony) lines.push('      ' + harmonyXML(e.harmony))
+    const voices = e.pitches.length ? e.pitches : [null]
+    voices.forEach((p, j) => lines.push('      ' + noteXML(p, j, e.duration, duration, i % 3)))
+    if ((e.onset + e.duration) % bar === 0 || i === events.length - 1) lines.push('    </measure>')
+  }
+  return [...lines, '  </part>', '</score-partwise>', ''].join('\n')
+}
+
+const ids = ['C', 'Cs', 'D', 'Ds', 'E', 'F', 'Fs', 'G', 'Gs', 'A', 'Bb', 'B']
+
+// Before the first arrow Note·Tiles chooses the nearest pitch, breaking ties down.
+// An arrow persists until reversed. Repeated classes hold unless freshly directed.
+export class UnsupportedTilesError extends Error {}
+
+export function tiles({ events, exercise, root, ticksPerQuarter }) {
+  const bpm = (exercise.bpm * ticksPerQuarter) / events[0].duration
+  if (!Number.isInteger(bpm) || bpm < 20 || bpm > 300)
+    throw new UnsupportedTilesError('Unsupported tile tempo')
+  const items = []
+  const midi = []
+  let previous,
+    direction = 0,
+    spelling = 0
+  for (const { pitches } of events) {
+    if (!pitches.length) {
+      items.push({ type: 'pause' })
+      continue
+    }
+    if (pitches.length > 1) throw new UnsupportedTilesError('Tiles require a single line')
+    const [note] = pitches
+    const value = note.midi
+    const noteId = ids[value % 12]
+    if (value < 48 || value > 84 || (previous === undefined && (value < 60 || value > 71)))
+      throw new UnsupportedTilesError('Unrepresentable tile register at ' + note.pitch)
+    if (note.alter) {
+      if (
+        Math.abs(note.alter) > 1 ||
+        !noteId.match(/^(Cs|Ds|Fs|Gs|Bb)$/) ||
+        (spelling && spelling !== note.alter)
+      )
+        throw new UnsupportedTilesError('Unsupported tile spelling at ' + note.pitch)
+      spelling = note.alter
+    }
+    if (previous !== undefined) {
+      const delta = value - previous
+      if (Math.abs(delta) > 12) throw new UnsupportedTilesError('Tile leap exceeds one octave')
+      const needsArrow = direction ? Math.sign(delta) !== direction : delta > 5 || delta < -6
+      if (delta && (needsArrow || Math.abs(delta) === 12)) {
+        direction = Math.sign(delta)
+        items.push({ type: 'arrow', dir: direction > 0 ? 'up' : 'down' })
+      }
+    }
+    midi.push({ index: items.length, midi: value, name: noteId.replace('s', '#') + note.octave })
+    items.push({ type: 'note', noteId })
+    previous = value
+  }
+  const mode =
+    exercise.scale ??
+    (exercise.chord?.endsWith('m') ? 'minor' : root && exercise.chord === root.name ? 'major' : null)
+  const quality = mode === 'natural-minor' ? 'minor' : mode
+  const songKey = ['major', 'minor'].includes(quality)
+    ? { root: ids[root.midi % 12], quality }
+    : { root: null, quality: null }
+  return {
+    part: '',
+    title: exercise.title,
+    subtitle: '',
+    composer: '',
+    tempoStyle: '',
+    songKey,
+    tilesPerRow: 'auto',
+    size: 64,
+    paper: 'A4',
+    orientation: 'portrait',
+    accidentalStyle: spelling < 0 ? 'flat' : 'sharp',
+    displayMode: 'pitch',
+    fingeringPositions: { violin: [1, 2, 3, 4], cello: [0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4] },
+    bpm,
+    items,
+    midi,
+  }
+}

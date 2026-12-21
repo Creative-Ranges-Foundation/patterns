@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-001",
+    "input": "scale",
+    "operation": "stack",
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "starts": "each-degree-once",
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E009",
+    "title": "Diatonic block chords in C major",
+    "scale": "major",
+    "tonic": "C4",
+    "bpm": 80,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "block"
+  }
+}
