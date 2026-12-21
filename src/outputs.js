@@ -65,7 +65,17 @@ const ids = ['C', 'Cs', 'D', 'Ds', 'E', 'F', 'Fs', 'G', 'Gs', 'A', 'Bb', 'B']
 // An arrow persists until reversed. Repeated classes hold unless freshly directed.
 export class UnsupportedTilesError extends Error {}
 
-export function tiles({ events, exercise, root, ticksPerQuarter }) {
+export function tiles(score) {
+  return tileDocument(score, false)
+}
+
+// The Explorer supplies its own audio clock. A visual guide can retain the pitch
+// classes when native tile playback would start in the wrong octave.
+export function staticTilePreview(score) {
+  return tileDocument(score, true)
+}
+
+function tileDocument({ events, exercise, root, ticksPerQuarter }, visualOnly) {
   const bpm = (exercise.bpm * ticksPerQuarter) / events[0].duration
   if (!Number.isInteger(bpm) || bpm < 20 || bpm > 300)
     throw new UnsupportedTilesError('Unsupported tile tempo')
@@ -83,7 +93,10 @@ export function tiles({ events, exercise, root, ticksPerQuarter }) {
     const [note] = pitches
     const value = note.midi
     const noteId = ids[value % 12]
-    if (value < 48 || value > 84 || (previous === undefined && (value < 60 || value > 71)))
+    if (
+      !visualOnly &&
+      (value < 48 || value > 84 || (previous === undefined && (value < 60 || value > 71)))
+    )
       throw new UnsupportedTilesError('Unrepresentable tile register at ' + note.pitch)
     if (note.alter) {
       if (
@@ -130,6 +143,6 @@ export function tiles({ events, exercise, root, ticksPerQuarter }) {
     fingeringPositions: { violin: [1, 2, 3, 4], cello: [0.5, 1, 1.5, 2, 2.5, 3, 3.5, 4] },
     bpm,
     items,
-    midi,
+    ...(visualOnly ? {} : { midi }),
   }
 }

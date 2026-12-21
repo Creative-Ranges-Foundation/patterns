@@ -35,3 +35,9 @@ The time unit is 12 ticks per quarter note. Pulses may be half, quarter, eighth,
 Use musicXML(result) for a single treble staff in concert pitch, with a piano part, tempo, optional harmony and exact pulse durations. Use tiles(result) for native SheetDoc JSON. Tile bpm is pulses per minute. Playback requires a starting pitch in C4–B4, all pitches within C3–C6, steps no larger than an octave, a supported accidental style and integral pulse tempo from 20 to 300. Note labels use native pitch classes. Meter, chord annotations and group boundaries stay in the score and event data.
 
 An UnsupportedTilesError indicates that a sheet would be misleading. The CLI writes the reason beside the other outputs. Other errors fail the command. No files are sent to a server.
+
+## Reverse order
+
+Set `exercise.reverse` to true or run the CLI with `--reverse`. The default is forward. Reversal takes place after rhythm expansion. It reverses the order of groups and the pulses inside each group. A block chord remains one simultaneous attack. Original group IDs and scale degrees stay attached to the music, so a reversed sequence may start with group 7. Onsets and harmony markers are rebuilt from the new order.
+
+The reverse of C4 E4 G4 C5 is C5 G4 E4 C4. File names use a single suffix before the format extension, for example `score_rev.musicxml`, `sheet_rev.tiles.json` and `events_rev.json`. The Explorer can show a static pitch guide with its own playback when the first reversed note falls outside the native tile starting octave. Such a guide cannot be downloaded as a playable tile sheet.

@@ -2,6 +2,7 @@
 
 A public working catalogue for Creative Ranges Foundation teachers. A **pattern** gives a repeatable instruction such as “stack alternate scale notes on each degree”. An **exercise** supplies the scale, starting pitch, timing and playing instructions. A score or tile sheet shows one realisation.
 
+- [Corpus plan](CORPUS.md) lays out the pilot, build waves and review criteria.
 - [Pattern ledger](LEDGER.md) tracks 821 teaching ideas across 24 categories. The first planning target is 244 before merging duplicates.
 - [Exercise queue](EXERCISES.md) tracks concrete teaching examples and their checks.
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
@@ -13,6 +14,7 @@ Run `npm ci` and `npm run dev` with Node 22.12 or newer. Open the local URL Vite
 
 Start with the seven diatonic triads of C major. Select a different key or scale to see the derived chords. Click a chord to hear its group, or press Play for the whole exercise. Loop repeats the current selection. Playback uses a browser synthesizer shared by the PepperScore and Note·Tiles highlights. Changing a setting stops playback.
 
+- Use the flip icon beside Loop to reverse the entire passage. Flip again to restore it. A reversed link keeps the direction. Reversed downloads use the `_rev` suffix before the format extension.
 - Choose triads, sevenths, arpeggios, Alberti bass, thirds, fourths, groups of three or four, or a pattern of notes and rests. The selectors offer compatible settings from the v1 rules. Starting pitches use octave 4.
 - Block chords, certain accidentals, high registers and some tempos cannot be reproduced in Note·Tiles. The page explains the restriction and keeps the score available.
 - Copy link stores the settings in the URL. On browsers without clipboard access, copy from the prompt. Links require access to the same running site.
@@ -30,6 +32,7 @@ Use Node 22.12 or newer. In a clean checkout run
 npm ci
 npm test
 npm run generate -- examples/triads.json out/triads
+npm run generate -- examples/triads.json out/triads_rev --reverse
 ```
 
 Use a new output directory each time. Open score.musicxml in a notation reader or import sheet.tiles.json into Note·Tiles. Inspect events.json for the notes and timed chord occurrences. For block chords and other unsupported tile cases the command writes tiles-unavailable.txt instead of a sheet.

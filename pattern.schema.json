@@ -239,6 +239,9 @@
         },
         "rhythm": {
           "$ref": "#/definitions/rhythmRule"
+        },
+        "reverse": {
+          "type": "boolean"
         }
       }
     },
@@ -286,6 +289,9 @@
         },
         "rhythm": {
           "$ref": "#/definitions/rhythmRule"
+        },
+        "reverse": {
+          "type": "boolean"
         }
       }
     },
@@ -323,6 +329,9 @@
           "type": "integer",
           "minimum": 1,
           "maximum": 32
+        },
+        "reverse": {
+          "type": "boolean"
         }
       }
     },

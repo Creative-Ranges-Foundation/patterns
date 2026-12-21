@@ -8,6 +8,7 @@ import {
   Play,
   Square,
   Repeat2,
+  FlipHorizontal2,
   Music2,
   LayoutGrid,
   Minus,
@@ -64,7 +65,13 @@ function Export({ result }) {
     )
     const a = document.createElement('a')
     a.href = url
-    a.download = result.input.pattern.id + '-' + (result.score.root?.name ?? 'rhythm') + '.' + name
+    a.download =
+      result.input.pattern.id +
+      '-' +
+      (result.score.root?.name ?? 'rhythm') +
+      (result.input.exercise.reverse ? '_rev' : '') +
+      '.' +
+      name
     a.click()
     setTimeout(() => URL.revokeObjectURL(url), 1000)
     menu.current.open = false
@@ -95,7 +102,8 @@ function Export({ result }) {
 
 function Preview({ result, player }) {
   const [failure, setFailure] = useState('')
-  const { xml, sheet, reason } = result
+  const { xml, reason } = result
+  const sheet = result.sheet ?? result.preview
   const tilesPane = useRef(null)
   const event = player.position?.event
   useEffect(() => {
@@ -137,6 +145,12 @@ function Preview({ result, player }) {
           <LayoutGrid />
           Note·Tiles <small>{sheet ? sheet.bpm + ' pulses/min' : 'Unavailable'}</small>
         </h2>
+        {result.preview && (
+          <p className="tile-guide">
+            Pitch guide only. Playback uses the score because Note·Tiles would start in a different
+            octave. Tile export is unavailable.
+          </p>
+        )}
         {sheet ? (
           <Suspense fallback={<p>Loading tiles…</p>}>
             {failure === 'tiles' ? (
@@ -311,6 +325,15 @@ function App() {
                     pulses <b>·</b> {result.input.pattern.id}
                   </span>
                 </div>
+                <button
+                  className="loop flip"
+                  aria-label="Reverse passage"
+                  aria-pressed={s.reverse}
+                  title={s.reverse ? 'Restore forward order' : 'Reverse passage'}
+                  onClick={() => change({ reverse: !s.reverse })}
+                >
+                  <FlipHorizontal2 size={19} /> <span>Reverse</span>
+                </button>
                 <button className="loop" aria-pressed={player.loop} onClick={player.toggleLoop}>
                   <Repeat2 size={19} /> Loop
                 </button>

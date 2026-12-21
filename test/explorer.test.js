@@ -14,6 +14,15 @@ test('all selectable pattern, key, texture and rhythm combinations resolve', () 
           for (const key of keysFor(state)) {
             const config = { ...state, key }
             const result = build(config)
+            const reversed = build({ ...config, reverse: true })
+            assert.deepEqual(
+              reversed.score.events.map((e) => e.pitches),
+              result.score.events.map((e) => e.pitches).reverse(),
+            )
+            assert.deepEqual(
+              reversed.score.occurrences.map((o) => o.chord),
+              result.score.occurrences.map((o) => o.chord).reverse(),
+            )
             assert.equal(result.score.root?.name ?? result.input.exercise.pitch.slice(0, -1), key)
             assert.ok(result.xml.includes('<score-partwise'))
             assert.ok(Boolean(result.sheet) !== Boolean(result.reason))

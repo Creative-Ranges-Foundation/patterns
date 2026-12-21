@@ -1,5 +1,7 @@
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
+import { staticTilePreview } from '../src/outputs.js'
+
 export const defaults = {
   pattern: 'triads',
   key: 'C',
@@ -8,6 +10,7 @@ export const defaults = {
   rhythm: 'quarter',
   tempo: 80,
   block: false,
+  reverse: false,
 }
 export const patterns = {
   triads: 'Diatonic triads',
@@ -89,6 +92,7 @@ export function normalize(input) {
   }
   if (/^[A-G][b#]?$/.test(input.key)) s.key = input.key
   if (Number.isInteger(+input.tempo) && +input.tempo >= 40 && +input.tempo <= 180) s.tempo = +input.tempo
+  s.reverse = input.reverse === true || input.reverse === 'true'
   s.block = (input.block === true || input.block === 'true') && choices(s).stack
   const allowed = choices(s)
   if (!allowed.scale[s.scale]) s.scale = 'major'
@@ -171,6 +175,10 @@ export function build(s) {
   if (s.rhythm === 'eighth-triplet') exercise.meter = [s.scale.endsWith('pentatonic') ? 5 : 7, 4]
   else if (!s.block && !pulse)
     exercise.meter = [count, { half: 2, quarter: 4, eighth: 8, '16th': 8, rests: 4 }[s.rhythm]]
+  if (s.reverse) {
+    exercise.reverse = true
+    exercise.title += ' · Reverse'
+  }
   const input = { version: 1, pattern, exercise }
   const score = generate(input)
   const result = { input, score, xml: musicXML(score) }
@@ -179,6 +187,14 @@ export function build(s) {
   } catch (error) {
     if (!(error instanceof UnsupportedTilesError)) throw error
     result.reason = error.message
+    if (s.reverse && error.message.includes('register')) {
+      try {
+        result.preview = staticTilePreview(score)
+      } catch (previewError) {
+        if (!(previewError instanceof UnsupportedTilesError)) throw previewError
+        result.reason = previewError.message
+      }
+    }
   }
   return result
 }

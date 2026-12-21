@@ -156,3 +156,18 @@ test('rhythm overlays consume only hits and preserve group boundaries', () => {
   rhythm.steps = ['rest']
   assert.throws(() => make('triads', { rhythm }))
 })
+
+test('reverse keeps source degrees, group harmony and simultaneous voicings', () => {
+  const score = make('triads', { reverse: true })
+  assert.deepEqual(score.occurrences[0], { degree: 7, chord: 'Bdim', onset: 0, duration: 36 })
+  assert.deepEqual(pitches(score).slice(0, 3), ['F5', 'D5', 'B4'])
+  assert.equal(score.events[0].harmony.symbol, 'Bdim')
+  assert.equal(score.events[3].harmony.symbol, 'Am')
+  assert.throws(() => tiles(score), /register/)
+  const block = make('block', { reverse: true })
+  assert.deepEqual(
+    block.events[0].pitches.map((n) => n.pitch),
+    ['B4', 'D5', 'F5'],
+  )
+  assert.throws(() => make('triads', { reverse: 'false' }))
+})

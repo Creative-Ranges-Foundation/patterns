@@ -481,3 +481,25 @@ small {
   z-index: 1;
   transform: translateY(-4px);
 }
+.flip + .loop {
+  margin-left: 0;
+}
+.tile-guide {
+  font-size: 14px;
+  color: #554e74;
+  margin: 12px 4px;
+}
+@media (max-width: 620px) {
+  .flip span {
+    display: none;
+  }
+  .playrow {
+    gap: 6px;
+  }
+  .loop {
+    flex-shrink: 0;
+  }
+  .track {
+    min-width: 0;
+  }
+}

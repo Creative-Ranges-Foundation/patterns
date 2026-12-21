@@ -35,10 +35,13 @@ export function generate(document) {
   const events = []
   const occurrences = []
   const block = exercise.texture === 'block'
-  for (const [i, { notes, chord }] of groups.entries()) {
+  for (const [i, { notes, chord }] of exercise.reverse
+    ? Array.from(groups.entries()).reverse()
+    : groups.entries()) {
     if (block && new Set(notes.map((n) => n.midi)).size !== notes.length)
       throw new Error('Duplicate pitch in block chord')
     const attacks = applyRhythm(block ? [notes] : notes.map((n) => (n ? [n] : [])), exercise.rhythm)
+    if (exercise.reverse) attacks.reverse()
     const onset = events.length * duration
     if (chord)
       occurrences.push({

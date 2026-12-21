@@ -25,3 +25,23 @@ test('CLI writes distinct outputs and never reuses stale files', (t) => {
   assert.equal(run('arpeggio.tiles', 'bad').status, 1)
   assert.deepEqual(readdirSync(temp).sort(), ['chords', 'score'])
 })
+
+test('reverse CLI tags every file, including unavailable sheet notices', (t) => {
+  const temp = mkdtempSync(join(tmpdir(), 'patterns-rev-'))
+  t.after(() => rmSync(temp, { recursive: true, force: true }))
+  for (const name of ['block', 'rhythm']) {
+    const dir = join(temp, name)
+    const result = spawnSync(process.execPath, [
+      'cli.js',
+      'examples/' + name + '.json',
+      dir,
+      '--reverse',
+    ])
+    assert.equal(result.status, 0)
+    assert.deepEqual(readdirSync(dir).sort(), [
+      'events_rev.json',
+      'score_rev.musicxml',
+      name === 'block' ? 'tiles-unavailable_rev.txt' : 'sheet_rev.tiles.json',
+    ])
+  }
+})
