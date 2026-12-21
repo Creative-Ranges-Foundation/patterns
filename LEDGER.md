@@ -1,0 +1,974 @@
+# Pattern build ledger
+
+These 821 teaching ideas include variations, aliases and exercise prompts. The initial 244 is a planning target across 16 categories before consolidation. A dash means no initial allocation. Keep IDs stable when sorting. Append new IDs within each category. Track each item here as proposed → defined → example → reviewed, or link it to a shared definition with “alias of ID”. Review requires a teacher to check the musical result and each claimed output. Example means a fixture exists, not a working generator.
+
+Numbers in compact runs are single degrees, with spaces between groups. In spaced formulas, 10 is a tenth. Accidentals modify major-scale degrees. Scale sequences index the chosen scale instead. P/i/m/a indicate picking fingers, D/U strokes, X a mute and - a skipped stroke. These are teaching sketches. Use explicit typed arrays for implementation.
+
+| Category | Ideas | Initial target |
+|---|---:|---:|
+| [Arpeggios](#1-arpeggios) | 42 | 25 |
+| [Broken chords](#2-broken-chords) | 17 | 12 |
+| [Scale sequences](#3-scale-sequences) | 24 | 20 |
+| [Intervals](#4-intervals) | 28 | 10 |
+| [Five-finger foundations](#5-five-finger-foundations) | 20 | 12 |
+| [Triads](#6-triads) | 28 | 10 |
+| [Extended harmony](#7-extended-harmony) | 25 | — |
+| [Pentatonic](#8-pentatonic) | 22 | 8 |
+| [Blues](#9-blues) | 25 | 8 |
+| [Chromatic](#10-chromatic) | 25 | 10 |
+| [Digital cells](#11-digital-cells) | 19 | 10 |
+| [Jazz and bebop](#12-jazz-and-bebop) | 29 | — |
+| [Pedals and ostinatos](#13-pedals-and-ostinatos) | 22 | — |
+| [Bass](#14-bass) | 49 | 15 |
+| [Keyboard accompaniment](#15-keyboard-accompaniment) | 40 | 15 |
+| [Guitar and ukulele strumming](#16-guitar-and-ukulele-strumming) | 30 | 12 |
+| [Fingerpicking](#17-fingerpicking) | 32 | 12 |
+| [Fretted technique](#18-fretted-technique) | 60 | — |
+| [Keyboard technique](#19-keyboard-technique) | 37 | — |
+| [Voice wind and brass](#20-voice-wind-and-brass) | 42 | — |
+| [Bowed strings](#21-bowed-strings) | 32 | — |
+| [Rhythm and subdivision](#22-rhythm-and-subdivision) | 63 | 25 |
+| [Rudiments and sticking](#23-rudiments-and-sticking) | 56 | 40 |
+| [Musicianship and ear training](#24-musicianship-and-ear-training) | 54 | — |
+| Total | 821 | 244 |
+
+## 1 Arpeggios
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P01-001 | Major | `1 3 5 8` | [example](examples/arpeggio.json) |
+| P01-002 | Minor | `1 b3 5 8` | proposed |
+| P01-003 | Diminished | `1 b3 b5 8` | proposed |
+| P01-004 | Augmented | `1 3 #5 8` | proposed |
+| P01-005 | Sus2 | `1 2 5 8` | proposed |
+| P01-006 | Sus4 | `1 4 5 8` | proposed |
+| P01-007 | Major flat five | `1 3 b5 8` | proposed |
+| P01-008 | Power chord | `1 5 8` | proposed |
+| P01-009 | Major seventh | `1 3 5 7` | proposed |
+| P01-010 | Dominant seventh | `1 3 5 b7` | proposed |
+| P01-011 | Minor seventh | `1 b3 5 b7` | proposed |
+| P01-012 | Minor major seventh | `1 b3 5 7` | proposed |
+| P01-013 | Half diminished | `1 b3 b5 b7` | proposed |
+| P01-014 | Diminished seventh | `1 b3 b5 bb7` | proposed |
+| P01-015 | Augmented major seventh | `1 3 #5 7` | proposed |
+| P01-016 | Augmented seventh | `1 3 #5 b7` | proposed |
+| P01-017 | Dominant 7sus4 | `1 4 5 b7` | proposed |
+| P01-018 | Dominant 7b5 | `1 3 b5 b7` | proposed |
+| P01-019 | Major sixth |  | proposed |
+| P01-020 | Minor sixth |  | proposed |
+| P01-021 | Major 6/9 |  | proposed |
+| P01-022 | Minor 6/9 |  | proposed |
+| P01-023 | Add 9 |  | proposed |
+| P01-024 | Minor add 9 |  | proposed |
+| P01-025 | Major ninth |  | proposed |
+| P01-026 | Dominant ninth |  | proposed |
+| P01-027 | Minor ninth |  | proposed |
+| P01-028 | Minor major ninth |  | proposed |
+| P01-029 | Dominant eleventh |  | proposed |
+| P01-030 | Minor eleventh |  | proposed |
+| P01-031 | Major 7#11 |  | proposed |
+| P01-032 | Major thirteenth |  | proposed |
+| P01-033 | Dominant thirteenth |  | proposed |
+| P01-034 | Minor thirteenth |  | proposed |
+| P01-035 | Dominant 7b9 |  | proposed |
+| P01-036 | Dominant 7#9 |  | proposed |
+| P01-037 | Dominant 7b13 |  | proposed |
+| P01-038 | Dominant 7#11 |  | proposed |
+| P01-039 | Continuous inversions |  | proposed |
+| P01-040 | Open position |  | proposed |
+| P01-041 | Spread triads |  | proposed |
+| P01-042 | Diatonic arpeggios through a key |  | proposed |
+
+## 2 Broken chords
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P02-001 | Basic triad | `1 3 5` | proposed |
+| P02-002 | Descending triad | `5 3 1` | proposed |
+| P02-003 | Rolling triad | `1 3 5 3` | proposed |
+| P02-004 | Reverse roll | `5 3 1 3` | proposed |
+| P02-005 | Alberti bass | `1 5 3 5` | proposed |
+| P02-006 | Reverse Alberti | `5 1 3 1` | proposed |
+| P02-007 | Root fifth third | `1 5 3` | proposed |
+| P02-008 | Third root fifth | `3 1 5` | proposed |
+| P02-009 | Broken octave triad | `1 3 5 8` | proposed |
+| P02-010 | Pendulum (six-note broken chord) | `1 3 5 8 5 3` | proposed |
+| P02-011 | Open fifth | `1 5 8 5` | proposed |
+| P02-012 | Extended roll | `1 5 8 10 8 5` | proposed |
+| P02-013 | Broken tenth | `1 5 10 5` | proposed |
+| P02-014 | Alternating root | `1 3 1 5` | proposed |
+| P02-015 | Alternating octave | `8 3 8 5` | proposed |
+| P02-016 | Broken seventh | `1 3 5 7` | proposed |
+| P02-017 | Alternating seventh | `1 5 3 7` | proposed |
+
+## 3 Scale sequences
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P03-001 | Groups of two | `12 23 34` | proposed |
+| P03-002 | Groups of three | `123 234 345` | proposed |
+| P03-003 | Groups of four | `1234 2345` | proposed |
+| P03-004 | Groups of five | `12345 23456` | proposed |
+| P03-005 | Groups of six | `123456 234567` | proposed |
+| P03-006 | Groups of seven | `1234567 2345678` | proposed |
+| P03-007 | Descending triples moving up | `321 432 543` | proposed |
+| P03-008 | Descending fours moving up | `4321 5432` | proposed |
+| P03-009 | Alternating triples | `123 432 345 654` | proposed |
+| P03-010 | Alternating fours | `1234 5432 3456` | proposed |
+| P03-011 | Three up one back | `1232 2343` | proposed |
+| P03-012 | Four up two back | `123432 234543` | proposed |
+| P03-013 | Five-note arch | `12321 23432` | proposed |
+| P03-014 | Seven-note arch | `1234321 2345432` | proposed |
+| P03-015 | Repeated start | `1123 2234` | proposed |
+| P03-016 | Repeated end | `1233 2344` | proposed |
+| P03-017 | Repeated middle | `1223 2334` | proposed |
+| P03-018 | Skip and fill | `132 243` | proposed |
+| P03-019 | Skip and extend | `1324 2435` | proposed |
+| P03-020 | Alternating direction | `132 423 354 645` | proposed |
+| P03-021 | Expanding | `12 123 1234` | proposed |
+| P03-022 | Contracting | `12345 1234 123` | proposed |
+| P03-023 | Displaced triples | `123 345 567` | proposed |
+| P03-024 | Displaced fours | `1234 3456` | proposed |
+
+## 4 Intervals
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P04-001 | Seconds |  | proposed |
+| P04-002 | Thirds | `13 24 35 46` | proposed |
+| P04-003 | Fourths |  | proposed |
+| P04-004 | Fifths |  | proposed |
+| P04-005 | Sixths |  | proposed |
+| P04-006 | Sevenths |  | proposed |
+| P04-007 | Octaves |  | proposed |
+| P04-008 | Ninths |  | proposed |
+| P04-009 | Tenths |  | proposed |
+| P04-010 | Alternating direction |  | proposed |
+| P04-011 | Harmonic intervals |  | proposed |
+| P04-012 | Compound intervals |  | proposed |
+| P04-013 | Parallel motion |  | proposed |
+| P04-014 | Contrary motion |  | proposed |
+| P04-015 | Expanding |  | proposed |
+| P04-016 | Contracting |  | proposed |
+| P04-017 | Thirds and fourths |  | proposed |
+| P04-018 | Thirds and fifths |  | proposed |
+| P04-019 | Fourths and fifths |  | proposed |
+| P04-020 | Seconds and thirds |  | proposed |
+| P04-021 | Interval chains |  | proposed |
+| P04-022 | Inversion pairs |  | proposed |
+| P04-023 | Fixed chromatic intervals |  | proposed |
+| P04-024 | Major third cycle |  | proposed |
+| P04-025 | Minor third cycle |  | proposed |
+| P04-026 | Fourth cycle |  | proposed |
+| P04-027 | Fifth cycle |  | proposed |
+| P04-028 | Tritone cycle |  | proposed |
+
+## 5 Five-finger foundations
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P05-001 | Three-note walk | `12321` | proposed |
+| P05-002 | Four-note walk | `1234321` | proposed |
+| P05-003 | Five-note walk | `123454321` | proposed |
+| P05-004 | Five-note ascent | `12345` | proposed |
+| P05-005 | Five-note descent | `54321` | proposed |
+| P05-006 | Neighbours | `12121` | proposed |
+| P05-007 | Rocking | `1232` | proposed |
+| P05-008 | Skips | `13531` | proposed |
+| P05-009 | Step and skip | `12435` | proposed |
+| P05-010 | Independence | `132435` | proposed |
+| P05-011 | Lower anchor | `12131415` | proposed |
+| P05-012 | Upper anchor | `54535251` | proposed |
+| P05-013 | Middle anchor | `31323435` | proposed |
+| P05-014 | Repeated pairs | `11 22 33 44 55` | proposed |
+| P05-015 | Repeated triples | `111 222 333` | proposed |
+| P05-016 | Outside in | `15243` | proposed |
+| P05-017 | Inside out | `32415` | proposed |
+| P05-018 | Pyramid | `1 12 123 1234 12345` | proposed |
+| P05-019 | Major five-note |  | proposed |
+| P05-020 | Minor five-note |  | proposed |
+
+## 6 Triads
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P06-001 | Diatonic ascent |  | [example](examples/triads.json) |
+| P06-002 | Diatonic descent |  | proposed |
+| P06-003 | Alternating directions |  | proposed |
+| P06-004 | Diatonic first inversions |  | proposed |
+| P06-005 | Diatonic second inversions |  | proposed |
+| P06-006 | Inversion cycle |  | proposed |
+| P06-007 | Closest inversion |  | proposed |
+| P06-008 | Parallel major |  | proposed |
+| P06-009 | Parallel minor |  | proposed |
+| P06-010 | Chromatic ascent |  | proposed |
+| P06-011 | Chromatic descent |  | proposed |
+| P06-012 | Circle of fourths |  | proposed |
+| P06-013 | Circle of fifths |  | proposed |
+| P06-014 | Relative pairs |  | proposed |
+| P06-015 | Parallel pairs |  | proposed |
+| P06-016 | Alternating qualities |  | proposed |
+| P06-017 | Open |  | proposed |
+| P06-018 | Closed |  | proposed |
+| P06-019 | Spread |  | proposed |
+| P06-020 | Triad pairs |  | proposed |
+| P06-021 | Upper structures |  | proposed |
+| P06-022 | Pedal note |  | proposed |
+| P06-023 | Permutation A | `135` | proposed |
+| P06-024 | Permutation B | `153` | proposed |
+| P06-025 | Permutation C | `315` | proposed |
+| P06-026 | Permutation D | `351` | proposed |
+| P06-027 | Permutation E | `513` | proposed |
+| P06-028 | Permutation F | `531` | proposed |
+
+## 7 Extended harmony
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P07-001 | Diatonic sevenths |  | proposed |
+| P07-002 | Diatonic ninths |  | proposed |
+| P07-003 | Seventh inversion cycles |  | proposed |
+| P07-004 | Seventh permutations |  | proposed |
+| P07-005 | Rootless arpeggios |  | proposed |
+| P07-006 | Guide tones |  | proposed |
+| P07-007 | Thirds and sevenths |  | proposed |
+| P07-008 | Third seventh ninth |  | proposed |
+| P07-009 | Seventh third thirteenth |  | proposed |
+| P07-010 | Shell voicings |  | proposed |
+| P07-011 | Root third seventh |  | proposed |
+| P07-012 | Root seventh third |  | proposed |
+| P07-013 | Drop 2 |  | proposed |
+| P07-014 | Drop 3 |  | proposed |
+| P07-015 | Drop 2 and 4 |  | proposed |
+| P07-016 | Quartal |  | proposed |
+| P07-017 | Quintal |  | proposed |
+| P07-018 | Upper structures |  | proposed |
+| P07-019 | Common-tone voice leading |  | proposed |
+| P07-020 | Contrary voice leading |  | proposed |
+| P07-021 | Chromatic inner voice |  | proposed |
+| P07-022 | Diatonic inner voice |  | proposed |
+| P07-023 | Dominant resolutions |  | proposed |
+| P07-024 | Diminished passing chords |  | proposed |
+| P07-025 | Chromatic approach chords |  | proposed |
+
+## 8 Pentatonic
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P08-001 | Groups of three |  | proposed |
+| P08-002 | Groups of four |  | proposed |
+| P08-003 | Groups of five |  | proposed |
+| P08-004 | Groups of six |  | proposed |
+| P08-005 | Skips |  | proposed |
+| P08-006 | Alternating skips |  | proposed |
+| P08-007 | Double skips |  | proposed |
+| P08-008 | Ascending pairs |  | proposed |
+| P08-009 | Descending pairs |  | proposed |
+| P08-010 | Triplet sequences |  | proposed |
+| P08-011 | Four-note cells |  | proposed |
+| P08-012 | String pairs |  | proposed |
+| P08-013 | Box sequences |  | proposed |
+| P08-014 | Position shifts |  | proposed |
+| P08-015 | Position connections |  | proposed |
+| P08-016 | Octave displacement |  | proposed |
+| P08-017 | Major minor interchange |  | proposed |
+| P08-018 | Double stops |  | proposed |
+| P08-019 | Fourths |  | proposed |
+| P08-020 | Pedal |  | proposed |
+| P08-021 | Call and response |  | proposed |
+| P08-022 | Target notes |  | proposed |
+
+## 9 Blues
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P09-001 | Minor blues sequences |  | proposed |
+| P09-002 | Major blues sequences |  | proposed |
+| P09-003 | Major minor interchange |  | proposed |
+| P09-004 | Flat fifth passing |  | proposed |
+| P09-005 | Minor third to major third |  | proposed |
+| P09-006 | Major third to minor third |  | proposed |
+| P09-007 | Blues curl |  | proposed |
+| P09-008 | Turnaround |  | proposed |
+| P09-009 | Descending chromatic turnaround |  | proposed |
+| P09-010 | Ascending chromatic turnaround |  | proposed |
+| P09-011 | Contrary turnaround |  | proposed |
+| P09-012 | Boogie bass |  | proposed |
+| P09-013 | Shuffle bass |  | proposed |
+| P09-014 | Walking blues |  | proposed |
+| P09-015 | Root fifth sixth flat seventh |  | proposed |
+| P09-016 | Dominant seventh fills |  | proposed |
+| P09-017 | Double stops |  | proposed |
+| P09-018 | Sixths |  | proposed |
+| P09-019 | Thirds |  | proposed |
+| P09-020 | Repeated triplets |  | proposed |
+| P09-021 | Question and answer |  | proposed |
+| P09-022 | Chord-tone targeting |  | proposed |
+| P09-023 | Sequences over changes |  | proposed |
+| P09-024 | Minor resolutions |  | proposed |
+| P09-025 | Gospel movement |  | proposed |
+
+## 10 Chromatic
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P10-001 | Ascent | `C C# D D# E` | proposed |
+| P10-002 | Descent | `E Eb D Db C` | proposed |
+| P10-003 | Lower neighbour | `C B C` | proposed |
+| P10-004 | Upper neighbour | `C Db C` | proposed |
+| P10-005 | Double neighbour | `C B Db C` | proposed |
+| P10-006 | Approach below | `B C` | proposed |
+| P10-007 | Approach above | `Db C` | proposed |
+| P10-008 | Double below | `Bb B C` | proposed |
+| P10-009 | Double above | `D Db C` | proposed |
+| P10-010 | Enclosure | `Db B C` | proposed |
+| P10-011 | Reverse enclosure | `B Db C` | proposed |
+| P10-012 | Passing | `C C# D` | proposed |
+| P10-013 | Side-slip | `C E G / Db F Ab / C E G` | proposed |
+| P10-014 | Thirds |  | proposed |
+| P10-015 | Fourths |  | proposed |
+| P10-016 | Sixths |  | proposed |
+| P10-017 | Octaves |  | proposed |
+| P10-018 | Triads up |  | proposed |
+| P10-019 | Triads down |  | proposed |
+| P10-020 | Four-note groups |  | proposed |
+| P10-021 | Wedge |  | proposed |
+| P10-022 | Expansion and contraction |  | proposed |
+| P10-023 | Approach chord tones |  | proposed |
+| P10-024 | Approach scale degrees |  | proposed |
+| P10-025 | Alternating approaches |  | proposed |
+
+## 11 Digital cells
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P11-001 | Major | `1235` | proposed |
+| P11-002 | Minor | `1 2 b3 5` | proposed |
+| P11-003 | Permutation A | `1325` | proposed |
+| P11-004 | Permutation B | `1532` | proposed |
+| P11-005 | Permutation C | `3215` | proposed |
+| P11-006 | Permutation D | `5321` | proposed |
+| P11-007 | Triad with ninth | `1359` | proposed |
+| P11-008 | Seventh | `1357` | proposed |
+| P11-009 | Dominant | `1 3 5 b7` | proposed |
+| P11-010 | Minor seventh | `1 b3 5 b7` | proposed |
+| P11-011 | Major pentatonic | `1236` | proposed |
+| P11-012 | Minor pentatonic | `1 b3 4 5` | proposed |
+| P11-013 | Quartal | `1 4 b7 b10` | proposed |
+| P11-014 | Suspended | `1245` | proposed |
+| P11-015 | Ascending neighbour | `1213` | proposed |
+| P11-016 | Descending neighbour | `3231` | proposed |
+| P11-017 | Leap and resolve | `1543` | proposed |
+| P11-018 | Enclosure | `2 7 1 3` | proposed |
+| P11-019 | Tonic resolution | `3 2 7 1` | proposed |
+
+## 12 Jazz and bebop
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P12-001 | Major bebop |  | proposed |
+| P12-002 | Dominant bebop |  | proposed |
+| P12-003 | Minor bebop |  | proposed |
+| P12-004 | Passing tones between chord tones |  | proposed |
+| P12-005 | Strong-beat chord tones |  | proposed |
+| P12-006 | Bebop enclosures |  | proposed |
+| P12-007 | Delayed resolution |  | proposed |
+| P12-008 | Double chromatic approaches |  | proposed |
+| P12-009 | Diatonic enclosures |  | proposed |
+| P12-010 | Mixed enclosures |  | proposed |
+| P12-011 | Arpeggio up scale down |  | proposed |
+| P12-012 | Scale up arpeggio down |  | proposed |
+| P12-013 | Descending sevenths |  | proposed |
+| P12-014 | Ninth to root |  | proposed |
+| P12-015 | Flat ninth to fifth |  | proposed |
+| P12-016 | Guide-tone connections |  | proposed |
+| P12-017 | Major ii V I |  | proposed |
+| P12-018 | Minor ii V i |  | proposed |
+| P12-019 | ii V sequences |  | proposed |
+| P12-020 | Turnaround lines |  | proposed |
+| P12-021 | Tritone substitution |  | proposed |
+| P12-022 | Altered dominant |  | proposed |
+| P12-023 | Diminished dominant |  | proposed |
+| P12-024 | Whole-tone dominant |  | proposed |
+| P12-025 | Triad pairs |  | proposed |
+| P12-026 | Upper structure triads |  | proposed |
+| P12-027 | Major third cycles |  | proposed |
+| P12-028 | Approach permutations |  | proposed |
+| P12-029 | Rhythmic displacement |  | proposed |
+
+## 13 Pedals and ostinatos
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P13-001 | Tonic | `12131415` | proposed |
+| P13-002 | Dominant | `51525354` | proposed |
+| P13-003 | Upper tonic | `81828384` | proposed |
+| P13-004 | Tonic dominant | `1515` | proposed |
+| P13-005 | Moving upper | `13141516` | proposed |
+| P13-006 | Moving lower | `18283848` | proposed |
+| P13-007 | Broken fifth | `1585` | proposed |
+| P13-008 | Three-note | `125` | proposed |
+| P13-009 | Four-note | `1565` | proposed |
+| P13-010 | Sustained bass |  | proposed |
+| P13-011 | Sustained upper |  | proposed |
+| P13-012 | Double pedal |  | proposed |
+| P13-013 | Rhythmic pedal |  | proposed |
+| P13-014 | Drone and melody |  | proposed |
+| P13-015 | Chords over drone |  | proposed |
+| P13-016 | Arpeggios over drone |  | proposed |
+| P13-017 | Modal |  | proposed |
+| P13-018 | Repeating bass |  | proposed |
+| P13-019 | Repeating inner voice |  | proposed |
+| P13-020 | Syncopated |  | proposed |
+| P13-021 | Additive |  | proposed |
+| P13-022 | Evolving |  | proposed |
+
+## 14 Bass
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P14-001 | Roots |  | proposed |
+| P14-002 | Repeated roots |  | proposed |
+| P14-003 | Root fifth |  | proposed |
+| P14-004 | Root octave |  | proposed |
+| P14-005 | Root fifth octave |  | proposed |
+| P14-006 | Root octave fifth |  | proposed |
+| P14-007 | Root third fifth |  | proposed |
+| P14-008 | Root fifth third fifth |  | proposed |
+| P14-009 | Alternating root fifth |  | proposed |
+| P14-010 | Alternating bass |  | proposed |
+| P14-011 | Octave jumps |  | proposed |
+| P14-012 | Octave displacement |  | proposed |
+| P14-013 | Walking quarters |  | proposed |
+| P14-014 | Two feel |  | proposed |
+| P14-015 | Diatonic walking |  | proposed |
+| P14-016 | Chromatic walking |  | proposed |
+| P14-017 | Arpeggiated walking |  | proposed |
+| P14-018 | Scalar walking |  | proposed |
+| P14-019 | Root third fifth approach |  | proposed |
+| P14-020 | Root second third approach |  | proposed |
+| P14-021 | Chord-tone walking |  | proposed |
+| P14-022 | Approach below |  | proposed |
+| P14-023 | Approach above |  | proposed |
+| P14-024 | Double chromatic approach |  | proposed |
+| P14-025 | Diatonic approach |  | proposed |
+| P14-026 | Passing bass |  | proposed |
+| P14-027 | Leading-tone connections |  | proposed |
+| P14-028 | Common tones |  | proposed |
+| P14-029 | Boogie |  | proposed |
+| P14-030 | Blues shuffle |  | proposed |
+| P14-031 | Rock eighths |  | proposed |
+| P14-032 | Pop syncopation |  | proposed |
+| P14-033 | Disco octaves |  | proposed |
+| P14-034 | Funk sixteenths |  | proposed |
+| P14-035 | Reggae |  | proposed |
+| P14-036 | Ska |  | proposed |
+| P14-037 | Country |  | proposed |
+| P14-038 | Rockabilly |  | proposed |
+| P14-039 | Bossa nova |  | proposed |
+| P14-040 | Samba |  | proposed |
+| P14-041 | Tumbao |  | proposed |
+| P14-042 | Tresillo |  | proposed |
+| P14-043 | Gospel walk-up |  | proposed |
+| P14-044 | Gospel walk-down |  | proposed |
+| P14-045 | Lament |  | proposed |
+| P14-046 | Pedal |  | proposed |
+| P14-047 | Ostinato |  | proposed |
+| P14-048 | Slap and pop |  | proposed |
+| P14-049 | Muted notes |  | proposed |
+
+## 15 Keyboard accompaniment
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P15-001 | Block chords |  | proposed |
+| P15-002 | Single bass |  | proposed |
+| P15-003 | Bass octaves |  | proposed |
+| P15-004 | Alternating bass |  | proposed |
+| P15-005 | Root fifth |  | proposed |
+| P15-006 | Root fifth octave |  | proposed |
+| P15-007 | Root fifth tenth |  | proposed |
+| P15-008 | Alberti |  | proposed |
+| P15-009 | Broken tenths |  | proposed |
+| P15-010 | Walking |  | proposed |
+| P15-011 | Boogie |  | proposed |
+| P15-012 | Stride |  | proposed |
+| P15-013 | Waltz |  | proposed |
+| P15-014 | March |  | proposed |
+| P15-015 | Rolling arpeggios |  | proposed |
+| P15-016 | Open arpeggios |  | proposed |
+| P15-017 | Repeated pulses |  | proposed |
+| P15-018 | Syncopated bass |  | proposed |
+| P15-019 | Pedal bass |  | proposed |
+| P15-020 | Bass and blocks |  | proposed |
+| P15-021 | Bass and broken chords |  | proposed |
+| P15-022 | Alternating hands |  | proposed |
+| P15-023 | Split arpeggios |  | proposed |
+| P15-024 | Hand over hand |  | proposed |
+| P15-025 | Melody and chord |  | proposed |
+| P15-026 | Melody and broken chord |  | proposed |
+| P15-027 | Melody and independent bass |  | proposed |
+| P15-028 | Chordal melody |  | proposed |
+| P15-029 | Four-way close |  | proposed |
+| P15-030 | Gospel |  | proposed |
+| P15-031 | Pop ballad |  | proposed |
+| P15-032 | Pop eighths |  | proposed |
+| P15-033 | Rock |  | proposed |
+| P15-034 | Jazz shells |  | proposed |
+| P15-035 | Rootless jazz |  | proposed |
+| P15-036 | Bossa nova |  | proposed |
+| P15-037 | Montuno |  | proposed |
+| P15-038 | Reggae offbeats |  | proposed |
+| P15-039 | Syncopated stabs |  | proposed |
+| P15-040 | Pad and melody |  | proposed |
+
+## 16 Guitar and ukulele strumming
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P16-001 | Quarter downs | `D D D D` | proposed |
+| P16-002 | Eighth downs | `DDDDDDDD` | proposed |
+| P16-003 | Alternating eighths | `DUDUDUDU` | proposed |
+| P16-004 | Pop (down down up up down up) | `D-DU-UDU` | proposed |
+| P16-005 | Upbeats | `-U-U-U-U` | proposed |
+| P16-006 | Alternating accents | `>DU DU >DU DU` | proposed |
+| P16-007 | Muted backbeat | `DUXUDUXU` | proposed |
+| P16-008 | Waltz | `D-DUDU` | proposed |
+| P16-009 | Sixteenths | `DUDU DUDU DUDU DUDU` | proposed |
+| P16-010 | Straight eighths |  | proposed |
+| P16-011 | Swung eighths |  | proposed |
+| P16-012 | Shuffle |  | proposed |
+| P16-013 | Funk sixteenths |  | proposed |
+| P16-014 | Muted sixteenths |  | proposed |
+| P16-015 | Chuck |  | proposed |
+| P16-016 | Palm-muted eighths |  | proposed |
+| P16-017 | Alternating bass |  | proposed |
+| P16-018 | Boom chick |  | proposed |
+| P16-019 | Bass strum up |  | proposed |
+| P16-020 | Folk |  | proposed |
+| P16-021 | Island |  | proposed |
+| P16-022 | Reggae skank |  | proposed |
+| P16-023 | Ska |  | proposed |
+| P16-024 | Bossa nova |  | proposed |
+| P16-025 | Rumba |  | proposed |
+| P16-026 | 6/8 ballad |  | proposed |
+| P16-027 | 12/8 ballad |  | proposed |
+| P16-028 | Gallop |  | proposed |
+| P16-029 | Reverse gallop |  | proposed |
+| P16-030 | Anticipations |  | proposed |
+
+## 17 Fingerpicking
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P17-001 | Thumb index | `P i` | proposed |
+| P17-002 | Thumb index middle | `P i m` | proposed |
+| P17-003 | Ascending | `P i m a` | proposed |
+| P17-004 | Descending | `P a m i` | proposed |
+| P17-005 | Forward reverse | `P i m a m i` | proposed |
+| P17-006 | Alternating | `P m i a` | proposed |
+| P17-007 | Inside out | `P m i a i m` | proposed |
+| P17-008 | Six-note | `P i m P i m` | proposed |
+| P17-009 | Alternating thumb | `P i P m` | proposed |
+| P17-010 | Alternating thumb treble | `P i P m P a` | proposed |
+| P17-011 | Pinch | `P+i m i m` | proposed |
+| P17-012 | Repeated treble | `P i m i` | proposed |
+| P17-013 | Eight-note | `P i m a P i m a` | proposed |
+| P17-014 | Travis |  | proposed |
+| P17-015 | Alternating bass |  | proposed |
+| P17-016 | Independent thumb |  | proposed |
+| P17-017 | Monotonic bass |  | proposed |
+| P17-018 | Classical arpeggio |  | proposed |
+| P17-019 | Classical tremolo |  | proposed |
+| P17-020 | Reverse tremolo |  | proposed |
+| P17-021 | Three-finger banjo |  | proposed |
+| P17-022 | Forward banjo |  | proposed |
+| P17-023 | Backward banjo |  | proposed |
+| P17-024 | Forward reverse banjo |  | proposed |
+| P17-025 | Alternating thumb banjo |  | proposed |
+| P17-026 | Clawhammer |  | proposed |
+| P17-027 | Percussive |  | proposed |
+| P17-028 | Bossa nova |  | proposed |
+| P17-029 | Folk |  | proposed |
+| P17-030 | Waltz |  | proposed |
+| P17-031 | Chord melody |  | proposed |
+| P17-032 | Harmonics and fretted notes |  | proposed |
+
+## 18 Fretted technique
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P18-001 | Finger order 1234 |  | proposed |
+| P18-002 | Finger order 1243 |  | proposed |
+| P18-003 | Finger order 1324 |  | proposed |
+| P18-004 | Finger order 1342 |  | proposed |
+| P18-005 | Finger order 1423 |  | proposed |
+| P18-006 | Finger order 1432 |  | proposed |
+| P18-007 | Finger order 2134 |  | proposed |
+| P18-008 | Finger order 2143 |  | proposed |
+| P18-009 | Finger order 2314 |  | proposed |
+| P18-010 | Finger order 2341 |  | proposed |
+| P18-011 | Finger order 2413 |  | proposed |
+| P18-012 | Finger order 2431 |  | proposed |
+| P18-013 | Finger order 3124 |  | proposed |
+| P18-014 | Finger order 3142 |  | proposed |
+| P18-015 | Finger order 3214 |  | proposed |
+| P18-016 | Finger order 3241 |  | proposed |
+| P18-017 | Finger order 3412 |  | proposed |
+| P18-018 | Finger order 3421 |  | proposed |
+| P18-019 | Finger order 4123 |  | proposed |
+| P18-020 | Finger order 4132 |  | proposed |
+| P18-021 | Finger order 4213 |  | proposed |
+| P18-022 | Finger order 4231 |  | proposed |
+| P18-023 | Finger order 4312 |  | proposed |
+| P18-024 | Finger order 4321 |  | proposed |
+| P18-025 | Spider |  | proposed |
+| P18-026 | Reverse spider |  | proposed |
+| P18-027 | Diagonal spider |  | proposed |
+| P18-028 | Finger independence |  | proposed |
+| P18-029 | Replacement |  | proposed |
+| P18-030 | One per fret |  | proposed |
+| P18-031 | Shifting |  | proposed |
+| P18-032 | Two per string |  | proposed |
+| P18-033 | Three per string |  | proposed |
+| P18-034 | Four per string |  | proposed |
+| P18-035 | Crossing |  | proposed |
+| P18-036 | Skipping |  | proposed |
+| P18-037 | Alternate picking |  | proposed |
+| P18-038 | Inside picking |  | proposed |
+| P18-039 | Outside picking |  | proposed |
+| P18-040 | Economy picking |  | proposed |
+| P18-041 | Sweep |  | proposed |
+| P18-042 | Hybrid |  | proposed |
+| P18-043 | Hammer-ons |  | proposed |
+| P18-044 | Pull-offs |  | proposed |
+| P18-045 | Hammer and pull |  | proposed |
+| P18-046 | Legato groups |  | proposed |
+| P18-047 | Trills |  | proposed |
+| P18-048 | Slides |  | proposed |
+| P18-049 | Bend release |  | proposed |
+| P18-050 | Pre-bends |  | proposed |
+| P18-051 | Unison bends |  | proposed |
+| P18-052 | Vibrato pulses |  | proposed |
+| P18-053 | Double stops |  | proposed |
+| P18-054 | Tapping |  | proposed |
+| P18-055 | Octave shapes |  | proposed |
+| P18-056 | Chord transitions |  | proposed |
+| P18-057 | Barre transitions |  | proposed |
+| P18-058 | CAGED connections |  | proposed |
+| P18-059 | Bass alternating fingers |  | proposed |
+| P18-060 | Bass raking |  | proposed |
+
+## 19 Keyboard technique
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P19-001 | Five-finger independence |  | proposed |
+| P19-002 | Substitution |  | proposed |
+| P19-003 | Crossings |  | proposed |
+| P19-004 | Thumb under |  | proposed |
+| P19-005 | Fingers over |  | proposed |
+| P19-006 | Repeated fingers |  | proposed |
+| P19-007 | Alternating fingers on repeated notes |  | proposed |
+| P19-008 | Two-finger trills |  | proposed |
+| P19-009 | Three-finger rotation |  | proposed |
+| P19-010 | Double thirds |  | proposed |
+| P19-011 | Double sixths |  | proposed |
+| P19-012 | Double octaves |  | proposed |
+| P19-013 | Broken octaves |  | proposed |
+| P19-014 | Repeated octaves |  | proposed |
+| P19-015 | Chromatic thirds |  | proposed |
+| P19-016 | Chromatic sixths |  | proposed |
+| P19-017 | Parallel |  | proposed |
+| P19-018 | Contrary |  | proposed |
+| P19-019 | Mirror |  | proposed |
+| P19-020 | Octave apart |  | proposed |
+| P19-021 | Two octaves apart |  | proposed |
+| P19-022 | Third apart |  | proposed |
+| P19-023 | Sixth apart |  | proposed |
+| P19-024 | Tenth apart |  | proposed |
+| P19-025 | Legato against staccato |  | proposed |
+| P19-026 | Chords against scales |  | proposed |
+| P19-027 | Alternating hands |  | proposed |
+| P19-028 | Hand crossing |  | proposed |
+| P19-029 | Chord inversions |  | proposed |
+| P19-030 | Chord repetition |  | proposed |
+| P19-031 | Chord rotation |  | proposed |
+| P19-032 | Block to broken |  | proposed |
+| P19-033 | Black keys |  | proposed |
+| P19-034 | White keys |  | proposed |
+| P19-035 | Mixed keys |  | proposed |
+| P19-036 | Two against three |  | proposed |
+| P19-037 | Three against four |  | proposed |
+
+## 20 Voice wind and brass
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P20-001 | Three-note | `12321` | proposed |
+| P20-002 | Five-note | `123454321` | proposed |
+| P20-003 | Triad | `13531` | proposed |
+| P20-004 | Octave arpeggio | `1358531` | proposed |
+| P20-005 | Octave slide |  | proposed |
+| P20-006 | Descending five | `54321` | proposed |
+| P20-007 | Octave descent | `87654321` | proposed |
+| P20-008 | Pitch matching | `1111` | proposed |
+| P20-009 | Expansion | `12 13 14 15` | proposed |
+| P20-010 | Major minor | `1 3 5 / 1 b3 5` | proposed |
+| P20-011 | Humming |  | proposed |
+| P20-012 | Lip trill |  | proposed |
+| P20-013 | Tongue trill |  | proposed |
+| P20-014 | Sirens |  | proposed |
+| P20-015 | Vowels |  | proposed |
+| P20-016 | Consonants |  | proposed |
+| P20-017 | Staccato syllables |  | proposed |
+| P20-018 | Legato syllables |  | proposed |
+| P20-019 | Solfege |  | proposed |
+| P20-020 | Melismas |  | proposed |
+| P20-021 | Call and response |  | proposed |
+| P20-022 | Harmony thirds |  | proposed |
+| P20-023 | Harmony sixths |  | proposed |
+| P20-024 | Drone and melody |  | proposed |
+| P20-025 | Long tones |  | proposed |
+| P20-026 | Repeated tonguing |  | proposed |
+| P20-027 | Single tonguing |  | proposed |
+| P20-028 | Double tonguing |  | proposed |
+| P20-029 | Triple tonguing |  | proposed |
+| P20-030 | Slur two tongue two |  | proposed |
+| P20-031 | Tongue two slur two |  | proposed |
+| P20-032 | Slur three tongue one |  | proposed |
+| P20-033 | Groups of four |  | proposed |
+| P20-034 | Register crossing |  | proposed |
+| P20-035 | Octave slurs |  | proposed |
+| P20-036 | Harmonic series |  | proposed |
+| P20-037 | Lip slurs |  | proposed |
+| P20-038 | Expanding lip slurs |  | proposed |
+| P20-039 | Valve coordination |  | proposed |
+| P20-040 | Slide positions |  | proposed |
+| P20-041 | Breath points |  | proposed |
+| P20-042 | Dynamic long tones |  | proposed |
+
+## 21 Bowed strings
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P21-001 | Open strings |  | proposed |
+| P21-002 | Adjacent crossings |  | proposed |
+| P21-003 | Non-adjacent crossings |  | proposed |
+| P21-004 | Three-string crossings |  | proposed |
+| P21-005 | Four-string crossings |  | proposed |
+| P21-006 | Broken chord crossings |  | proposed |
+| P21-007 | Détaché |  | proposed |
+| P21-008 | Legato |  | proposed |
+| P21-009 | Martelé |  | proposed |
+| P21-010 | Spiccato |  | proposed |
+| P21-011 | Sautillé |  | proposed |
+| P21-012 | Portato |  | proposed |
+| P21-013 | Hooked bowing |  | proposed |
+| P21-014 | Slurred pairs |  | proposed |
+| P21-015 | Slurred threes |  | proposed |
+| P21-016 | Slurred fours |  | proposed |
+| P21-017 | Slurred eights |  | proposed |
+| P21-018 | Two slurred two separate |  | proposed |
+| P21-019 | One separate three slurred |  | proposed |
+| P21-020 | Three separate one slurred |  | proposed |
+| P21-021 | Long and short |  | proposed |
+| P21-022 | Bow distribution |  | proposed |
+| P21-023 | Finger placement |  | proposed |
+| P21-024 | Shifts |  | proposed |
+| P21-025 | Octave shifts |  | proposed |
+| P21-026 | Double-stop thirds |  | proposed |
+| P21-027 | Double-stop sixths |  | proposed |
+| P21-028 | Double-stop octaves |  | proposed |
+| P21-029 | Drone and fingered note |  | proposed |
+| P21-030 | Vibrato pulses |  | proposed |
+| P21-031 | Pizzicato |  | proposed |
+| P21-032 | Arco and pizzicato |  | proposed |
+
+## 22 Rhythm and subdivision
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P22-001 | Whole |  | proposed |
+| P22-002 | Half |  | proposed |
+| P22-003 | Quarter |  | proposed |
+| P22-004 | Eighth |  | proposed |
+| P22-005 | Sixteenth |  | proposed |
+| P22-006 | Thirty-second |  | proposed |
+| P22-007 | Eighth triplets |  | proposed |
+| P22-008 | Quarter triplets |  | proposed |
+| P22-009 | Sixteenth triplets |  | proposed |
+| P22-010 | Quintuplets |  | proposed |
+| P22-011 | Sextuplets |  | proposed |
+| P22-012 | Septuplets |  | proposed |
+| P22-013 | Straight eighths |  | proposed |
+| P22-014 | Swung eighths |  | proposed |
+| P22-015 | Shuffle |  | proposed |
+| P22-016 | Long short |  | proposed |
+| P22-017 | Short long |  | proposed |
+| P22-018 | Dotted eighth sixteenth |  | proposed |
+| P22-019 | Sixteenth dotted eighth |  | proposed |
+| P22-020 | Eighth two sixteenths |  | proposed |
+| P22-021 | Two sixteenths eighth |  | proposed |
+| P22-022 | Sixteenth eighth sixteenth |  | proposed |
+| P22-023 | Quarter two eighths |  | proposed |
+| P22-024 | Two eighths quarter |  | proposed |
+| P22-025 | Eighth quarter eighth |  | proposed |
+| P22-026 | Eighth quarter quarter eighth |  | proposed |
+| P22-027 | Gallop |  | proposed |
+| P22-028 | Reverse gallop |  | proposed |
+| P22-029 | Ties |  | proposed |
+| P22-030 | Offbeat eighths |  | proposed |
+| P22-031 | Offbeat sixteenths |  | proposed |
+| P22-032 | Anticipation |  | proposed |
+| P22-033 | Delay |  | proposed |
+| P22-034 | Notes and rests |  | proposed |
+| P22-035 | Groups of two |  | proposed |
+| P22-036 | Groups of three |  | proposed |
+| P22-037 | Groups of four |  | proposed |
+| P22-038 | Groups of five |  | proposed |
+| P22-039 | Groups of seven |  | proposed |
+| P22-040 | 3+3+2 |  | proposed |
+| P22-041 | 3+2+3 |  | proposed |
+| P22-042 | 2+3+3 |  | proposed |
+| P22-043 | 2+2+3 |  | proposed |
+| P22-044 | 3+2+2 |  | proposed |
+| P22-045 | 2+3+2 |  | proposed |
+| P22-046 | 3+3+3+3+4 |  | proposed |
+| P22-047 | Tresillo |  | proposed |
+| P22-048 | Cinquillo |  | proposed |
+| P22-049 | Hemiola |  | proposed |
+| P22-050 | Displaced accents |  | proposed |
+| P22-051 | Rotating accents |  | proposed |
+| P22-052 | Additive |  | proposed |
+| P22-053 | Subtractive |  | proposed |
+| P22-054 | 2 against 3 |  | proposed |
+| P22-055 | 3 against 2 |  | proposed |
+| P22-056 | 3 against 4 |  | proposed |
+| P22-057 | 4 against 3 |  | proposed |
+| P22-058 | 5 against 4 |  | proposed |
+| P22-059 | Cross-rhythms |  | proposed |
+| P22-060 | Polymetric loops |  | proposed |
+| P22-061 | Subdivision pyramid |  | proposed |
+| P22-062 | Subdivision ladder |  | proposed |
+| P22-063 | Metric modulation |  | proposed |
+
+## 23 Rudiments and sticking
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P23-001 | Single stroke roll |  | proposed |
+| P23-002 | Single stroke four |  | proposed |
+| P23-003 | Single stroke seven |  | proposed |
+| P23-004 | Multiple bounce roll |  | proposed |
+| P23-005 | Triple stroke roll |  | proposed |
+| P23-006 | Double stroke open roll |  | proposed |
+| P23-007 | Five stroke roll |  | proposed |
+| P23-008 | Six stroke roll |  | proposed |
+| P23-009 | Seven stroke roll |  | proposed |
+| P23-010 | Nine stroke roll |  | proposed |
+| P23-011 | Ten stroke roll |  | proposed |
+| P23-012 | Eleven stroke roll |  | proposed |
+| P23-013 | Thirteen stroke roll |  | proposed |
+| P23-014 | Fifteen stroke roll |  | proposed |
+| P23-015 | Seventeen stroke roll |  | proposed |
+| P23-016 | Single paradiddle |  | proposed |
+| P23-017 | Double paradiddle |  | proposed |
+| P23-018 | Triple paradiddle |  | proposed |
+| P23-019 | Single paradiddle-diddle |  | proposed |
+| P23-020 | Flam |  | proposed |
+| P23-021 | Flam accent |  | proposed |
+| P23-022 | Flam tap |  | proposed |
+| P23-023 | Flamacue |  | proposed |
+| P23-024 | Flam paradiddle |  | proposed |
+| P23-025 | Single flammed mill |  | proposed |
+| P23-026 | Flam paradiddle-diddle |  | proposed |
+| P23-027 | Pataflafla |  | proposed |
+| P23-028 | Swiss army triplet |  | proposed |
+| P23-029 | Inverted flam tap |  | proposed |
+| P23-030 | Flam drag |  | proposed |
+| P23-031 | Drag |  | proposed |
+| P23-032 | Single drag tap |  | proposed |
+| P23-033 | Double drag tap |  | proposed |
+| P23-034 | Lesson 25 |  | proposed |
+| P23-035 | Single dragadiddle |  | proposed |
+| P23-036 | Drag paradiddle 1 |  | proposed |
+| P23-037 | Drag paradiddle 2 |  | proposed |
+| P23-038 | Single ratamacue |  | proposed |
+| P23-039 | Double ratamacue |  | proposed |
+| P23-040 | Triple ratamacue |  | proposed |
+| P23-041 | Alternating singles |  | proposed |
+| P23-042 | Alternating doubles |  | proposed |
+| P23-043 | Alternating triples |  | proposed |
+| P23-044 | Inverted paradiddles |  | proposed |
+| P23-045 | Reverse paradiddles |  | proposed |
+| P23-046 | Paradiddle permutations |  | proposed |
+| P23-047 | Accented singles |  | proposed |
+| P23-048 | Accented doubles |  | proposed |
+| P23-049 | Right lead |  | proposed |
+| P23-050 | Left lead |  | proposed |
+| P23-051 | Hand to foot |  | proposed |
+| P23-052 | Linear |  | proposed |
+| P23-053 | Kick and hand |  | proposed |
+| P23-054 | Four limbs |  | proposed |
+| P23-055 | Around the kit |  | proposed |
+| P23-056 | Rudiments over ostinato |  | proposed |
+
+## 24 Musicianship and ear training
+
+| ID | Idea | Sketch | State |
+|---|---|---|---|
+| P24-001 | Pitch matching |  | proposed |
+| P24-002 | Ascending intervals |  | proposed |
+| P24-003 | Descending intervals |  | proposed |
+| P24-004 | Harmonic intervals |  | proposed |
+| P24-005 | Interval inversion |  | proposed |
+| P24-006 | Scale degrees |  | proposed |
+| P24-007 | Tonic identification |  | proposed |
+| P24-008 | Leading-note resolution |  | proposed |
+| P24-009 | Tendency tones |  | proposed |
+| P24-010 | Major minor |  | proposed |
+| P24-011 | Major minor thirds |  | proposed |
+| P24-012 | Triad quality |  | proposed |
+| P24-013 | Seventh quality |  | proposed |
+| P24-014 | Inversion recognition |  | proposed |
+| P24-015 | Arpeggio identification |  | proposed |
+| P24-016 | Scale completion |  | proposed |
+| P24-017 | Missing note |  | proposed |
+| P24-018 | Melodic echo |  | proposed |
+| P24-019 | Melodic dictation |  | proposed |
+| P24-020 | Continuation |  | proposed |
+| P24-021 | Call and response |  | proposed |
+| P24-022 | Question and answer |  | proposed |
+| P24-023 | Motif repetition |  | proposed |
+| P24-024 | Transposition |  | proposed |
+| P24-025 | Inversion |  | proposed |
+| P24-026 | Retrograde |  | proposed |
+| P24-027 | Augmentation |  | proposed |
+| P24-028 | Diminution |  | proposed |
+| P24-029 | Tonic dominant tonic |  | proposed |
+| P24-030 | Tonic subdominant tonic |  | proposed |
+| P24-031 | Perfect cadence |  | proposed |
+| P24-032 | Plagal cadence |  | proposed |
+| P24-033 | Imperfect cadence |  | proposed |
+| P24-034 | Interrupted cadence |  | proposed |
+| P24-035 | Circle of fifths |  | proposed |
+| P24-036 | Circle of fourths |  | proposed |
+| P24-037 | Diatonic chord identification |  | proposed |
+| P24-038 | Chord-tone singing |  | proposed |
+| P24-039 | Guide-tone singing |  | proposed |
+| P24-040 | Bass identification |  | proposed |
+| P24-041 | Harmonise scale |  | proposed |
+| P24-042 | Melody in thirds |  | proposed |
+| P24-043 | Melody in sixths |  | proposed |
+| P24-044 | Rhythm echo |  | proposed |
+| P24-045 | Rhythm completion |  | proposed |
+| P24-046 | Rhythm dictation |  | proposed |
+| P24-047 | Pulse |  | proposed |
+| P24-048 | Missing beat |  | proposed |
+| P24-049 | Subdivision recognition |  | proposed |
+| P24-050 | Accent recognition |  | proposed |
+| P24-051 | Metre |  | proposed |
+| P24-052 | Clap and count |  | proposed |
+| P24-053 | Clap and sing |  | proposed |
+| P24-054 | Independent pulse and melody |  | proposed |

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-001",
+    "input": "chord",
+    "quality": "major",
+    "operation": "chord-tones",
+    "positions": [
+      1,
+      2,
+      3,
+      1
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  "exercise": {
+    "id": "E001",
+    "title": "C major arpeggio",
+    "chord": "C",
+    "root": "C4",
+    "bpm": 80,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken"
+  },
+  "expected": [
+    {
+      "degree": 1,
+      "chord": "C",
+      "pitches": [
+        "C4",
+        "E4",
+        "G4",
+        "C5"
+      ]
+    }
+  ]
+}

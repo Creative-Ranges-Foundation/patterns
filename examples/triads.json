@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-001",
+    "input": "scale",
+    "operation": "stack",
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "starts": "each-degree-once",
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E002",
+    "title": "Diatonic triads in C major",
+    "scale": "major",
+    "tonic": "C4",
+    "bpm": 80,
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken"
+  },
+  "expected": [
+    {
+      "degree": 1,
+      "chord": "C",
+      "pitches": [
+        "C4",
+        "E4",
+        "G4"
+      ]
+    },
+    {
+      "degree": 2,
+      "chord": "Dm",
+      "pitches": [
+        "D4",
+        "F4",
+        "A4"
+      ]
+    },
+    {
+      "degree": 3,
+      "chord": "Em",
+      "pitches": [
+        "E4",
+        "G4",
+        "B4"
+      ]
+    },
+    {
+      "degree": 4,
+      "chord": "F",
+      "pitches": [
+        "F4",
+        "A4",
+        "C5"
+      ]
+    },
+    {
+      "degree": 5,
+      "chord": "G",
+      "pitches": [
+        "G4",
+        "B4",
+        "D5"
+      ]
+    },
+    {
+      "degree": 6,
+      "chord": "Am",
+      "pitches": [
+        "A4",
+        "C5",
+        "E5"
+      ]
+    },
+    {
+      "degree": 7,
+      "chord": "Bdim",
+      "pitches": [
+        "B4",
+        "D5",
+        "F5"
+      ]
+    }
+  ]
+}
