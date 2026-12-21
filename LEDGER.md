@@ -216,9 +216,9 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P06-022 | Pedal note |  | proposed |
 | P06-023 | Permutation A | `135` | proposed |
 | P06-024 | Permutation B | `153` | [example](examples/wave1/p06-024.json) |
-| P06-025 | Permutation C | `315` | proposed |
-| P06-026 | Permutation D | `351` | proposed |
-| P06-027 | Permutation E | `513` | proposed |
+| P06-025 | Permutation C | `315` | [example](examples/wave1/p06-025.json) |
+| P06-026 | Permutation D | `351` | [example](examples/wave1/p06-026.json) |
+| P06-027 | Permutation E | `513` | [example](examples/wave1/p06-027.json) |
 | P06-028 | Permutation F | `531` | proposed |
 
 ## 7 Extended harmony
@@ -1072,4 +1072,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P06-005 · Second-inversion triads | [E094 · Second-inversion triads · C major](examples/wave1/p06-005.json) | Intermediate | Awaiting teacher |
 | P06-017 · Open diatonic triads | [E095 · Open diatonic triads · C major](examples/wave1/p06-017.json) | Intermediate | Awaiting teacher |
 | P06-024 · Diatonic triads · 1–5–3 | [E096 · Diatonic triads · 1–5–3 · C major](examples/wave1/p06-024.json) | Intermediate | Awaiting teacher |
+| P06-025 · Diatonic triads · 3–1–5 | [E097 · Diatonic triads · 3–1–5 · C major](examples/wave1/p06-025.json) | Intermediate | Awaiting teacher |
+| P06-026 · Diatonic triads · 3–5–1 | [E098 · Diatonic triads · 3–5–1 · C major](examples/wave1/p06-026.json) | Intermediate | Awaiting teacher |
+| P06-027 · Diatonic triads · 5–1–3 | [E099 · Diatonic triads · 5–1–3 · C major](examples/wave1/p06-027.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

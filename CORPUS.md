@@ -10,7 +10,7 @@ Move the Explorer's hand-coded choices into a validated catalogue. Each record s
 
 ## Wave 1 progress
 
-The 77-entry batch brings categories 01–06 to 86 examples. Nine pilot entries belong to those categories. Three pilot entries belong to 07 and 22. The remaining proposed triads to reach the allocation of 89 are P06-025 (3 1 5), P06-026 (3 5 1) and P06-027 (5 1 3). Keep these queued until selected. [Wave 1 reference list](LEDGER.md#wave-1-additions).
+All 89 planned Wave 1 examples are available for teacher review. The [80 additions](LEDGER.md#wave-1-additions) join nine entries from the original pilot in categories 01–06. The final three permutations are P06-025 (3–1–5), P06-026 (3–5–1) and P06-027 (5–1–3). The other three pilot entries belong to categories 07 and 22, bringing the full library to 92.
 
 ## Work through the queue
 

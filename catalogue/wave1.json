@@ -3197,5 +3197,173 @@
       ],
       "ticks": 12
     }
+  },
+  {
+    "id": "P06-025",
+    "slug": "p06-025",
+    "example": "wave1/p06-025",
+    "name": "Diatonic triads · 3–1–5",
+    "aliases": [
+      "Permutation C",
+      "315"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Hear the third before locating the root.",
+    "instruction": "Sing each starting third. Drop to the root and leap up to the fifth without pausing.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "C4",
+        "G4",
+        "F4",
+        "D4",
+        "A4",
+        "G4",
+        "E4",
+        "B4",
+        "A4",
+        "F4",
+        "C5",
+        "B4",
+        "G4",
+        "D5",
+        "C5",
+        "A4",
+        "E5",
+        "D5",
+        "B4",
+        "F5"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-026",
+    "slug": "p06-026",
+    "example": "wave1/p06-026",
+    "name": "Diatonic triads · 3–5–1",
+    "aliases": [
+      "Permutation D",
+      "351"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Return from the fifth to the root below it.",
+    "instruction": "Play the third and fifth lightly. Aim down to the root and listen for the narrower final leap on the diminished triad.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "G4",
+        "C4",
+        "F4",
+        "A4",
+        "D4",
+        "G4",
+        "B4",
+        "E4",
+        "A4",
+        "C5",
+        "F4",
+        "B4",
+        "D5",
+        "G4",
+        "C5",
+        "E5",
+        "A4",
+        "D5",
+        "F5",
+        "B4"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
+  },
+  {
+    "id": "P06-027",
+    "slug": "p06-027",
+    "example": "wave1/p06-027",
+    "name": "Diatonic triads · 5–1–3",
+    "aliases": [
+      "Permutation E",
+      "513"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build a triad on each scale degree.",
+    "objective": "Recognise each triad from its fifth.",
+    "instruction": "Sing the high starting note, land on the root on beat two, then finish on the third.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Bass",
+      "Violin"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "G4",
+        "C4",
+        "E4",
+        "A4",
+        "D4",
+        "F4",
+        "B4",
+        "E4",
+        "G4",
+        "C5",
+        "F4",
+        "A4",
+        "D5",
+        "G4",
+        "B4",
+        "E5",
+        "A4",
+        "C5",
+        "F5",
+        "B4",
+        "D5"
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ],
+      "ticks": 12
+    }
   }
 ]

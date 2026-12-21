@@ -85,6 +85,6 @@ for (const row of catalogue.slice(pilot.length)) {
   check(row.example)
   check(row.example, { reverse: true })
 }
-assert.equal(rendered - 128, 154)
-assert.equal(playable - beforeWave, 109)
+assert.equal(rendered - 128, 160)
+assert.equal(playable - beforeWave, 113)
 console.log({ addedScores: rendered - 128, addedPlayable: playable - beforeWave, skipped })

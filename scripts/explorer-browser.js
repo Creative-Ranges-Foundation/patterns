@@ -104,7 +104,9 @@ try {
     const results = p.locator('.results button')
     assert.equal(await results.count(), catalogue.length)
     await choose('Collection', 'wave1')
-    assert.equal(await results.count(), 86)
+    assert.equal(await results.count(), 89)
+    await choose('Collection', 'P06')
+    assert.equal(await results.count(), 10)
     await choose('Collection', 'P01')
     assert.equal(await results.count(), 25)
     await choose('Collection', 'pilot')
@@ -139,7 +141,17 @@ try {
     }
     await open()
     await choose('Collection', '')
-    for (const id of ['P01-021', 'P02-012', 'P03-009', 'P04-009', 'P05-011', 'P06-004']) {
+    for (const id of [
+      'P01-021',
+      'P02-012',
+      'P03-009',
+      'P04-009',
+      'P05-011',
+      'P06-004',
+      'P06-025',
+      'P06-026',
+      'P06-027',
+    ]) {
       await search.fill(id)
       assert.equal(await results.count(), 1)
       await results.first().click()
@@ -150,6 +162,14 @@ try {
       assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width)
       await flip.click()
       await ready(row.reference.notes.length)
+      if (['P06-025', 'P06-026', 'P06-027'].includes(id)) {
+        const last = row.reference.notes
+          .slice(-3)
+          .reverse()
+          .map((note) => note[0])
+          .join(' ')
+        assert.equal(await p.locator('.groups button').first().textContent(), 'Bdim' + last)
+      }
       await open()
     }
     await button('Close library').click()

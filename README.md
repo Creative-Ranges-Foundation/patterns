@@ -10,7 +10,7 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 
 ## Wave 1
 
-Open **Pattern library** and choose Wave 1, an individual family or Original pilot. The [77 additions](LEDGER.md#wave-1-additions) join nine Wave 1 pilot entries. The other three pilot entries are diatonic sevenths and two rhythm exercises.
+Open **Pattern library** and choose Wave 1, an individual family or Original pilot. The [80 additions](LEDGER.md#wave-1-additions) join nine Wave 1 pilot entries. The other three pilot entries are diatonic sevenths and two rhythm exercises.
 
 | Family | Pilot | Added | Available | Target |
 |---|---:|---:|---:|---:|
@@ -19,10 +19,10 @@ Open **Pattern library** and choose Wave 1, an individual family or Original pil
 | Scale sequences | 2 | 18 | 20 | 20 |
 | Intervals | 1 | 9 | 10 | 10 |
 | Foundations | 1 | 11 | 12 | 12 |
-| Triads | 1 | 6 | 7 | 10 |
-| Total | 9 | 77 | 86 | 89 |
+| Triads | 1 | 9 | 10 | 10 |
+| Total | 9 | 80 | 89 | 89 |
 
-The [new records](catalogue/wave1.json) include concert-pitch reference notes, teaching cues and prerequisites. Use `npm run additions` for just the 77 new entries or `npm run wave1` for all 86 Wave 1 entries. Both commands accept a new output folder after `--`. Each pack contains forward and reverse exercises, events and scores. Of the 154 new versions, 109 support exact native tile playback. The other 45 use a visual pitch guide in the Explorer and include a text notice in the pack. All teaching suggestions await teacher review.
+The [new records](catalogue/wave1.json) include concert-pitch reference notes, teaching cues and prerequisites. Use `npm run additions` for just the 80 new entries or `npm run wave1` for all 89 Wave 1 entries. Both commands accept a new output folder after `--`. Each pack contains forward and reverse exercises, events and scores. Of the 160 new versions, 113 support exact native tile playback. The other 47 use a visual pitch guide in the Explorer and include a text notice in the pack. All teaching suggestions await teacher review.
 
 ## Twelve-pattern pilot
 

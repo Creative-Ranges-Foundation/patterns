@@ -28,4 +28,4 @@ See the [pilot review list](LEDGER.md#twelve-pattern-pilot) for the examples awa
 
 ## Wave 1 additions
 
-E020–E096 are listed with the corresponding pattern IDs in the [generated reference table](LEDGER.md#wave-1-additions). Each [catalogue record](catalogue/wave1.json) defines its reference pulses and chord expectations. Reverse versions reuse the same exercise ID.
+E020–E099 are listed with the corresponding pattern IDs in the [generated reference table](LEDGER.md#wave-1-additions). Each [catalogue record](catalogue/wave1.json) defines its reference pulses and chord expectations. Reverse versions reuse the same exercise ID.
