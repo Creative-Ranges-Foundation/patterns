@@ -16,5 +16,12 @@ Keep one ID per teaching scenario. Reference the [pattern ledger](LEDGER.md). Re
 | E010 | P04-002 | G major in thirds | Seven pairs without harmony labels | [Example](examples/thirds.json) |
 | E011 | P22-034 | Alternate hits and rests | Four hits and four rests | [Example](examples/rhythm.json) |
 | E012 | P01-001, P22-034 | C major arpeggio with rests | Four chord tones and four rests | [Example](examples/with-rests.json) |
+| E013 | P01-002 | D minor arpeggio | D4 F4 A4 D5 | [Example](examples/minor-arpeggio.json) |
+| E014 | P01-010 | G dominant seventh | G4 B4 D5 F5 | [Example](examples/dominant-seventh.json) |
+| E015 | P03-002 | C major groups of three | Seven groups ending B4 C5 D5 | [Example](examples/groups-three.json) |
+| E016 | P03-003 | C major groups of four | Seven groups ending B4 C5 D5 E5 | [Example](examples/groups-four.json) |
+| E017 | P05-003 | Five-note walk | Nine attacks, one G4, finish C4 | [Example](examples/walk.json) |
+| E018 | P07-001 | C major diatonic sevenths | Seven chords ending Bm7b5 | [Example](examples/sevenths.json) |
+| E019 | P22-007 | Four beats of eighth triplets | Twelve equal C4 attacks in one 4/4 bar | [Example](examples/triplets.json) |
 
-For E001 and E002, next check notation, note labels, tempo and play-along behaviour in the actual applications with a teacher. Record the date, versions and findings before marking reviewed.
+See the [pilot review list](LEDGER.md#twelve-pattern-pilot) for the examples awaiting a teacher check.

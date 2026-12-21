@@ -10,7 +10,7 @@ Each rule has a stable ledger ID. Keep the ID when changing the key, tempo or ex
 |---|---|---|---|
 | chord | chord-tones | One-based positions within a spelled chord, with a signed octave offset for each tone. Set quality to any for a reusable ordering or require a specific quality | [Alberti bass](examples/alberti.json) |
 | scale | stack | Start on each degree once and stack zero-based offsets 0,2,4 or 0,2,4,6. Derive chord identities from the spelled intervals | [Diatonic triads](examples/triads.json) |
-| scale | sequence | Apply any ordered zero-based offsets at each degree, continuing above the octave. This does not assert harmony | [Thirds](examples/thirds.json) |
+| scale | sequence | Apply ordered zero-based offsets at each degree, or use `starts: "tonic-only"` to play the [five-note walk](examples/walk.json) once. This does not assert harmony | [Thirds](examples/thirds.json) |
 | rhythm | pulse | Repeat a grid of hit and rest steps on a reference pitch | [Rhythm cell](examples/rhythm.json) |
 
 A chord position of 3 means the fifth of a triad. A scale offset of 3 means the fourth member starting from the current degree. For a pentatonic sequence the octave repeats after five members. Stacks require seven degrees.

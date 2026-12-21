@@ -91,7 +91,8 @@ export function material(pattern, exercise) {
   const fifths = [0, 2, 4, -1, 1, 3, 5][letters.indexOf(root.step)] + root.alter * 7 + shift
   if (Math.abs(fifths) > 7) throw new Error('Key signature requires more than seven accidentals')
   if (pattern.operation === 'stack' && spelling) throw new Error('Stacks require seven scale degrees')
-  const groups = intervals.map((_, start) => {
+  const starts = pattern.starts === 'tonic-only' ? [0] : intervals
+  const groups = starts.map((_, start) => {
     const notes = pattern.offsets.map((offset) => {
       const degree = (start + offset) % intervals.length
       const octave = Math.floor((start + offset) / intervals.length)

@@ -4,6 +4,7 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
+import { pilot } from '../catalogue/index.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 const [, , tileBuild, verovioDist] = process.argv
@@ -60,6 +61,21 @@ for (const tonic of 'C Db D Eb E F F# G Ab A Bb B'.split(' ')) {
       check('triads', { tonic: key + '4', scale }, { offsets })
   }
 }
-console.log({ rendered, playable, skipped })
+
 assert.equal(rendered, 104)
 assert.ok(playable >= 42, 'Fewer compatible sheets than the v1 baseline')
+
+const baseline = playable
+for (const row of pilot) {
+  const before = playable
+  check(row.example)
+  assert.equal(playable, before + 1, row.name)
+  check(row.example, { reverse: true })
+}
+console.log({
+  rendered,
+  playable,
+  skipped,
+  pilotRendered: rendered - 104,
+  pilotPlayable: playable - baseline,
+})

@@ -1,0 +1,55 @@
+import { mkdirSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import { pilot } from '../catalogue/index.js'
+import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
+
+const dest = process.argv[2] ?? 'out/pilot'
+mkdirSync('out', { recursive: true })
+mkdirSync(dest)
+const json = (data) => JSON.stringify(data, null, 2) + '\n'
+const summary = [
+  '# Pattern pilot',
+  '',
+  'Teacher review copy. Open MusicXML for the full register. Each _rev file plays the exercise in reverse. A text notice replaces any tile export that would change the music.',
+  '',
+]
+for (const row of pilot) {
+  const folder = join(dest, row.id + '-' + row.example)
+  mkdirSync(folder)
+  const { exercise, pattern } = row.document
+  summary.push(
+    '## ' + row.id + ' · ' + row.name,
+    '',
+    exercise.title + ' · ' + exercise.bpm + ' bpm · ' + row.level,
+    '',
+    row.objective,
+    '',
+    row.instruction,
+    '',
+    'Prerequisite · ' + row.prerequisite,
+    '',
+    'Suggested instruments · ' + row.instruments.join(', '),
+    '',
+    'Expected pulses · ' + row.reference.notes.join(' '),
+    '',
+  )
+  for (const reverse of [false, true]) {
+    const input = {
+      version: 1,
+      pattern,
+      exercise: reverse ? { ...exercise, reverse, title: exercise.title + ' · Reverse' } : exercise,
+    }
+    const score = generate(input)
+    const base = join(folder, exercise.id + (reverse ? '_rev' : ''))
+    writeFileSync(base + '.json', json(input))
+    writeFileSync(base + '.musicxml', musicXML(score))
+    writeFileSync(base + '.events.json', json(score))
+    try {
+      writeFileSync(base + '.tiles.json', json(tiles(score)))
+    } catch (e) {
+      if (!(e instanceof UnsupportedTilesError)) throw e
+      writeFileSync(base + '.tiles-unavailable.txt', e.message + '\n')
+    }
+  }
+}
+writeFileSync(join(dest, 'README.md'), summary.join('\n') + '\n')

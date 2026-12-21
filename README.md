@@ -8,6 +8,14 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Twelve-pattern pilot
+
+Open **Pilot library** in the Explorer to load any of the [12 reference exercises](LEDGER.md#twelve-pattern-pilot). Search by name, alias, level or instrument. The chord filter uses the starting exercise. **Contains Dm** finds the C major triads, D minor arpeggio and D minor Alberti bass. **Practises Dm** finds the latter two. Expand the teaching objective for a cue, prerequisite and a link back to the original settings.
+
+The [catalogue](catalogue/pilot.json) contains the teaching metadata and independent expected performances. Each example supplies the rule, input and starting settings. Use `npm run catalogue` after editing to validate the records and refresh the browser index and ledger. Both tests and production builds check for drift. Run `npm run pilot` to create a fresh review pack in `out/pilot`, or pass a new directory after `--`. Each folder includes forward and reverse files. Eight reversed references cannot preserve the starting octave in native Tiles and include a notice instead.
+
+All 12 are awaiting teacher review. Suggested levels and instruments are starting points. Adapt the register to the learner. For each ID, check the objective, playability, notation and reverse order, then record the reviewer, date, revision and corrections before publication.
+
 ## Pattern Explorer
 
 Run `npm ci` and `npm run dev` with Node 22.12 or newer. Open the local URL Vite prints. For a static build, run `npm run build` and serve `explorer/dist` at the site root. Use `npm run preview` to check it locally.
@@ -15,7 +23,7 @@ Run `npm ci` and `npm run dev` with Node 22.12 or newer. Open the local URL Vite
 Start with the seven diatonic triads of C major. Select a different key or scale to see the derived chords. Click a chord to hear its group, or press Play for the whole exercise. Loop repeats the current selection. Playback uses a browser synthesizer shared by the PepperScore and Note·Tiles highlights. Changing a setting stops playback.
 
 - Use the flip icon beside Loop to reverse the entire passage. Flip again to restore it. A reversed link keeps the direction. Reversed downloads use the `_rev` suffix before the format extension.
-- Choose triads, sevenths, arpeggios, Alberti bass, thirds, fourths, groups of three or four, or a pattern of notes and rests. The selectors offer compatible settings from the v1 rules. Starting pitches use octave 4.
+- Choose triads, sevenths, arpeggios, Alberti bass, thirds, fourths, groups of three or four, a five-note walk, triplets or a pattern of notes and rests. The selectors offer compatible settings from the v1 rules. Starting pitches use octave 4.
 - Block chords, certain accidentals, high registers and some tempos cannot be reproduced in Note·Tiles. The page explains the restriction and keeps the score available.
 - Copy link stores the settings in the URL. On browsers without clipboard access, copy from the prompt. Links require access to the same running site.
 - Export the exercise definition for the CLI, the timed events, MusicXML or an available native tile sheet. No account or database is required.

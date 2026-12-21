@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-001",
+    "input": "scale",
+    "operation": "stack",
+    "starts": "each-degree-once",
+    "overflow": "continue-up",
+    "offsets": [
+      0,
+      2,
+      4,
+      6
+    ]
+  },
+  "exercise": {
+    "id": "E018",
+    "title": "Diatonic sevenths in C major",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "scale": "major"
+  }
+}

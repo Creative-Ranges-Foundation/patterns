@@ -1,0 +1,118 @@
+import React, { useRef, useState } from 'react'
+import { BookOpen, ChevronRight, X } from 'lucide-react'
+import { pilot } from '../catalogue/index.js'
+import { generate } from '../src/index.js'
+import { preset, pretty } from './model.js'
+import './pilot.css'
+
+const examples = pilot.map((row) => {
+  const score = generate(row.document)
+  return { ...row, focus: score.focusChords, contains: score.occurrences.map((o) => o.chord) }
+})
+const chords = [...new Set(examples.flatMap((row) => row.contains))].sort()
+export function Pilot({ select }) {
+  const dialog = useRef(null)
+  const [query, setQuery] = useState('')
+  const [chord, setChord] = useState('')
+  const [scope, setScope] = useState('contains')
+  const filtered = examples.filter(
+    (row) =>
+      (!chord || row[scope].includes(chord)) &&
+      [row.id, row.name, row.level, row.document.exercise.title, ...row.aliases, ...row.instruments]
+        .join(' ')
+        .toLowerCase()
+        .includes(query.trim().toLowerCase()),
+  )
+  return (
+    <>
+      <button className="browse" onClick={() => dialog.current.showModal()}>
+        <BookOpen size={17} />
+        Pilot library <b>{pilot.length}</b>
+      </button>
+      <dialog ref={dialog} className="library" aria-labelledby="library-title">
+        <div className="library-top">
+          <button className="close" aria-label="Close library" onClick={() => dialog.current.close()}>
+            <X />
+          </button>
+          <h2 id="library-title">Pilot library</h2>
+          <p>Choose a starting exercise. Chord filters use the original keys.</p>
+          <div className="filters">
+            <input
+              type="search"
+              aria-label="Search pilot"
+              placeholder="Name, alias, level or instrument"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+            />
+            <select
+              aria-label="Chord relationship"
+              value={scope}
+              onChange={(e) => setScope(e.target.value)}
+            >
+              <option value="contains">Contains</option>
+              <option value="focus">Practises</option>
+            </select>
+            <select
+              aria-label="Reference chord"
+              value={chord}
+              onChange={(e) => setChord(e.target.value)}
+            >
+              <option value="">Any chord</option>
+              {chords.map((c) => (
+                <option key={c} value={c}>
+                  {pretty(c)}
+                </option>
+              ))}
+            </select>
+          </div>
+        </div>
+        <div className="results">
+          {filtered.map((row) => (
+            <button
+              key={row.id}
+              onClick={() => {
+                dialog.current.close()
+                select(preset(row))
+              }}
+            >
+              <span>
+                <strong>{row.name}</strong>
+                <small>
+                  {row.document.exercise.title} · {row.document.exercise.bpm} bpm
+                </small>
+              </span>
+              <span className="level">{row.level}</span>
+              <ChevronRight size={17} />
+            </button>
+          ))}
+          {!filtered.length && <p>No matching exercises. Try another chord or clear the search.</p>}
+        </div>
+      </dialog>
+    </>
+  )
+}
+
+export function TeachingNote({ row, restore }) {
+  if (!row) return null
+  return (
+    <details className="teaching" key={row.id}>
+      <summary>
+        <BookOpen size={16} />
+        <span>{row.objective}</span>
+        <ChevronRight size={18} />
+      </summary>
+      <div>
+        <p>{row.instruction}</p>
+        <p>
+          <strong>Before you start</strong> · {row.prerequisite}
+        </p>
+        <p>
+          {row.level} · {row.instruments.join(', ')} · Awaiting teacher review
+        </p>
+        <button onClick={() => restore(preset(row))}>
+          Load original exercise · {row.document.exercise.id}
+        </button>
+      </div>
+    </details>
+  )
+}

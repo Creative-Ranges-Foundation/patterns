@@ -37,7 +37,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | ID | Idea | Sketch | State |
 |---|---|---|---|
 | P01-001 | Major | `1 3 5 8` | [example](examples/arpeggio.json) |
-| P01-002 | Minor | `1 b3 5 8` | proposed |
+| P01-002 | Minor | `1 b3 5 8` | [example](examples/minor-arpeggio.json) |
 | P01-003 | Diminished | `1 b3 b5 8` | proposed |
 | P01-004 | Augmented | `1 3 #5 8` | proposed |
 | P01-005 | Sus2 | `1 2 5 8` | proposed |
@@ -45,7 +45,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P01-007 | Major flat five | `1 3 b5 8` | proposed |
 | P01-008 | Power chord | `1 5 8` | proposed |
 | P01-009 | Major seventh | `1 3 5 7` | proposed |
-| P01-010 | Dominant seventh | `1 3 5 b7` | proposed |
+| P01-010 | Dominant seventh | `1 3 5 b7` | [example](examples/dominant-seventh.json) |
 | P01-011 | Minor seventh | `1 b3 5 b7` | proposed |
 | P01-012 | Minor major seventh | `1 b3 5 7` | proposed |
 | P01-013 | Half diminished | `1 b3 b5 b7` | proposed |
@@ -106,8 +106,8 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | ID | Idea | Sketch | State |
 |---|---|---|---|
 | P03-001 | Groups of two | `12 23 34` | proposed |
-| P03-002 | Groups of three | `123 234 345` | proposed |
-| P03-003 | Groups of four | `1234 2345` | proposed |
+| P03-002 | Groups of three | `123 234 345` | [example](examples/groups-three.json) |
+| P03-003 | Groups of four | `1234 2345` | [example](examples/groups-four.json) |
 | P03-004 | Groups of five | `12345 23456` | proposed |
 | P03-005 | Groups of six | `123456 234567` | proposed |
 | P03-006 | Groups of seven | `1234567 2345678` | proposed |
@@ -169,7 +169,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 |---|---|---|---|
 | P05-001 | Three-note walk | `12321` | proposed |
 | P05-002 | Four-note walk | `1234321` | proposed |
-| P05-003 | Five-note walk | `123454321` | proposed |
+| P05-003 | Five-note walk | `123454321` | [example](examples/walk.json) |
 | P05-004 | Five-note ascent | `12345` | proposed |
 | P05-005 | Five-note descent | `54321` | proposed |
 | P05-006 | Neighbours | `12121` | proposed |
@@ -225,7 +225,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P07-001 | Diatonic sevenths |  | proposed |
+| P07-001 | Diatonic sevenths |  | [example](examples/sevenths.json) |
 | P07-002 | Diatonic ninths |  | proposed |
 | P07-003 | Seventh inversion cycles |  | proposed |
 | P07-004 | Seventh permutations |  | proposed |
@@ -795,7 +795,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P22-004 | Eighth |  | proposed |
 | P22-005 | Sixteenth |  | proposed |
 | P22-006 | Thirty-second |  | proposed |
-| P22-007 | Eighth triplets |  | proposed |
+| P22-007 | Eighth triplets |  | [example](examples/triplets.json) |
 | P22-008 | Quarter triplets |  | proposed |
 | P22-009 | Sixteenth triplets |  | proposed |
 | P22-010 | Quintuplets |  | proposed |
@@ -972,3 +972,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P24-052 | Clap and count |  | proposed |
 | P24-053 | Clap and sing |  | proposed |
 | P24-054 | Independent pulse and melody |  | proposed |
+
+<!-- pilot -->
+## Twelve-pattern pilot
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P06-001 · Diatonic triads | [E002 · Diatonic triads in C major](examples/triads.json) | Intermediate | Awaiting teacher |
+| P01-001 · Major arpeggio | [E001 · C major arpeggio](examples/arpeggio.json) | Beginner | Awaiting teacher |
+| P01-002 · Minor arpeggio | [E013 · D minor arpeggio](examples/minor-arpeggio.json) | Beginner | Awaiting teacher |
+| P01-010 · Dominant seventh arpeggio | [E014 · G dominant seventh arpeggio](examples/dominant-seventh.json) | Intermediate | Awaiting teacher |
+| P02-005 · Alberti bass | [E008 · Alberti bass in D minor](examples/alberti.json) | Intermediate | Awaiting teacher |
+| P03-002 · Groups of three | [E015 · C major in groups of three](examples/groups-three.json) | Beginner | Awaiting teacher |
+| P03-003 · Groups of four | [E016 · C major in groups of four](examples/groups-four.json) | Intermediate | Awaiting teacher |
+| P04-002 · Scale in thirds | [E010 · G major in thirds](examples/thirds.json) | Intermediate | Awaiting teacher |
+| P05-003 · Five-note walk | [E017 · Five-note walk in C major](examples/walk.json) | Beginner | Awaiting teacher |
+| P07-001 · Diatonic sevenths | [E018 · Diatonic sevenths in C major](examples/sevenths.json) | Intermediate | Awaiting teacher |
+| P22-007 · Eighth-note triplets | [E019 · Four beats of eighth-note triplets](examples/triplets.json) | Beginner | Awaiting teacher |
+| P22-034 · Notes and rests | [E011 · Alternating eighths and rests](examples/rhythm.json) | Beginner | Awaiting teacher |
+<!-- /pilot -->

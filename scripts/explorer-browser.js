@@ -1,6 +1,8 @@
+import { build, preset } from '../explorer/model.js'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
 import { readFile } from 'node:fs/promises'
+import { pilot } from '../catalogue/index.js'
 import { generate } from '../src/index.js'
 const url = process.argv[2] ?? 'http://127.0.0.1:4173'
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM })
@@ -62,9 +64,9 @@ try {
     await choose('Texture', 'block')
     await p.waitForSelector('.notice')
     assert.equal(await p.locator('.tile-slot').count(), 0)
-    await p.locator('summary').click()
+    await p.locator('header summary').click()
     assert.ok(await button('Note·Tiles').isDisabled())
-    await p.locator('summary').click()
+    await p.locator('header summary').click()
     await choose('Pattern', 'alberti')
     await choose('Root', 'D')
     await choose('Chord', 'minor')
@@ -79,7 +81,7 @@ try {
     await ready(4)
     assert.match(await p.locator('.groups').textContent(), /Dm– A – F – A – D/)
     for (const label of ['Exercise JSON', 'MusicXML', 'Note·Tiles', 'Timed events']) {
-      await p.locator('summary').click()
+      await p.locator('header summary').click()
       const [file] = await Promise.all([p.waitForEvent('download'), button(label).click()])
       assert.match(file.suggestedFilename(), /_rev\./)
       const data = await readFile(await file.path(), 'utf8')
@@ -97,6 +99,38 @@ try {
     await p.waitForTimeout(1100)
     assert.equal(await button('Stop').count(), 1)
     await button('Stop').click()
+    const open = () => p.locator('.browse').click()
+    await open()
+    const results = p.locator('.results button')
+    assert.equal(await results.count(), 12)
+    await choose('Reference chord', 'Dm')
+    assert.equal(await results.count(), 3)
+    await choose('Chord relationship', 'focus')
+    assert.equal(await results.count(), 2)
+    assert.doesNotMatch(await p.locator('.results').textContent(), /Diatonic triads/)
+    await choose('Reference chord', '')
+    const search = p.getByRole('searchbox')
+    await search.fill('five fingers')
+    assert.equal(await results.count(), 1)
+    await search.fill('')
+    for (const [i, row] of pilot.entries()) {
+      if (i) await open()
+      await results.nth(i).click()
+      const expectedSlots = (reverse) => {
+        const { sheet, preview } = build({ ...preset(row), reverse })
+        return (sheet ?? preview).items.length
+      }
+      const count = row.reference.notes.filter((note) => note !== '-').length
+      await ready(count)
+      await p.waitForSelector('.tile-slot')
+      assert.equal(await p.locator('.tile-slot').count(), expectedSlots(false), row.name)
+      assert.ok((await p.locator('.track').textContent()).includes(row.id))
+      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width)
+      await flip.click()
+      await ready(count)
+      await p.waitForSelector('.tile-slot')
+      assert.equal(await p.locator('.tile-slot').count(), expectedSlots(true), row.name)
+    }
     assert.deepEqual(errors, [])
     console.log(width, 'passed')
     await p.close()

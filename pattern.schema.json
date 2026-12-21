@@ -156,7 +156,7 @@
           "const": "scale"
         },
         "starts": {
-          "const": "each-degree-once"
+          "enum": ["each-degree-once", "tonic-only"]
         },
         "overflow": {
           "const": "continue-up"

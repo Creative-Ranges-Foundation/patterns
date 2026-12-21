@@ -1,5 +1,6 @@
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
+import { pilot } from '../catalogue/index.js'
 import { staticTilePreview } from '../src/outputs.js'
 
 export const defaults = {
@@ -12,16 +13,29 @@ export const defaults = {
   block: false,
   reverse: false,
 }
+export const entries = Object.fromEntries(pilot.map((row) => [row.slug, row]))
 export const patterns = {
-  triads: 'Diatonic triads',
-  sevenths: 'Diatonic sevenths',
-  arpeggio: 'Arpeggio',
-  alberti: 'Alberti bass',
-  thirds: 'Scale in thirds',
+  ...Object.fromEntries(pilot.map((row) => [row.slug, row.name])),
   fourths: 'Scale in fourths',
-  three: 'Groups of three',
-  four: 'Groups of four',
-  pulse: 'Notes and rests',
+  other: 'Other arpeggios',
+}
+
+export function preset(row) {
+  const { pattern, exercise } = row.document
+  return normalize({
+    ...defaults,
+    pattern: row.slug,
+    key: (exercise.root ?? exercise.tonic ?? exercise.pitch).slice(0, -1),
+    scale: exercise.scale,
+    chord:
+      pattern.quality === 'any'
+        ? Object.keys(qualities).find(
+            (k) => exercise.chord === exercise.root.slice(0, -1) + qualities[k][1],
+          )
+        : pattern.quality,
+    rhythm: exercise.duration,
+    tempo: exercise.bpm,
+  })
 }
 export const scales = {
   major: 'Major',
@@ -52,17 +66,12 @@ export const rhythms = {
   'eighth-triplet': 'Eighth triplets',
   rests: 'Eighths + rests',
 }
-const sequences = {
-  thirds: ['P04-002', [0, 2]],
-  fourths: ['P04-003', [0, 3]],
-  three: ['P03-002', [0, 1, 2]],
-  four: ['P03-003', [0, 1, 2, 3]],
-}
 export const pretty = (name) => name.replace(/([A-G])b/g, '$1♭').replaceAll('#', '♯')
 export function choices(s) {
-  const stack = ['triads', 'sevenths'].includes(s.pattern)
-  const chord = ['arpeggio', 'alberti'].includes(s.pattern)
-  const pulse = s.pattern === 'pulse'
+  const rule = entries[s.pattern]?.document.pattern
+  const stack = rule?.operation === 'stack'
+  const chord = rule?.input === 'chord' || s.pattern === 'other'
+  const pulse = rule?.input === 'rhythm'
   const allowedScales = Object.fromEntries(
     Object.entries(scales).filter(([k]) => !stack || !k.endsWith('pentatonic')),
   )
@@ -71,10 +80,12 @@ export function choices(s) {
       .filter(([, v]) => s.pattern !== 'alberti' || v[2] < 5)
       .map(([k, v]) => [k, v[0]]),
   )
-  const triple = !s.block && ['triads', 'three'].includes(s.pattern)
+  const triple = !s.block && rule?.offsets?.length % 3 === 0
   const rhythm = Object.fromEntries(
-    Object.entries(rhythms).filter(
-      ([k]) => (triple || k !== 'eighth-triplet') && (!pulse || k !== 'rests'),
+    Object.entries(rhythms).filter(([k]) =>
+      s.pattern === 'triplets'
+        ? k === 'eighth-triplet'
+        : (triple || k !== 'eighth-triplet') && (!pulse || k !== 'rests'),
     ),
   )
   return { chord, pulse, stack, scale: allowedScales, quality, rhythm }
@@ -94,6 +105,12 @@ export function normalize(input) {
   if (Number.isInteger(+input.tempo) && +input.tempo >= 40 && +input.tempo <= 180) s.tempo = +input.tempo
   s.reverse = input.reverse === true || input.reverse === 'true'
   s.block = (input.block === true || input.block === 'true') && choices(s).stack
+  if (s.pattern === 'triplets') s.rhythm = 'eighth-triplet'
+  if (s.pattern === 'other' && !input.chord) s.chord = 'diminished'
+  if (s.pattern === 'minor' || s.pattern === 'dominant') s.chord = s.pattern
+  if (s.pattern === 'other' || s.pattern === 'arpeggio') {
+    s.pattern = pilot.find((row) => row.document.pattern.quality === s.chord)?.slug ?? 'other'
+  }
   const allowed = choices(s)
   if (!allowed.scale[s.scale]) s.scale = 'major'
   if (!allowed.quality[s.chord]) s.chord = 'major'
@@ -135,46 +152,56 @@ export function build(s) {
     duration: s.rhythm === 'rests' ? 'eighth' : s.rhythm,
     texture: s.block ? 'block' : 'broken',
   }
-  let pattern
-  const cell = { id: 'P22-034', input: 'rhythm', operation: 'pulse', steps: ['hit', 'rest'] }
+  const source = entries[s.pattern]?.document
+  let pattern = source?.pattern
   if (pulse) {
-    pattern = cell
-    Object.assign(exercise, { pitch: root, cycles: 4 })
+    Object.assign(exercise, { pitch: root, cycles: source.exercise.cycles })
   } else if (chord) {
     const [label, suffix, n] = qualities[s.chord]
-    exercise.title += ' ' + label
     Object.assign(exercise, { root, chord: s.key + suffix })
-    const alberti = s.pattern === 'alberti'
-    pattern = {
-      id: alberti ? 'P02-005' : 'P01-' + String(n).padStart(3, '0'),
-      input: 'chord',
-      operation: 'chord-tones',
-      quality: alberti ? 'any' : s.chord,
-      positions: alberti ? [1, 3, 2, 3] : [1, 2, 3, n > 4 ? 4 : 1],
-      octaveOffsets: [0, 0, 0, +(!alberti && n <= 4)],
-    }
+    if (!pattern) {
+      pattern = {
+        id: 'P01-' + String(n).padStart(3, '0'),
+        input: 'chord',
+        operation: 'chord-tones',
+        quality: s.chord,
+        positions: [1, 2, 3, n > 4 ? 4 : 1],
+        octaveOffsets: [0, 0, 0, +(n <= 4)],
+      }
+      exercise.title = label + ' arpeggio · ' + pretty(s.key)
+    } else if (pattern.quality === 'any') exercise.title += ' ' + label
   } else {
-    const [id, offsets] = stack
-      ? s.pattern === 'triads'
-        ? ['P06-001', [0, 2, 4]]
-        : ['P07-001', [0, 2, 4, 6]]
-      : sequences[s.pattern]
-    pattern = {
-      id,
+    pattern ??= {
+      id: 'P04-003',
       input: 'scale',
-      operation: stack ? 'stack' : 'sequence',
-      offsets,
+      operation: 'sequence',
+      offsets: [0, 3],
       starts: 'each-degree-once',
       overflow: 'continue-up',
     }
     Object.assign(exercise, { tonic: root, scale: s.scale })
+    if (s.pattern === 'thirds' && s.scale.endsWith('pentatonic'))
+      exercise.title = 'Pentatonic skips · ' + pretty(s.key)
     exercise.title += ' ' + scales[s.scale]
   }
-  if (s.rhythm === 'rests') exercise.rhythm = cell
-  const count = s.block ? 1 : (pattern.offsets?.length ?? 4)
-  if (s.rhythm === 'eighth-triplet') exercise.meter = [s.scale.endsWith('pentatonic') ? 5 : 7, 4]
+  if (s.rhythm === 'rests')
+    exercise.rhythm = { ...entries.pulse.document.pattern, steps: ['hit', 'rest'] }
+  const count = s.block ? 1 : pattern.starts === 'tonic-only' ? 3 : (pattern.offsets?.length ?? 4)
+  if (s.rhythm === 'eighth-triplet' && !pulse)
+    exercise.meter = [pattern.starts === 'tonic-only' ? 3 : s.scale.endsWith('pentatonic') ? 5 : 7, 4]
   else if (!s.block && !pulse)
     exercise.meter = [count, { half: 2, quarter: 4, eighth: 8, '16th': 8, rests: 4 }[s.rhythm]]
+  if (source) {
+    const ref = source.exercise
+    if (
+      ['root', 'tonic', 'pitch', 'scale', 'chord', 'bpm', 'duration', 'texture'].every(
+        (k) => exercise[k] === ref[k],
+      ) &&
+      !exercise.rhythm
+    ) {
+      Object.assign(exercise, ref)
+    }
+  }
   if (s.reverse) {
     exercise.reverse = true
     exercise.title += ' · Reverse'

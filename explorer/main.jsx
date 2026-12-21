@@ -22,7 +22,18 @@ import '@fontsource-variable/space-grotesk'
 import 'pepperscore/style.css'
 import 'crftiles/style.css'
 import './style.css'
-import { patterns, choices, defaults, normalize, build, pretty, keysFor } from './model.js'
+import { Pilot, TeachingNote } from './Pilot.jsx'
+import {
+  entries,
+  preset,
+  patterns,
+  choices,
+  defaults,
+  normalize,
+  build,
+  pretty,
+  keysFor,
+} from './model.js'
 import { usePlayback } from './playback.js'
 
 const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.PepperScore })))
@@ -215,8 +226,14 @@ function App() {
     }
   }
   const groups = Array.from(new Set(result?.score.events.map((e) => e.group)))
+  function choose(k, v) {
+    if (k === 'pattern' && entries[v]) return change(preset(entries[v]))
+    if (k === 'pattern' && v === 'other') return change({ pattern: v, chord: 'diminished' })
+    if (k === 'chord' && s.pattern !== 'alberti') return change({ pattern: 'arpeggio', chord: v })
+    change({ [k]: v })
+  }
   const field = (label, k, items) => (
-    <Field label={label} value={s[k]} options={items} onChange={(v) => change({ [k]: v })} />
+    <Field label={label} value={s[k]} options={items} onChange={(v) => choose(k, v)} />
   )
   return (
     <>
@@ -241,6 +258,7 @@ function App() {
       <main className="wrap">
         <div className="headline">
           <h1>Pattern Explorer</h1>
+          <Pilot select={change} />
           <button className="reset" onClick={() => change(defaults)}>
             <RotateCcw size={15} /> Reset
           </button>
@@ -305,6 +323,10 @@ function App() {
             </div>
           </div>
         </section>
+        <TeachingNote
+          row={s.pattern === 'thirds' && s.scale.endsWith('pentatonic') ? null : entries[s.pattern]}
+          restore={change}
+        />
         {error ? (
           <p role="alert">{error}</p>
         ) : (

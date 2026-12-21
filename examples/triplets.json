@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-007",
+    "input": "rhythm",
+    "operation": "pulse",
+    "steps": [
+      "hit",
+      "hit",
+      "hit"
+    ]
+  },
+  "exercise": {
+    "id": "E019",
+    "title": "Four beats of eighth-note triplets",
+    "bpm": 80,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "eighth-triplet",
+    "texture": "broken",
+    "pitch": "C4",
+    "cycles": 4
+  }
+}
