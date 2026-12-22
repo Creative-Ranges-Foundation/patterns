@@ -20,11 +20,23 @@ function harmonyXML({ root, kind }) {
   return `<harmony><root><root-step>${root.step}</root-step>${alter}</root>${content}</harmony>`
 }
 
-function noteXML(pitch, index, duration, type, phase) {
+function noteXML(pitch, index, event, type, phase) {
+  const { duration, value, tie, accent, tuplet } = event
   const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
   const sound = pitch
     ? `<pitch><step>${pitch.step}</step>${alter}<octave>${pitch.octave}</octave></pitch>`
     : '<rest/>'
+  if (value) {
+    const triple = value.includes('triplet') || value.startsWith('swing')
+    const name =
+      { 'swing-long': 'quarter', 'swing-short': 'eighth', 'dotted-eighth': 'eighth' }[value] ??
+      value.replace('-triplet', '')
+    const marks =
+      (tie ? `<tied type="${tie}"/>` : '') +
+      (!index && tuplet ? `<tuplet type="${tuplet}"/>` : '') +
+      (!index && accent ? '<articulations><accent/></articulations>' : '')
+    return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tie ? `<tie type="${tie}"/>` : ''}<type>${name}</type>${value === 'dotted-eighth' ? '<dot/>' : ''}${triple ? '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>' : ''}${marks ? `<notations>${marks}</notations>` : ''}</note>`
+  }
   let timing = ''
   if (type === 'eighth-triplet') {
     type = 'eighth'
@@ -52,7 +64,7 @@ export function musicXML({ exercise, events, fifths, bar, ticksPerQuarter }) {
   ]
   for (const [i, e] of events.entries()) {
     if (e.onset % bar === 0) {
-      const partial = events.length * e.duration - e.onset < bar
+      const partial = events.at(-1).onset + events.at(-1).duration - e.onset < bar
       lines.push(`    <measure number="${1 + e.onset / bar}"${partial ? ' implicit="yes"' : ''}>`)
       if (!i)
         lines.push(
@@ -62,7 +74,7 @@ export function musicXML({ exercise, events, fifths, bar, ticksPerQuarter }) {
     }
     if (e.harmony) lines.push('      ' + harmonyXML(e.harmony))
     const voices = e.pitches.length ? e.pitches : [null]
-    voices.forEach((p, j) => lines.push('      ' + noteXML(p, j, e.duration, duration, i % 3)))
+    voices.forEach((p, j) => lines.push('      ' + noteXML(p, j, e, duration, i % 3)))
     if ((e.onset + e.duration) % bar === 0 || i === events.length - 1) lines.push('    </measure>')
   }
   return [...lines, '  </part>', '</score-partwise>', ''].join('\n')
@@ -85,7 +97,9 @@ export function staticTilePreview(score) {
 }
 
 function tileDocument({ events, exercise, root, ticksPerQuarter }, visualOnly) {
-  const bpm = (exercise.bpm * ticksPerQuarter) / events[0].duration
+  if (!visualOnly && events.some((e) => e.duration !== events[0].duration || e.tie || e.accent))
+    throw new UnsupportedTilesError('Native tiles cannot preserve mixed durations, ties or accents')
+  const bpm = visualOnly ? exercise.bpm : (exercise.bpm * ticksPerQuarter) / events[0].duration
   if (!Number.isInteger(bpm) || bpm < 20 || bpm > 300)
     throw new UnsupportedTilesError('Unsupported tile tempo')
   const items = []

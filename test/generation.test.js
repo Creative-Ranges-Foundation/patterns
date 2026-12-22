@@ -237,3 +237,55 @@ test('tonic cells preserve the target register and compound interval spelling', 
   assert.throws(() => make('wave2/p10-010', {}, { degrees: ['b0', '7', '1'] }), TypeError)
   assert.throws(() => make('wave2/p10-010', { scale: 'major' }), TypeError)
 })
+
+test('swing and dotted overlays reverse both pitches and durations', () => {
+  for (const [id, ticks] of [
+    ['014', [8, 4, 8, 4]],
+    ['018', [9, 3, 9, 3]],
+  ]) {
+    const rhythm = read('wave3/p22-' + id).pattern
+    const f = make('arpeggio', { rhythm })
+    const r = make('arpeggio', { rhythm, reverse: true })
+    assert.deepEqual(
+      f.events.map((e) => e.duration),
+      ticks,
+    )
+    assert.deepEqual(
+      r.events.map((e) => e.duration),
+      [...ticks].reverse(),
+    )
+    assert.deepEqual(pitches(r), pitches(f).reverse())
+    assert.equal(r.occurrences[0].duration, 24)
+    assert.throws(() => tiles(f), /mixed durations/)
+    assert.equal(musicXML(f).match(id === '014' ? /<tuplet type="start"/g : /<dot\/>/g).length, 2)
+  }
+})
+test('ties sustain the same attack and accents follow reversed pulses', () => {
+  const rhythm = read('wave3/p22-029').pattern
+  for (const reverse of [false, true]) {
+    const score = make('triads', { rhythm, reverse })
+    assert.deepEqual(
+      score.events.slice(0, 4).map((e) => e.tie),
+      [undefined, 'start', 'stop', undefined],
+    )
+    assert.deepEqual(score.events[1].pitches, score.events[2].pitches)
+    assert.equal(musicXML(score).match(/<tied type="stop"/g).length, 7)
+    const accents = make('wave3/p22-040', { reverse })
+    assert.deepEqual(
+      accents.events.filter((e) => e.accent).map((e) => e.onset),
+      reverse ? [6, 24, 42] : [0, 18, 36],
+    )
+    assert.equal(musicXML(accents).match(/<accent\/>/g).length, 3)
+  }
+})
+test('malformed rhythms fail before export', () => {
+  for (const steps of [
+    [{ value: 'eighth', rest: true }],
+    [{ value: 'quarter', tie: true }],
+    [{ value: 'swing-long' }],
+    [{ value: '16th-triplet' }],
+    [{ value: 'quarter', rest: true, accent: true }],
+  ])
+    assert.throws(() => make('wave3/p22-003', {}, { steps }), /Invalid|Incomplete|hit count/)
+  assert.throws(() => make('wave3/p22-001', { meter: [3, 4] }), /barline/)
+})

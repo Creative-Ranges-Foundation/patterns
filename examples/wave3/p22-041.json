@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-041",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "eighth",
+        "accent": true
+      },
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "eighth",
+        "accent": true
+      },
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "eighth",
+        "accent": true
+      },
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "eighth"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E158",
+    "title": "Accents in 3+2+3 · C",
+    "pitch": "C4",
+    "cycles": 1,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-031",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "16th",
+        "rest": true
+      },
+      {
+        "value": "16th"
+      },
+      {
+        "value": "16th",
+        "rest": true
+      },
+      {
+        "value": "16th"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E156",
+    "title": "Offbeat sixteenths · C",
+    "pitch": "C4",
+    "cycles": 4,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

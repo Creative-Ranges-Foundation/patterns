@@ -8,6 +8,14 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 3
+
+Choose **Pattern library → Wave 3 · Rhythm** for 25 rhythm exercises. The [23 additions](LEDGER.md#wave-3-additions) and two pilot rhythms bring the library to 151 patterns. Try [swung eighths](examples/wave3/p22-014.json), [ties across the beat](examples/wave3/p22-029.json) or [3+3+2 accents](examples/wave3/p22-040.json). Flip the passage to hear the durations and attacks in reverse.
+
+To practise a melody with a different rhythm, select a major arpeggio and choose **Swung eighths** under **Rhythm**. Try **Tied eighths across the beat** on diatonic triads. The menu lists cells that fit each group of notes.
+
+Run `npm run wave3` for the 25-pattern review pack. All 50 versions have MusicXML and timed events. The 22 uniform versions also have native Note·Tiles. Mixed durations, accents and ties use score playback with a visual guide and a notice in the pack. Teacher review is pending.
+
 ## Wave 2
 
 Open **Pattern library → Wave 2** to browse [36 new exercises](LEDGER.md#wave-2) in the 128-pattern library. Choose a family or search for a formula such as `1235`. Use the flip button to practise the passage backwards.
@@ -59,7 +67,7 @@ Start with the seven diatonic triads of C major. Select a different key or scale
 
 ### Explorer verification
 
-Run `npm test` for generator and selector tests. After building, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`. In another terminal run `npx playwright install chromium` if needed and `npm run test:explorer`. Set CHROMIUM to a local executable to use an installed browser, or pass another preview URL after `--`. The browser test checks both viewers, playback highlights, looping, unavailable sheets, downloads and URL restoration at desktop and phone widths. It does not check physical audio quality.
+Run `npm test` for generator and selector tests. After building, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`. In another terminal run `npx playwright install chromium` if needed and `npm run test:explorer`. Set CHROMIUM to a local executable to use an installed browser, or pass another preview URL after `--`. The browser test checks both viewers, playback highlights, looping, unavailable sheets, downloads and URL restoration at desktop and phone widths. Run `node scripts/check-rhythm-playback.js` with the same optional URL to check Web Audio attack times for swing and ties. These checks do not assess physical audio quality.
 
 ## Generate an exercise
 

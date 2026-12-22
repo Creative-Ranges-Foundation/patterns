@@ -154,12 +154,14 @@ function Preview({ result, player }) {
       <section className="panel" ref={tilesPane}>
         <h2>
           <LayoutGrid />
-          Note·Tiles <small>{sheet ? sheet.bpm + ' pulses/min' : 'Unavailable'}</small>
+          Note·Tiles{' '}
+          <small>
+            {result.preview ? 'Visual guide' : sheet ? sheet.bpm + ' pulses/min' : 'Unavailable'}
+          </small>
         </h2>
         {result.preview && (
           <p className="tile-guide">
-            Pitch guide only. Playback uses the score because Note·Tiles cannot preserve every octave.
-            Tile export is unavailable.
+            Pitch guide only. Playback follows the score. {reason}. Tile export is unavailable.
           </p>
         )}
         {sheet ? (

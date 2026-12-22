@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-018",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "dotted-eighth"
+      },
+      {
+        "value": "16th"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E145",
+    "title": "Dotted eighth and sixteenth · C",
+    "pitch": "C4",
+    "cycles": 4,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

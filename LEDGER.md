@@ -789,37 +789,37 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P22-001 | Whole |  | proposed |
-| P22-002 | Half |  | proposed |
-| P22-003 | Quarter |  | proposed |
-| P22-004 | Eighth |  | proposed |
-| P22-005 | Sixteenth |  | proposed |
+| P22-001 | Whole |  | [example](examples/wave3/p22-001.json) |
+| P22-002 | Half |  | [example](examples/wave3/p22-002.json) |
+| P22-003 | Quarter |  | [example](examples/wave3/p22-003.json) |
+| P22-004 | Eighth |  | [example](examples/wave3/p22-004.json) |
+| P22-005 | Sixteenth |  | [example](examples/wave3/p22-005.json) |
 | P22-006 | Thirty-second |  | proposed |
 | P22-007 | Eighth triplets |  | [example](examples/triplets.json) |
-| P22-008 | Quarter triplets |  | proposed |
-| P22-009 | Sixteenth triplets |  | proposed |
+| P22-008 | Quarter triplets |  | [example](examples/wave3/p22-008.json) |
+| P22-009 | Sixteenth triplets |  | [example](examples/wave3/p22-009.json) |
 | P22-010 | Quintuplets |  | proposed |
 | P22-011 | Sextuplets |  | proposed |
 | P22-012 | Septuplets |  | proposed |
 | P22-013 | Straight eighths |  | proposed |
-| P22-014 | Swung eighths |  | proposed |
-| P22-015 | Shuffle |  | proposed |
+| P22-014 | Swung eighths |  | [example](examples/wave3/p22-014.json) |
+| P22-015 | Shuffle |  | [example](examples/wave3/p22-015.json) |
 | P22-016 | Long short |  | proposed |
 | P22-017 | Short long |  | proposed |
-| P22-018 | Dotted eighth sixteenth |  | proposed |
-| P22-019 | Sixteenth dotted eighth |  | proposed |
-| P22-020 | Eighth two sixteenths |  | proposed |
-| P22-021 | Two sixteenths eighth |  | proposed |
-| P22-022 | Sixteenth eighth sixteenth |  | proposed |
-| P22-023 | Quarter two eighths |  | proposed |
-| P22-024 | Two eighths quarter |  | proposed |
-| P22-025 | Eighth quarter eighth |  | proposed |
-| P22-026 | Eighth quarter quarter eighth |  | proposed |
+| P22-018 | Dotted eighth sixteenth |  | [example](examples/wave3/p22-018.json) |
+| P22-019 | Sixteenth dotted eighth |  | [example](examples/wave3/p22-019.json) |
+| P22-020 | Eighth two sixteenths |  | [example](examples/wave3/p22-020.json) |
+| P22-021 | Two sixteenths eighth |  | [example](examples/wave3/p22-021.json) |
+| P22-022 | Sixteenth eighth sixteenth |  | [example](examples/wave3/p22-022.json) |
+| P22-023 | Quarter two eighths |  | [example](examples/wave3/p22-023.json) |
+| P22-024 | Two eighths quarter |  | [example](examples/wave3/p22-024.json) |
+| P22-025 | Eighth quarter eighth |  | [example](examples/wave3/p22-025.json) |
+| P22-026 | Eighth quarter quarter eighth |  | [example](examples/wave3/p22-026.json) |
 | P22-027 | Gallop |  | proposed |
 | P22-028 | Reverse gallop |  | proposed |
-| P22-029 | Ties |  | proposed |
-| P22-030 | Offbeat eighths |  | proposed |
-| P22-031 | Offbeat sixteenths |  | proposed |
+| P22-029 | Ties |  | [example](examples/wave3/p22-029.json) |
+| P22-030 | Offbeat eighths |  | [example](examples/wave3/p22-030.json) |
+| P22-031 | Offbeat sixteenths |  | [example](examples/wave3/p22-031.json) |
 | P22-032 | Anticipation |  | proposed |
 | P22-033 | Delay |  | proposed |
 | P22-034 | Notes and rests |  | [example](examples/rhythm.json) |
@@ -828,8 +828,8 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P22-037 | Groups of four |  | proposed |
 | P22-038 | Groups of five |  | proposed |
 | P22-039 | Groups of seven |  | proposed |
-| P22-040 | 3+3+2 |  | proposed |
-| P22-041 | 3+2+3 |  | proposed |
+| P22-040 | 3+3+2 |  | [example](examples/wave3/p22-040.json) |
+| P22-041 | 3+2+3 |  | [example](examples/wave3/p22-041.json) |
 | P22-042 | 2+3+3 |  | proposed |
 | P22-043 | 2+2+3 |  | proposed |
 | P22-044 | 3+2+2 |  | proposed |
@@ -1116,4 +1116,32 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P11-012 · Minor pentatonic digital cell | [E133 · Minor pentatonic digital cell · C](examples/wave2/p11-012.json) | Intermediate | Awaiting teacher |
 | P11-013 · Quartal digital cell | [E134 · Quartal digital cell · C](examples/wave2/p11-013.json) | Intermediate | Awaiting teacher |
 | P11-014 · Suspended digital cell | [E135 · Suspended digital cell · C](examples/wave2/p11-014.json) | Intermediate | Awaiting teacher |
+
+## Wave 3 additions
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P22-001 · Whole note | [E136 · Whole note · C](examples/wave3/p22-001.json) | Beginner | Awaiting teacher |
+| P22-002 · Half notes | [E137 · Half notes · C](examples/wave3/p22-002.json) | Beginner | Awaiting teacher |
+| P22-003 · Quarter notes | [E138 · Quarter notes · C](examples/wave3/p22-003.json) | Beginner | Awaiting teacher |
+| P22-004 · Eighth notes | [E139 · Eighth notes · C](examples/wave3/p22-004.json) | Beginner | Awaiting teacher |
+| P22-005 · Sixteenth notes | [E140 · Sixteenth notes · C](examples/wave3/p22-005.json) | Beginner | Awaiting teacher |
+| P22-008 · Quarter-note triplets | [E141 · Quarter-note triplets · C](examples/wave3/p22-008.json) | Intermediate | Awaiting teacher |
+| P22-009 · Sixteenth-note triplets | [E142 · Sixteenth-note triplets · C](examples/wave3/p22-009.json) | Intermediate | Awaiting teacher |
+| P22-014 · Swung eighths | [E143 · Swung eighths · C](examples/wave3/p22-014.json) | Intermediate | Awaiting teacher |
+| P22-015 · Shuffle with backbeat | [E144 · Shuffle with backbeat · C](examples/wave3/p22-015.json) | Intermediate | Awaiting teacher |
+| P22-018 · Dotted eighth and sixteenth | [E145 · Dotted eighth and sixteenth · C](examples/wave3/p22-018.json) | Intermediate | Awaiting teacher |
+| P22-019 · Sixteenth and dotted eighth | [E146 · Sixteenth and dotted eighth · C](examples/wave3/p22-019.json) | Intermediate | Awaiting teacher |
+| P22-020 · Eighth and two sixteenths | [E147 · Eighth and two sixteenths · C](examples/wave3/p22-020.json) | Intermediate | Awaiting teacher |
+| P22-021 · Two sixteenths and an eighth | [E148 · Two sixteenths and an eighth · C](examples/wave3/p22-021.json) | Intermediate | Awaiting teacher |
+| P22-022 · Sixteenth, eighth, sixteenth | [E149 · Sixteenth, eighth, sixteenth · C](examples/wave3/p22-022.json) | Intermediate | Awaiting teacher |
+| P22-023 · Quarter and two eighths | [E150 · Quarter and two eighths · C](examples/wave3/p22-023.json) | Beginner | Awaiting teacher |
+| P22-024 · Two eighths and a quarter | [E151 · Two eighths and a quarter · C](examples/wave3/p22-024.json) | Beginner | Awaiting teacher |
+| P22-025 · Eighth, quarter, eighth | [E152 · Eighth, quarter, eighth · C](examples/wave3/p22-025.json) | Intermediate | Awaiting teacher |
+| P22-026 · Eighth, two quarters, eighth | [E153 · Eighth, two quarters, eighth · C](examples/wave3/p22-026.json) | Intermediate | Awaiting teacher |
+| P22-029 · Tied eighths across the beat | [E154 · Tied eighths across the beat · C](examples/wave3/p22-029.json) | Intermediate | Awaiting teacher |
+| P22-030 · Offbeat eighths | [E155 · Offbeat eighths · C](examples/wave3/p22-030.json) | Beginner | Awaiting teacher |
+| P22-031 · Offbeat sixteenths | [E156 · Offbeat sixteenths · C](examples/wave3/p22-031.json) | Intermediate | Awaiting teacher |
+| P22-040 · Accents in 3+3+2 | [E157 · Accents in 3+3+2 · C](examples/wave3/p22-040.json) | Intermediate | Awaiting teacher |
+| P22-041 · Accents in 3+2+3 | [E158 · Accents in 3+2+3 · C](examples/wave3/p22-041.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

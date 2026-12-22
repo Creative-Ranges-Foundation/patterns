@@ -33,3 +33,7 @@ E020–E099 are listed with the corresponding pattern IDs in the [generated refe
 ## Wave 2
 
 [E100–E135](LEDGER.md#wave-2) have [independent pitch and timing references](catalogue/wave2.json). E101 uses D minor pentatonic so all four-note groups fit the native tile range. E006 remains a separate guitar exercise with picking and backing requirements. Try E125 in C to hear D♭4, B3, C4, then flip it to hear C4, B3, D♭4.
+
+## Wave 3
+
+[E136–E158](LEDGER.md#wave-3-additions) join E011 and E019 in the 25-pattern rhythm pack. Each new reference is one bar on C4. E153 uses 3/4 and the others use 4/4. The [catalogue](catalogue/wave3.json) records the duration of each written note or rest in ticks. For E154 listen for three attacks per two beats, including a sustained sound across the beat. For E157 and E158 check that the accents move while the eighth notes remain even.

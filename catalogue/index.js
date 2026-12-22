@@ -2,7 +2,8 @@
 import added from './wave1.json' with {type:'json'}
 import original from './pilot.json' with {type:'json'}
 import second from './wave2.json' with {type:'json'}
-const records = [...original,...added,...second]
+import third from './wave3.json' with {type:'json'}
+const records = [...original,...added,...second,...third]
 import example0 from '../examples/triads.json' with {type:'json'}
 import example1 from '../examples/arpeggio.json' with {type:'json'}
 import example2 from '../examples/minor-arpeggio.json' with {type:'json'}
@@ -131,9 +132,33 @@ import example124 from '../examples/wave2/p11-011.json' with {type:'json'}
 import example125 from '../examples/wave2/p11-012.json' with {type:'json'}
 import example126 from '../examples/wave2/p11-013.json' with {type:'json'}
 import example127 from '../examples/wave2/p11-014.json' with {type:'json'}
-const examples = [example0, example1, example2, example3, example4, example5, example6, example7, example8, example9, example10, example11, example12, example13, example14, example15, example16, example17, example18, example19, example20, example21, example22, example23, example24, example25, example26, example27, example28, example29, example30, example31, example32, example33, example34, example35, example36, example37, example38, example39, example40, example41, example42, example43, example44, example45, example46, example47, example48, example49, example50, example51, example52, example53, example54, example55, example56, example57, example58, example59, example60, example61, example62, example63, example64, example65, example66, example67, example68, example69, example70, example71, example72, example73, example74, example75, example76, example77, example78, example79, example80, example81, example82, example83, example84, example85, example86, example87, example88, example89, example90, example91, example92, example93, example94, example95, example96, example97, example98, example99, example100, example101, example102, example103, example104, example105, example106, example107, example108, example109, example110, example111, example112, example113, example114, example115, example116, example117, example118, example119, example120, example121, example122, example123, example124, example125, example126, example127]
+import example128 from '../examples/wave3/p22-001.json' with {type:'json'}
+import example129 from '../examples/wave3/p22-002.json' with {type:'json'}
+import example130 from '../examples/wave3/p22-003.json' with {type:'json'}
+import example131 from '../examples/wave3/p22-004.json' with {type:'json'}
+import example132 from '../examples/wave3/p22-005.json' with {type:'json'}
+import example133 from '../examples/wave3/p22-008.json' with {type:'json'}
+import example134 from '../examples/wave3/p22-009.json' with {type:'json'}
+import example135 from '../examples/wave3/p22-014.json' with {type:'json'}
+import example136 from '../examples/wave3/p22-015.json' with {type:'json'}
+import example137 from '../examples/wave3/p22-018.json' with {type:'json'}
+import example138 from '../examples/wave3/p22-019.json' with {type:'json'}
+import example139 from '../examples/wave3/p22-020.json' with {type:'json'}
+import example140 from '../examples/wave3/p22-021.json' with {type:'json'}
+import example141 from '../examples/wave3/p22-022.json' with {type:'json'}
+import example142 from '../examples/wave3/p22-023.json' with {type:'json'}
+import example143 from '../examples/wave3/p22-024.json' with {type:'json'}
+import example144 from '../examples/wave3/p22-025.json' with {type:'json'}
+import example145 from '../examples/wave3/p22-026.json' with {type:'json'}
+import example146 from '../examples/wave3/p22-029.json' with {type:'json'}
+import example147 from '../examples/wave3/p22-030.json' with {type:'json'}
+import example148 from '../examples/wave3/p22-031.json' with {type:'json'}
+import example149 from '../examples/wave3/p22-040.json' with {type:'json'}
+import example150 from '../examples/wave3/p22-041.json' with {type:'json'}
+const examples = [example0, example1, example2, example3, example4, example5, example6, example7, example8, example9, example10, example11, example12, example13, example14, example15, example16, example17, example18, example19, example20, example21, example22, example23, example24, example25, example26, example27, example28, example29, example30, example31, example32, example33, example34, example35, example36, example37, example38, example39, example40, example41, example42, example43, example44, example45, example46, example47, example48, example49, example50, example51, example52, example53, example54, example55, example56, example57, example58, example59, example60, example61, example62, example63, example64, example65, example66, example67, example68, example69, example70, example71, example72, example73, example74, example75, example76, example77, example78, example79, example80, example81, example82, example83, example84, example85, example86, example87, example88, example89, example90, example91, example92, example93, example94, example95, example96, example97, example98, example99, example100, example101, example102, example103, example104, example105, example106, example107, example108, example109, example110, example111, example112, example113, example114, example115, example116, example117, example118, example119, example120, example121, example122, example123, example124, example125, example126, example127, example128, example129, example130, example131, example132, example133, example134, example135, example136, example137, example138, example139, example140, example141, example142, example143, example144, example145, example146, example147, example148, example149, example150]
 export const catalogue = records.map((row,i)=>({...row,document:examples[i]}))
 export const pilot = catalogue.slice(0,original.length)
 export const wave1Additions = catalogue.slice(original.length, original.length + added.length)
-export const wave2 = catalogue.slice(original.length + added.length)
+export const wave2 = catalogue.slice(original.length + added.length, original.length + added.length + second.length)
+export const wave3 = catalogue.filter(row=>row.id.startsWith('P22-'))
 export const wave1 = catalogue.filter(row=>/^P0[1-6]-/.test(row.id))

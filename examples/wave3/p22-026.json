@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-026",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "quarter"
+      },
+      {
+        "value": "quarter"
+      },
+      {
+        "value": "eighth"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E153",
+    "title": "Eighth, two quarters, eighth · C",
+    "pitch": "C4",
+    "cycles": 1,
+    "meter": [
+      3,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

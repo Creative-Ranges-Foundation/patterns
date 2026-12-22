@@ -1,3 +1,4 @@
+import { timedCell, timedEvents } from './rhythm.js'
 import Ajv from 'ajv'
 import schema from '../pattern.schema.json' with { type: 'json' }
 import { material } from './music.js'
@@ -28,9 +29,13 @@ export function generate(document) {
   if (/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF\p{Cs}]/u.test(exercise.title))
     throw new Error('Invalid XML character in title')
   const { root, fifths, groups } = material(pattern, exercise)
+  const rhythm = pattern.input === 'rhythm' ? pattern : exercise.rhythm
+  const cell = rhythm?.operation === 'timed' ? timedCell(rhythm.steps, exercise.reverse) : null
+  if (cell && exercise.duration !== 'quarter') throw new Error('Timed rhythms use a quarter-note unit')
+  let cursor = 0
   const duration = ticks[exercise.duration]
   const bar = (exercise.meter[0] * 48) / exercise.meter[1]
-  if (bar % duration || (exercise.duration === 'eighth-triplet' && bar % 12))
+  if ((!cell && bar % duration) || (exercise.duration === 'eighth-triplet' && bar % 12))
     throw new Error('Pulse must divide the bar into complete beats')
   const events = []
   const occurrences = []
@@ -40,24 +45,32 @@ export function generate(document) {
     : groups.entries()) {
     if (block && new Set(notes.map((n) => n.midi)).size !== notes.length)
       throw new Error('Duplicate pitch in block chord')
-    const attacks = applyRhythm(block ? [notes] : notes.map((n) => (n ? [n] : [])), exercise.rhythm)
+    const source = block ? [notes] : notes.map((n) => (n ? [n] : []))
+    const attacks = cell ? source : applyRhythm(source, exercise.rhythm)
     if (exercise.reverse) attacks.reverse()
-    const onset = events.length * duration
+    const pulses = cell ? timedEvents(cell, attacks) : attacks.map((pitches) => ({ pitches, duration }))
+    const onset = cursor
     if (chord)
       occurrences.push({
         degree: i + 1,
         chord: chord.symbol,
         onset,
-        duration: attacks.length * duration,
+        duration: pulses.reduce((n, e) => n + e.duration, 0),
       })
-    for (const [j, pitches] of attacks.entries()) {
+    for (const [j, pulse] of pulses.entries()) {
+      if (
+        (cursor % bar) + pulse.duration > bar ||
+        (pulse.tuplet === 'start' &&
+          (cursor % bar) + (pulse.value.startsWith('swing') ? 12 : pulse.duration * 3) > bar)
+      )
+        throw new Error('Rhythm crosses a barline')
       events.push({
         group: i + 1,
-        onset: events.length * duration,
-        duration,
-        pitches,
+        onset: cursor,
+        ...pulse,
         ...(j === 0 && chord ? { harmony: chord } : {}),
       })
+      cursor += pulse.duration
     }
   }
   if (exercise.duration === 'eighth-triplet' && events.length % 3) throw new Error('Incomplete triplet')

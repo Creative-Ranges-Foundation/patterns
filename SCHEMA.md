@@ -12,6 +12,7 @@ Each rule has a stable ledger ID. Keep the ID when changing the key, tempo or ex
 | tonic | degrees | Spell a melodic cell relative to a single tonic | [Chromatic enclosure](examples/wave2/p10-010.json) |
 | scale | stack | Start on each degree once and stack zero-based offsets 0,2,4 or 0,2,4,6. Derive chord identities from the spelled intervals | [Diatonic triads](examples/triads.json) |
 | scale | sequence | Apply ordered zero-based offsets at each degree, or use `starts: "tonic-only"` to play the [five-note walk](examples/walk.json) once. This does not assert harmony | [Thirds](examples/thirds.json) |
+| rhythm | timed | Repeat a cell with per-step durations, rests, ties and accents | [Shuffle](examples/wave3/p22-015.json) |
 | rhythm | pulse | Repeat a grid of hit and rest steps on a reference pitch | [Rhythm cell](examples/rhythm.json) |
 
 A chord position of 3 means the fifth of a triad. A scale offset of 3 means the fourth member starting from the current degree. For a pentatonic sequence the octave repeats after five members. Stacks require seven degrees.
@@ -22,7 +23,7 @@ Supply an ID, title, quarter-note bpm, meter pair, duration and texture. Use sci
 
 Use broken to play tones in order and block for simultaneous notes. For a standalone rhythm, choose a pitch and cycle count. To combine patterns, supply a rhythm rule in exercise.rhythm as in [E012](examples/with-rests.json). Each hit consumes one attack. Repeat complete cells within each group. A cell must include a hit and fit without splitting across groups. The group starts on its first pulse, including any leading rest.
 
-The time unit is 12 ticks per quarter note. Pulses may be half, quarter, eighth, 16th or eighth-triplet. One pulse size applies throughout. Pulses must divide the bar and triplets must be complete. A short final measure ends with the exercise. V1 does not split notes across barlines, mix durations or combine independent parts.
+The time unit is 12 ticks per quarter note. Uniform pulses may be half, quarter, eighth, 16th or eighth-triplet. Timed cells override the uniform grid. Pulses must divide the bar and triplets must be complete. A short final measure ends with the exercise. A note or tuplet must fit within a measure. Independent parts remain out of scope.
 
 ## Read the result
 
@@ -57,3 +58,11 @@ A sequence can restrict its scale choices with `allowedScales`. Offsets index th
 For a fixed melodic formula use `input: "tonic"`, `operation: "degrees"` and an array of strings. Degrees 1–15 refer to the major scale of the exercise tonic. Prefix a degree with `b` or `#` to lower or raise it by a semitone. For example, [P11-013](examples/wave2/p11-013.json) uses `["1", "4", "b7", "b10"]` to spell C4, F4, B♭4, E♭5. Optional `octaveOffsets` supplies one shift per degree, from −2 to 2. A seventh shifted down one octave approaches the tonic from below.
 
 Use broken texture and supply a tonic without a scale or chord. Optional `cycles` repeats the cell 1–16 times, once by default. [P09-020](examples/wave2/p09-020.json) uses four cycles of three eighth-note triplets for one bar of 4/4. A melodic formula creates no chord occurrences.
+
+## Wave 3 timing
+
+Use `operation: "timed"` with a quarter-note unit in `exercise.duration`. Each step has a `value`. Whole, half, quarter, eighth and 16th notes last 48, 24, 12, 6 and 3 ticks respectively. A dotted eighth lasts 9. Quarter and sixteenth triplets use groups of three at 8 and 2 ticks per note. Swing uses `swing-long` and `swing-short` in pairs of 8 and 4 ticks. A reversed pair starts with the short note.
+
+A step can set `rest`, `accent` or `tie` to true. A tie joins two unaccented pitched steps within a cell. The second step continues the same pitch without another attack. The score includes both written notes. Reversal swaps tie starts and stops and carries accents with their notes.
+
+Copy the pattern object into a pitched exercise's `rhythm` to reuse it. The number of new attacks in a cell must divide the group length. For example, [P22-029](examples/wave3/p22-029.json) takes three attacks and writes four eighth notes. A C major triad becomes C, E tied to E, G. Onsets and harmony spans use the actual duration of each event. Native tile export requires equal durations and no accents or ties.

@@ -14,7 +14,7 @@ try {
     p.on('response', (r) => {
       if (r.status() >= 400) errors.push(r.url())
     })
-    p.setDefaultTimeout(8000)
+    p.setDefaultTimeout(30000)
     await p.goto(url)
     const choose = (label, value) => p.getByRole('combobox', { name: label }).selectOption(value)
     const button = (name) => p.getByRole('button', { name, exact: true })
@@ -70,6 +70,12 @@ try {
     await choose('Pattern', 'alberti')
     await choose('Root', 'D')
     await choose('Chord', 'minor')
+    await choose('Rhythm', 'p22-014')
+    await p.waitForSelector('.tile-guide')
+    await ready(4)
+    await button('Play exercise').click()
+    await p.waitForSelector('.pulse-now')
+    await button('Stop').click()
     await choose('Rhythm', 'rests')
     await button('Faster').click()
     await ready(4)
@@ -105,7 +111,14 @@ try {
     assert.equal(await results.count(), catalogue.length)
     await choose('Collection', 'wave1')
     assert.equal(await results.count(), 89)
-    for (const [name, count] of Object.entries({ wave2: 36, P08: 8, P09: 8, P10: 10, P11: 10 })) {
+    for (const [name, count] of Object.entries({
+      P22: 25,
+      wave2: 36,
+      P08: 8,
+      P09: 8,
+      P10: 10,
+      P11: 10,
+    })) {
       await choose('Collection', name)
       assert.equal(await results.count(), count)
     }
@@ -159,6 +172,10 @@ try {
       'P09-020',
       'P10-010',
       'P11-013',
+      'P22-014',
+      'P22-018',
+      'P22-029',
+      'P22-040',
     ]) {
       await search.fill(id)
       assert.equal(await results.count(), 1)

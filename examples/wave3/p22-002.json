@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-002",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "half"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E137",
+    "title": "Half notes · C",
+    "pitch": "C4",
+    "cycles": 2,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

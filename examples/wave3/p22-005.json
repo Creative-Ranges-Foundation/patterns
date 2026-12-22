@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-005",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "16th"
+      },
+      {
+        "value": "16th"
+      },
+      {
+        "value": "16th"
+      },
+      {
+        "value": "16th"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E140",
+    "title": "Sixteenth notes · C",
+    "pitch": "C4",
+    "cycles": 4,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 60
+  }
+}

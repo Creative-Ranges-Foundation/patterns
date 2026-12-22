@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-003",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "quarter"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E138",
+    "title": "Quarter notes · C",
+    "pitch": "C4",
+    "cycles": 4,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

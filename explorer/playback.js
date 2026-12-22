@@ -53,22 +53,28 @@ export function usePlayback(score) {
       await ctx.resume()
       if (active.current !== run) return
       const events = score.events.filter((e) => !group || e.group === group)
-      const pulse = (events[0].duration * 60) / (score.ticksPerQuarter * score.exercise.bpm)
-      const length = pulse * events.length
+      const seconds = 60 / (score.ticksPerQuarter * score.exercise.bpm)
+      const offset = events[0].onset
+      const length = (events.at(-1).onset + events.at(-1).duration - offset) * seconds
       const start = ctx.currentTime + 0.035
       let next = start
       const first = score.events.indexOf(events[0])
-      run.seconds = () => first * pulse + (Math.max(0, ctx.currentTime - start) % length)
+      run.seconds = () => offset * seconds + (Math.max(0, ctx.currentTime - start) % length)
       function schedule() {
         for (const [i, event] of events.entries()) {
-          const when = next + i * pulse
+          if (event.tie === 'stop') continue
+          const pulse = (event.duration + (event.tie === 'start' ? events[i + 1].duration : 0)) * seconds
+          const when = next + (event.onset - offset) * seconds
           for (const pitch of event.pitches) {
             const voice = ctx.createOscillator()
             const amp = ctx.createGain()
             voice.type = 'triangle'
             voice.frequency.value = 440 * 2 ** ((pitch.midi - 69) / 12)
             amp.gain.setValueAtTime(0, when)
-            amp.gain.linearRampToValueAtTime(0.19 / Math.sqrt(event.pitches.length), when + 0.008)
+            amp.gain.linearRampToValueAtTime(
+              (event.accent ? 0.34 : 0.19) / Math.sqrt(event.pitches.length),
+              when + 0.008,
+            )
             amp.gain.exponentialRampToValueAtTime(0.0001, when + pulse * 0.98)
             voice.connect(amp).connect(run.bus)
             run.voices.add(voice)
@@ -90,7 +96,9 @@ export function usePlayback(score) {
           if (now > next) next = now
           schedule()
         }
-        const index = Math.floor(Math.max(0, now - start) / pulse) % events.length
+        const index = events.findLastIndex(
+          (e) => (e.onset - offset) * seconds <= Math.max(0, now - start) % length,
+        )
         if (last !== index) {
           if (last > index) clock.notify('seek')
           setPosition({

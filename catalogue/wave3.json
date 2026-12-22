@@ -1,0 +1,1044 @@
+[
+  {
+    "id": "P22-001",
+    "slug": "p22-001",
+    "example": "wave3/p22-001",
+    "name": "Whole note",
+    "aliases": [
+      "Rhythm",
+      "Sustain through a complete bar"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Sustain through a complete bar.",
+    "instruction": "Count all four beats before releasing.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4"
+      ],
+      "ticks": [
+        48
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-002",
+    "slug": "p22-002",
+    "example": "wave3/p22-002",
+    "name": "Half notes",
+    "aliases": [
+      "Rhythm",
+      "Divide a bar into two equal sounds"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Divide a bar into two equal sounds.",
+    "instruction": "Attack on one and three while your foot marks every beat.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        24,
+        24
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-003",
+    "slug": "p22-003",
+    "example": "wave3/p22-003",
+    "name": "Quarter notes",
+    "aliases": [
+      "Rhythm",
+      "Keep four even beats"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Keep four even beats.",
+    "instruction": "Match each attack to a foot tap.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-004",
+    "slug": "p22-004",
+    "example": "wave3/p22-004",
+    "name": "Eighth notes",
+    "aliases": [
+      "Rhythm",
+      "Fit two attacks to each beat"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Fit two attacks to each beat.",
+    "instruction": "Count one and two and through the bar.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-005",
+    "slug": "p22-005",
+    "example": "wave3/p22-005",
+    "name": "Sixteenth notes",
+    "aliases": [
+      "Rhythm",
+      "Place four equal attacks per beat"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Place four equal attacks per beat.",
+    "instruction": "Say one e and a on every beat.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-008",
+    "slug": "p22-008",
+    "example": "wave3/p22-008",
+    "name": "Quarter-note triplets",
+    "aliases": [
+      "Rhythm",
+      "Divide two beats into three equal parts"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Divide two beats into three equal parts.",
+    "instruction": "Clap three times over two foot taps, then repeat.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-009",
+    "slug": "p22-009",
+    "example": "wave3/p22-009",
+    "name": "Sixteenth-note triplets",
+    "aliases": [
+      "Rhythm",
+      "Maintain six even subdivisions per beat"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Maintain six even subdivisions per beat.",
+    "instruction": "Count two sets of three inside each beat.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-014",
+    "slug": "p22-014",
+    "example": "wave3/p22-014",
+    "name": "Swung eighths",
+    "aliases": [
+      "Rhythm",
+      "Hear a two-to-one swing ratio"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Hear a two-to-one swing ratio.",
+    "instruction": "Count triplets and play on the first and third syllables.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        8,
+        4,
+        8,
+        4,
+        8,
+        4,
+        8,
+        4
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-015",
+    "slug": "p22-015",
+    "example": "wave3/p22-015",
+    "name": "Shuffle with backbeat",
+    "aliases": [
+      "Rhythm",
+      "Add a backbeat to a shuffle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Add a backbeat to a shuffle.",
+    "instruction": "Lean on beats two and four while keeping the short notes light.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        8,
+        4,
+        8,
+        4,
+        8,
+        4,
+        8,
+        4
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-018",
+    "slug": "p22-018",
+    "example": "wave3/p22-018",
+    "name": "Dotted eighth and sixteenth",
+    "aliases": [
+      "Rhythm",
+      "Hold the first note for three subdivisions"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Hold the first note for three subdivisions.",
+    "instruction": "Count four sixteenths and reattack on the last one.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        9,
+        3,
+        9,
+        3,
+        9,
+        3,
+        9,
+        3
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-019",
+    "slug": "p22-019",
+    "example": "wave3/p22-019",
+    "name": "Sixteenth and dotted eighth",
+    "aliases": [
+      "Rhythm",
+      "Place the long sound after a short pickup"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Place the long sound after a short pickup.",
+    "instruction": "Play on one and e, then hold through and a.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        3,
+        9,
+        3,
+        9,
+        3,
+        9,
+        3,
+        9
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-020",
+    "slug": "p22-020",
+    "example": "wave3/p22-020",
+    "name": "Eighth and two sixteenths",
+    "aliases": [
+      "Rhythm",
+      "Divide the second half of a beat"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Divide the second half of a beat.",
+    "instruction": "Say one, and, a against each tap.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        3,
+        3,
+        6,
+        3,
+        3,
+        6,
+        3,
+        3,
+        6,
+        3,
+        3
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-021",
+    "slug": "p22-021",
+    "example": "wave3/p22-021",
+    "name": "Two sixteenths and an eighth",
+    "aliases": [
+      "Rhythm",
+      "Divide the first half of a beat"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Divide the first half of a beat.",
+    "instruction": "Play one, e, and and hold the last note.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        3,
+        3,
+        6,
+        3,
+        3,
+        6,
+        3,
+        3,
+        6,
+        3,
+        3,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-022",
+    "slug": "p22-022",
+    "example": "wave3/p22-022",
+    "name": "Sixteenth, eighth, sixteenth",
+    "aliases": [
+      "Rhythm",
+      "Centre a long note between short attacks"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Centre a long note between short attacks.",
+    "instruction": "Hold the middle note through the halfway point.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        3,
+        6,
+        3,
+        3,
+        6,
+        3,
+        3,
+        6,
+        3,
+        3,
+        6,
+        3
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-023",
+    "slug": "p22-023",
+    "example": "wave3/p22-023",
+    "name": "Quarter and two eighths",
+    "aliases": [
+      "Rhythm",
+      "Move from beats to half beats"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Move from beats to half beats.",
+    "instruction": "Tap twice and split only the second beat.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        12,
+        6,
+        6,
+        12,
+        6,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-024",
+    "slug": "p22-024",
+    "example": "wave3/p22-024",
+    "name": "Two eighths and a quarter",
+    "aliases": [
+      "Rhythm",
+      "Return to the beat after two subdivisions"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Return to the beat after two subdivisions.",
+    "instruction": "Count one and two, then three and four.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        6,
+        12,
+        6,
+        6,
+        12
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-025",
+    "slug": "p22-025",
+    "example": "wave3/p22-025",
+    "name": "Eighth, quarter, eighth",
+    "aliases": [
+      "Rhythm",
+      "Sustain a syncopated quarter note"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Sustain a syncopated quarter note.",
+    "instruction": "Let the middle note sound across the next foot tap.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        12,
+        6,
+        6,
+        12,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-026",
+    "slug": "p22-026",
+    "example": "wave3/p22-026",
+    "name": "Eighth, two quarters, eighth",
+    "aliases": [
+      "Rhythm",
+      "Chain two offbeat quarter notes"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Chain two offbeat quarter notes.",
+    "instruction": "Count one, the and of one, the and of two and the and of three.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        12,
+        12,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-029",
+    "slug": "p22-029",
+    "example": "wave3/p22-029",
+    "name": "Tied eighths across the beat",
+    "aliases": [
+      "Rhythm",
+      "Hold through a beat without a new attack"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Hold through a beat without a new attack.",
+    "instruction": "Play on one, and, then the and of two. Keep the sound going over beat two.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-030",
+    "slug": "p22-030",
+    "example": "wave3/p22-030",
+    "name": "Offbeat eighths",
+    "aliases": [
+      "Rhythm",
+      "Separate the offbeat from the foot tap"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Separate the offbeat from the foot tap.",
+    "instruction": "Tap on each rest and play on each and.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-031",
+    "slug": "p22-031",
+    "example": "wave3/p22-031",
+    "name": "Offbeat sixteenths",
+    "aliases": [
+      "Rhythm",
+      "Locate the second and fourth sixteenths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Locate the second and fourth sixteenths.",
+    "instruction": "Whisper one and, and play only e and a.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4",
+        "-",
+        "C4"
+      ],
+      "ticks": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-040",
+    "slug": "p22-040",
+    "example": "wave3/p22-040",
+    "name": "Accents in 3+3+2",
+    "aliases": [
+      "Rhythm",
+      "Group eight pulses as three, three and two"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Group eight pulses as three, three and two.",
+    "instruction": "Stress attacks one, four and seven without changing speed.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P22-041",
+    "slug": "p22-041",
+    "example": "wave3/p22-041",
+    "name": "Accents in 3+2+3",
+    "aliases": [
+      "Rhythm",
+      "Shift the short group into the middle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse.",
+    "objective": "Shift the short group into the middle.",
+    "instruction": "Stress attacks one, four and six while tapping four beats.",
+    "instruments": [
+      "Piano",
+      "Guitar",
+      "Voice",
+      "Percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4",
+        "C4"
+      ],
+      "ticks": [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      "chords": []
+    }
+  }
+]

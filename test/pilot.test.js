@@ -18,9 +18,17 @@ for (const row of catalogue)
         result.score.events.map((event) => event.pitches[0]?.pitch ?? '-'),
         expected,
       )
+      const ticks = Array.isArray(row.reference.ticks)
+        ? [...row.reference.ticks]
+        : expected.map(() => row.reference.ticks)
+      if (reverse) ticks.reverse()
+      assert.deepEqual(
+        result.score.events.map((e) => e.duration),
+        ticks,
+      )
       assert.deepEqual(
         result.score.events.map((e) => e.onset),
-        expected.map((_, i) => i * row.reference.ticks),
+        ticks.map((_, i) => ticks.slice(0, i).reduce((a, b) => a + b, 0)),
       )
       const sheet = result.sheet ?? result.preview
       assert.ok(sheet)

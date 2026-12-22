@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-008",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "quarter-triplet"
+      },
+      {
+        "value": "quarter-triplet"
+      },
+      {
+        "value": "quarter-triplet"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E141",
+    "title": "Quarter-note triplets · C",
+    "pitch": "C4",
+    "cycles": 2,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

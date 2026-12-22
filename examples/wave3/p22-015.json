@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-015",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "swing-long"
+      },
+      {
+        "value": "swing-short"
+      },
+      {
+        "value": "swing-long",
+        "accent": true
+      },
+      {
+        "value": "swing-short"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E144",
+    "title": "Shuffle with backbeat · C",
+    "pitch": "C4",
+    "cycles": 2,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

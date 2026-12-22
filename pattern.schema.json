@@ -229,31 +229,14 @@
       }
     },
     "rhythmRule": {
-      "type": "object",
-      "additionalProperties": false,
-      "required": ["id", "input", "operation", "steps"],
-      "properties": {
-        "id": {
-          "$ref": "#/definitions/id"
+      "oneOf": [
+        {
+          "$ref": "#/definitions/pulseRule"
         },
-        "input": {
-          "const": "rhythm"
-        },
-        "operation": {
-          "const": "pulse"
-        },
-        "steps": {
-          "type": "array",
-          "items": {
-            "enum": ["hit", "rest"]
-          },
-          "minItems": 1,
-          "maxItems": 64,
-          "contains": {
-            "const": "hit"
-          }
+        {
+          "$ref": "#/definitions/timedRule"
         }
-      }
+      ]
     },
     "chordExercise": {
       "type": "object",
@@ -546,6 +529,84 @@
           "type": "integer",
           "minimum": 1,
           "maximum": 16
+        }
+      }
+    },
+    "pulseRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "input", "operation", "steps"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "rhythm"
+        },
+        "operation": {
+          "const": "pulse"
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "enum": ["hit", "rest"]
+          },
+          "minItems": 1,
+          "maxItems": 64,
+          "contains": {
+            "const": "hit"
+          }
+        }
+      }
+    },
+    "timedRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "input", "operation", "steps"],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "rhythm"
+        },
+        "operation": {
+          "const": "timed"
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 64,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["value"],
+            "properties": {
+              "value": {
+                "enum": [
+                  "whole",
+                  "half",
+                  "quarter",
+                  "eighth",
+                  "16th",
+                  "dotted-eighth",
+                  "quarter-triplet",
+                  "16th-triplet",
+                  "swing-long",
+                  "swing-short"
+                ]
+              },
+              "rest": {
+                "const": true
+              },
+              "accent": {
+                "const": true
+              },
+              "tie": {
+                "const": true
+              }
+            }
+          }
         }
       }
     }

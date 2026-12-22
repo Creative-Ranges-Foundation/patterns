@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-001",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "whole"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E136",
+    "title": "Whole note · C",
+    "pitch": "C4",
+    "cycles": 1,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 96
+  }
+}

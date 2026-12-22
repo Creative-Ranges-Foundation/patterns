@@ -16,6 +16,10 @@ All 89 planned Wave 1 examples are available for teacher review. The [80 additio
 
 The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs pending teacher review. The selection covers pentatonic groups and skips (P08-001–008), blues sequences, third inflections, a bass figure and triplets (P09-001–006, 015, 020), chromatic approaches and neighbours (P10-001–010) and digital cells (P11-001–006, 011–014). The last four digital cells add pentatonic, quartal and suspended sounds. P11-007–010 remain in the backlog because their chord-tone formulas overlap the arpeggio collection.
 
+## Wave 3 progress
+
+The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LEDGER.md#wave-3-additions). There are 151 distinct patterns awaiting teacher review. P07-001 sits outside the five planned waves. The 54 instrument patterns and 40 rudiments in Waves 4 and 5 remain open. Thirty-second notes, quintuplets and septuplets need finer timing resolution than 12 ticks per quarter.
+
 ## Work through the queue
 
 | Wave | Ledger categories | Initial allocation | Work needed |

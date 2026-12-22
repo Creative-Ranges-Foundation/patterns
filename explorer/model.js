@@ -51,6 +51,14 @@ export const qualities = Object.fromEntries(
     [name.replace(/ arpeggio$/, ''), exercise.chord.slice(exercise.root.length - 1)],
   ]),
 )
+const overlays = Object.fromEntries(
+  ['014', '018', '019', '020', '021', '022', '025', '029', '030', '040'].map((id) => {
+    const row = entries['p22-' + id]
+    const { steps } = row.document.pattern
+    const hits = steps.filter((step, i) => !step.rest && !steps[i - 1]?.tie).length
+    return [row.slug, { row, hits }]
+  }),
+)
 export const rhythms = {
   half: 'Half notes',
   quarter: 'Quarter notes',
@@ -80,6 +88,7 @@ export function choices(s) {
       )
       .map(([k, v]) => [k, v[0]]),
   )
+  const attacks = rule?.offsets?.length ?? rule?.positions?.length ?? rule?.degrees?.length
   const triple = !s.block && (rule?.offsets?.length ?? rule?.degrees?.length) % 3 === 0
   const rhythm = Object.fromEntries(
     Object.entries(rhythms).filter(([k]) =>
@@ -88,6 +97,18 @@ export function choices(s) {
         : (triple || k !== 'eighth-triplet') && (!pulse || k !== 'rests'),
     ),
   )
+  if (!pulse && !s.block)
+    for (const [key, { row, hits }] of Object.entries(overlays)) {
+      if (attacks % hits === 0) rhythm[key] = row.name
+    }
+  if (rule?.operation === 'timed')
+    return {
+      pulse: true,
+      stack: false,
+      scale: allowedScales,
+      quality,
+      rhythm: { quarter: 'Written rhythm' },
+    }
   return { tonic: rule?.input === 'tonic', chord, pulse, stack, scale: allowedScales, quality, rhythm }
 }
 
@@ -97,7 +118,7 @@ export function normalize(input) {
     pattern: patterns,
     scale: scales,
     chord: qualities,
-    rhythm: rhythms,
+    rhythm: { ...rhythms, ...overlays },
   })) {
     if (Object.hasOwn(opts, input[field])) s[field] = input[field]
   }
@@ -156,7 +177,11 @@ export function build(s) {
   const source = entries[s.pattern].document
   const pattern = source.pattern
   if (pulse) {
-    Object.assign(exercise, { pitch: root, cycles: source.exercise.cycles })
+    Object.assign(exercise, {
+      pitch: root,
+      cycles: source.exercise.cycles,
+      meter: source.exercise.meter,
+    })
   } else if (pattern.input === 'tonic') {
     exercise.tonic = root
     if (source.exercise.cycles) exercise.cycles = source.exercise.cycles
@@ -174,7 +199,13 @@ export function build(s) {
     pattern.starts === 'tonic-only'
       ? source.exercise.meter[0]
       : (pattern.offsets?.length ?? pattern.positions?.length ?? pattern.degrees?.length ?? 4)
-  if (s.rhythm === 'eighth-triplet' && !pulse)
+  if (Object.hasOwn(overlays, s.rhythm)) {
+    const overlay = overlays[s.rhythm].row.document
+    exercise.duration = 'quarter'
+    exercise.rhythm = overlay.pattern
+    exercise.meter = overlay.exercise.meter
+    exercise.title += ' · ' + overlays[s.rhythm].row.name
+  } else if (s.rhythm === 'eighth-triplet' && !pulse)
     exercise.meter = [
       pattern.degrees
         ? (count * (exercise.cycles ?? 1)) / 3
@@ -212,7 +243,11 @@ export function build(s) {
   } catch (error) {
     if (!(error instanceof UnsupportedTilesError)) throw error
     result.reason = error.message
-    if (/register|leap/.test(error.message)) {
+    if (
+      /register|leap/.test(error.message) ||
+      pattern.operation === 'timed' ||
+      exercise.rhythm?.operation === 'timed'
+    ) {
       try {
         result.preview = staticTilePreview(score)
       } catch (previewError) {

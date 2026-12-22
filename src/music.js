@@ -79,7 +79,10 @@ function analyseStack(notes) {
 export function material(pattern, exercise) {
   const root = parsePitch(exercise.tonic ?? exercise.root ?? exercise.pitch)
   if (pattern.input === 'rhythm') {
-    const notes = pattern.steps.map((step) => (step === 'hit' ? root : null))
+    const notes =
+      pattern.operation === 'timed'
+        ? pattern.steps.filter((step, i) => !step.rest && !pattern.steps[i - 1]?.tie).map(() => root)
+        : pattern.steps.map((step) => (step === 'hit' ? root : null))
     return { fifths: 0, groups: Array.from({ length: exercise.cycles }, () => ({ notes })) }
   }
   if (pattern.input === 'tonic') {

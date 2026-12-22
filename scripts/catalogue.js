@@ -6,13 +6,16 @@ import { generate } from '../src/index.js'
 
 import added from '../catalogue/wave1.json' with { type: 'json' }
 import second from '../catalogue/wave2.json' with { type: 'json' }
-const records = [...original, ...added, ...second]
+import third from '../catalogue/wave3.json' with { type: 'json' }
+const records = [...original, ...added, ...second, ...third]
+assert.equal(third.length, 23)
+assert.equal(records.filter((row) => row.id.startsWith('P22-')).length, 25)
 const text = { type: 'string', pattern: '\\S' }
 const list = { type: 'array', minItems: 1, uniqueItems: true, items: text }
 const properties = {
   id: { type: 'string', pattern: '^P[0-9]{2}-[0-9]{3}$' },
   slug: { type: 'string', pattern: '^[a-z][a-z0-9-]*$' },
-  example: { type: 'string', pattern: '^(wave[12]/)?[a-z][a-z0-9-]*$' },
+  example: { type: 'string', pattern: '^(wave[123]/)?[a-z][a-z0-9-]*$' },
   name: text,
   aliases: list,
   level: { enum: ['Beginner', 'Intermediate', 'Advanced'] },
@@ -27,15 +30,20 @@ const properties = {
     required: ['notes', 'ticks', 'chords'],
     properties: {
       notes: { type: 'array', minItems: 1, items: text },
-      ticks: { type: 'integer', minimum: 1 },
+      ticks: {
+        oneOf: [
+          { type: 'integer', minimum: 1 },
+          { type: 'array', items: { type: 'integer', minimum: 1 } },
+        ],
+      },
       chords: { type: 'array', items: text },
     },
   },
 }
 const validate = new Ajv().compile({
   type: 'array',
-  minItems: 128,
-  maxItems: 128,
+  minItems: 151,
+  maxItems: 151,
   items: { type: 'object', required: Object.keys(properties), additionalProperties: false, properties },
 })
 assert.ok(validate(records), JSON.stringify(validate.errors))
@@ -62,7 +70,8 @@ const imports = [
   "import added from './wave1.json' with {type:'json'}",
   "import original from './pilot.json' with {type:'json'}",
   "import second from './wave2.json' with {type:'json'}",
-  'const records = [...original,...added,...second]',
+  "import third from './wave3.json' with {type:'json'}",
+  'const records = [...original,...added,...second,...third]',
 ]
 const summary = [
   '## Twelve-pattern pilot',
@@ -75,6 +84,8 @@ let ledger = read('LEDGER.md')
 for (const [i, row] of records.entries()) {
   if (i === original.length) summary.push('', '## Wave 1 additions', '', ...summary.slice(2, 4))
   if (i === original.length + added.length) summary.push('', '## Wave 2', '', ...summary.slice(2, 4))
+  if (i === records.length - third.length)
+    summary.push('', '## Wave 3 additions', '', ...summary.slice(2, 4))
   const file = 'examples/' + row.example + '.json'
   const doc = JSON.parse(read(file))
   assert.equal(doc.pattern.id, row.id)
@@ -91,11 +102,20 @@ for (const [i, row] of records.entries()) {
     row.reference.chords,
     row.id,
   )
-  assert.ok(
-    score.events.every(
-      (e, j) => e.duration === row.reference.ticks && e.onset === j * row.reference.ticks,
-    ),
+  const ticks = Array.isArray(row.reference.ticks)
+    ? row.reference.ticks
+    : row.reference.notes.map(() => row.reference.ticks)
+  assert.deepEqual(
+    score.events.map((e) => e.duration),
+    ticks,
+    row.id,
   )
+  let onset = 0
+  for (const e of score.events) {
+    assert.equal(e.onset, onset)
+    onset += e.duration
+  }
+  if (third.includes(row)) assert.equal(onset, score.bar, row.id)
   imports.push(`import example${i} from '../${file}' with {type:'json'}`)
   summary.push(
     `| ${row.id} · ${row.name} | [${doc.exercise.id} · ${doc.exercise.title}](${file}) | ${row.level} | Awaiting teacher |`,
@@ -109,7 +129,8 @@ imports.push(
   'export const catalogue = records.map((row,i)=>({...row,document:examples[i]}))',
   'export const pilot = catalogue.slice(0,original.length)',
   'export const wave1Additions = catalogue.slice(original.length, original.length + added.length)',
-  'export const wave2 = catalogue.slice(original.length + added.length)',
+  'export const wave2 = catalogue.slice(original.length + added.length, original.length + added.length + second.length)',
+  "export const wave3 = catalogue.filter(row=>row.id.startsWith('P22-'))",
   'export const wave1 = catalogue.filter(row=>/^P0[1-6]-/.test(row.id))',
 )
 sync('catalogue/index.js', imports.join('\n') + '\n')

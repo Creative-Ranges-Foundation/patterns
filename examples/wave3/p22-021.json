@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-021",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "16th"
+      },
+      {
+        "value": "16th"
+      },
+      {
+        "value": "eighth"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E148",
+    "title": "Two sixteenths and an eighth · C",
+    "pitch": "C4",
+    "cycles": 4,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

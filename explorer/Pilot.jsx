@@ -17,7 +17,6 @@ const categories = {
   P09: 'Blues',
   P10: 'Chromatic',
   P11: 'Digital cells',
-  P22: 'Rhythm',
 }
 const examples = catalogue.map((row) => {
   const score = generate(row.document)
@@ -64,6 +63,7 @@ export function Pilot({ select }) {
               <option value="">All patterns</option>
               <option value="wave1">Wave 1</option>
               <option value="wave2">Wave 2</option>
+              <option value="P22">Wave 3 · Rhythm</option>
               <option value="pilot">Original pilot</option>
               {Object.entries(categories).map(([id, name]) => (
                 <option key={id} value={id}>

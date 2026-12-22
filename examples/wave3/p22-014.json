@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-014",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "swing-long"
+      },
+      {
+        "value": "swing-short"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E143",
+    "title": "Swung eighths · C",
+    "pitch": "C4",
+    "cycles": 4,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

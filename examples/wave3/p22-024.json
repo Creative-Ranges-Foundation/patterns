@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-024",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "quarter"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E151",
+    "title": "Two eighths and a quarter · C",
+    "pitch": "C4",
+    "cycles": 2,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}

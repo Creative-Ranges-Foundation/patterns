@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-029",
+    "input": "rhythm",
+    "operation": "timed",
+    "steps": [
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "eighth",
+        "tie": true
+      },
+      {
+        "value": "eighth"
+      },
+      {
+        "value": "eighth"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E154",
+    "title": "Tied eighths across the beat · C",
+    "pitch": "C4",
+    "cycles": 2,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "bpm": 72
+  }
+}
