@@ -48,7 +48,7 @@ export function generate(document) {
     const source = block ? [notes] : notes.map((n) => (n ? [n] : []))
     const attacks = cell ? source : applyRhythm(source, exercise.rhythm)
     if (exercise.reverse) attacks.reverse()
-    const pulses = cell ? timedEvents(cell, attacks) : attacks.map((pitches) => ({ pitches, duration }))
+    const pulses = cell ? timedEvents(cell, attacks) : attacks.map((pitches) => ({ duration, pitches }))
     const onset = cursor
     if (chord)
       occurrences.push({
