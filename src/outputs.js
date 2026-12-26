@@ -296,6 +296,7 @@ function partsXML(score) {
   const { exercise, parts, instrument, events, occurrences, bar, fifths, measures, groups } = score
   const { title, bpm, meter: [beats, unit] } = exercise
   const piano = instrument === 'piano'
+  const slapPop = parts.some(part => part.events.some(event => event.technique === 'slap' || event.technique === 'pop'))
   const bowedPart = Object.hasOwn(bowed, instrument)
   const grandStaff = !measures && piano && parts.length === 2
   const guitarVoices = measures && instrument === 'guitar' && parts.length === 2 &&
@@ -321,6 +322,8 @@ function partsXML(score) {
       `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${separate ? `<staves>${voices.length}</staves>` : ''}${clefs}</attributes>`,
       `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
     )
+    if (i === 0 && slapPop)
+      lines.push('      <direction placement="above"><direction-type><words>S = Slap · P = Pop</words></direction-type></direction>')
     if (!measures) lines.push('      ' + harmonyXML(events.find((event) => event.onset === onset).harmony))
     for (const [j, part] of voices.entries()) {
       if (j) lines.push(`      <backup><duration>${duration}</duration></backup>`)
@@ -337,7 +340,8 @@ function partsXML(score) {
         if (event.text) lines.push(`      <direction placement="above"><direction-type><words>${escape(event.text)}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
         const mark = techniqueMarks[event.technique]
         if (mark && (k === 0 || measure[k - 1].technique !== event.technique))
-          lines.push(`      <direction placement="above"><direction-type><words${/^(slap|pop)$/.test(event.technique) ? ' default-y="36"' : ''}>${mark}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
+          lines.push(`      <direction placement="above"><direction-type><words${/^(slap|pop)$/.test(event.technique)
+            ? ` default-y="36" halign="center">${mark[0]}` : '>' + mark}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
         const wide = bowedPart || score.patternId.startsWith('P18-')
         const following = part.events[part.events.indexOf(event) + 1]
         const gesture = (event.link === 'slide' ? '<glissando type="stop"/>' : '') +
@@ -345,7 +349,9 @@ function partsXML(score) {
           (event.link && event.link !== 'slide' && (!following?.link || following.link === 'slide') ? '<slur type="stop"/>' : '') +
           ((!event.link || event.link === 'slide') && following?.link && following.link !== 'slide' ? '<slur type="start"/>' : '')
         if (wide) {
-          const labels = gestureLabels({ ...event, pick: undefined, bow: undefined, sameBow: false, articulation: event.articulation === 'spiccato' && !k ? 'spiccato' : undefined, text: undefined })
+          const legato = event.link && event.link !== 'slide'
+          if (legato) lines.push(`      <direction placement="below"><direction-type><words halign="center">${{ hammer: 'H', pull: 'P', tap: 'T' }[event.link]}</words></direction-type></direction>`)
+          const labels = gestureLabels({ ...event, link: legato ? undefined : event.link, pick: undefined, bow: undefined, sameBow: false, articulation: event.articulation === 'spiccato' && !k ? 'spiccato' : undefined, text: undefined })
             .filter(label => !['portato', 'sautillé'].includes(label) || (!k || measure[k - 1].technique !== event.technique))
             .filter(label => label !== 'pizz.' && label !== 'arco' || part.events[part.events.indexOf(event) - 1]?.technique !== event.technique)
           if (labels.length) lines.push(`      <direction placement="above"><direction-type><words>${escape(labels.join(' · '))}</words></direction-type></direction>`)
