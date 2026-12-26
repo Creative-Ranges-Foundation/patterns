@@ -40,14 +40,15 @@
 
 .sticking-guide__grid {
   position: relative;
-  min-height: 1.85rem;
+  min-height: 2.25rem;
   background: repeating-linear-gradient(to right, var(--line) 0 1px, transparent 1px var(--sticking-beat));
 }
 
 .sticking-guide__stroke,
 .sticking-guide__beat {
   position: absolute;
-  top: 50%;
+  top: 42%;
+  line-height: 1;
   transform: translate(-50%, -50%);
   border-radius: 0.2rem;
   padding-inline: 0.14rem;
@@ -65,8 +66,9 @@
 }
 
 .sticking-guide__stroke--grace {
+  top: 79%;
   font-size: 0.67rem;
-  line-height: 1;
+  padding-inline: 0.08rem;
   border: 1px solid var(--line);
 }
 

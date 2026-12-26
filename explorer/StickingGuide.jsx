@@ -34,7 +34,7 @@ export function StickingGuide({ score, position }) {
               const main = event.onset - start
               const previous = pulses[i - 1]
               const space = previous ? event.onset - previous.onset : beat / 2
-              const gap = Math.min(beat / 8, space / 3)
+              const gap = Math.min(beat / 10, space / 2)
               const graces = (event.graces ?? []).map((g, j, list) =>
                 ({ ...g, when: main - gap * (list.length - j), grace: j }))
               return [
