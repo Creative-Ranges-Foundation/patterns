@@ -45,6 +45,7 @@ const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.P
 const CrfTiles = lazy(() => import('crftiles').then((m) => ({ default: m.CrfTiles })))
 const engrave = { barsPerLine: 4, chordSymbols: true, noteNames: false }
 const pitchedEngrave = { ...engrave, barsPerLine: 2 }
+const chromaticEngrave = { ...engrave, barsPerLine: 1, zoom: 0.65 }
 const percussionEngrave = { ...engrave, barsPerLine: 1 }
 const verovioBaseUrl = new URL('verovio/', location.href).href
 const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
@@ -132,6 +133,9 @@ function Preview({ result, player }) {
   const failure = failed?.result === result ? failed.viewer : ''
   const sheet = result.sheet ?? result.preview
   const sticking = ['snare', 'percussion'].includes(result.score.instrument)
+  const engraving = sticking ? percussionEngrave
+    : xml.includes('<accidental>') ? chromaticEngrave
+      : result.score.measures ? pitchedEngrave : engrave
   const guide = sticking || (result.score.parts && !sheet)
   const tilesPane = useRef(null)
   const event = player.position?.event
@@ -162,7 +166,7 @@ function Preview({ result, player }) {
               chrome="none"
               persist={false}
               audio={false}
-              settings={sticking ? percussionEngrave : result.score.measures ? pitchedEngrave : engrave}
+              settings={engraving}
               verovioBaseUrl={verovioBaseUrl}
               onRender={() => setRenderedXml(xml)}
               onError={() => setFailed({ result, viewer: 'score' })}

@@ -65,10 +65,12 @@ try {
           scenario = row.id + (reverse ? ' reverse' : ' forward')
           if (reverse) await flip.click()
           assert.equal(await flip.getAttribute('aria-pressed'), String(reverse))
-          const { score, sheet, preview } = build({ ...preset(row), reverse })
+          const { score, sheet, preview, xml } = build({ ...preset(row), reverse })
           const heads = (score.parts?.flatMap(part => part.events) ?? score.events)
             .reduce((total, event) => total + event.pitches.length, 0)
           await ready(heads)
+          assert.equal(await page.locator('.panel svg .accid use').count(),
+            (xml.match(/<accidental>/g) ?? []).length, row.id + ' drawn accidentals')
           if (!reverse) switches.push(performance.now() - begin)
           if (sheet || preview) await page.locator('.tile-slot').first().waitFor()
           else if (score.parts) await page.locator('.playing-guide__step').first().waitFor()
