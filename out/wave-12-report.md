@@ -25,6 +25,8 @@ Wave 12 starts from `51c0dc5` on `feat/pattern-wave-eleven`. It adds 54 musician
 
 The refreshed Wave 11 ZIP has 605 files, 62 changed against the pinned base. The pilot, additions and Waves 1–10 matched the base file for file. The unified ZIP includes all packs and 804 checklist lines grouped by primary instrument or practice area.
 
+Review follow-up: every cadence phrase in P24-031–034 now has four chords, so length no longer hints at the answer, and the P24-053 answer describes the beat-three clap correctly.
+
 ## Software verification
 
 - The final Node suite passed 348 tests, including ledger and independent reference checks. The focused Wave 11, Wave 12 and ledger rerun passed all 10 tests.
