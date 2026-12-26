@@ -699,5 +699,681 @@
         "Bdim"
       ]
     }
+  },
+  {
+    "id": "P02-014",
+    "slug": "p02-014",
+    "example": "wave7/p02-014",
+    "name": "Broken chord · Alternating root",
+    "aliases": [
+      "Alternating root"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Name the root, third and fifth of a major triad.",
+    "objective": "Use the lower root as a return point.",
+    "instruction": "Match the length of the two root notes and listen to how the intervals widen.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "C4",
+        "G4"
+      ],
+      "ticks": 12,
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P02-015",
+    "slug": "p02-015",
+    "example": "wave7/p02-015",
+    "name": "Broken chord · Alternating octave",
+    "aliases": [
+      "Alternating octave"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Name the root, third and fifth of a major triad.",
+    "objective": "Return reliably to the upper root.",
+    "instruction": "Release after the lower pitches so each return lands with a relaxed hand.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C5",
+        "E4",
+        "C5",
+        "G4"
+      ],
+      "ticks": 12,
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P02-017",
+    "slug": "p02-017",
+    "example": "wave7/p02-017",
+    "name": "Broken chord · Alternating seventh",
+    "aliases": [
+      "Alternating seventh"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Name the root, third and fifth of a major triad.",
+    "objective": "Separate the root–fifth and third–seventh pairs.",
+    "instruction": "Keep the same accent level when switching between the two pairs.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "E4",
+        "B4"
+      ],
+      "ticks": 12,
+      "chords": [
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P03-021",
+    "slug": "p03-021",
+    "example": "wave7/p03-021",
+    "name": "Scale cell · Expanding",
+    "aliases": [
+      "Expanding"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Move through one octave of a major scale.",
+    "objective": "Grow a cell by one degree at a time.",
+    "instruction": "Restart on the tonic in each bar and count the length aloud.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "12:D4",
+              "18:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "18:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P03-022",
+    "slug": "p03-022",
+    "example": "wave7/p03-022",
+    "name": "Scale cell · Contracting",
+    "aliases": [
+      "Contracting"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Move through one octave of a major scale.",
+    "objective": "Shorten successive cells without changing the pulse.",
+    "instruction": "Count seven eighths per bar and leave the space after each shortened phrase.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "18:G4"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "18:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P03-023",
+    "slug": "p03-023",
+    "example": "wave7/p03-023",
+    "name": "Scale cell · Displaced triples",
+    "aliases": [
+      "Displaced triples"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Move through one octave of a major scale.",
+    "objective": "Start each triple on the last tone of the previous one.",
+    "instruction": "Keep the repeated pitch light and let the high tonic settle.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4"
+            ],
+            [
+              "12:E4",
+              "12:F4",
+              "12:G4"
+            ],
+            [
+              "12:G4",
+              "12:A4",
+              "12:B4"
+            ],
+            [
+              "36:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P03-024",
+    "slug": "p03-024",
+    "example": "wave7/p03-024",
+    "name": "Scale cell · Displaced fours",
+    "aliases": [
+      "Displaced fours"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Move through one octave of a major scale.",
+    "objective": "Hear the two shared notes between neighbouring cells.",
+    "instruction": "Accent the start of each cell mentally while keeping the attacks even.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:F4"
+            ],
+            [
+              "12:E4",
+              "12:F4",
+              "12:G4",
+              "12:A4"
+            ],
+            [
+              "12:G4",
+              "12:A4",
+              "12:B4",
+              "12:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-011",
+    "slug": "p04-011",
+    "example": "wave7/p04-011",
+    "name": "Interval study · Harmonic intervals",
+    "aliases": [
+      "Harmonic intervals"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Match the two attacks in each third.",
+    "instruction": "Release both pitches together and listen for thirds that turn minor.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4+E4",
+        "D4+F4",
+        "E4+G4",
+        "F4+A4",
+        "G4+B4",
+        "A4+C5",
+        "B4+D5"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-012",
+    "slug": "p04-012",
+    "example": "wave7/p04-012",
+    "name": "Interval study · Compound intervals",
+    "aliases": [
+      "Compound intervals"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Hear a tenth as an octave-expanded third.",
+    "instruction": "Share the notes between the hands if the span is wide.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4+E5",
+        "D4+F5",
+        "E4+G5",
+        "F4+A5",
+        "G4+B5",
+        "A4+C6",
+        "B4+D6"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-013",
+    "slug": "p04-013",
+    "example": "wave7/p04-013",
+    "name": "Interval study · Parallel motion",
+    "aliases": [
+      "Parallel motion"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Keep both voices moving in parallel thirds.",
+    "instruction": "Give each line the same weight and release both notes on the beat.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:E4",
+              "12:F4",
+              "12:G4",
+              "12:A4"
+            ],
+            [
+              "12:B4",
+              "12:C5",
+              "12:D5",
+              "12:E5"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:F4"
+            ],
+            [
+              "12:G4",
+              "12:A4",
+              "12:B4",
+              "12:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-014",
+    "slug": "p04-014",
+    "example": "wave7/p04-014",
+    "name": "Interval study · Contrary motion",
+    "aliases": [
+      "Contrary motion"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Keep one pulse as the voices separate from unison.",
+    "instruction": "Sing the falling part while tapping the rising part.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:F4"
+            ],
+            [
+              "12:G4",
+              "12:A4",
+              "12:B4",
+              "12:C5"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "12:C4",
+              "12:B3",
+              "12:A3",
+              "12:G3"
+            ],
+            [
+              "12:F3",
+              "12:E3",
+              "12:D3",
+              "12:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-015",
+    "slug": "p04-015",
+    "example": "wave7/p04-015",
+    "name": "Interval study · Expanding",
+    "aliases": [
+      "Expanding"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Hear an expanding distance above a fixed tonic.",
+    "instruction": "Sing the second note of each pair before playing it.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4"
+            ],
+            [
+              "12:C4",
+              "12:E4"
+            ],
+            [
+              "12:C4",
+              "12:F4"
+            ],
+            [
+              "12:C4",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:A4"
+            ],
+            [
+              "12:C4",
+              "12:B4"
+            ],
+            [
+              "12:C4",
+              "12:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-016",
+    "slug": "p04-016",
+    "example": "wave7/p04-016",
+    "name": "Interval study · Contracting",
+    "aliases": [
+      "Contracting"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Hear the gaps shrink toward a second.",
+    "instruction": "Keep the tonic quiet and identify each upper degree.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:C5"
+            ],
+            [
+              "12:C4",
+              "12:B4"
+            ],
+            [
+              "12:C4",
+              "12:A4"
+            ],
+            [
+              "12:C4",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:F4"
+            ],
+            [
+              "12:C4",
+              "12:E4"
+            ],
+            [
+              "12:C4",
+              "12:D4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-017",
+    "slug": "p04-017",
+    "example": "wave7/p04-017",
+    "name": "Interval study · Thirds and fourths",
+    "aliases": [
+      "Thirds and fourths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Switch between thirds and fourths while the lower voice climbs.",
+    "instruction": "Listen for the raised fourth from F to B.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4"
+            ],
+            [
+              "12:D4",
+              "12:G4"
+            ],
+            [
+              "12:E4",
+              "12:G4"
+            ],
+            [
+              "12:F4",
+              "12:B4"
+            ],
+            [
+              "12:G4",
+              "12:B4"
+            ],
+            [
+              "12:A4",
+              "12:D5"
+            ],
+            [
+              "12:B4",
+              "12:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-018",
+    "slug": "p04-018",
+    "example": "wave7/p04-018",
+    "name": "Interval study · Thirds and fifths",
+    "aliases": [
+      "Thirds and fifths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Compare the weight of thirds and fifths.",
+    "instruction": "Play each pair evenly and sing the rising first note of the next pair.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4"
+            ],
+            [
+              "12:D4",
+              "12:A4"
+            ],
+            [
+              "12:E4",
+              "12:G4"
+            ],
+            [
+              "12:F4",
+              "12:C5"
+            ],
+            [
+              "12:G4",
+              "12:B4"
+            ],
+            [
+              "12:A4",
+              "12:E5"
+            ],
+            [
+              "12:B4",
+              "12:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

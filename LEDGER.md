@@ -93,15 +93,15 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P02-006 | Reverse Alberti | `5 1 3 1` | [example](examples/wave1/p02-006.json) |
 | P02-007 | Root fifth third | `1 5 3` | [example](examples/wave1/p02-007.json) |
 | P02-008 | Third root fifth | `3 1 5` | [example](examples/wave1/p02-008.json) |
-| P02-009 | Broken octave triad | `1 3 5 8` | proposed |
+| P02-009 | Broken octave triad | `1 3 5 8` | alias of P01-001 |
 | P02-010 | Pendulum (six-note broken chord) | `1 3 5 8 5 3` | [example](examples/wave1/p02-010.json) |
 | P02-011 | Open fifth | `1 5 8 5` | [example](examples/wave1/p02-011.json) |
 | P02-012 | Extended roll | `1 5 8 10 8 5` | [example](examples/wave1/p02-012.json) |
 | P02-013 | Broken tenth | `1 5 10 5` | [example](examples/wave1/p02-013.json) |
-| P02-014 | Alternating root | `1 3 1 5` | proposed |
-| P02-015 | Alternating octave | `8 3 8 5` | proposed |
-| P02-016 | Broken seventh | `1 3 5 7` | proposed |
-| P02-017 | Alternating seventh | `1 5 3 7` | proposed |
+| P02-014 | Alternating root | `1 3 1 5` | [example](examples/wave7/p02-014.json) |
+| P02-015 | Alternating octave | `8 3 8 5` | [example](examples/wave7/p02-015.json) |
+| P02-016 | Broken seventh | `1 3 5 7` | alias of P01-009 |
+| P02-017 | Alternating seventh | `1 5 3 7` | [example](examples/wave7/p02-017.json) |
 
 ## 3 Scale sequences
 
@@ -127,10 +127,10 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P03-018 | Skip and fill | `132 243` | [example](examples/wave1/p03-018.json) |
 | P03-019 | Skip and extend | `1324 2435` | [example](examples/wave1/p03-019.json) |
 | P03-020 | Alternating direction | `132 423 354 645` | [example](examples/wave1/p03-020.json) |
-| P03-021 | Expanding | `12 123 1234` | proposed |
-| P03-022 | Contracting | `12345 1234 123` | proposed |
-| P03-023 | Displaced triples | `123 345 567` | proposed |
-| P03-024 | Displaced fours | `1234 3456` | proposed |
+| P03-021 | Expanding | `12 123 1234` | [example](examples/wave7/p03-021.json) |
+| P03-022 | Contracting | `12345 1234 123` | [example](examples/wave7/p03-022.json) |
+| P03-023 | Displaced triples | `123 345 567` | [example](examples/wave7/p03-023.json) |
+| P03-024 | Displaced fours | `1234 3456` | [example](examples/wave7/p03-024.json) |
 
 ## 4 Intervals
 
@@ -146,14 +146,14 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P04-008 | Ninths |  | [example](examples/wave1/p04-008.json) |
 | P04-009 | Tenths |  | [example](examples/wave1/p04-009.json) |
 | P04-010 | Alternating direction |  | [example](examples/wave1/p04-010.json) |
-| P04-011 | Harmonic intervals |  | proposed |
-| P04-012 | Compound intervals |  | proposed |
-| P04-013 | Parallel motion |  | proposed |
-| P04-014 | Contrary motion |  | proposed |
-| P04-015 | Expanding |  | proposed |
-| P04-016 | Contracting |  | proposed |
-| P04-017 | Thirds and fourths |  | proposed |
-| P04-018 | Thirds and fifths |  | proposed |
+| P04-011 | Harmonic intervals |  | [example](examples/wave7/p04-011.json) |
+| P04-012 | Compound intervals |  | [example](examples/wave7/p04-012.json) |
+| P04-013 | Parallel motion |  | [example](examples/wave7/p04-013.json) |
+| P04-014 | Contrary motion |  | [example](examples/wave7/p04-014.json) |
+| P04-015 | Expanding |  | [example](examples/wave7/p04-015.json) |
+| P04-016 | Contracting |  | [example](examples/wave7/p04-016.json) |
+| P04-017 | Thirds and fourths |  | [example](examples/wave7/p04-017.json) |
+| P04-018 | Thirds and fifths |  | [example](examples/wave7/p04-018.json) |
 | P04-019 | Fourths and fifths |  | proposed |
 | P04-020 | Seconds and thirds |  | proposed |
 | P04-021 | Interval chains |  | proposed |
@@ -1325,4 +1325,19 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P01-040 · Arpeggio · Open position | [E315 · Arpeggio · Open position](examples/wave7/p01-040.json) | Intermediate | Awaiting teacher |
 | P01-041 · Arpeggio · Spread triads | [E316 · Arpeggio · Spread triads](examples/wave7/p01-041.json) | Intermediate | Awaiting teacher |
 | P01-042 · Arpeggio · Diatonic arpeggios through a key | [E317 · Arpeggio · Diatonic arpeggios through a key](examples/wave7/p01-042.json) | Intermediate | Awaiting teacher |
+| P02-014 · Broken chord · Alternating root | [E318 · Broken chord · Alternating root](examples/wave7/p02-014.json) | Intermediate | Awaiting teacher |
+| P02-015 · Broken chord · Alternating octave | [E319 · Broken chord · Alternating octave](examples/wave7/p02-015.json) | Intermediate | Awaiting teacher |
+| P02-017 · Broken chord · Alternating seventh | [E320 · Broken chord · Alternating seventh](examples/wave7/p02-017.json) | Intermediate | Awaiting teacher |
+| P03-021 · Scale cell · Expanding | [E321 · Scale cell · Expanding](examples/wave7/p03-021.json) | Intermediate | Awaiting teacher |
+| P03-022 · Scale cell · Contracting | [E322 · Scale cell · Contracting](examples/wave7/p03-022.json) | Intermediate | Awaiting teacher |
+| P03-023 · Scale cell · Displaced triples | [E323 · Scale cell · Displaced triples](examples/wave7/p03-023.json) | Intermediate | Awaiting teacher |
+| P03-024 · Scale cell · Displaced fours | [E324 · Scale cell · Displaced fours](examples/wave7/p03-024.json) | Intermediate | Awaiting teacher |
+| P04-011 · Interval study · Harmonic intervals | [E325 · Interval study · Harmonic intervals](examples/wave7/p04-011.json) | Intermediate | Awaiting teacher |
+| P04-012 · Interval study · Compound intervals | [E326 · Interval study · Compound intervals](examples/wave7/p04-012.json) | Intermediate | Awaiting teacher |
+| P04-013 · Interval study · Parallel motion | [E327 · Interval study · Parallel motion](examples/wave7/p04-013.json) | Intermediate | Awaiting teacher |
+| P04-014 · Interval study · Contrary motion | [E328 · Interval study · Contrary motion](examples/wave7/p04-014.json) | Intermediate | Awaiting teacher |
+| P04-015 · Interval study · Expanding | [E329 · Interval study · Expanding](examples/wave7/p04-015.json) | Intermediate | Awaiting teacher |
+| P04-016 · Interval study · Contracting | [E330 · Interval study · Contracting](examples/wave7/p04-016.json) | Intermediate | Awaiting teacher |
+| P04-017 · Interval study · Thirds and fourths | [E331 · Interval study · Thirds and fourths](examples/wave7/p04-017.json) | Intermediate | Awaiting teacher |
+| P04-018 · Interval study · Thirds and fifths | [E332 · Interval study · Thirds and fifths](examples/wave7/p04-018.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

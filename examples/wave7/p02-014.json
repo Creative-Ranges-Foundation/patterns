@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P02-014",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "major",
+    "positions": [
+      1,
+      2,
+      1,
+      3
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E318",
+    "title": "Broken chord · Alternating root",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "root": "C4",
+    "chord": "C",
+    "duration": "quarter",
+    "texture": "broken"
+  }
+}

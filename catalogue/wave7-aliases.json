@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "P02-009",
+    "name": "Broken octave triad",
+    "target": "P01-001",
+    "reason": "The octave triad uses the same ascending 1–3–5–8 and practises the same root-to-root shape."
+  },
+  {
+    "id": "P02-016",
+    "name": "Broken seventh",
+    "target": "P01-009",
+    "reason": "The ascending 1–3–5–7 is the existing major-seventh arpeggio study."
+  }
+]

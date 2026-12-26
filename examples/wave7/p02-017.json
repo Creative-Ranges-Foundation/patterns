@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P02-017",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "major-seventh",
+    "positions": [
+      1,
+      3,
+      2,
+      4
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E320",
+    "title": "Broken chord · Alternating seventh",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "root": "C4",
+    "chord": "Cmaj7",
+    "duration": "quarter",
+    "texture": "broken"
+  }
+}

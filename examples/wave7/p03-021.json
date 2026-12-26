@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P03-021",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      },
+      {
+        "label": "Phrase 3"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E321",
+    "title": "Scale cell · Expanding",
+    "bpm": 66,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
