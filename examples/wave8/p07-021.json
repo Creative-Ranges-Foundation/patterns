@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-021",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "6",
+          "quality": "major-minor"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "6",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "6",
+          "quality": "minor-sixth"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "3",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "3",
+              "#5",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "3",
+              "5",
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "3",
+              "#4",
+              "8"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "6,,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "6,,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "6,,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "6,,"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E434",
+    "title": "Chromatic inner voice in minor",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

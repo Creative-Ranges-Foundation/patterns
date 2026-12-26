@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-015",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh",
+          "bass": "3"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh",
+          "bass": "5"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh",
+          "bass": "7"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "3",
+              "7"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "5",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "7",
+              "10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "8",
+              "12"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "1,",
+              "5,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "3,",
+              "7,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "5,",
+              "1"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "7,",
+              "3"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E428",
+    "title": "Drop 2 and 4 major seventh",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

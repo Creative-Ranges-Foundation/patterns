@@ -1,0 +1,151 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-024",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "#1",
+          "quality": "diminished-seventh"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "2",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "#2",
+          "quality": "diminished-seventh"
+        }
+      },
+      {
+        "label": "Chord 5",
+        "chord": {
+          "root": "3",
+          "quality": "minor-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "3",
+              "5",
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "3",
+              "5",
+              "b7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "4",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "#4",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "whole",
+            "tones": [
+              "5",
+              "7",
+              "9"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "#1,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "#2,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "whole",
+            "tones": [
+              "3,"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E437",
+    "title": "Diminished passing chords",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

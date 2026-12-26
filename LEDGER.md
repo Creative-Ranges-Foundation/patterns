@@ -240,18 +240,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P07-011 | Root third seventh |  | [example](examples/wave8/p07-011.json) |
 | P07-012 | Root seventh third |  | [example](examples/wave8/p07-012.json) |
 | P07-013 | Drop 2 |  | [example](examples/wave8/p07-013.json) |
-| P07-014 | Drop 3 |  | proposed |
-| P07-015 | Drop 2 and 4 |  | proposed |
-| P07-016 | Quartal |  | proposed |
-| P07-017 | Quintal |  | proposed |
-| P07-018 | Upper structures |  | proposed |
-| P07-019 | Common-tone voice leading |  | proposed |
-| P07-020 | Contrary voice leading |  | proposed |
-| P07-021 | Chromatic inner voice |  | proposed |
-| P07-022 | Diatonic inner voice |  | proposed |
-| P07-023 | Dominant resolutions |  | proposed |
-| P07-024 | Diminished passing chords |  | proposed |
-| P07-025 | Chromatic approach chords |  | proposed |
+| P07-014 | Drop 3 |  | [example](examples/wave8/p07-014.json) |
+| P07-015 | Drop 2 and 4 |  | [example](examples/wave8/p07-015.json) |
+| P07-016 | Quartal |  | [example](examples/wave8/p07-016.json) |
+| P07-017 | Quintal |  | [example](examples/wave8/p07-017.json) |
+| P07-018 | Upper structures |  | [example](examples/wave8/p07-018.json) |
+| P07-019 | Common-tone voice leading |  | [example](examples/wave8/p07-019.json) |
+| P07-020 | Contrary voice leading |  | [example](examples/wave8/p07-020.json) |
+| P07-021 | Chromatic inner voice |  | [example](examples/wave8/p07-021.json) |
+| P07-022 | Diatonic inner voice |  | [example](examples/wave8/p07-022.json) |
+| P07-023 | Dominant resolutions |  | [example](examples/wave8/p07-023.json) |
+| P07-024 | Diminished passing chords |  | [example](examples/wave8/p07-024.json) |
+| P07-025 | Chromatic approach chords |  | [example](examples/wave8/p07-025.json) |
 
 ## 8 Pentatonic
 
@@ -1439,4 +1439,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P07-011 · Root–third–seventh voicings | [E424 · Root–third–seventh voicings](examples/wave8/p07-011.json) | Intermediate | Awaiting teacher |
 | P07-012 · Root–seventh–third voicings | [E425 · Root–seventh–third voicings](examples/wave8/p07-012.json) | Intermediate | Awaiting teacher |
 | P07-013 · Drop 2 major seventh | [E426 · Drop 2 major seventh](examples/wave8/p07-013.json) | Intermediate | Awaiting teacher |
+| P07-014 · Drop 3 major seventh | [E427 · Drop 3 major seventh](examples/wave8/p07-014.json) | Intermediate | Awaiting teacher |
+| P07-015 · Drop 2 and 4 major seventh | [E428 · Drop 2 and 4 major seventh](examples/wave8/p07-015.json) | Intermediate | Awaiting teacher |
+| P07-016 · Diatonic quartal stacks | [E429 · Diatonic quartal stacks](examples/wave8/p07-016.json) | Intermediate | Awaiting teacher |
+| P07-017 · Diatonic quintal stacks | [E430 · Diatonic quintal stacks](examples/wave8/p07-017.json) | Intermediate | Awaiting teacher |
+| P07-018 · Upper structures over C7 | [E431 · Upper structures over C7](examples/wave8/p07-018.json) | Advanced | Awaiting teacher |
+| P07-019 · Common-tone voice leading | [E432 · Common-tone voice leading](examples/wave8/p07-019.json) | Intermediate | Awaiting teacher |
+| P07-020 · Contrary outer voices | [E433 · Contrary outer voices](examples/wave8/p07-020.json) | Intermediate | Awaiting teacher |
+| P07-021 · Chromatic inner voice in minor | [E434 · Chromatic inner voice in minor](examples/wave8/p07-021.json) | Intermediate | Awaiting teacher |
+| P07-022 · Diatonic descending bass | [E435 · Diatonic descending bass](examples/wave8/p07-022.json) | Intermediate | Awaiting teacher |
+| P07-023 · Dominant resolutions around fourths | [E436 · Dominant resolutions around fourths](examples/wave8/p07-023.json) | Intermediate | Awaiting teacher |
+| P07-024 · Diminished passing chords | [E437 · Diminished passing chords](examples/wave8/p07-024.json) | Intermediate | Awaiting teacher |
+| P07-025 · Chromatic approach chords from above | [E438 · Chromatic approach chords from above](examples/wave8/p07-025.json) | Advanced | Awaiting teacher |
 <!-- /pilot -->

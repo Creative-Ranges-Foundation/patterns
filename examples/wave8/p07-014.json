@@ -1,0 +1,100 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-014",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh",
+          "bass": "3"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh",
+          "bass": "5"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh",
+          "bass": "7"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "3,",
+              "1",
+              "5",
+              "7"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "5,",
+              "3",
+              "7",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "7,",
+              "5",
+              "8",
+              "10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "1",
+              "7",
+              "10",
+              "12"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E427",
+    "title": "Drop 3 major seventh",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

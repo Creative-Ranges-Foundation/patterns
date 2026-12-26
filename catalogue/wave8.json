@@ -655,5 +655,743 @@
         "Cmaj7/E"
       ]
     }
+  },
+  {
+    "id": "P07-014",
+    "slug": "p07-014",
+    "example": "wave8/p07-014",
+    "name": "Drop 3 major seventh",
+    "aliases": [
+      "P07-014"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Close-position seventh inversions",
+    "objective": "Make the wider drop 3 spacing from each close inversion.",
+    "instruction": "Count down three from the top and hear the dropped note become the bass.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:E3+C4+G4+B4"
+            ],
+            [
+              "48:G3+E4+B4+C5"
+            ],
+            [
+              "48:B3+G4+C5+E5"
+            ],
+            [
+              "48:C4+B4+E5+G5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7/E",
+        "Cmaj7/G",
+        "Cmaj7/B",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P07-015",
+    "slug": "p07-015",
+    "example": "wave8/p07-015",
+    "name": "Drop 2 and 4 major seventh",
+    "aliases": [
+      "P07-015"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Drop 2 and drop 3 inversions",
+    "objective": "Distribute four inversions into a pair of open intervals.",
+    "instruction": "Move the second and fourth notes from the top into the left hand together.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:E4+B4"
+            ],
+            [
+              "48:G4+C5"
+            ],
+            [
+              "48:B4+E5"
+            ],
+            [
+              "48:C5+G5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3+G3"
+            ],
+            [
+              "48:E3+B3"
+            ],
+            [
+              "48:G3+C4"
+            ],
+            [
+              "48:B3+E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7",
+        "Cmaj7/E",
+        "Cmaj7/G",
+        "Cmaj7/B"
+      ]
+    }
+  },
+  {
+    "id": "P07-016",
+    "slug": "p07-016",
+    "example": "wave8/p07-016",
+    "name": "Diatonic quartal stacks",
+    "aliases": [
+      "P07-016"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Perfect and augmented fourths",
+    "objective": "Stack two written fourths on every degree of C major.",
+    "instruction": "Compare the augmented fourth in the C and F stacks with the two perfect fourths over D.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:C4+F4+B4"
+            ],
+            [
+              "48:D4+G4+C5"
+            ],
+            [
+              "48:E4+A4+D5"
+            ],
+            [
+              "48:F4+B4+E5"
+            ],
+            [
+              "48:G4+C5+F5"
+            ],
+            [
+              "48:A4+D5+G5"
+            ],
+            [
+              "48:B4+E5+A5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P07-017",
+    "slug": "p07-017",
+    "example": "wave8/p07-017",
+    "name": "Diatonic quintal stacks",
+    "aliases": [
+      "P07-017"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Perfect and diminished fifths",
+    "objective": "Spread two diatonic fifths across the hands.",
+    "instruction": "Keep the right-hand fifths even and notice the diminished fifth where B meets F.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:G4+D5"
+            ],
+            [
+              "48:A4+E5"
+            ],
+            [
+              "48:B4+F5"
+            ],
+            [
+              "48:C5+G5"
+            ],
+            [
+              "48:D5+A5"
+            ],
+            [
+              "48:E5+B5"
+            ],
+            [
+              "48:F5+C6"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "48:D4"
+            ],
+            [
+              "48:E4"
+            ],
+            [
+              "48:F4"
+            ],
+            [
+              "48:G4"
+            ],
+            [
+              "48:A4"
+            ],
+            [
+              "48:B4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P07-018",
+    "slug": "p07-018",
+    "example": "wave8/p07-018",
+    "name": "Upper structures over C7",
+    "aliases": [
+      "P07-018"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Dominant shell plus right-hand triads",
+    "objective": "Hear how a major triad changes the colour of a fixed dominant shell.",
+    "instruction": "Keep the C7 shell down while each upper triad supplies a different set of tensions.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:D4+F#4+A4"
+            ],
+            [
+              "48:Eb4+G4+Bb4"
+            ],
+            [
+              "48:Ab4+C5+Eb5"
+            ],
+            [
+              "48:A4+C#5+E5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3+E3+Bb3"
+            ],
+            [
+              "48:C3+E3+Bb3"
+            ],
+            [
+              "48:C3+E3+Bb3"
+            ],
+            [
+              "48:C3+E3+Bb3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P07-019",
+    "slug": "p07-019",
+    "example": "wave8/p07-019",
+    "name": "Common-tone voice leading",
+    "aliases": [
+      "P07-019"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "I–vi–IV–V chord changes",
+    "objective": "Sustain a common tone across three changes.",
+    "instruction": "Connect the first three chords under one held C and move the top voice to B over G.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ],
+            [
+              "48:B4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3+E3+G3"
+            ],
+            [
+              "48:A2+C3+E3"
+            ],
+            [
+              "48:F3+A3"
+            ],
+            [
+              "48:G3+D4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P07-020",
+    "slug": "p07-020",
+    "example": "wave8/p07-020",
+    "name": "Contrary outer voices",
+    "aliases": [
+      "P07-020"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "First inversion triads",
+    "objective": "Hear contrary motion through I–V6–I6.",
+    "instruction": "Watch the bass descend as the soprano rises, then exchange directions on the final inversion.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:E4+G4+E5"
+            ],
+            [
+              "48:D4+G4+G5"
+            ],
+            [
+              "48:G4+C5+E5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:B2"
+            ],
+            [
+              "48:E3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "G/B",
+        "C/E"
+      ]
+    }
+  },
+  {
+    "id": "P07-021",
+    "slug": "p07-021",
+    "example": "wave8/p07-021",
+    "name": "Chromatic inner voice in minor",
+    "aliases": [
+      "P07-021"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Minor triad and minor seventh",
+    "objective": "Connect four colours of A minor by a descending semitone line.",
+    "instruction": "Bring out A, G-sharp, G and F-sharp in the right hand while the outside notes stay steady.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:E4+A4+C5"
+            ],
+            [
+              "48:E4+G#4+C5"
+            ],
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:E4+F#4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:A2"
+            ],
+            [
+              "48:A2"
+            ],
+            [
+              "48:A2"
+            ],
+            [
+              "48:A2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Am",
+        "AmMaj7",
+        "Am7",
+        "Am6"
+      ]
+    }
+  },
+  {
+    "id": "P07-022",
+    "slug": "p07-022",
+    "example": "wave8/p07-022",
+    "name": "Diatonic descending bass",
+    "aliases": [
+      "P07-022"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Major and minor triads over an independent bass",
+    "objective": "Maintain a common top note over diatonic slash chords.",
+    "instruction": "Keep the top C in the same register and shape the bass as a continuous descent to F.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:E4+A4+C5"
+            ],
+            [
+              "48:E4+A4+C5"
+            ],
+            [
+              "48:F4+A4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:B2"
+            ],
+            [
+              "48:A2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:F2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "C/B",
+        "Am",
+        "Am/G",
+        "F"
+      ]
+    }
+  },
+  {
+    "id": "P07-023",
+    "slug": "p07-023",
+    "example": "wave8/p07-023",
+    "name": "Dominant resolutions around fourths",
+    "aliases": [
+      "P07-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Guide-tone resolutions in one key",
+    "objective": "Resolve both guide tones of V7 in four neighbouring keys.",
+    "instruction": "Listen for each tritone to resolve by step as the tonic moves from C through F, B-flat and E-flat.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:F4+B4"
+            ],
+            [
+              "48:E4+C5"
+            ],
+            [
+              "48:E4+Bb4"
+            ],
+            [
+              "48:F4+A4"
+            ],
+            [
+              "48:Eb4+A4"
+            ],
+            [
+              "48:D4+Bb4"
+            ],
+            [
+              "48:D4+Ab4"
+            ],
+            [
+              "48:Eb4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:Bb2"
+            ],
+            [
+              "48:Bb2"
+            ],
+            [
+              "48:Eb3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G7",
+        "C",
+        "C7",
+        "F",
+        "F7",
+        "Bb",
+        "Bb7",
+        "Eb"
+      ]
+    }
+  },
+  {
+    "id": "P07-024",
+    "slug": "p07-024",
+    "example": "wave8/p07-024",
+    "name": "Diminished passing chords",
+    "aliases": [
+      "P07-024"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Diminished-seventh spelling and minor sevenths",
+    "objective": "Join diatonic harmonies using fully diminished passing chords.",
+    "instruction": "Play C, C-sharp, D, D-sharp and E in the bass at an even pace through the diminished chords.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:E4+G4+Bb4"
+            ],
+            [
+              "48:F4+A4+C5"
+            ],
+            [
+              "48:F#4+A4+C5"
+            ],
+            [
+              "48:G4+B4+D5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:C#3"
+            ],
+            [
+              "48:D3"
+            ],
+            [
+              "48:D#3"
+            ],
+            [
+              "48:E3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "C#dim7",
+        "Dm7",
+        "D#dim7",
+        "Em7"
+      ]
+    }
+  },
+  {
+    "id": "P07-025",
+    "slug": "p07-025",
+    "example": "wave8/p07-025",
+    "name": "Chromatic approach chords from above",
+    "aliases": [
+      "P07-025"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Minor, dominant and major seventh voicings",
+    "objective": "Approach ii, V and I with the same chord quality a half step above.",
+    "instruction": "Keep each grip intact as every voice slides down one semitone into its target.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:Eb4+Gb4+Bb4+Db5"
+            ],
+            [
+              "48:D4+F4+A4+C5"
+            ],
+            [
+              "48:Ab3+C4+Eb4+Gb4"
+            ],
+            [
+              "48:G3+B3+D4+F4"
+            ],
+            [
+              "48:Db4+F4+Ab4+C5"
+            ],
+            [
+              "48:C4+E4+G4+B4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Ebm7",
+        "Dm7",
+        "Ab7",
+        "G7",
+        "Dbmaj7",
+        "Cmaj7"
+      ]
+    }
   }
 ]

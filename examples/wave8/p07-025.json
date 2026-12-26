@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-025",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "b3",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "2",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "b6",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 5",
+        "chord": {
+          "root": "b2",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 6",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "b3",
+              "b5",
+              "b7",
+              "b9"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "2",
+              "4",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "b6,",
+              "1",
+              "b3",
+              "b5"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "5,",
+              "7,",
+              "2",
+              "4"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "whole",
+            "tones": [
+              "b2",
+              "4",
+              "b6",
+              "8"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "whole",
+            "tones": [
+              "1",
+              "3",
+              "5",
+              "7"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E438",
+    "title": "Chromatic approach chords from above",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

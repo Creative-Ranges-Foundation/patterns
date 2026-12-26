@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-020",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "5",
+          "quality": "major",
+          "bass": "7"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "1",
+          "quality": "major",
+          "bass": "3"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "3",
+              "5",
+              "10"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "2",
+              "5",
+              "12"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "5",
+              "8",
+              "10"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "7,,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "3,"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E433",
+    "title": "Contrary outer voices",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

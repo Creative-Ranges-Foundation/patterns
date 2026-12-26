@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-016",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      },
+      {
+        "label": "Phrase 3"
+      },
+      {
+        "label": "Phrase 4"
+      },
+      {
+        "label": "Phrase 5"
+      },
+      {
+        "label": "Phrase 6"
+      },
+      {
+        "label": "Phrase 7"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "1",
+              "4",
+              "7"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "2",
+              "5",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "3",
+              "6",
+              "9"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "4",
+              "7",
+              "10"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "whole",
+            "tones": [
+              "5",
+              "8",
+              "11"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "whole",
+            "tones": [
+              "6",
+              "9",
+              "12"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "whole",
+            "tones": [
+              "7",
+              "10",
+              "13"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E429",
+    "title": "Diatonic quartal stacks",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

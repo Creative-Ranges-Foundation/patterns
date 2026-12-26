@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-023",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 5",
+        "chord": {
+          "root": "4",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 6",
+        "chord": {
+          "root": "b7",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 7",
+        "chord": {
+          "root": "b7",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 8",
+        "chord": {
+          "root": "b3",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "4",
+              "7"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "3",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "3",
+              "b7"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "4",
+              "6"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "whole",
+            "tones": [
+              "b3",
+              "6"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "whole",
+            "tones": [
+              "2",
+              "b7"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "whole",
+            "tones": [
+              "2",
+              "b6"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "whole",
+            "tones": [
+              "b3",
+              "5"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "5,,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "4,,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "whole",
+            "tones": [
+              "4,,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "whole",
+            "tones": [
+              "b7,,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "whole",
+            "tones": [
+              "b7,,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "whole",
+            "tones": [
+              "b3,"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E436",
+    "title": "Dominant resolutions around fourths",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
