@@ -56,9 +56,14 @@ try {
             const accidentals = (xml.match(/<accidental>/g) ?? []).length
             await page.waitForFunction(({ heads, accidentals }) => {
               const panel = document.querySelector('.panel[aria-busy=false]')
-              return panel && !panel.querySelector('.score-loading-spinner') &&
-                panel.querySelectorAll('svg .notehead').length === heads &&
-                panel.querySelectorAll('svg .accid use').length === accidentals
+              if (!panel || panel.querySelector('.score-loading-spinner') ||
+                  panel.querySelectorAll('svg .notehead').length !== heads ||
+                  panel.querySelectorAll('svg .accid use').length !== accidentals) return false
+              // A narrow complete bar can trigger one more layout at full staff height.
+              const staff = panel.querySelector('.score-svg .staff')
+              const lines = staff?.querySelectorAll(':scope > path')
+              if (!lines || lines.length < 5) return false
+              return lines[4].getBoundingClientRect().top - lines[0].getBoundingClientRect().top >= 35
             }, { heads, accidentals })
             const metrics = await page.evaluate(() => {
               const sizes = [...document.querySelectorAll('.score-svg .staff')].flatMap(staff => {
