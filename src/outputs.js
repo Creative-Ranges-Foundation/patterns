@@ -47,7 +47,7 @@ function noteXML(pitch, index, event, type, phase, layout) {
   const tags = tag => ties.map(type => `<${tag} type="${type}"/>`).join('')
   const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
   // Verovio reads unpitched locators relative to the E4 slot for every clef.
-  const [displayStep, displayOctave] = (layout?.bass && { 1: ['E', 5], 2: ['C', 5], 3: ['A', 4], 4: ['F', 4] }[event.dampedString]) ?? ['B', 4]
+  const [displayStep, displayOctave] = (layout?.bass && { 1: ['E', 5], 2: ['C', 5], 3: ['A', 4], 4: ['F', 4] }[event.dampedString]) || ['B', 4]
   const sound = pitch
     ? `<pitch><step>${pitch.step}</step>${alter}<octave>${pitch.octave}</octave></pitch>`
     : isUnpitched(technique) ? `<unpitched><display-step>${displayStep}</display-step><display-octave>${displayOctave}</display-octave></unpitched>` : '<rest/>'
