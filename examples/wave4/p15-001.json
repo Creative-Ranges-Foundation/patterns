@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-001",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "piano",
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "whole",
+              "play": [
+                "1'",
+                "3'",
+                "5'"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "whole",
+              "play": [
+                "5'",
+                "1''",
+                "3''"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "whole",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "whole",
+              "play": [
+                "1'",
+                "3'",
+                "5'"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E174",
+    "title": "Block chords",
+    "bpm": 76,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C3",
+        "quality": "major"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C3",
+        "quality": "major"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-009",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "strokes": "pendulum",
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            },
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            },
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            },
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            },
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            },
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            },
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            },
+            {
+              "value": "16th",
+              "strum": "D"
+            },
+            {
+              "value": "16th",
+              "strum": "U"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E197",
+    "title": "Sixteenths",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      }
+    ]
+  }
+}

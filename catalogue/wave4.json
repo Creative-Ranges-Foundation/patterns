@@ -1,0 +1,3603 @@
+[
+  {
+    "id": "P14-001",
+    "slug": "p14-001",
+    "example": "wave4/p14-001",
+    "name": "Roots",
+    "aliases": [
+      "bass roots"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate C, F and G in the low register.",
+    "objective": "Land on the correct root as each chord changes.",
+    "instruction": "Count the full bar aloud and release just before the next attack.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "48:C2"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-003",
+    "slug": "p14-003",
+    "example": "wave4/p14-003",
+    "name": "Root fifth",
+    "aliases": [
+      "bass root fifth"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find a perfect fifth above each root.",
+    "objective": "Hear the fifth support the second half of each bar.",
+    "instruction": "Play the root on one and the fifth on three with equal weight.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "24:C2",
+              "24:G2"
+            ],
+            [
+              "24:F2",
+              "24:C3"
+            ],
+            [
+              "24:G2",
+              "24:D3"
+            ],
+            [
+              "24:C2",
+              "24:G2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-004",
+    "slug": "p14-004",
+    "example": "wave4/p14-004",
+    "name": "Root octave",
+    "aliases": [
+      "bass root octave"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the octave above C, F and G.",
+    "objective": "Match the sound of a root in two registers.",
+    "instruction": "Keep the octave shift quiet and let the upper note last two beats.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "24:C2",
+              "24:C3"
+            ],
+            [
+              "24:F2",
+              "24:F3"
+            ],
+            [
+              "24:G2",
+              "24:G3"
+            ],
+            [
+              "24:C2",
+              "24:C3"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-005",
+    "slug": "p14-005",
+    "example": "wave4/p14-005",
+    "name": "Root fifth octave",
+    "aliases": [
+      "bass root fifth octave"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play root–fifth and root–octave changes separately.",
+    "objective": "Connect a root and fifth to the upper root in time.",
+    "instruction": "Keep the first two steps short enough to arrive at the octave on three.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "24:C3"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "24:F3"
+            ],
+            [
+              "12:G2",
+              "12:D3",
+              "24:G3"
+            ],
+            [
+              "12:C2",
+              "12:G2",
+              "24:C3"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-007",
+    "slug": "p14-007",
+    "example": "wave4/p14-007",
+    "name": "Root third fifth",
+    "aliases": [
+      "bass root third fifth"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Spell a major and minor triad.",
+    "objective": "Bring out the change from a major to a minor third.",
+    "instruction": "Listen for the colour of the third on beat two before holding the fifth.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:E2",
+              "24:G2"
+            ],
+            [
+              "12:A2",
+              "12:C3",
+              "24:E3"
+            ],
+            [
+              "12:F2",
+              "12:A2",
+              "24:C3"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "24:D3"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-014",
+    "slug": "p14-014",
+    "example": "wave4/p14-014",
+    "name": "Two feel",
+    "aliases": [
+      "bass two feel"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count swung eighths and find the next root by semitone.",
+    "objective": "Keep a two-beat feel while leading into the next root.",
+    "instruction": "Settle each root for two beats, then play the short pickup as late as the swing grid calls for.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "24:D2",
+              "12:A2",
+              "8:A2",
+              "4:F#2"
+            ],
+            [
+              "24:G2",
+              "12:D3",
+              "8:D3",
+              "4:B1"
+            ],
+            [
+              "48:C2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-015",
+    "slug": "p14-015",
+    "example": "wave4/p14-015",
+    "name": "Diatonic walking",
+    "aliases": [
+      "bass diatonic walking"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find D, E, F, A and the descending G–F–E–D line.",
+    "objective": "Walk evenly up through D minor and down through G dominant.",
+    "instruction": "Count four equal quarters and aim the descent toward the final C.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:D2",
+              "12:E2",
+              "12:F2",
+              "12:A2"
+            ],
+            [
+              "12:G2",
+              "12:F2",
+              "12:E2",
+              "12:D2"
+            ],
+            [
+              "48:C2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-016",
+    "slug": "p14-016",
+    "example": "wave4/p14-016",
+    "name": "Chromatic walking",
+    "aliases": [
+      "bass chromatic walking"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the diatonic walking example at a steady tempo.",
+    "objective": "Resolve a chromatic note from above on the next downbeat.",
+    "instruction": "Hold the semitone approach for a full quarter before moving to the root.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:D2",
+              "12:F2",
+              "12:A2",
+              "12:Ab2"
+            ],
+            [
+              "12:G2",
+              "12:F2",
+              "12:D2",
+              "12:Db2"
+            ],
+            [
+              "48:C2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-019",
+    "slug": "p14-019",
+    "example": "wave4/p14-019",
+    "name": "Root third fifth approach",
+    "aliases": [
+      "bass root third fifth approach"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the thirds and fifths in the three main chords.",
+    "objective": "Hear a lower neighbour pull toward each new root.",
+    "instruction": "Look ahead one bar and aim the final quarter a semitone under the next root.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:E2",
+              "12:G2",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:A2",
+              "12:C3",
+              "12:F#2"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "12:D3",
+              "12:B2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-029",
+    "slug": "p14-029",
+    "example": "wave4/p14-029",
+    "name": "Boogie",
+    "aliases": [
+      "bass boogie"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the sixth and flat seventh above each root.",
+    "objective": "Use the sixth and flat seventh to make a boogie line.",
+    "instruction": "Play even eighths and give the flat seventh the same length as the other notes.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C7",
+        "F7",
+        "G7",
+        "C7"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "6:C2",
+              "6:E2",
+              "6:G2",
+              "6:A2",
+              "6:Bb2",
+              "6:A2",
+              "6:G2",
+              "6:E2"
+            ],
+            [
+              "6:F2",
+              "6:A2",
+              "6:C3",
+              "6:D3",
+              "6:Eb3",
+              "6:D3",
+              "6:C3",
+              "6:A2"
+            ],
+            [
+              "6:G2",
+              "6:B2",
+              "6:D3",
+              "6:E3",
+              "6:F3",
+              "6:E3",
+              "6:D3",
+              "6:B2"
+            ],
+            [
+              "6:C2",
+              "6:E2",
+              "6:G2",
+              "6:A2",
+              "6:Bb2",
+              "6:A2",
+              "6:G2",
+              "6:E2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-030",
+    "slug": "p14-030",
+    "example": "wave4/p14-030",
+    "name": "Blues shuffle",
+    "aliases": [
+      "bass blues shuffle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a triplet underneath each beat.",
+    "objective": "Maintain a long–short subdivision while changing strings.",
+    "instruction": "Give each long attack a clear start and tuck the short note into the final triplet slot.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C7",
+        "F7",
+        "G7",
+        "C7"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "8:C2",
+              "4:C2",
+              "8:E2",
+              "4:E2",
+              "8:G2",
+              "4:G2",
+              "8:A2",
+              "4:G2"
+            ],
+            [
+              "8:F2",
+              "4:F2",
+              "8:A2",
+              "4:A2",
+              "8:C3",
+              "4:C3",
+              "8:D3",
+              "4:C3"
+            ],
+            [
+              "8:G2",
+              "4:G2",
+              "8:B2",
+              "4:B2",
+              "8:D3",
+              "4:D3",
+              "8:E3",
+              "4:D3"
+            ],
+            [
+              "8:C2",
+              "4:C2",
+              "8:E2",
+              "4:E2",
+              "8:G2",
+              "4:G2",
+              "8:A2",
+              "4:G2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-031",
+    "slug": "p14-031",
+    "example": "wave4/p14-031",
+    "name": "Rock eighths",
+    "aliases": [
+      "bass rock eighths"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play eight even notes on one root.",
+    "objective": "Keep repeated eighths even under accents on one and three.",
+    "instruction": "Use a little more attack on one and three without speeding up the next eighth.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "6:C2>",
+              "6:C2",
+              "6:C2",
+              "6:C2",
+              "6:C2>",
+              "6:C2",
+              "6:C2",
+              "6:C2"
+            ],
+            [
+              "6:G2>",
+              "6:G2",
+              "6:G2",
+              "6:G2",
+              "6:G2>",
+              "6:G2",
+              "6:G2",
+              "6:G2"
+            ],
+            [
+              "6:A2>",
+              "6:A2",
+              "6:A2",
+              "6:A2",
+              "6:A2>",
+              "6:A2",
+              "6:A2",
+              "6:A2"
+            ],
+            [
+              "6:F2>",
+              "6:F2",
+              "6:F2",
+              "6:F2",
+              "6:F2>",
+              "6:F2",
+              "6:F2",
+              "6:F2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-033",
+    "slug": "p14-033",
+    "example": "wave4/p14-033",
+    "name": "Disco octaves",
+    "aliases": [
+      "bass disco octaves"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play repeated octave shapes without open-string noise.",
+    "objective": "Make alternating octaves sound like one uninterrupted pulse.",
+    "instruction": "Release the low note as the octave sounds and aim the low notes at the click.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "Am",
+        "F",
+        "G",
+        "Am"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "6:A2",
+              "6:A3",
+              "6:A2",
+              "6:A3",
+              "6:A2",
+              "6:A3",
+              "6:A2",
+              "6:A3"
+            ],
+            [
+              "6:F2",
+              "6:F3",
+              "6:F2",
+              "6:F3",
+              "6:F2",
+              "6:F3",
+              "6:F2",
+              "6:F3"
+            ],
+            [
+              "6:G2",
+              "6:G3",
+              "6:G2",
+              "6:G3",
+              "6:G2",
+              "6:G3",
+              "6:G2",
+              "6:G3"
+            ],
+            [
+              "6:A2",
+              "6:A3",
+              "6:A2",
+              "6:A3",
+              "6:A2",
+              "6:A3",
+              "6:A2",
+              "6:A3"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-039",
+    "slug": "p14-039",
+    "example": "wave4/p14-039",
+    "name": "Bossa nova",
+    "aliases": [
+      "bass bossa nova"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count dotted quarters and their following eighth notes.",
+    "objective": "Place the short bass notes after three eighth-note subdivisions.",
+    "instruction": "Count eight evenly and make the note before each half-bar line light.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "18:D2",
+              "6:A2",
+              "18:A2",
+              "6:D2"
+            ],
+            [
+              "18:G2",
+              "6:D3",
+              "18:D3",
+              "6:G2"
+            ],
+            [
+              "18:C2",
+              "6:G2",
+              "18:G2",
+              "6:C2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P14-042",
+    "slug": "p14-042",
+    "example": "wave4/p14-042",
+    "name": "Tresillo",
+    "aliases": [
+      "bass tresillo"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Tap 3+3+2 while keeping quarters with the foot.",
+    "objective": "Fit the 3+3+2 grouping over a four-beat pulse.",
+    "instruction": "Count eight eighths and place the attacks on one, four and seven.",
+    "instruments": [
+      "Electric bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "18:C2",
+              "18:G2",
+              "12:C3"
+            ],
+            [
+              "18:F2",
+              "18:C3",
+              "12:F3"
+            ],
+            [
+              "18:G2",
+              "18:D3",
+              "12:G3"
+            ],
+            [
+              "18:C2",
+              "18:G2",
+              "12:C3"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-001",
+    "slug": "p15-001",
+    "example": "wave4/p15-001",
+    "name": "Block chords",
+    "aliases": [
+      "keyboard block chords"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play C, F and G major triads.",
+    "objective": "Change inversions with small right-hand movements.",
+    "instruction": "Keep common tones under the same fingers when possible.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:C4+F4+A4"
+            ],
+            [
+              "48:B3+D4+G4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-003",
+    "slug": "p15-003",
+    "example": "wave4/p15-003",
+    "name": "Bass octaves",
+    "aliases": [
+      "keyboard bass octaves"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play comfortable left-hand octaves.",
+    "objective": "Repeat a bass octave under a sustained right-hand chord.",
+    "instruction": "Release and re-strike the left octave on three while the right hand keeps holding.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:C2+C3",
+              "24:C2+C3"
+            ],
+            [
+              "24:F2+F3",
+              "24:F2+F3"
+            ],
+            [
+              "24:G2+G3",
+              "24:G2+G3"
+            ],
+            [
+              "24:C2+C3",
+              "24:C2+C3"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:C4+F4+A4"
+            ],
+            [
+              "48:B3+D4+G4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-006",
+    "slug": "p15-006",
+    "example": "wave4/p15-006",
+    "name": "Keyboard root fifth octave",
+    "aliases": [
+      "keyboard root fifth octave"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the right-hand block chord exercise.",
+    "objective": "Coordinate a rising bass figure with a held triad.",
+    "instruction": "Practise the left hand alone and join the hands on each downbeat.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "12:G3",
+              "24:C4"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "24:F3"
+            ],
+            [
+              "12:G2",
+              "12:D3",
+              "24:G3"
+            ],
+            [
+              "12:C3",
+              "12:G3",
+              "24:C4"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:C4+F4+A4"
+            ],
+            [
+              "48:B3+D4+G4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-007",
+    "slug": "p15-007",
+    "example": "wave4/p15-007",
+    "name": "Root fifth tenth",
+    "aliases": [
+      "keyboard root fifth tenth"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the root–fifth–octave figure with a loose wrist.",
+    "objective": "Hear the third above the octave as the top of the left-hand figure.",
+    "instruction": "Move the forearm toward the tenth as the fifth releases.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "12:G3",
+              "24:E4"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "24:A3"
+            ],
+            [
+              "12:G2",
+              "12:D3",
+              "24:B3"
+            ],
+            [
+              "12:C3",
+              "12:G3",
+              "24:E4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-011",
+    "slug": "p15-011",
+    "example": "wave4/p15-011",
+    "name": "Keyboard boogie",
+    "aliases": [
+      "keyboard boogie"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a left-hand fifth and sixth as relaxed double stops.",
+    "objective": "Change between fifths and sixths inside a swing pulse.",
+    "instruction": "Leave the thumb on the root position and shift the upper finger each beat.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C7",
+        "F7",
+        "G7",
+        "C7"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "8:C2+G2",
+              "4:C2+G2",
+              "8:C2+A2",
+              "4:C2+A2",
+              "8:C2+G2",
+              "4:C2+G2",
+              "8:C2+A2",
+              "4:C2+A2"
+            ],
+            [
+              "8:F2+C3",
+              "4:F2+C3",
+              "8:F2+D3",
+              "4:F2+D3",
+              "8:F2+C3",
+              "4:F2+C3",
+              "8:F2+D3",
+              "4:F2+D3"
+            ],
+            [
+              "8:G2+D3",
+              "4:G2+D3",
+              "8:G2+E3",
+              "4:G2+E3",
+              "8:G2+D3",
+              "4:G2+D3",
+              "8:G2+E3",
+              "4:G2+E3"
+            ],
+            [
+              "8:C2+G2",
+              "4:C2+G2",
+              "8:C2+A2",
+              "4:C2+A2",
+              "8:C2+G2",
+              "4:C2+G2",
+              "8:C2+A2",
+              "4:C2+A2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-012",
+    "slug": "p15-012",
+    "example": "wave4/p15-012",
+    "name": "Stride",
+    "aliases": [
+      "keyboard stride"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Locate each bass and middle-register chord without looking between every attack.",
+    "objective": "Land the left-hand stride chord cleanly after each bass leap.",
+    "instruction": "Move sideways immediately after release and keep all four beats the same length.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C2",
+              "12:G3+C4+E4",
+              "12:G2",
+              "12:G3+C4+E4"
+            ],
+            [
+              "12:F2",
+              "12:A3+C4+F4",
+              "12:C3",
+              "12:A3+C4+F4"
+            ],
+            [
+              "12:G2",
+              "12:B3+D4+G4",
+              "12:D3",
+              "12:B3+D4+G4"
+            ],
+            [
+              "12:C2",
+              "12:G3+C4+E4",
+              "12:G2",
+              "12:G3+C4+E4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-013",
+    "slug": "p15-013",
+    "example": "wave4/p15-013",
+    "name": "Waltz",
+    "aliases": [
+      "keyboard waltz"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count three beats without restarting at two.",
+    "objective": "Balance a downbeat bass with two lighter chords.",
+    "instruction": "Count one–two–three and make the right-hand chord attacks lighter than the bass.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "12:-",
+              "12:-"
+            ],
+            [
+              "12:F2",
+              "12:-",
+              "12:-"
+            ],
+            [
+              "12:G2",
+              "12:-",
+              "12:-"
+            ],
+            [
+              "12:C3",
+              "12:-",
+              "12:-"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:-",
+              "12:C4+E4+G4",
+              "12:C4+E4+G4"
+            ],
+            [
+              "12:-",
+              "12:C4+F4+A4",
+              "12:C4+F4+A4"
+            ],
+            [
+              "12:-",
+              "12:B3+D4+G4",
+              "12:B3+D4+G4"
+            ],
+            [
+              "12:-",
+              "12:C4+E4+G4",
+              "12:C4+E4+G4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-014",
+    "slug": "p15-014",
+    "example": "wave4/p15-014",
+    "name": "March",
+    "aliases": [
+      "keyboard march"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play offbeat eighths while tapping the two main beats.",
+    "objective": "Alternate the hands on a steady 2/4 subdivision.",
+    "instruction": "Count one-and-two-and and pass the pulse from the left hand to the right on each and.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C3",
+              "6:-",
+              "6:G2",
+              "6:-"
+            ],
+            [
+              "6:F2",
+              "6:-",
+              "6:C2",
+              "6:-"
+            ],
+            [
+              "6:G2",
+              "6:-",
+              "6:D2",
+              "6:-"
+            ],
+            [
+              "6:C3",
+              "6:-",
+              "6:G2",
+              "6:-"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:-",
+              "6:C4+E4+G4",
+              "6:-",
+              "6:C4+E4+G4"
+            ],
+            [
+              "6:-",
+              "6:C4+F4+A4",
+              "6:-",
+              "6:C4+F4+A4"
+            ],
+            [
+              "6:-",
+              "6:B3+D4+G4",
+              "6:-",
+              "6:B3+D4+G4"
+            ],
+            [
+              "6:-",
+              "6:C4+E4+G4",
+              "6:-",
+              "6:C4+E4+G4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-015",
+    "slug": "p15-015",
+    "example": "wave4/p15-015",
+    "name": "Rolling arpeggios",
+    "aliases": [
+      "keyboard rolling arpeggios"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a one-octave arpeggio with a loose forearm.",
+    "objective": "Roll across two registers with consistent eighth notes.",
+    "instruction": "Carry the forearm across the keys so the turn at the upper fifth keeps moving.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C2",
+              "6:G2",
+              "6:C3",
+              "6:E3",
+              "6:G3",
+              "6:E3",
+              "6:C3",
+              "6:G2"
+            ],
+            [
+              "6:F2",
+              "6:C3",
+              "6:F3",
+              "6:A3",
+              "6:C4",
+              "6:A3",
+              "6:F3",
+              "6:C3"
+            ],
+            [
+              "6:G2",
+              "6:D3",
+              "6:G3",
+              "6:B3",
+              "6:D4",
+              "6:B3",
+              "6:G3",
+              "6:D3"
+            ],
+            [
+              "6:C2",
+              "6:G2",
+              "6:C3",
+              "6:E3",
+              "6:G3",
+              "6:E3",
+              "6:C3",
+              "6:G2"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-017",
+    "slug": "p15-017",
+    "example": "wave4/p15-017",
+    "name": "Repeated pulses",
+    "aliases": [
+      "keyboard repeated pulses"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the three close-position triads without squeezing.",
+    "objective": "Keep an even repeated right-hand chord over a held bass.",
+    "instruction": "Hold the left note down while the wrist rebounds gently on each repeated chord.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4"
+            ],
+            [
+              "6:C4+F4+A4",
+              "6:C4+F4+A4",
+              "6:C4+F4+A4",
+              "6:C4+F4+A4",
+              "6:C4+F4+A4",
+              "6:C4+F4+A4",
+              "6:C4+F4+A4",
+              "6:C4+F4+A4"
+            ],
+            [
+              "6:B3+D4+G4",
+              "6:B3+D4+G4",
+              "6:B3+D4+G4",
+              "6:B3+D4+G4",
+              "6:B3+D4+G4",
+              "6:B3+D4+G4",
+              "6:B3+D4+G4",
+              "6:B3+D4+G4"
+            ],
+            [
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4",
+              "6:C4+E4+G4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-020",
+    "slug": "p15-020",
+    "example": "wave4/p15-020",
+    "name": "Bass and blocks",
+    "aliases": [
+      "keyboard bass and blocks"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hold a half note while counting the two quarter beats.",
+    "objective": "Place block chords on two and four over a two-note bass.",
+    "instruction": "Count the bass as one and three and answer each note with an even chord.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:C3",
+              "24:G2"
+            ],
+            [
+              "24:F2",
+              "24:C2"
+            ],
+            [
+              "24:G2",
+              "24:D2"
+            ],
+            [
+              "24:C3",
+              "24:G2"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:-",
+              "12:C4+E4+G4",
+              "12:-",
+              "12:C4+E4+G4"
+            ],
+            [
+              "12:-",
+              "12:C4+F4+A4",
+              "12:-",
+              "12:C4+F4+A4"
+            ],
+            [
+              "12:-",
+              "12:B3+D4+G4",
+              "12:-",
+              "12:B3+D4+G4"
+            ],
+            [
+              "12:-",
+              "12:C4+E4+G4",
+              "12:-",
+              "12:C4+E4+G4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-021",
+    "slug": "p15-021",
+    "example": "wave4/p15-021",
+    "name": "Bass and broken chords",
+    "aliases": [
+      "keyboard bass and broken chords"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find all three close-position shapes from the block chord exercise.",
+    "objective": "Break close-position triads into a steady low–middle–high–middle figure.",
+    "instruction": "Set the right-hand shape before playing it one note at a time.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4"
+            ],
+            [
+              "6:C4",
+              "6:F4",
+              "6:A4",
+              "6:F4",
+              "6:C4",
+              "6:F4",
+              "6:A4",
+              "6:F4"
+            ],
+            [
+              "6:B3",
+              "6:D4",
+              "6:G4",
+              "6:D4",
+              "6:B3",
+              "6:D4",
+              "6:G4",
+              "6:D4"
+            ],
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-031",
+    "slug": "p15-031",
+    "example": "wave4/p15-031",
+    "name": "Pop ballad",
+    "aliases": [
+      "keyboard pop ballad"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count dotted-quarter and eighth pairs against a quarter-note click.",
+    "objective": "Fit a dotted bass rhythm underneath steady ballad chords.",
+    "instruction": "Keep the second bass attack on the and of two while the right hand marks quarters.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "18:C3",
+              "6:C3",
+              "24:G3"
+            ],
+            [
+              "18:G2",
+              "6:G2",
+              "24:D3"
+            ],
+            [
+              "18:A2",
+              "6:A2",
+              "24:E3"
+            ],
+            [
+              "18:F2",
+              "6:F2",
+              "24:C3"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:C4+E4+G4",
+              "12:C4+E4+G4",
+              "12:C4+E4+G4"
+            ],
+            [
+              "12:B3+D4+G4",
+              "12:B3+D4+G4",
+              "12:B3+D4+G4",
+              "12:B3+D4+G4"
+            ],
+            [
+              "12:C4+E4+A4",
+              "12:C4+E4+A4",
+              "12:C4+E4+A4",
+              "12:C4+E4+A4"
+            ],
+            [
+              "12:C4+F4+A4",
+              "12:C4+F4+A4",
+              "12:C4+F4+A4",
+              "12:C4+F4+A4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-034",
+    "slug": "p15-034",
+    "example": "wave4/p15-034",
+    "name": "Jazz shells",
+    "aliases": [
+      "keyboard jazz shells"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify the third and seventh of Dm7, G7 and Cmaj7.",
+    "objective": "Hear where the third or seventh can define each jazz chord.",
+    "instruction": "Keep the top B in place through the last change and listen to the roots move beneath it.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:D3+C4"
+            ],
+            [
+              "48:G2+B3"
+            ],
+            [
+              "48:C3+B3"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P15-038",
+    "slug": "p15-038",
+    "example": "wave4/p15-038",
+    "name": "Reggae offbeats",
+    "aliases": [
+      "keyboard reggae offbeats"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Tap and count offbeats over a steady foot pulse.",
+    "objective": "Keep light offbeat chords independent of a half-note bass.",
+    "instruction": "Release each right-hand chord before the next beat while the left hand stays down.",
+    "instruments": [
+      "Piano",
+      "Keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "Am",
+        "Dm",
+        "Em",
+        "Am"
+      ],
+      "parts": [
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:A2",
+              "24:E3"
+            ],
+            [
+              "24:D3",
+              "24:A3"
+            ],
+            [
+              "24:E3",
+              "24:B3"
+            ],
+            [
+              "24:A2",
+              "24:E3"
+            ]
+          ]
+        },
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:-",
+              "6:C4+E4+A4",
+              "6:-",
+              "6:C4+E4+A4",
+              "6:-",
+              "6:C4+E4+A4",
+              "6:-",
+              "6:C4+E4+A4"
+            ],
+            [
+              "6:-",
+              "6:D4+F4+A4",
+              "6:-",
+              "6:D4+F4+A4",
+              "6:-",
+              "6:D4+F4+A4",
+              "6:-",
+              "6:D4+F4+A4"
+            ],
+            [
+              "6:-",
+              "6:B3+E4+G4",
+              "6:-",
+              "6:B3+E4+G4",
+              "6:-",
+              "6:B3+E4+G4",
+              "6:-",
+              "6:B3+E4+G4"
+            ],
+            [
+              "6:-",
+              "6:C4+E4+A4",
+              "6:-",
+              "6:C4+E4+A4",
+              "6:-",
+              "6:C4+E4+A4",
+              "6:-",
+              "6:C4+E4+A4"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-001",
+    "slug": "p16-001",
+    "example": "wave4/p16-001",
+    "name": "Quarter downs",
+    "aliases": [
+      "strumming quarter downs"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Change between C, G, Am and full-barre F.",
+    "objective": "Put each downstroke on a quarter-note beat.",
+    "instruction": "Use four relaxed downstrokes and return the hand quietly between them. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D"
+            ],
+            [
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "12:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-002",
+    "slug": "p16-002",
+    "example": "wave4/p16-002",
+    "name": "Eighth downs",
+    "aliases": [
+      "strumming eighth downs"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Strum the progression with quarter-note downs.",
+    "objective": "Play repeated downs at an even eighth-note pace.",
+    "instruction": "Use a small return motion so the eighths stay even. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D"
+            ],
+            [
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-003",
+    "slug": "p16-003",
+    "example": "wave4/p16-003",
+    "name": "Alternating eighths",
+    "aliases": [
+      "strumming alternating eighths"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count the and between each quarter-note beat.",
+    "objective": "Switch stroke direction on every eighth.",
+    "instruction": "Let the downstroke sound the whole chord and brush only the upper strings on the return. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-004",
+    "slug": "p16-004",
+    "example": "wave4/p16-004",
+    "name": "Pop (down down up up down up)",
+    "aliases": [
+      "strumming pop (down down up up down up)"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Alternate down and up while counting eighths.",
+    "objective": "Keep the pendulum moving as strokes ring across skipped subdivisions.",
+    "instruction": "Pass the wrist over the strings on the skipped strokes and let the chord carry through. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-005",
+    "slug": "p16-005",
+    "example": "wave4/p16-005",
+    "name": "Upbeats",
+    "aliases": [
+      "strumming upbeats"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep a silent downstroke over a metronome click.",
+    "objective": "Place all four attacks on offbeats.",
+    "instruction": "Let beat one pass in silence at each chord change and catch the return strokes. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:-",
+              "12:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "12:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "12:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:-",
+              "12:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "12:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "12:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "6:-",
+              "12:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "12:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "12:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:-",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-006",
+    "slug": "p16-006",
+    "example": "wave4/p16-006",
+    "name": "Alternating accents",
+    "aliases": [
+      "strumming alternating accents"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play alternating eighths with a relaxed wrist.",
+    "objective": "Accent one and three without disturbing the eighths.",
+    "instruction": "Brush more firmly on the marked downstrokes and keep the upstrokes light. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D>",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D>",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D>",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D>",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D>",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D>",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D>",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D>",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-007",
+    "slug": "p16-007",
+    "example": "wave4/p16-007",
+    "name": "Muted backbeat",
+    "aliases": [
+      "strumming muted backbeat"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Stop a ringing chord by releasing fretting pressure or touching open strings.",
+    "objective": "Hear a percussive backbeat on two and four.",
+    "instruction": "Loosen fretting pressure for the X, then regain the chord before the following upstroke. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:Dx",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:Dx",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:Dx",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:Dx",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:Dx",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:Dx",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:Dx",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:Dx",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-008",
+    "slug": "p16-008",
+    "example": "wave4/p16-008",
+    "name": "Waltz strumming",
+    "aliases": [
+      "strumming waltz strumming"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count three quarter-note beats across each chord.",
+    "objective": "Give the waltz a sustained first beat and moving second and third beats.",
+    "instruction": "Let the first downstroke fill beat one, then play down-up on two and three. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-009",
+    "slug": "p16-009",
+    "example": "wave4/p16-009",
+    "name": "Sixteenths",
+    "aliases": [
+      "strumming sixteenths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count one-e-and-a with no guitar first.",
+    "objective": "Fit four alternating strokes into each beat.",
+    "instruction": "Make the stroke travel small and check that the first downstroke of each set meets the click. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "3:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-011",
+    "slug": "p16-011",
+    "example": "wave4/p16-011",
+    "name": "Swung strumming",
+    "aliases": [
+      "strumming swung strumming"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the straight alternating version at the same tempo.",
+    "objective": "Leave more time after the downstroke to create swing.",
+    "instruction": "Count triplets and place the upstroke in the final slot of each beat. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "8:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "8:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "8:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "8:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "8:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "4:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "8:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "4:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "8:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "4:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "8:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "4:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "8:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "8:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "8:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "8:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "4:E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "8:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "8:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "8:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "8:F2@6/1+C3@5/3+F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-018",
+    "slug": "p16-018",
+    "example": "wave4/p16-018",
+    "name": "Boom chick",
+    "aliases": [
+      "strumming boom chick"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the root and alternate bass string in each chord.",
+    "objective": "Alternate two single bass notes with brushes.",
+    "instruction": "Find the alternate bass string before beat three and make each brush lighter than the bass. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:G2@6/3",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "12:A2@5/0",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:E2@6/0",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "12:G2@6/3",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:D3@4/0",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D"
+            ],
+            [
+              "12:C3@5/3",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:G2@6/3",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P16-026",
+    "slug": "p16-026",
+    "example": "wave4/p16-026",
+    "name": "6/8 ballad",
+    "aliases": [
+      "strumming 6/8 ballad"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count six eighths in two even groups.",
+    "objective": "Feel two groups of three in each 6/8 bar.",
+    "instruction": "Lean on strokes one and four and play the remaining strokes gently. For ukulele, practise the stroke rhythm on muted strings.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "G",
+        "Em",
+        "C",
+        "D"
+      ],
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D>",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D>",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ],
+            [
+              "6:E2@6/0+B2@5/2+E3@4/2+G3@3/0+B3@2/0+E4@1/0:D>",
+              "6:E2@6/0+B2@5/2+E3@4/2+G3@3/0+B3@2/0+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+B3@2/0+E4@1/0:U",
+              "6:E2@6/0+B2@5/2+E3@4/2+G3@3/0+B3@2/0+E4@1/0:D>",
+              "6:E2@6/0+B2@5/2+E3@4/2+G3@3/0+B3@2/0+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+B3@2/0+E4@1/0:U"
+            ],
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D>",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D>",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:D3@4/0+A3@3/2+D4@2/3+F#4@1/2:D>",
+              "6:D3@4/0+A3@3/2+D4@2/3+F#4@1/2:D",
+              "6:D3@4/0+A3@3/2+D4@2/3+F#4@1/2:U",
+              "6:D3@4/0+A3@3/2+D4@2/3+F#4@1/2:D>",
+              "6:D3@4/0+A3@3/2+D4@2/3+F#4@1/2:D",
+              "6:D3@4/0+A3@3/2+D4@2/3+F#4@1/2:U"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-001",
+    "slug": "p17-001",
+    "example": "wave4/p17-001",
+    "name": "Thumb index",
+    "aliases": [
+      "fingerpicking thumb index"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hold C, Am and G while plucking string three cleanly.",
+    "objective": "Alternate thumb and index at the same volume.",
+    "instruction": "Move the thumb to the new root string while the index stays on string three.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:A2@5/0/p",
+              "6:A3@3/2/i"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-002",
+    "slug": "p17-002",
+    "example": "wave4/p17-002",
+    "name": "Thumb index middle",
+    "aliases": [
+      "fingerpicking thumb index middle"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Keep the index on string three and the middle finger on string two.",
+    "objective": "Play two even thumb–index–middle groups in 6/8.",
+    "instruction": "Put the thumb on the first eighth of each group and leave time for both fingers.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-003",
+    "slug": "p17-003",
+    "example": "wave4/p17-003",
+    "name": "Ascending fingerpicking",
+    "aliases": [
+      "fingerpicking ascending fingerpicking"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Assign index, middle and ring to strings three, two and one.",
+    "objective": "Move from the bass through three ascending treble strings.",
+    "instruction": "Plant the treble fingers lightly before the first pass and release them in order.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G4@1/3/a",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G4@1/3/a"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-004",
+    "slug": "p17-004",
+    "example": "wave4/p17-004",
+    "name": "Descending fingerpicking",
+    "aliases": [
+      "fingerpicking descending fingerpicking"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the ascending pattern with a stable hand position.",
+    "objective": "Begin the treble figure on string one and move inward.",
+    "instruction": "Prepare the ring finger to sound immediately after the thumb.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:A2@5/0/p",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G4@1/3/a",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:G4@1/3/a",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-005",
+    "slug": "p17-005",
+    "example": "wave4/p17-005",
+    "name": "Forward reverse",
+    "aliases": [
+      "fingerpicking forward reverse"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the ascending and descending treble orders.",
+    "objective": "Reverse the treble order while keeping the pulse through the turn.",
+    "instruction": "Play the ring finger only once at the top and give the returning notes their full eighth.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G4@1/3/a",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-007",
+    "slug": "p17-007",
+    "example": "wave4/p17-007",
+    "name": "Inside out",
+    "aliases": [
+      "fingerpicking inside out"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Pluck each of the top three strings with its assigned finger.",
+    "objective": "Skip between treble strings with each finger ready on its own string.",
+    "instruction": "Keep the index over string three during both string skips around the ring finger.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:E4@1/0/a",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:E4@1/0/a",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i",
+              "6:G4@1/3/a",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:E4@1/0/a",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-009",
+    "slug": "p17-009",
+    "example": "wave4/p17-009",
+    "name": "Alternating thumb picking",
+    "aliases": [
+      "fingerpicking alternating thumb picking"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find both bass strings for C, Am and G.",
+    "objective": "Move the thumb between root and alternate bass while treble strings stay assigned.",
+    "instruction": "Practise the two thumb notes alone, then place each finger stroke between them.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:E2@6/0/p",
+              "6:C4@2/1/m",
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:E2@6/0/p",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:D3@4/0/p",
+              "6:B3@2/0/m",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:D3@4/0/p",
+              "6:B3@2/0/m"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:C4@2/1/m"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-011",
+    "slug": "p17-011",
+    "example": "wave4/p17-011",
+    "name": "Pinch",
+    "aliases": [
+      "fingerpicking pinch"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the individual thumb and index notes at even volume.",
+    "objective": "Start the thumb and index at exactly the same time.",
+    "instruction": "Prepare both fingers on the pinch and listen for one combined attack.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p+G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p+G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:A2@5/0/p+A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:A2@5/0/p+A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:G2@6/3/p+G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G2@6/3/p+G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m"
+            ],
+            [
+              "6:C3@5/3/p+G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p+G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-012",
+    "slug": "p17-012",
+    "example": "wave4/p17-012",
+    "name": "Repeated treble",
+    "aliases": [
+      "fingerpicking repeated treble"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Alternate index and middle without moving the whole hand.",
+    "objective": "Return cleanly to the index string before each new bass.",
+    "instruction": "Keep the index close to string three after its first attack.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i"
+            ],
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-014",
+    "slug": "p17-014",
+    "example": "wave4/p17-014",
+    "name": "Travis",
+    "aliases": [
+      "fingerpicking travis"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play the alternating-thumb pattern without losing the bass pulse.",
+    "objective": "Keep thumb quarters steady under a separate syncopated treble voice.",
+    "instruction": "Loop the thumb alone, add the first-beat pinch, then add the three offbeat notes.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "thumb",
+          "bars": [
+            [
+              "12:C3@5/3/p",
+              "12:G2@6/3/p",
+              "12:C3@5/3/p",
+              "12:G2@6/3/p"
+            ],
+            [
+              "12:A2@5/0/p",
+              "12:E2@6/0/p",
+              "12:A2@5/0/p",
+              "12:E2@6/0/p"
+            ],
+            [
+              "12:G2@6/3/p",
+              "12:D3@4/0/p",
+              "12:G2@6/3/p",
+              "12:D3@4/0/p"
+            ],
+            [
+              "12:C3@5/3/p",
+              "12:G2@6/3/p",
+              "12:C3@5/3/p",
+              "12:G2@6/3/p"
+            ]
+          ]
+        },
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "12:E4@1/0/a",
+              "6:-",
+              "6:C4@2/1/m",
+              "6:-",
+              "6:G3@3/0/i",
+              "6:-",
+              "6:C4@2/1/m"
+            ],
+            [
+              "12:E4@1/0/a",
+              "6:-",
+              "6:C4@2/1/m",
+              "6:-",
+              "6:A3@3/2/i",
+              "6:-",
+              "6:C4@2/1/m"
+            ],
+            [
+              "12:G4@1/3/a",
+              "6:-",
+              "6:B3@2/0/m",
+              "6:-",
+              "6:G3@3/0/i",
+              "6:-",
+              "6:B3@2/0/m"
+            ],
+            [
+              "12:E4@1/0/a",
+              "6:-",
+              "6:C4@2/1/m",
+              "6:-",
+              "6:G3@3/0/i",
+              "6:-",
+              "6:C4@2/1/m"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-019",
+    "slug": "p17-019",
+    "example": "wave4/p17-019",
+    "name": "Classical tremolo",
+    "aliases": [
+      "fingerpicking classical tremolo"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play ring–middle–index repeatedly on the top string at a slow pace.",
+    "objective": "Repeat one treble note smoothly using ring, middle and index in turn.",
+    "instruction": "Keep the three treble attacks even and let the thumb mark the start of each beat.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "3:C3@5/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:G2@6/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:C3@5/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:G2@6/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i"
+            ],
+            [
+              "3:A2@5/0/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:E2@6/0/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:A2@5/0/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:E2@6/0/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i"
+            ],
+            [
+              "3:G2@6/3/p",
+              "3:G4@1/3/a",
+              "3:G4@1/3/m",
+              "3:G4@1/3/i",
+              "3:D3@4/0/p",
+              "3:G4@1/3/a",
+              "3:G4@1/3/m",
+              "3:G4@1/3/i",
+              "3:G2@6/3/p",
+              "3:G4@1/3/a",
+              "3:G4@1/3/m",
+              "3:G4@1/3/i",
+              "3:D3@4/0/p",
+              "3:G4@1/3/a",
+              "3:G4@1/3/m",
+              "3:G4@1/3/i"
+            ],
+            [
+              "3:C3@5/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:G2@6/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:C3@5/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i",
+              "3:G2@6/3/p",
+              "3:E4@1/0/a",
+              "3:E4@1/0/m",
+              "3:E4@1/0/i"
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P17-030",
+    "slug": "p17-030",
+    "example": "wave4/p17-030",
+    "name": "Fingerpicked waltz",
+    "aliases": [
+      "fingerpicking fingerpicked waltz"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Pluck the top three strings at once with equal weight.",
+    "objective": "Answer a bass downbeat with two simultaneous treble chords.",
+    "instruction": "Lift the treble fingers together on beats two and three without moving the thumb.",
+    "instruments": [
+      "Guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [
+        "C",
+        "Am",
+        "G",
+        "C"
+      ],
+      "parts": [
+        {
+          "name": "fingers",
+          "bars": [
+            [
+              "12:C3@5/3/p",
+              "12:G3@3/0/i+C4@2/1/m+E4@1/0/a",
+              "12:G3@3/0/i+C4@2/1/m+E4@1/0/a"
+            ],
+            [
+              "12:A2@5/0/p",
+              "12:A3@3/2/i+C4@2/1/m+E4@1/0/a",
+              "12:A3@3/2/i+C4@2/1/m+E4@1/0/a"
+            ],
+            [
+              "12:G2@6/3/p",
+              "12:G3@3/0/i+B3@2/0/m+G4@1/3/a",
+              "12:G3@3/0/i+B3@2/0/m+G4@1/3/a"
+            ],
+            [
+              "12:C3@5/3/p",
+              "12:G3@3/0/i+C4@2/1/m+E4@1/0/a",
+              "12:G3@3/0/i+C4@2/1/m+E4@1/0/a"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+]

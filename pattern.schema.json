@@ -202,7 +202,7 @@
           ]
         },
         "rest": {
-          "const": true
+          "type": "boolean"
         },
         "accent": {
           "type": "boolean"
@@ -275,7 +275,7 @@
           "required": [
             "rest"
           ],
-          "properties": { "rest": true }
+          "properties": { "rest": { "const": true } }
         },
         {
           "required": [

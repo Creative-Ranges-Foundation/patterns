@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-001",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "strokes": "fixed",
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "quarter",
+              "strum": "D"
+            },
+            {
+              "value": "quarter",
+              "strum": "D"
+            },
+            {
+              "value": "quarter",
+              "strum": "D"
+            },
+            {
+              "value": "quarter",
+              "strum": "D"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E189",
+    "title": "Quarter downs",
+    "bpm": 82,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      }
+    ]
+  }
+}

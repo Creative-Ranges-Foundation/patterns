@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-016",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "bass",
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "quarter",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "3"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "5"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "n+"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "quarter",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "7,"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "5,"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "n+"
+              ]
+            }
+          ]
+        ],
+        "ending": [
+          {
+            "value": "whole",
+            "play": [
+              "1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E166",
+    "title": "Chromatic walking",
+    "bpm": 80,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "D2",
+        "quality": "minor-seventh"
+      },
+      {
+        "root": "G2",
+        "quality": "dominant"
+      },
+      {
+        "root": "C2",
+        "quality": "major-seventh"
+      }
+    ]
+  }
+}

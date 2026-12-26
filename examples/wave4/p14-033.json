@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-033",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "bass",
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "eighth",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E171",
+    "title": "Disco octaves",
+    "bpm": 96,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "A4",
+    "progression": [
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      }
+    ]
+  }
+}

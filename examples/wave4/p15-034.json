@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-034",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "piano",
+    "parts": [
+      {
+        "name": "left",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "whole",
+              "play": [
+                "1",
+                "7"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "whole",
+              "play": [
+                "1",
+                "3'"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "whole",
+              "play": [
+                "1",
+                "7"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E187",
+    "title": "Jazz shells",
+    "bpm": 70,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "D3",
+        "quality": "minor-seventh"
+      },
+      {
+        "root": "G2",
+        "quality": "dominant"
+      },
+      {
+        "root": "C3",
+        "quality": "major-seventh"
+      }
+    ]
+  }
+}

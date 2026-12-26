@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-011",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "piano",
+    "parts": [
+      {
+        "name": "left",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "swing-long",
+              "play": [
+                "1",
+                "5"
+              ]
+            },
+            {
+              "value": "swing-short",
+              "play": [
+                "1",
+                "5"
+              ]
+            },
+            {
+              "value": "swing-long",
+              "play": [
+                "1",
+                "6"
+              ]
+            },
+            {
+              "value": "swing-short",
+              "play": [
+                "1",
+                "6"
+              ]
+            },
+            {
+              "value": "swing-long",
+              "play": [
+                "1",
+                "5"
+              ]
+            },
+            {
+              "value": "swing-short",
+              "play": [
+                "1",
+                "5"
+              ]
+            },
+            {
+              "value": "swing-long",
+              "play": [
+                "1",
+                "6"
+              ]
+            },
+            {
+              "value": "swing-short",
+              "play": [
+                "1",
+                "6"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E178",
+    "title": "Boogie",
+    "bpm": 84,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "dominant"
+      },
+      {
+        "root": "F2",
+        "quality": "dominant"
+      },
+      {
+        "root": "G2",
+        "quality": "dominant"
+      },
+      {
+        "root": "C2",
+        "quality": "dominant"
+      }
+    ]
+  }
+}

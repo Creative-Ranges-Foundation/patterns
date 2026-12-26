@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-042",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "bass",
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "dotted-quarter",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "dotted-quarter",
+              "play": [
+                "5"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "1'"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E173",
+    "title": "Tresillo",
+    "bpm": 88,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      }
+    ]
+  }
+}

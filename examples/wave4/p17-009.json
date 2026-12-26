@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P17-009",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "parts": [
+      {
+        "name": "fingers",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "bass"
+                }
+              ]
+            },
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "i",
+                  "string": 3
+                }
+              ]
+            },
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "alt"
+                }
+              ]
+            },
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "m",
+                  "string": 2
+                }
+              ]
+            },
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "bass"
+                }
+              ]
+            },
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "i",
+                  "string": 3
+                }
+              ]
+            },
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "alt"
+                }
+              ]
+            },
+            {
+              "value": "eighth",
+              "pick": [
+                {
+                  "finger": "m",
+                  "string": 2
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E207",
+    "title": "Alternating thumb picking",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      }
+    ]
+  }
+}

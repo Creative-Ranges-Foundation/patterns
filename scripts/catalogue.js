@@ -3,11 +3,15 @@ import assert from 'node:assert/strict'
 import Ajv from 'ajv'
 import original from '../catalogue/pilot.json' with { type: 'json' }
 import { generate } from '../src/index.js'
+import { checkPartReference } from './part-references.js'
 
 import added from '../catalogue/wave1.json' with { type: 'json' }
 import second from '../catalogue/wave2.json' with { type: 'json' }
 import third from '../catalogue/wave3.json' with { type: 'json' }
-const records = [...original, ...added, ...second, ...third]
+import fourth from '../catalogue/wave4.json' with { type: 'json' }
+const records = [...original, ...added, ...second, ...third, ...fourth]
+assert.deepEqual(['P14', 'P15', 'P16', 'P17'].map((prefix) =>
+  fourth.filter((row) => row.id.startsWith(prefix + '-')).length), [15, 15, 12, 12])
 assert.equal(third.length, 23)
 assert.equal(records.filter((row) => row.id.startsWith('P22-')).length, 25)
 const text = { type: 'string', pattern: '\\S' }
@@ -15,7 +19,7 @@ const list = { type: 'array', minItems: 1, uniqueItems: true, items: text }
 const properties = {
   id: { type: 'string', pattern: '^P[0-9]{2}-[0-9]{3}$' },
   slug: { type: 'string', pattern: '^[a-z][a-z0-9-]*$' },
-  example: { type: 'string', pattern: '^(wave[123]/)?[a-z][a-z0-9-]*$' },
+  example: { type: 'string', pattern: '^(wave[1234]/)?[a-z][a-z0-9-]*$' },
   name: text,
   aliases: list,
   level: { enum: ['Beginner', 'Intermediate', 'Advanced'] },
@@ -27,7 +31,11 @@ const properties = {
   reference: {
     type: 'object',
     additionalProperties: false,
-    required: ['notes', 'ticks', 'chords'],
+    required: ['chords'],
+    oneOf: [
+      { required: ['notes', 'ticks'], not: { required: ['parts'] } },
+      { required: ['parts'], not: { anyOf: [{ required: ['notes'] }, { required: ['ticks'] }] } },
+    ],
     properties: {
       notes: { type: 'array', minItems: 1, items: text },
       ticks: {
@@ -37,13 +45,25 @@ const properties = {
         ],
       },
       chords: { type: 'array', items: text },
+      parts: {
+        type: 'array', minItems: 1, maxItems: 2,
+        items: {
+          type: 'object', required: ['name', 'bars'], additionalProperties: false,
+          properties: {
+            name: text,
+            bars: { type: 'array', minItems: 1, items: {
+              type: 'array', minItems: 1, items: { type: 'string', pattern: '^[1-9][0-9]*:.+$' },
+            } },
+          },
+        },
+      },
     },
   },
 }
 const validate = new Ajv().compile({
   type: 'array',
-  minItems: 151,
-  maxItems: 151,
+  minItems: 205,
+  maxItems: 205,
   items: { type: 'object', required: Object.keys(properties), additionalProperties: false, properties },
 })
 assert.ok(validate(records), JSON.stringify(validate.errors))
@@ -71,7 +91,8 @@ const imports = [
   "import original from './pilot.json' with {type:'json'}",
   "import second from './wave2.json' with {type:'json'}",
   "import third from './wave3.json' with {type:'json'}",
-  'const records = [...original,...added,...second,...third]',
+  "import fourth from './wave4.json' with {type:'json'}",
+  'const records = [...original,...added,...second,...third,...fourth]',
 ]
 const summary = [
   '## Twelve-pattern pilot',
@@ -84,30 +105,37 @@ let ledger = read('LEDGER.md')
 for (const [i, row] of records.entries()) {
   if (i === original.length) summary.push('', '## Wave 1 additions', '', ...summary.slice(2, 4))
   if (i === original.length + added.length) summary.push('', '## Wave 2', '', ...summary.slice(2, 4))
-  if (i === records.length - third.length)
+  if (i === records.length - third.length - fourth.length)
     summary.push('', '## Wave 3 additions', '', ...summary.slice(2, 4))
+  if (i === records.length - fourth.length) summary.push('', '## Wave 4', '', ...summary.slice(2, 4))
   const file = 'examples/' + row.example + '.json'
   const doc = JSON.parse(read(file))
   assert.equal(doc.pattern.id, row.id)
   assert.ok(!ids.has(doc.exercise.id))
   ids.add(doc.exercise.id)
   const score = generate(doc)
-  assert.deepEqual(
-    score.events.map((e) => e.pitches.map((n) => n.pitch).join('+') || '-'),
-    row.reference.notes,
-    row.id,
-  )
+  if (row.reference.parts) {
+    checkPartReference(score, row.reference)
+    checkPartReference(generate({ ...doc, exercise: { ...doc.exercise, reverse: true } }),
+      row.reference, doc.pattern.strokes === 'pendulum')
+  } else {
+    assert.deepEqual(
+      score.events.map((e) => e.pitches.map((n) => n.pitch).join('+') || '-'),
+      row.reference.notes,
+      row.id,
+    )
+    const ticks = Array.isArray(row.reference.ticks)
+      ? row.reference.ticks
+      : row.reference.notes.map(() => row.reference.ticks)
+    assert.deepEqual(
+      score.events.map((e) => e.duration),
+      ticks,
+      row.id,
+    )
+  }
   assert.deepEqual(
     score.occurrences.map((o) => o.chord),
     row.reference.chords,
-    row.id,
-  )
-  const ticks = Array.isArray(row.reference.ticks)
-    ? row.reference.ticks
-    : row.reference.notes.map(() => row.reference.ticks)
-  assert.deepEqual(
-    score.events.map((e) => e.duration),
-    ticks,
     row.id,
   )
   let onset = 0
@@ -130,6 +158,7 @@ imports.push(
   'export const pilot = catalogue.slice(0,original.length)',
   'export const wave1Additions = catalogue.slice(original.length, original.length + added.length)',
   'export const wave2 = catalogue.slice(original.length + added.length, original.length + added.length + second.length)',
+  'export const wave4 = catalogue.slice(-fourth.length)',
   "export const wave3 = catalogue.filter(row=>row.id.startsWith('P22-'))",
   'export const wave1 = catalogue.filter(row=>/^P0[1-6]-/.test(row.id))',
 )

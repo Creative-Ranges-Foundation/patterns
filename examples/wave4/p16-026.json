@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-026",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "strokes": "fixed",
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "eighth",
+              "accent": true,
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "U"
+            },
+            {
+              "value": "eighth",
+              "accent": true,
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "U"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E200",
+    "title": "6/8 ballad",
+    "bpm": 106,
+    "meter": [
+      6,
+      8
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "G4",
+    "progression": [
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "E2",
+        "quality": "minor"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "D2",
+        "quality": "major"
+      }
+    ]
+  }
+}

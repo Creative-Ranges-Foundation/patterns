@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-003",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "bass",
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "half",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "half",
+              "play": [
+                "5"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E160",
+    "title": "Root fifth",
+    "bpm": 76,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      }
+    ]
+  }
+}

@@ -18,7 +18,23 @@ The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs pend
 
 ## Wave 3 progress
 
-The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LEDGER.md#wave-3-additions). There are 151 distinct patterns awaiting teacher review. P07-001 sits outside the five planned waves. The 54 instrument patterns and 40 rudiments in Waves 4 and 5 remain open. Thirty-second notes, quintuplets and septuplets need finer timing resolution than 12 ticks per quarter.
+The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LEDGER.md#wave-3-additions). There are 151 distinct patterns awaiting teacher review. P07-001 sits outside the five planned waves. Wave 4 adds the first 54 instrument patterns. The 40 rudiments in Wave 5 remain open. Thirty-second notes, quintuplets and septuplets need finer timing resolution than 12 ticks per quarter.
+
+## Wave 4 progress
+
+[54 references](LEDGER.md#wave-4) bring the library to 205 patterns. Selection prioritised accompaniment over full grooves, using reusable chord changes, common guitar shapes and exercises that isolate one playing skill. Ukulele players can practise the stroke rhythm on muted strings. Fretted shape references are for guitar.
+
+The following IDs stay proposed. Ranges use the family prefix named in each row.
+
+| Family | Proposed IDs | Reason |
+|---|---|---|
+| Bass (P14) | 002, 006, 008–013, 017–018, 020–028 | Closely related root, octave, walking and approach variations. The selected examples establish the vocabulary first. |
+| Bass (P14) | 032, 034–038, 040–041, 043–049 | Additional groove contexts, bass pedals and specialised articulation need separate teaching cues or technique support. |
+| Keyboard (P15) | 002, 004–005, 008–010, 016, 018–019, 032–033 | Variants of selected bass, arpeggio and pulse studies. Alberti (P15-008) overlaps P02-005. |
+| Keyboard (P15) | 022–030, 035–037, 039–040 | Further hand coordination, melody, harmony voicings and style studies need separate musical examples. |
+| Strumming (P16) | 010, 012–017, 019–025, 027–030 | Some overlap the straight and swung examples. Others need more style, articulation or metre-specific studies. Ukulele shape voicings need their own tuning and shape tables. |
+| Fingerpicking (P17) | 006, 008, 010, 013, 015–018, 020 | Variations of selected picking orders, alternating bass and treble repetition. |
+| Fingerpicking (P17) | 021–029, 031–032 | Banjo tuning and technique, percussion, harmonics, and further style and chord-melody examples require their own exercises. |
 
 ## Work through the queue
 

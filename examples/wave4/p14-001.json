@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-001",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "bass",
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "whole",
+              "play": [
+                "1"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E159",
+    "title": "Roots",
+    "bpm": 76,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      }
+    ]
+  }
+}

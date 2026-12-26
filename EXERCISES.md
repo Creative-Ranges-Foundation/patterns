@@ -37,3 +37,8 @@ E020–E099 are listed with the corresponding pattern IDs in the [generated refe
 ## Wave 3
 
 [E136–E158](LEDGER.md#wave-3-additions) join E011 and E019 in the 25-pattern rhythm pack. Each new reference is one bar on C4. E153 uses 3/4 and the others use 4/4. The [catalogue](catalogue/wave3.json) records the duration of each written note or rest in ticks. For E154 listen for three attacks per two beats, including a sustained sound across the beat. For E157 and E158 check that the accents move while the eighth notes remain even.
+
+
+## Wave 4
+
+[E159–E212](LEDGER.md#wave-4) cover bass, keyboard, strumming and fingerpicking. Each [reference](catalogue/wave4.json) records exact notes, written ticks and guitar technique per part. For E164, check the short approach notes and held final root. For E176, listen for a sustained chord over the bass figure. For E195, check the X strokes on beats two and four. For E210, listen for steady thumb quarters under treble syncopation. The pack includes both directions under each exercise ID. Review the performance and fingering with a teacher before publication.

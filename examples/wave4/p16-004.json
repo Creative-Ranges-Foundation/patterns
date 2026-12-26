@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-004",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "strokes": "pendulum",
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "quarter",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "quarter",
+              "strum": "U"
+            },
+            {
+              "value": "eighth",
+              "strum": "U"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "U"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E192",
+    "title": "Pop (down down up up down up)",
+    "bpm": 82,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      }
+    ]
+  }
+}

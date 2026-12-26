@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-014",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "bass",
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "half",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "5"
+              ]
+            },
+            {
+              "value": "swing-long",
+              "play": [
+                "5"
+              ]
+            },
+            {
+              "value": "swing-short",
+              "play": [
+                "n-"
+              ]
+            }
+          ]
+        ],
+        "ending": [
+          {
+            "value": "whole",
+            "play": [
+              "1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E164",
+    "title": "Two feel",
+    "bpm": 82,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "D2",
+        "quality": "minor-seventh"
+      },
+      {
+        "root": "G2",
+        "quality": "dominant"
+      },
+      {
+        "root": "C2",
+        "quality": "major-seventh"
+      }
+    ]
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P17-019",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "parts": [
+      {
+        "name": "fingers",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "bass"
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "a",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "m",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "i",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "alt"
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "a",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "m",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "i",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "bass"
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "a",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "m",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "i",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "p",
+                  "string": "alt"
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "a",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "m",
+                  "string": 1
+                }
+              ]
+            },
+            {
+              "value": "16th",
+              "pick": [
+                {
+                  "finger": "i",
+                  "string": 1
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E211",
+    "title": "Classical tremolo",
+    "bpm": 56,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      }
+    ]
+  }
+}

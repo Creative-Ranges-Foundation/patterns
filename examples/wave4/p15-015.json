@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-015",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "piano",
+    "parts": [
+      {
+        "name": "left",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "eighth",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E182",
+    "title": "Rolling arpeggios",
+    "bpm": 70,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      }
+    ]
+  }
+}

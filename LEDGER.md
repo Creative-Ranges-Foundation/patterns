@@ -2,6 +2,8 @@
 
 These 821 teaching ideas include variations, aliases and exercise prompts. The initial 244 is a planning target across 16 categories before consolidation. A dash means no initial allocation. Keep IDs stable when sorting. Append new IDs within each category. Track each item here as proposed → defined → example → reviewed, or link it to a shared definition with “alias of ID”. Review requires a teacher to check the musical result and each claimed output. Example means a fixture exists, not a working generator.
 
+There are 205 example patterns awaiting teacher review, including [54 accompaniment patterns](#wave-4).
+
 Numbers in compact runs are single degrees, with spaces between groups. In spaced formulas, 10 is a tenth. Accidentals modify major-scale degrees. Scale sequences index the chosen scale instead. P/i/m/a indicate picking fingers, D/U strokes, X a mute and - a skipped stroke. These are teaching sketches. Use explicit typed arrays for implementation.
 
 | Category | Ideas | Initial target |
@@ -427,25 +429,25 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P14-001 | Roots |  | proposed |
+| P14-001 | Roots |  | [example](examples/wave4/p14-001.json) |
 | P14-002 | Repeated roots |  | proposed |
-| P14-003 | Root fifth |  | proposed |
-| P14-004 | Root octave |  | proposed |
-| P14-005 | Root fifth octave |  | proposed |
+| P14-003 | Root fifth |  | [example](examples/wave4/p14-003.json) |
+| P14-004 | Root octave |  | [example](examples/wave4/p14-004.json) |
+| P14-005 | Root fifth octave |  | [example](examples/wave4/p14-005.json) |
 | P14-006 | Root octave fifth |  | proposed |
-| P14-007 | Root third fifth |  | proposed |
+| P14-007 | Root third fifth |  | [example](examples/wave4/p14-007.json) |
 | P14-008 | Root fifth third fifth |  | proposed |
 | P14-009 | Alternating root fifth |  | proposed |
 | P14-010 | Alternating bass |  | proposed |
 | P14-011 | Octave jumps |  | proposed |
 | P14-012 | Octave displacement |  | proposed |
 | P14-013 | Walking quarters |  | proposed |
-| P14-014 | Two feel |  | proposed |
-| P14-015 | Diatonic walking |  | proposed |
-| P14-016 | Chromatic walking |  | proposed |
+| P14-014 | Two feel |  | [example](examples/wave4/p14-014.json) |
+| P14-015 | Diatonic walking |  | [example](examples/wave4/p14-015.json) |
+| P14-016 | Chromatic walking |  | [example](examples/wave4/p14-016.json) |
 | P14-017 | Arpeggiated walking |  | proposed |
 | P14-018 | Scalar walking |  | proposed |
-| P14-019 | Root third fifth approach |  | proposed |
+| P14-019 | Root third fifth approach |  | [example](examples/wave4/p14-019.json) |
 | P14-020 | Root second third approach |  | proposed |
 | P14-021 | Chord-tone walking |  | proposed |
 | P14-022 | Approach below |  | proposed |
@@ -455,20 +457,20 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P14-026 | Passing bass |  | proposed |
 | P14-027 | Leading-tone connections |  | proposed |
 | P14-028 | Common tones |  | proposed |
-| P14-029 | Boogie |  | proposed |
-| P14-030 | Blues shuffle |  | proposed |
-| P14-031 | Rock eighths |  | proposed |
+| P14-029 | Boogie |  | [example](examples/wave4/p14-029.json) |
+| P14-030 | Blues shuffle |  | [example](examples/wave4/p14-030.json) |
+| P14-031 | Rock eighths |  | [example](examples/wave4/p14-031.json) |
 | P14-032 | Pop syncopation |  | proposed |
-| P14-033 | Disco octaves |  | proposed |
+| P14-033 | Disco octaves |  | [example](examples/wave4/p14-033.json) |
 | P14-034 | Funk sixteenths |  | proposed |
 | P14-035 | Reggae |  | proposed |
 | P14-036 | Ska |  | proposed |
 | P14-037 | Country |  | proposed |
 | P14-038 | Rockabilly |  | proposed |
-| P14-039 | Bossa nova |  | proposed |
+| P14-039 | Bossa nova |  | [example](examples/wave4/p14-039.json) |
 | P14-040 | Samba |  | proposed |
 | P14-041 | Tumbao |  | proposed |
-| P14-042 | Tresillo |  | proposed |
+| P14-042 | Tresillo |  | [example](examples/wave4/p14-042.json) |
 | P14-043 | Gospel walk-up |  | proposed |
 | P14-044 | Gospel walk-down |  | proposed |
 | P14-045 | Lament |  | proposed |
@@ -481,27 +483,27 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P15-001 | Block chords |  | proposed |
+| P15-001 | Block chords |  | [example](examples/wave4/p15-001.json) |
 | P15-002 | Single bass |  | proposed |
-| P15-003 | Bass octaves |  | proposed |
+| P15-003 | Bass octaves |  | [example](examples/wave4/p15-003.json) |
 | P15-004 | Alternating bass |  | proposed |
 | P15-005 | Root fifth |  | proposed |
-| P15-006 | Root fifth octave |  | proposed |
-| P15-007 | Root fifth tenth |  | proposed |
+| P15-006 | Root fifth octave |  | [example](examples/wave4/p15-006.json) |
+| P15-007 | Root fifth tenth |  | [example](examples/wave4/p15-007.json) |
 | P15-008 | Alberti |  | proposed |
 | P15-009 | Broken tenths |  | proposed |
 | P15-010 | Walking |  | proposed |
-| P15-011 | Boogie |  | proposed |
-| P15-012 | Stride |  | proposed |
-| P15-013 | Waltz |  | proposed |
-| P15-014 | March |  | proposed |
-| P15-015 | Rolling arpeggios |  | proposed |
+| P15-011 | Boogie |  | [example](examples/wave4/p15-011.json) |
+| P15-012 | Stride |  | [example](examples/wave4/p15-012.json) |
+| P15-013 | Waltz |  | [example](examples/wave4/p15-013.json) |
+| P15-014 | March |  | [example](examples/wave4/p15-014.json) |
+| P15-015 | Rolling arpeggios |  | [example](examples/wave4/p15-015.json) |
 | P15-016 | Open arpeggios |  | proposed |
-| P15-017 | Repeated pulses |  | proposed |
+| P15-017 | Repeated pulses |  | [example](examples/wave4/p15-017.json) |
 | P15-018 | Syncopated bass |  | proposed |
 | P15-019 | Pedal bass |  | proposed |
-| P15-020 | Bass and blocks |  | proposed |
-| P15-021 | Bass and broken chords |  | proposed |
+| P15-020 | Bass and blocks |  | [example](examples/wave4/p15-020.json) |
+| P15-021 | Bass and broken chords |  | [example](examples/wave4/p15-021.json) |
 | P15-022 | Alternating hands |  | proposed |
 | P15-023 | Split arpeggios |  | proposed |
 | P15-024 | Hand over hand |  | proposed |
@@ -511,14 +513,14 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P15-028 | Chordal melody |  | proposed |
 | P15-029 | Four-way close |  | proposed |
 | P15-030 | Gospel |  | proposed |
-| P15-031 | Pop ballad |  | proposed |
+| P15-031 | Pop ballad |  | [example](examples/wave4/p15-031.json) |
 | P15-032 | Pop eighths |  | proposed |
 | P15-033 | Rock |  | proposed |
-| P15-034 | Jazz shells |  | proposed |
+| P15-034 | Jazz shells |  | [example](examples/wave4/p15-034.json) |
 | P15-035 | Rootless jazz |  | proposed |
 | P15-036 | Bossa nova |  | proposed |
 | P15-037 | Montuno |  | proposed |
-| P15-038 | Reggae offbeats |  | proposed |
+| P15-038 | Reggae offbeats |  | [example](examples/wave4/p15-038.json) |
 | P15-039 | Syncopated stabs |  | proposed |
 | P15-040 | Pad and melody |  | proposed |
 
@@ -526,24 +528,24 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P16-001 | Quarter downs | `D D D D` | proposed |
-| P16-002 | Eighth downs | `DDDDDDDD` | proposed |
-| P16-003 | Alternating eighths | `DUDUDUDU` | proposed |
-| P16-004 | Pop (down down up up down up) | `D-DU-UDU` | proposed |
-| P16-005 | Upbeats | `-U-U-U-U` | proposed |
-| P16-006 | Alternating accents | `>DU DU >DU DU` | proposed |
-| P16-007 | Muted backbeat | `DUXUDUXU` | proposed |
-| P16-008 | Waltz | `D-DUDU` | proposed |
-| P16-009 | Sixteenths | `DUDU DUDU DUDU DUDU` | proposed |
+| P16-001 | Quarter downs | `D D D D` | [example](examples/wave4/p16-001.json) |
+| P16-002 | Eighth downs | `DDDDDDDD` | [example](examples/wave4/p16-002.json) |
+| P16-003 | Alternating eighths | `DUDUDUDU` | [example](examples/wave4/p16-003.json) |
+| P16-004 | Pop (down down up up down up) | `D-DU-UDU` | [example](examples/wave4/p16-004.json) |
+| P16-005 | Upbeats | `-U-U-U-U` | [example](examples/wave4/p16-005.json) |
+| P16-006 | Alternating accents | `>DU DU >DU DU` | [example](examples/wave4/p16-006.json) |
+| P16-007 | Muted backbeat | `DUXUDUXU` | [example](examples/wave4/p16-007.json) |
+| P16-008 | Waltz | `D-DUDU` | [example](examples/wave4/p16-008.json) |
+| P16-009 | Sixteenths | `DUDU DUDU DUDU DUDU` | [example](examples/wave4/p16-009.json) |
 | P16-010 | Straight eighths |  | proposed |
-| P16-011 | Swung eighths |  | proposed |
+| P16-011 | Swung eighths |  | [example](examples/wave4/p16-011.json) |
 | P16-012 | Shuffle |  | proposed |
 | P16-013 | Funk sixteenths |  | proposed |
 | P16-014 | Muted sixteenths |  | proposed |
 | P16-015 | Chuck |  | proposed |
 | P16-016 | Palm-muted eighths |  | proposed |
 | P16-017 | Alternating bass |  | proposed |
-| P16-018 | Boom chick |  | proposed |
+| P16-018 | Boom chick |  | [example](examples/wave4/p16-018.json) |
 | P16-019 | Bass strum up |  | proposed |
 | P16-020 | Folk |  | proposed |
 | P16-021 | Island |  | proposed |
@@ -551,7 +553,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P16-023 | Ska |  | proposed |
 | P16-024 | Bossa nova |  | proposed |
 | P16-025 | Rumba |  | proposed |
-| P16-026 | 6/8 ballad |  | proposed |
+| P16-026 | 6/8 ballad |  | [example](examples/wave4/p16-026.json) |
 | P16-027 | 12/8 ballad |  | proposed |
 | P16-028 | Gallop |  | proposed |
 | P16-029 | Reverse gallop |  | proposed |
@@ -561,25 +563,25 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P17-001 | Thumb index | `P i` | proposed |
-| P17-002 | Thumb index middle | `P i m` | proposed |
-| P17-003 | Ascending | `P i m a` | proposed |
-| P17-004 | Descending | `P a m i` | proposed |
-| P17-005 | Forward reverse | `P i m a m i` | proposed |
+| P17-001 | Thumb index | `P i` | [example](examples/wave4/p17-001.json) |
+| P17-002 | Thumb index middle | `P i m` | [example](examples/wave4/p17-002.json) |
+| P17-003 | Ascending | `P i m a` | [example](examples/wave4/p17-003.json) |
+| P17-004 | Descending | `P a m i` | [example](examples/wave4/p17-004.json) |
+| P17-005 | Forward reverse | `P i m a m i` | [example](examples/wave4/p17-005.json) |
 | P17-006 | Alternating | `P m i a` | proposed |
-| P17-007 | Inside out | `P m i a i m` | proposed |
+| P17-007 | Inside out | `P m i a i m` | [example](examples/wave4/p17-007.json) |
 | P17-008 | Six-note | `P i m P i m` | proposed |
-| P17-009 | Alternating thumb | `P i P m` | proposed |
+| P17-009 | Alternating thumb | `P i P m` | [example](examples/wave4/p17-009.json) |
 | P17-010 | Alternating thumb treble | `P i P m P a` | proposed |
-| P17-011 | Pinch | `P+i m i m` | proposed |
-| P17-012 | Repeated treble | `P i m i` | proposed |
+| P17-011 | Pinch | `P+i m i m` | [example](examples/wave4/p17-011.json) |
+| P17-012 | Repeated treble | `P i m i` | [example](examples/wave4/p17-012.json) |
 | P17-013 | Eight-note | `P i m a P i m a` | proposed |
-| P17-014 | Travis |  | proposed |
+| P17-014 | Travis |  | [example](examples/wave4/p17-014.json) |
 | P17-015 | Alternating bass |  | proposed |
 | P17-016 | Independent thumb |  | proposed |
 | P17-017 | Monotonic bass |  | proposed |
 | P17-018 | Classical arpeggio |  | proposed |
-| P17-019 | Classical tremolo |  | proposed |
+| P17-019 | Classical tremolo |  | [example](examples/wave4/p17-019.json) |
 | P17-020 | Reverse tremolo |  | proposed |
 | P17-021 | Three-finger banjo |  | proposed |
 | P17-022 | Forward banjo |  | proposed |
@@ -590,7 +592,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P17-027 | Percussive |  | proposed |
 | P17-028 | Bossa nova |  | proposed |
 | P17-029 | Folk |  | proposed |
-| P17-030 | Waltz |  | proposed |
+| P17-030 | Waltz |  | [example](examples/wave4/p17-030.json) |
 | P17-031 | Chord melody |  | proposed |
 | P17-032 | Harmonics and fretted notes |  | proposed |
 
@@ -1144,4 +1146,63 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P22-031 · Offbeat sixteenths | [E156 · Offbeat sixteenths · C](examples/wave3/p22-031.json) | Intermediate | Awaiting teacher |
 | P22-040 · Accents in 3+3+2 | [E157 · Accents in 3+3+2 · C](examples/wave3/p22-040.json) | Intermediate | Awaiting teacher |
 | P22-041 · Accents in 3+2+3 | [E158 · Accents in 3+2+3 · C](examples/wave3/p22-041.json) | Intermediate | Awaiting teacher |
+
+## Wave 4
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P14-001 · Roots | [E159 · Roots](examples/wave4/p14-001.json) | Beginner | Awaiting teacher |
+| P14-003 · Root fifth | [E160 · Root fifth](examples/wave4/p14-003.json) | Beginner | Awaiting teacher |
+| P14-004 · Root octave | [E161 · Root octave](examples/wave4/p14-004.json) | Beginner | Awaiting teacher |
+| P14-005 · Root fifth octave | [E162 · Root fifth octave](examples/wave4/p14-005.json) | Beginner | Awaiting teacher |
+| P14-007 · Root third fifth | [E163 · Root third fifth](examples/wave4/p14-007.json) | Beginner | Awaiting teacher |
+| P14-014 · Two feel | [E164 · Two feel](examples/wave4/p14-014.json) | Intermediate | Awaiting teacher |
+| P14-015 · Diatonic walking | [E165 · Diatonic walking](examples/wave4/p14-015.json) | Intermediate | Awaiting teacher |
+| P14-016 · Chromatic walking | [E166 · Chromatic walking](examples/wave4/p14-016.json) | Intermediate | Awaiting teacher |
+| P14-019 · Root third fifth approach | [E167 · Root third fifth approach](examples/wave4/p14-019.json) | Intermediate | Awaiting teacher |
+| P14-029 · Boogie | [E168 · Boogie](examples/wave4/p14-029.json) | Intermediate | Awaiting teacher |
+| P14-030 · Blues shuffle | [E169 · Blues shuffle](examples/wave4/p14-030.json) | Intermediate | Awaiting teacher |
+| P14-031 · Rock eighths | [E170 · Rock eighths](examples/wave4/p14-031.json) | Beginner | Awaiting teacher |
+| P14-033 · Disco octaves | [E171 · Disco octaves](examples/wave4/p14-033.json) | Intermediate | Awaiting teacher |
+| P14-039 · Bossa nova | [E172 · Bossa nova](examples/wave4/p14-039.json) | Intermediate | Awaiting teacher |
+| P14-042 · Tresillo | [E173 · Tresillo](examples/wave4/p14-042.json) | Intermediate | Awaiting teacher |
+| P15-001 · Block chords | [E174 · Block chords](examples/wave4/p15-001.json) | Beginner | Awaiting teacher |
+| P15-003 · Bass octaves | [E175 · Bass octaves](examples/wave4/p15-003.json) | Beginner | Awaiting teacher |
+| P15-006 · Keyboard root fifth octave | [E176 · Root fifth octave](examples/wave4/p15-006.json) | Beginner | Awaiting teacher |
+| P15-007 · Root fifth tenth | [E177 · Root fifth tenth](examples/wave4/p15-007.json) | Beginner | Awaiting teacher |
+| P15-011 · Keyboard boogie | [E178 · Boogie](examples/wave4/p15-011.json) | Intermediate | Awaiting teacher |
+| P15-012 · Stride | [E179 · Stride](examples/wave4/p15-012.json) | Advanced | Awaiting teacher |
+| P15-013 · Waltz | [E180 · Waltz](examples/wave4/p15-013.json) | Beginner | Awaiting teacher |
+| P15-014 · March | [E181 · March](examples/wave4/p15-014.json) | Beginner | Awaiting teacher |
+| P15-015 · Rolling arpeggios | [E182 · Rolling arpeggios](examples/wave4/p15-015.json) | Intermediate | Awaiting teacher |
+| P15-017 · Repeated pulses | [E183 · Repeated pulses](examples/wave4/p15-017.json) | Beginner | Awaiting teacher |
+| P15-020 · Bass and blocks | [E184 · Bass and blocks](examples/wave4/p15-020.json) | Beginner | Awaiting teacher |
+| P15-021 · Bass and broken chords | [E185 · Bass and broken chords](examples/wave4/p15-021.json) | Beginner | Awaiting teacher |
+| P15-031 · Pop ballad | [E186 · Pop ballad](examples/wave4/p15-031.json) | Intermediate | Awaiting teacher |
+| P15-034 · Jazz shells | [E187 · Jazz shells](examples/wave4/p15-034.json) | Intermediate | Awaiting teacher |
+| P15-038 · Reggae offbeats | [E188 · Reggae offbeats](examples/wave4/p15-038.json) | Intermediate | Awaiting teacher |
+| P16-001 · Quarter downs | [E189 · Quarter downs](examples/wave4/p16-001.json) | Beginner | Awaiting teacher |
+| P16-002 · Eighth downs | [E190 · Eighth downs](examples/wave4/p16-002.json) | Beginner | Awaiting teacher |
+| P16-003 · Alternating eighths | [E191 · Alternating eighths](examples/wave4/p16-003.json) | Beginner | Awaiting teacher |
+| P16-004 · Pop (down down up up down up) | [E192 · Pop (down down up up down up)](examples/wave4/p16-004.json) | Intermediate | Awaiting teacher |
+| P16-005 · Upbeats | [E193 · Upbeats](examples/wave4/p16-005.json) | Beginner | Awaiting teacher |
+| P16-006 · Alternating accents | [E194 · Alternating accents](examples/wave4/p16-006.json) | Beginner | Awaiting teacher |
+| P16-007 · Muted backbeat | [E195 · Muted backbeat](examples/wave4/p16-007.json) | Intermediate | Awaiting teacher |
+| P16-008 · Waltz strumming | [E196 · Waltz strumming](examples/wave4/p16-008.json) | Beginner | Awaiting teacher |
+| P16-009 · Sixteenths | [E197 · Sixteenths](examples/wave4/p16-009.json) | Intermediate | Awaiting teacher |
+| P16-011 · Swung strumming | [E198 · Swung strumming](examples/wave4/p16-011.json) | Beginner | Awaiting teacher |
+| P16-018 · Boom chick | [E199 · Boom chick](examples/wave4/p16-018.json) | Beginner | Awaiting teacher |
+| P16-026 · 6/8 ballad | [E200 · 6/8 ballad](examples/wave4/p16-026.json) | Beginner | Awaiting teacher |
+| P17-001 · Thumb index | [E201 · Thumb index](examples/wave4/p17-001.json) | Beginner | Awaiting teacher |
+| P17-002 · Thumb index middle | [E202 · Thumb index middle](examples/wave4/p17-002.json) | Beginner | Awaiting teacher |
+| P17-003 · Ascending fingerpicking | [E203 · Ascending fingerpicking](examples/wave4/p17-003.json) | Beginner | Awaiting teacher |
+| P17-004 · Descending fingerpicking | [E204 · Descending fingerpicking](examples/wave4/p17-004.json) | Beginner | Awaiting teacher |
+| P17-005 · Forward reverse | [E205 · Forward reverse](examples/wave4/p17-005.json) | Beginner | Awaiting teacher |
+| P17-007 · Inside out | [E206 · Inside out](examples/wave4/p17-007.json) | Intermediate | Awaiting teacher |
+| P17-009 · Alternating thumb picking | [E207 · Alternating thumb picking](examples/wave4/p17-009.json) | Beginner | Awaiting teacher |
+| P17-011 · Pinch | [E208 · Pinch](examples/wave4/p17-011.json) | Beginner | Awaiting teacher |
+| P17-012 · Repeated treble | [E209 · Repeated treble](examples/wave4/p17-012.json) | Beginner | Awaiting teacher |
+| P17-014 · Travis | [E210 · Travis](examples/wave4/p17-014.json) | Advanced | Awaiting teacher |
+| P17-019 · Classical tremolo | [E211 · Classical tremolo](examples/wave4/p17-019.json) | Advanced | Awaiting teacher |
+| P17-030 · Fingerpicked waltz | [E212 · Fingerpicked waltz](examples/wave4/p17-030.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->

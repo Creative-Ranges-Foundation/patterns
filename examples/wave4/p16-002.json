@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-002",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "strokes": "fixed",
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            },
+            {
+              "value": "eighth",
+              "strum": "D"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E190",
+    "title": "Eighth downs",
+    "bpm": 82,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      }
+    ]
+  }
+}

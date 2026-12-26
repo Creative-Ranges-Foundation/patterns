@@ -1,0 +1,209 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-031",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "piano",
+    "parts": [
+      {
+        "name": "left",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "dotted-quarter",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "half",
+              "play": [
+                "5"
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "name": "right",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "quarter",
+              "play": [
+                "1'",
+                "3'",
+                "5'"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "1'",
+                "3'",
+                "5'"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "1'",
+                "3'",
+                "5'"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "1'",
+                "3'",
+                "5'"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "3'",
+                "5'",
+                "1''"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "quarter",
+              "play": [
+                "5'",
+                "1''",
+                "3''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "5'",
+                "1''",
+                "3''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "5'",
+                "1''",
+                "3''"
+              ]
+            },
+            {
+              "value": "quarter",
+              "play": [
+                "5'",
+                "1''",
+                "3''"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E186",
+    "title": "Pop ballad",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C3",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      }
+    ]
+  }
+}

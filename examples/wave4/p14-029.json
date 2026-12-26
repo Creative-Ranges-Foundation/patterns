@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-029",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "bass",
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "eighth",
+              "play": [
+                "1"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "6"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "b7"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "6"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E168",
+    "title": "Boogie",
+    "bpm": 88,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "dominant"
+      },
+      {
+        "root": "F2",
+        "quality": "dominant"
+      },
+      {
+        "root": "G2",
+        "quality": "dominant"
+      },
+      {
+        "root": "C2",
+        "quality": "dominant"
+      }
+    ]
+  }
+}

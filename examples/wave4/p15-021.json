@@ -1,0 +1,211 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-021",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "piano",
+    "parts": [
+      {
+        "name": "left",
+        "clef": "F",
+        "bars": [
+          [
+            {
+              "value": "whole",
+              "play": [
+                "1"
+              ]
+            }
+          ]
+        ]
+      },
+      {
+        "name": "right",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1''"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3''"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1''"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1''"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3''"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1''"
+              ]
+            }
+          ],
+          [
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1''"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "3'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "1''"
+              ]
+            },
+            {
+              "value": "eighth",
+              "play": [
+                "5'"
+              ]
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E185",
+    "title": "Bass and broken chords",
+    "bpm": 76,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C3",
+        "quality": "major"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C3",
+        "quality": "major"
+      }
+    ]
+  }
+}

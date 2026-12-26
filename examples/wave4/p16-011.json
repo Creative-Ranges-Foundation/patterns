@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-011",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "strokes": "pendulum",
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "swing-long",
+              "strum": "D"
+            },
+            {
+              "value": "swing-short",
+              "strum": "U"
+            },
+            {
+              "value": "swing-long",
+              "strum": "D"
+            },
+            {
+              "value": "swing-short",
+              "strum": "U"
+            },
+            {
+              "value": "swing-long",
+              "strum": "D"
+            },
+            {
+              "value": "swing-short",
+              "strum": "U"
+            },
+            {
+              "value": "swing-long",
+              "strum": "D"
+            },
+            {
+              "value": "swing-short",
+              "strum": "U"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E198",
+    "title": "Swung strumming",
+    "bpm": 88,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "F2",
+        "quality": "major"
+      }
+    ]
+  }
+}

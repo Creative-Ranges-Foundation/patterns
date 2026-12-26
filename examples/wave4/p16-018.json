@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-018",
+    "input": "progression",
+    "operation": "parts",
+    "instrument": "guitar",
+    "strokes": "fixed",
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "bars": [
+          [
+            {
+              "value": "quarter",
+              "bass": "root"
+            },
+            {
+              "value": "quarter",
+              "strum": "D"
+            },
+            {
+              "value": "quarter",
+              "bass": "alt"
+            },
+            {
+              "value": "quarter",
+              "strum": "D"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E199",
+    "title": "Boom chick",
+    "bpm": 82,
+    "meter": [
+      4,
+      4
+    ],
+    "duration": "quarter",
+    "texture": "broken",
+    "tonic": "C4",
+    "progression": [
+      {
+        "root": "C2",
+        "quality": "major"
+      },
+      {
+        "root": "A2",
+        "quality": "minor"
+      },
+      {
+        "root": "G2",
+        "quality": "major"
+      },
+      {
+        "root": "C2",
+        "quality": "major"
+      }
+    ]
+  }
+}
