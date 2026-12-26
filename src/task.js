@@ -46,12 +46,13 @@ function throughGroup(score, last) {
 function blank(score) {
   const meter = [4, 4]
   const duration = barTicks(meter, score)
-  const event = { onset: 0, duration, group: 1, value: 'whole', pitches: [] }
+  const measures = Array.from({ length: 4 }, (_, i) => ({ onset: i * duration, duration }))
+  const events = measures.map((measure, i) => ({ ...measure, group: i + 1, value: 'whole', pitches: [] }))
   return { patternId: score.patternId, exercise: { id: score.exercise.id, title: score.exercise.title,
     meter, bpm: score.exercise.bpm, blankTask: true }, resolution: ticksPerQuarter(score), bar: duration,
-    fifths: 0, instrument: 'pitched', occurrences: [], focusChords: [], events: [event],
-    parts: [{ name: 'Response', clef: 'G', events: [event] }],
-    groups: [{ group: 1, onset: 0, duration }], measures: [{ onset: 0, duration }] }
+    fifths: 0, instrument: 'pitched', occurrences: [], focusChords: [], events,
+    parts: [{ name: 'Response', clef: score.voices ? 'percussion' : 'G', events }],
+    groups: measures.map((measure, i) => ({ ...measure, group: i + 1 })), measures }
 }
 
 export function taskAttempt(document, index, render) {

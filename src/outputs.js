@@ -91,7 +91,8 @@ export function musicXML(score) {
   const learner = xml.replace('</work>', '</work><credit page="1"><credit-words>' +
     escape(score.exercise.prompt) + '</credit-words></credit>')
   return score.exercise.blankTask ? learner.replace(/<time>.*?<\/time>/, '<time><senza-misura/></time>')
-    .replace(/      <direction>.*?<\/direction>\n/, '') : learner
+    .replace(/      <direction>.*?<\/direction>\n/, '')
+    .replaceAll('<note>', '<note print-object="no">') : learner
 }
 
 function lineXML(score) {

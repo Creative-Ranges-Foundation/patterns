@@ -37,7 +37,10 @@ test('all 54 tasks have original purpose, valid responses and isolated learner e
       assert.equal(timing.beatTicks[0], 0)
       const xml = musicXML(learner)
       assert.ok(!xml.includes(answer.text))
-      if (!notation) assert.doesNotMatch(xml, /<pitch>|<unpitched>|<harmony>|<beats>/, row.id)
+      if (!notation) {
+        assert.doesNotMatch(xml, /<pitch>|<unpitched>|<harmony>|<beats>/, row.id)
+        assert.equal((xml.match(/<measure /g) ?? []).length, 4, row.id)
+      }
       if (kind === 'identify') assert.ok(attempt.choices.includes(answer.choice), row.id)
       if (kind === 'create') assert.ok(answer.criteria, row.id)
     }
