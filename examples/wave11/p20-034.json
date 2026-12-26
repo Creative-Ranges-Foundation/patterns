@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-034",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "clarinet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Cross and return"
+      },
+      {
+        "label": "Start above the crossing"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "slur": "start", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["#1"]},
+          {"group": 1, "value": "quarter", "slur": "stop", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "slur": "start", "tones": ["#1"]},
+          {"group": 2, "value": "quarter", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "slur": "stop", "tones": ["#1"]},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E749",
+    "title": "Crossing registers",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "Ab4"
+  }
+}

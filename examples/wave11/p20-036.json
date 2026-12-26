@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-036",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "trumpet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Partials 2–5"
+      },
+      {
+        "label": "Partials 6 and 8"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "partial": 2, "slur": "start", "tones": ["1,"]},
+          {"group": 1, "value": "quarter", "partial": 3, "tones": ["5,"]},
+          {"group": 1, "value": "quarter", "partial": 4, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "partial": 5, "slur": "stop", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "partial": 6, "slur": "start", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "partial": 8, "slur": "stop", "tones": ["1'"]},
+          {"group": 2, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E751",
+    "title": "One-valve-setting harmonic series",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "F4"
+  }
+}

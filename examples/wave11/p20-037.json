@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-037",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "trumpet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Partials 2 and 3"
+      },
+      {
+        "label": "Partials 3 and 4"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "partial": 2, "slur": "start", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "partial": 3, "tones": ["5"]},
+          {"group": 1, "value": "quarter", "partial": 2, "slur": "stop", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "partial": 3, "slur": "start", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "partial": 4, "tones": ["1'"]},
+          {"group": 2, "value": "quarter", "partial": 3, "slur": "stop", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E752",
+    "title": "Adjacent-partial lip slurs",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "Bb3"
+  }
+}

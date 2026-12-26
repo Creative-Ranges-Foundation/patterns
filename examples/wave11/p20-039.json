@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-039",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "trumpet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Written G to C and back"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "partial": 3, "tones": ["5"]},
+          {"group": 1, "value": "eighth", "partial": 4, "tones": ["b6"]},
+          {"group": 1, "value": "eighth", "partial": 4, "tones": ["6"]},
+          {"group": 1, "value": "eighth", "partial": 4, "tones": ["b7"]},
+          {"group": 1, "value": "eighth", "partial": 4, "tones": ["7"]},
+          {"group": 1, "value": "eighth", "partial": 4, "tones": ["1'"]},
+          {"group": 1, "value": "eighth", "partial": 4, "tones": ["7"]},
+          {"group": 1, "value": "eighth", "partial": 4, "tones": ["b7"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E754",
+    "title": "Chromatic trumpet valve changes",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "Bb3"
+  }
+}

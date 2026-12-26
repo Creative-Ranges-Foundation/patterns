@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-032",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "flute",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Three connected, one detached"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "slur": "start", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "tones": ["2"]},
+          {"group": 1, "value": "eighth", "slur": "stop", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["4"]},
+          {"group": 1, "value": "eighth", "slur": "start", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "tones": ["6"]},
+          {"group": 1, "value": "eighth", "slur": "stop", "tones": ["7"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1'"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E747",
+    "title": "Slur three, tongue one",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-042",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "trumpet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Grow and taper"
+      },
+      {
+        "label": "Finish softly"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "dynamic": "p", "hairpin": "rise", "tie": true, "tones": ["1"]},
+          {"group": 1, "value": "half", "dynamic": "f", "wedgeEnd": true, "hairpin": "fall", "tie": true, "tones": ["1"]},
+          {"group": 2, "value": "half", "dynamic": "p", "wedgeEnd": true, "fermata": true, "tones": ["1"]},
+          {"group": 2, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E757",
+    "title": "Long-tone crescendo and diminuendo",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "Bb3"
+  }
+}

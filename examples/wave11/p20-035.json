@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-035",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "trumpet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Up an octave"
+      },
+      {
+        "label": "Down an octave"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "slur": "start", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "slur": "stop", "tones": ["1'"]},
+          {"group": 1, "value": "half", "rest": true},
+          {"group": 2, "value": "quarter", "slur": "start", "tones": ["1'"]},
+          {"group": 2, "value": "quarter", "slur": "stop", "tones": ["1"]},
+          {"group": 2, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E750",
+    "title": "Brass octave slurs",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "Bb3"
+  }
+}

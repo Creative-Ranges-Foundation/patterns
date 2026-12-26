@@ -3012,5 +3012,480 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P20-031",
+    "slug": "p20-031",
+    "example": "wave11/p20-031",
+    "name": "Tongue two, slur two",
+    "aliases": [
+      "P20-031"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play separate and slurred pairs.",
+    "objective": "Change from tongue strokes to a slur within each beat pair.",
+    "instruction": "Tongue the first two notes. Give the third its own start and let the fourth follow it under the slur.",
+    "instruments": [
+      "flute",
+      "clarinet",
+      "alto"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-032",
+    "slug": "p20-032",
+    "example": "wave11/p20-032",
+    "name": "Slur three, tongue one",
+    "aliases": [
+      "P20-032"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the opening scale notes in one breath.",
+    "objective": "Keep a single crisp attack after three connected notes.",
+    "instruction": "Connect C–D–E, then give F its own ta. Do the same from G toward the upper C.",
+    "instruments": [
+      "flute",
+      "clarinet",
+      "alto"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-033",
+    "slug": "p20-033",
+    "example": "wave11/p20-033",
+    "name": "Slurred groups of four",
+    "aliases": [
+      "P20-033"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Connect three moving pitches.",
+    "objective": "Link four notes through a steady stream of air.",
+    "instruction": "Start the first group gently. Tongue G to start the next group and then connect the last three notes.",
+    "instruments": [
+      "flute",
+      "clarinet",
+      "alto"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-034",
+    "slug": "p20-034",
+    "example": "wave11/p20-034",
+    "name": "Crossing registers",
+    "aliases": [
+      "P20-034"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find both target notes before joining them.",
+    "objective": "Coordinate a register change without a break in the phrase.",
+    "instruction": "On clarinet, connect written B-flat to B across the break. On flute, connect low E to upper E and back.",
+    "instruments": [
+      "clarinet",
+      "flute"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:Ab4",
+              "12:A4",
+              "12:Ab4",
+              "12:-"
+            ],
+            [
+              "12:A4",
+              "12:Ab4",
+              "12:A4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-035",
+    "slug": "p20-035",
+    "example": "wave11/p20-035",
+    "name": "Brass octave slurs",
+    "aliases": [
+      "P20-035"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sound the two octave pitches separately.",
+    "objective": "Join octave targets in one breath without an extra tongue stroke.",
+    "instruction": "Start the lower note and slur straight to the upper octave. After the rest, start high and slur down.",
+    "instruments": [
+      "trumpet",
+      "horn",
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:Bb3",
+              "12:Bb4",
+              "24:-"
+            ],
+            [
+              "12:Bb4",
+              "12:Bb3",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-036",
+    "slug": "p20-036",
+    "example": "wave11/p20-036",
+    "name": "One-valve-setting harmonic series",
+    "aliases": [
+      "P20-036"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find written low G with valves 1 and 3.",
+    "objective": "Hear partials 2 through 6 and 8 on the same tubing length.",
+    "instruction": "Keep valves 1 and 3 down. The fifth partial tends to sit a little low, so listen to it against a reference before adjusting. Pause before the final high note if needed.",
+    "instruments": [
+      "trumpet"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:F3",
+              "12:C4",
+              "12:F4",
+              "12:A4"
+            ],
+            [
+              "12:C5",
+              "12:F5",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-037",
+    "slug": "p20-037",
+    "example": "wave11/p20-037",
+    "name": "Adjacent-partial lip slurs",
+    "aliases": [
+      "P20-037"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find two partials by ear before connecting them.",
+    "objective": "Move between successive resonances on one fingering.",
+    "instruction": "Start each group once. Slur up to the next resonance, then come back without re-tonguing.",
+    "instruments": [
+      "trumpet",
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:Bb3",
+              "12:F4",
+              "12:Bb3",
+              "12:-"
+            ],
+            [
+              "12:F4",
+              "12:Bb4",
+              "12:F4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-038",
+    "slug": "p20-038",
+    "example": "wave11/p20-038",
+    "name": "Widening lip slurs",
+    "aliases": [
+      "P20-038"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play the adjacent-partial study in tune.",
+    "objective": "Keep the same fingering as each upward slur grows.",
+    "instruction": "Return to written low G before each new leap. Aim first for D, then G, then D in the next register.",
+    "instruments": [
+      "trumpet"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:F3",
+              "12:C4",
+              "12:F3",
+              "12:F4"
+            ],
+            [
+              "12:F3",
+              "12:C5",
+              "12:F3",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-039",
+    "slug": "p20-039",
+    "example": "wave11/p20-039",
+    "name": "Chromatic trumpet valve changes",
+    "aliases": [
+      "P20-039"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Know which valve is 1, 2 and 3.",
+    "objective": "Time valve changes together with the tongue.",
+    "instruction": "Read the combinations under the notes. Set every valve in the next combination together, then play the semitone.",
+    "instruments": [
+      "trumpet"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:F4",
+              "6:Gb4",
+              "6:G4",
+              "6:Ab4",
+              "6:A4",
+              "6:Bb4",
+              "6:A4",
+              "6:Ab4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-040",
+    "slug": "p20-040",
+    "example": "wave11/p20-040",
+    "name": "Trombone slide positions in B-flat",
+    "aliases": [
+      "P20-040"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find first, third and fourth positions with a reference pitch.",
+    "objective": "Coordinate each slide arrival with a new note.",
+    "instruction": "Use the positions printed below. Compare C in sixth and D in fourth to the reference before playing the whole scale.",
+    "instruments": [
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:Bb2",
+              "6:C3",
+              "6:D3",
+              "6:Eb3",
+              "6:F3",
+              "6:G3",
+              "6:A3",
+              "6:Bb3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-041",
+    "slug": "p20-041",
+    "example": "wave11/p20-041",
+    "name": "Breath points in a wind phrase",
+    "aliases": [
+      "P20-041"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a short line through one breath.",
+    "objective": "Use the rests to plan two phrase entries.",
+    "instruction": "Breathe at the commas and keep the eighths that lead to the rest in time. Bring the second phrase back to C.",
+    "instruments": [
+      "flute",
+      "clarinet",
+      "alto",
+      "trumpet",
+      "horn",
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:G4",
+              "12:F4",
+              "12:-"
+            ],
+            [
+              "6:E4",
+              "6:F4",
+              "6:D4",
+              "6:C4",
+              "12:C4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-042",
+    "slug": "p20-042",
+    "example": "wave11/p20-042",
+    "name": "Long-tone crescendo and diminuendo",
+    "aliases": [
+      "P20-042"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hold an easy mid-register pitch through a tie.",
+    "objective": "Change loudness smoothly over one sustained note.",
+    "instruction": "Start piano, reach forte at the middle mark, then return to piano. Keep the pitch centred as the volume changes.",
+    "instruments": [
+      "trumpet",
+      "horn",
+      "trombone",
+      "flute",
+      "clarinet",
+      "alto"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "24:Bb3=",
+              "24:Bb3="
+            ],
+            [
+              "24:Bb3",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

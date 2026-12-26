@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-038",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "trumpet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Fifth and octave"
+      },
+      {
+        "label": "Octave and fifth"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "partial": 2, "slur": "start", "tones": ["1,"]},
+          {"group": 1, "value": "quarter", "partial": 3, "tones": ["5,"]},
+          {"group": 1, "value": "quarter", "partial": 2, "tones": ["1,"]},
+          {"group": 1, "value": "quarter", "partial": 4, "slur": "stop", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "partial": 2, "slur": "start", "tones": ["1,"]},
+          {"group": 2, "value": "quarter", "partial": 6, "tones": ["5"]},
+          {"group": 2, "value": "quarter", "partial": 2, "slur": "stop", "tones": ["1,"]},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E753",
+    "title": "Widening lip slurs",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "F4"
+  }
+}

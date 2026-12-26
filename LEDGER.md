@@ -737,18 +737,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P20-028 | Double tonguing |  | [example](examples/wave11/p20-028.json) |
 | P20-029 | Triple tonguing |  | [example](examples/wave11/p20-029.json) |
 | P20-030 | Slur two tongue two |  | [example](examples/wave11/p20-030.json) |
-| P20-031 | Tongue two slur two |  | proposed |
-| P20-032 | Slur three tongue one |  | proposed |
-| P20-033 | Groups of four |  | proposed |
-| P20-034 | Register crossing |  | proposed |
-| P20-035 | Octave slurs |  | proposed |
-| P20-036 | Harmonic series |  | proposed |
-| P20-037 | Lip slurs |  | proposed |
-| P20-038 | Expanding lip slurs |  | proposed |
-| P20-039 | Valve coordination |  | proposed |
-| P20-040 | Slide positions |  | proposed |
-| P20-041 | Breath points |  | proposed |
-| P20-042 | Dynamic long tones |  | proposed |
+| P20-031 | Tongue two slur two |  | [example](examples/wave11/p20-031.json) |
+| P20-032 | Slur three tongue one |  | [example](examples/wave11/p20-032.json) |
+| P20-033 | Groups of four |  | [example](examples/wave11/p20-033.json) |
+| P20-034 | Register crossing |  | [example](examples/wave11/p20-034.json) |
+| P20-035 | Octave slurs |  | [example](examples/wave11/p20-035.json) |
+| P20-036 | Harmonic series |  | [example](examples/wave11/p20-036.json) |
+| P20-037 | Lip slurs |  | [example](examples/wave11/p20-037.json) |
+| P20-038 | Expanding lip slurs |  | [example](examples/wave11/p20-038.json) |
+| P20-039 | Valve coordination |  | [example](examples/wave11/p20-039.json) |
+| P20-040 | Slide positions |  | [example](examples/wave11/p20-040.json) |
+| P20-041 | Breath points |  | [example](examples/wave11/p20-041.json) |
+| P20-042 | Dynamic long tones |  | [example](examples/wave11/p20-042.json) |
 
 ## 21 Bowed strings
 
@@ -1773,4 +1773,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P20-028 · Double tonguing ta-ka | [E743 · Double tonguing ta-ka](examples/wave11/p20-028.json) | Intermediate | Awaiting teacher |
 | P20-029 · Triple tonguing ta-ta-ka | [E744 · Triple tonguing ta-ta-ka](examples/wave11/p20-029.json) | Intermediate | Awaiting teacher |
 | P20-030 · Slur two, tongue two | [E745 · Slur two, tongue two](examples/wave11/p20-030.json) | Intermediate | Awaiting teacher |
+| P20-031 · Tongue two, slur two | [E746 · Tongue two, slur two](examples/wave11/p20-031.json) | Intermediate | Awaiting teacher |
+| P20-032 · Slur three, tongue one | [E747 · Slur three, tongue one](examples/wave11/p20-032.json) | Intermediate | Awaiting teacher |
+| P20-033 · Slurred groups of four | [E748 · Slurred groups of four](examples/wave11/p20-033.json) | Intermediate | Awaiting teacher |
+| P20-034 · Crossing registers | [E749 · Crossing registers](examples/wave11/p20-034.json) | Intermediate | Awaiting teacher |
+| P20-035 · Brass octave slurs | [E750 · Brass octave slurs](examples/wave11/p20-035.json) | Intermediate | Awaiting teacher |
+| P20-036 · One-valve-setting harmonic series | [E751 · One-valve-setting harmonic series](examples/wave11/p20-036.json) | Advanced | Awaiting teacher |
+| P20-037 · Adjacent-partial lip slurs | [E752 · Adjacent-partial lip slurs](examples/wave11/p20-037.json) | Intermediate | Awaiting teacher |
+| P20-038 · Widening lip slurs | [E753 · Widening lip slurs](examples/wave11/p20-038.json) | Advanced | Awaiting teacher |
+| P20-039 · Chromatic trumpet valve changes | [E754 · Chromatic trumpet valve changes](examples/wave11/p20-039.json) | Intermediate | Awaiting teacher |
+| P20-040 · Trombone slide positions in B-flat | [E755 · Trombone slide positions in B-flat](examples/wave11/p20-040.json) | Intermediate | Awaiting teacher |
+| P20-041 · Breath points in a wind phrase | [E756 · Breath points in a wind phrase](examples/wave11/p20-041.json) | Intermediate | Awaiting teacher |
+| P20-042 · Long-tone crescendo and diminuendo | [E757 · Long-tone crescendo and diminuendo](examples/wave11/p20-042.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

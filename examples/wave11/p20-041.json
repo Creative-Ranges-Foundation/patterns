@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-041",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "flute",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Lift after F"
+      },
+      {
+        "label": "Finish on C"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "slur": "start", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "tones": ["2"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "slur": "stop", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "breath": true, "tones": ["4"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "eighth", "slur": "start", "tones": ["3"]},
+          {"group": 2, "value": "eighth", "tones": ["4"]},
+          {"group": 2, "value": "eighth", "tones": ["2"]},
+          {"group": 2, "value": "eighth", "slur": "stop", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "breath": true, "tones": ["1"]},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E756",
+    "title": "Breath points in a wind phrase",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
