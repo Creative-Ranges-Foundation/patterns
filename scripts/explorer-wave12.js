@@ -22,6 +22,19 @@ try {
     for (const row of wave12.slice(first - 1, last)) {
       await page.goto(new URL('?pattern=' + row.slug, base).href)
       await panel.getByRole('heading', { name: row.name, exact: true }).waitFor()
+      if (row === wave12[0]) {
+        await page.locator('.browse').press('Enter')
+        const library = page.getByRole('dialog')
+        await library.getByRole('combobox', { name: 'Collection' }).selectOption('wave12')
+        assert.equal(await library.locator('.results button').count(), 54)
+        const cards = await library.locator('.results').innerHTML()
+        for (const { document } of wave12) {
+          const lesson = document.exercise.task
+          for (const answer of [lesson.answer, ...lesson.variants.map(variant => variant.answer)])
+            assert.ok(!cards.includes(answer.text), document.pattern.id)
+        }
+        await library.getByRole('button', { name: 'Close library' }).press('Enter')
+      }
       const play = panel.getByRole('button', { name: 'Play', exact: true })
       await play.focus()
       await page.keyboard.press('Enter')
