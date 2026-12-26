@@ -600,18 +600,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P18-001 | Finger order 1234 |  | proposed |
-| P18-002 | Finger order 1243 |  | proposed |
-| P18-003 | Finger order 1324 |  | proposed |
-| P18-004 | Finger order 1342 |  | proposed |
-| P18-005 | Finger order 1423 |  | proposed |
-| P18-006 | Finger order 1432 |  | proposed |
-| P18-007 | Finger order 2134 |  | proposed |
-| P18-008 | Finger order 2143 |  | proposed |
-| P18-009 | Finger order 2314 |  | proposed |
-| P18-010 | Finger order 2341 |  | proposed |
-| P18-011 | Finger order 2413 |  | proposed |
-| P18-012 | Finger order 2431 |  | proposed |
+| P18-001 | Finger order 1234 |  | [example](examples/wave10/p18-001.json) |
+| P18-002 | Finger order 1243 |  | [example](examples/wave10/p18-002.json) |
+| P18-003 | Finger order 1324 |  | [example](examples/wave10/p18-003.json) |
+| P18-004 | Finger order 1342 |  | [example](examples/wave10/p18-004.json) |
+| P18-005 | Finger order 1423 |  | [example](examples/wave10/p18-005.json) |
+| P18-006 | Finger order 1432 |  | [example](examples/wave10/p18-006.json) |
+| P18-007 | Finger order 2134 |  | [example](examples/wave10/p18-007.json) |
+| P18-008 | Finger order 2143 |  | [example](examples/wave10/p18-008.json) |
+| P18-009 | Finger order 2314 |  | [example](examples/wave10/p18-009.json) |
+| P18-010 | Finger order 2341 |  | [example](examples/wave10/p18-010.json) |
+| P18-011 | Finger order 2413 |  | [example](examples/wave10/p18-011.json) |
+| P18-012 | Finger order 2431 |  | [example](examples/wave10/p18-012.json) |
 | P18-013 | Finger order 3124 |  | proposed |
 | P18-014 | Finger order 3142 |  | proposed |
 | P18-015 | Finger order 3214 |  | proposed |
@@ -1604,4 +1604,21 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P17-029 · Folk picking with a bass run | [E584 · Folk picking with a bass run](examples/wave9/p17-029.json) | Intermediate | Awaiting teacher |
 | P17-031 · Chord melody over C–Am–F–G | [E585 · Chord melody over C–Am–F–G](examples/wave9/p17-031.json) | Advanced | Awaiting teacher |
 | P17-032 · Fret-12 harmonics and fretted answers | [E586 · Fret-12 harmonics and fretted answers](examples/wave9/p17-032.json) | Intermediate | Awaiting teacher |
+
+## Wave 10
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P18-001 · Finger order 1234 | [E587 · Finger order 1234](examples/wave10/p18-001.json) | Beginner | Awaiting teacher |
+| P18-002 · Finger order 1243 | [E588 · Finger order 1243](examples/wave10/p18-002.json) | Beginner | Awaiting teacher |
+| P18-003 · Finger order 1324 | [E589 · Finger order 1324](examples/wave10/p18-003.json) | Beginner | Awaiting teacher |
+| P18-004 · Finger order 1342 | [E590 · Finger order 1342](examples/wave10/p18-004.json) | Beginner | Awaiting teacher |
+| P18-005 · Finger order 1423 | [E591 · Finger order 1423](examples/wave10/p18-005.json) | Beginner | Awaiting teacher |
+| P18-006 · Finger order 1432 | [E592 · Finger order 1432](examples/wave10/p18-006.json) | Beginner | Awaiting teacher |
+| P18-007 · Finger order 2134 | [E593 · Finger order 2134](examples/wave10/p18-007.json) | Beginner | Awaiting teacher |
+| P18-008 · Finger order 2143 | [E594 · Finger order 2143](examples/wave10/p18-008.json) | Beginner | Awaiting teacher |
+| P18-009 · Finger order 2314 | [E595 · Finger order 2314](examples/wave10/p18-009.json) | Beginner | Awaiting teacher |
+| P18-010 · Finger order 2341 | [E596 · Finger order 2341](examples/wave10/p18-010.json) | Beginner | Awaiting teacher |
+| P18-011 · Finger order 2413 | [E597 · Finger order 2413](examples/wave10/p18-011.json) | Beginner | Awaiting teacher |
+| P18-012 · Finger order 2431 | [E598 · Finger order 2431](examples/wave10/p18-012.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->
