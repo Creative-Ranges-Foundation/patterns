@@ -50,8 +50,8 @@ export function taskAttempt(document, index, render) {
     throw new RangeError('Unknown task variant')
   if (exercise.reverse && task.reverseReason) throw new Error(task.reverseReason)
   const variant = index ? task.variants[index - 1] : {}
-  const { parts, voices, groups, meter, tonic, set, ...overrides } = variant
-  const { kind, prompt, heard, hidden, response, answer, choices, stages } = { ...task, ...overrides }
+  const { parts, voices, groups, meter, tonic, ...overrides } = variant
+  const { kind, prompt, heard, hidden, response, answer, choices, stages, set } = { ...task, ...overrides }
   if (kind === 'identify' && (!choices?.includes(answer.choice) || choices.length < 2))
     throw new Error('An identify task needs a correct choice among its options')
   if (kind === 'create' && !answer.criteria) throw new Error('A create task needs success criteria')

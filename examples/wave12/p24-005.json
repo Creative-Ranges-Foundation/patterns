@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-005",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "tones": ["3"]},
+          {"group": 1, "value": "half", "tones": ["5"]},
+          {"group": 2, "value": "half", "tones": ["5"]},
+          {"group": 2, "value": "half", "tones": ["3'"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E762",
+    "title": "Interval pairs under inversion",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Listen to two pairs. Name the first interval and then the interval made when its lower note moves up an octave.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "A minor third becomes a major sixth. Their sizes add to an octave.",
+        "choice": "Minor third and major sixth"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "half", "tones": ["1"]},
+                {"group": 1, "value": "half", "tones": ["2"]},
+                {"group": 2, "value": "half", "tones": ["2"]},
+                {"group": 2, "value": "half", "tones": ["1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "A major second becomes a minor seventh. The same note names trade places.",
+            "choice": "Major second and minor seventh"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "half", "tones": ["1"]},
+                {"group": 1, "value": "half", "tones": ["4"]},
+                {"group": 2, "value": "half", "tones": ["4"]},
+                {"group": 2, "value": "half", "tones": ["1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "A perfect fourth becomes a perfect fifth. Both intervals stay perfect.",
+            "choice": "Perfect fourth and perfect fifth"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Minor third and major sixth",
+        "Major second and minor seventh",
+        "Perfect fourth and perfect fifth"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

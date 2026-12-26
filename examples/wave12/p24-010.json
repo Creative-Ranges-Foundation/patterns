@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-010",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1"]},
+          {"group": 2, "value": "eighth", "tones": ["1"]},
+          {"group": 2, "value": "eighth", "tones": ["2"]},
+          {"group": 2, "value": "eighth", "tones": ["3"]},
+          {"group": 2, "value": "eighth", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E767",
+    "title": "Hear the mode of a fragment",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear the reference note, then the five-note fragment. Choose whether the fragment sounds major or minor.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Major. E4 is the third above the starting C and determines the mode.",
+        "choice": "Major"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "eighth", "tones": ["1"]},
+                {"group": 2, "value": "eighth", "tones": ["2"]},
+                {"group": 2, "value": "eighth", "tones": ["b3"]},
+                {"group": 2, "value": "eighth", "tones": ["4"]},
+                {"group": 2, "value": "quarter", "tones": ["5"]},
+                {"group": 2, "value": "quarter", "rest": true}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor. Eb4 is the third above the starting C and determines the mode.",
+            "choice": "Minor"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Major",
+        "Minor"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-014",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+          {"group": 2, "value": "whole", "tones": ["1", "3", "5"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E771",
+    "title": "Hear the inversion",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear a root-position reference and then a second voicing of the same chord. Choose the position of the second voicing.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Root position. The root of the chord is at the bottom of the second voicing.",
+        "choice": "Root position"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["3", "5", "1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "First inversion. The third of the chord is at the bottom of the second voicing.",
+            "choice": "First inversion"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["5,", "1", "3"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Second inversion. The fifth of the chord is at the bottom of the second voicing.",
+            "choice": "Second inversion"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Root position",
+        "First inversion",
+        "Second inversion"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

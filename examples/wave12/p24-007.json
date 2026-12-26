@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-007",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["1'"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "quarter", "tones": ["7"]},
+          {"group": 2, "value": "quarter", "tones": ["5"]},
+          {"group": 3, "value": "whole", "tones": ["1"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E764",
+    "title": "Find home from a phrase",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "sing",
+      "prompt": "Listen to the short tune. Sing its home note during the response clicks.",
+      "heard": {
+        "groups": [
+          1,
+          2
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": false
+      },
+      "answer": {
+        "text": "C is home. The outline of the opening chord establishes it and the later B leans towards it."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["2"]},
+                {"group": 1, "value": "quarter", "tones": ["#4"]},
+                {"group": 1, "value": "quarter", "tones": ["6"]},
+                {"group": 1, "value": "quarter", "tones": ["#4"]},
+                {"group": 2, "value": "quarter", "tones": ["5"]},
+                {"group": 2, "value": "quarter", "tones": ["3"]},
+                {"group": 2, "value": "quarter", "tones": ["#1"]},
+                {"group": 2, "value": "quarter", "tones": ["6"]},
+                {"group": 3, "value": "whole", "tones": ["2"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "D is home. F-sharp and A outline its major chord, and C-sharp leads back to D."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

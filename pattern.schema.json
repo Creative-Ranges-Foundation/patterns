@@ -815,6 +815,7 @@
       "type": "object", "additionalProperties": false,
       "required": ["kind", "prompt", "heard", "hidden", "response", "answer", "variants"],
       "properties": {
+        "set": { "$ref": "#/definitions/title" },
         "kind": { "enum": ["identify", "echo", "complete", "sing", "perform", "create"] },
         "prompt": { "$ref": "#/definitions/title" },
         "heard": { "$ref": "#/definitions/taskSelection" },

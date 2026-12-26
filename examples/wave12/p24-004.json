@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-004",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1", "2"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E761",
+    "title": "Harmonic interval recognition",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Listen to two notes together. Choose the interval between them.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Major second. The notes are 2 semitones apart.",
+        "choice": "Major second"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b3"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor third. The notes are 3 semitones apart.",
+            "choice": "Minor third"
+          },
+          "choices": [
+            "Minor second",
+            "Major second",
+            "Minor third",
+            "Major third"
+          ],
+          "set": "Seconds and thirds",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b2"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor second. The notes are 1 semitone apart.",
+            "choice": "Minor second"
+          },
+          "choices": [
+            "Minor second",
+            "Major second",
+            "Minor third",
+            "Major third"
+          ],
+          "set": "Seconds and thirds",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Major third. The notes are 4 semitones apart.",
+            "choice": "Major third"
+          },
+          "choices": [
+            "Minor second",
+            "Major second",
+            "Minor third",
+            "Major third"
+          ],
+          "set": "Seconds and thirds",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Perfect fourth. The notes are 5 semitones apart.",
+            "choice": "Perfect fourth"
+          },
+          "choices": [
+            "Perfect fourth",
+            "Perfect fifth"
+          ],
+          "set": "Fourths and fifths",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "5"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Perfect fifth. The notes are 7 semitones apart.",
+            "choice": "Perfect fifth"
+          },
+          "choices": [
+            "Perfect fourth",
+            "Perfect fifth"
+          ],
+          "set": "Fourths and fifths",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b6"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor sixth. The notes are 8 semitones apart.",
+            "choice": "Minor sixth"
+          },
+          "choices": [
+            "Minor sixth",
+            "Major sixth",
+            "Minor seventh",
+            "Major seventh"
+          ],
+          "set": "Sixths and sevenths",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "6"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Major sixth. The notes are 9 semitones apart.",
+            "choice": "Major sixth"
+          },
+          "choices": [
+            "Minor sixth",
+            "Major sixth",
+            "Minor seventh",
+            "Major seventh"
+          ],
+          "set": "Sixths and sevenths",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor seventh. The notes are 10 semitones apart.",
+            "choice": "Minor seventh"
+          },
+          "choices": [
+            "Minor sixth",
+            "Major sixth",
+            "Minor seventh",
+            "Major seventh"
+          ],
+          "set": "Sixths and sevenths",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Major seventh. The notes are 11 semitones apart.",
+            "choice": "Major seventh"
+          },
+          "choices": [
+            "Minor sixth",
+            "Major sixth",
+            "Minor seventh",
+            "Major seventh"
+          ],
+          "set": "Sixths and sevenths",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Octave. The notes are 12 semitones apart.",
+            "choice": "Octave"
+          },
+          "choices": [
+            "Tritone",
+            "Octave"
+          ],
+          "set": "Octave and tritone",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "#4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Tritone. The notes are 6 semitones apart.",
+            "choice": "Tritone"
+          },
+          "choices": [
+            "Tritone",
+            "Octave"
+          ],
+          "set": "Octave and tritone",
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Minor second",
+        "Major second",
+        "Minor third",
+        "Major third"
+      ],
+      "set": "Seconds and thirds"
+    },
+    "tonic": "C4"
+  }
+}

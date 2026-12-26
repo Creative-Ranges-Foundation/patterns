@@ -2,7 +2,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import assert from 'node:assert/strict'
 import Ajv from 'ajv'
 import original from '../catalogue/pilot.json' with { type: 'json' }
-import { generate } from '../src/index.js'
+import { generate, generateTask } from '../src/index.js'
 import { checkStrokeReference } from './stroke-references.js'
 import { checkVoiceReference } from './voice-references.js'
 import { checkPartReference } from './part-references.js'
@@ -20,8 +20,9 @@ import seventhAliases from '../catalogue/wave7-aliases.json' with { type: 'json'
 import ninth from '../catalogue/wave9.json' with { type: 'json' }
 import tenth from '../catalogue/wave10.json' with { type: 'json' }
 import eleventh from '../catalogue/wave11.json' with { type: 'json' }
+import twelfth from '../catalogue/wave12.json' with { type: 'json' }
 const aliases = [...sixthAliases, ...seventhAliases]
-const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth, ...sixth, ...seventh, ...eighth, ...ninth, ...tenth, ...eleventh]
+const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth, ...sixth, ...seventh, ...eighth, ...ninth, ...tenth, ...eleventh, ...twelfth]
 assert.deepEqual(fifth.map(row => row.id),
   Array.from({ length: 40 }, (_, i) => 'P23-' + String(i + 1).padStart(3, '0')))
 assert.deepEqual(['P14', 'P15', 'P16', 'P17'].map((prefix) =>
@@ -35,7 +36,7 @@ const list = { type: 'array', minItems: 1, uniqueItems: true, items: text }
 const properties = {
   id: { type: 'string', pattern: '^P[0-9]{2}-[0-9]{3}$' },
   slug: { type: 'string', pattern: '^[a-z][a-z0-9-]*$' },
-  example: { type: 'string', pattern: '^((?:wave[1-9]|wave1[01])/)?[a-z][a-z0-9-]*$' },
+  example: { type: 'string', pattern: '^((?:wave[1-9]|wave1[012])/)?[a-z][a-z0-9-]*$' },
   name: text,
   aliases: list,
   level: { enum: ['Beginner', 'Intermediate', 'Advanced'] },
@@ -56,6 +57,7 @@ const properties = {
     ],
     dependencies: { alternate: ['strokes'] },
     properties: {
+      attempts: { type: 'array', minItems: 1, items: { type: 'object' } },
       voices: {
         type: 'array', minItems: 1, items: {
           type: 'object', required: ['name', 'bars'], additionalProperties: false,
@@ -96,8 +98,8 @@ const properties = {
 }
 const validate = new Ajv().compile({
   type: 'array',
-  minItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length + eleventh.length,
-  maxItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length + eleventh.length,
+  minItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length + eleventh.length + twelfth.length,
+  maxItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length + eleventh.length + twelfth.length,
   items: { type: 'object', required: Object.keys(properties), additionalProperties: false, properties },
 })
 assert.ok(validate(records), JSON.stringify(validate.errors))
@@ -129,6 +131,7 @@ const imports = [
   "import fifth from './wave5.json' with {type:'json'}",
   "import sixth from './wave6.json' with {type:'json'}",
   "import seventh from './wave7.json' with {type:'json'}",
+  "import twelfth from './wave12.json' with {type:'json'}",
   "import eleventh from './wave11.json' with {type:'json'}",
   "import tenth from './wave10.json' with {type:'json'}",
   "import ninth from './wave9.json' with {type:'json'}",
@@ -136,7 +139,7 @@ const imports = [
   "import sixthAliases from './wave6-aliases.json' with {type:'json'}",
   "import seventhAliases from './wave7-aliases.json' with {type:'json'}",
   'export const catalogueAliases = [...sixthAliases,...seventhAliases]',
-  'const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth,...seventh,...eighth,...ninth,...tenth,...eleventh]',
+  'const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth,...seventh,...eighth,...ninth,...tenth,...eleventh,...twelfth]',
 ]
 const summary = [
   '## Twelve-pattern pilot',
@@ -146,7 +149,7 @@ const summary = [
 ]
 const ids = new Set()
 const relationships = []
-const previousCount = records.length - seventh.length - eighth.length - ninth.length - tenth.length - eleventh.length
+const previousCount = records.length - seventh.length - eighth.length - ninth.length - tenth.length - eleventh.length - twelfth.length
 let ledger = read('LEDGER.md')
 for (const [i, row] of records.entries()) {
   if (i === original.length) summary.push('', '## Wave 1 additions', '', ...summary.slice(2, 4))
@@ -163,14 +166,23 @@ for (const [i, row] of records.entries()) {
   if (i === previousCount + seventh.length + eighth.length + ninth.length) summary.push('', '## Wave 10', '', ...summary.slice(2, 4))
   if (i === previousCount + seventh.length + eighth.length + ninth.length + tenth.length)
     summary.push('', '## Wave 11', '', ...summary.slice(2, 4))
+  if (i === records.length - twelfth.length) summary.push('', '## Wave 12', '', ...summary.slice(2, 4))
   const file = 'examples/' + row.example + '.json'
   const doc = JSON.parse(read(file))
   assert.equal(doc.pattern.id, row.id)
   assert.ok(!ids.has(doc.exercise.id))
   ids.add(doc.exercise.id)
-  const score = generate(doc)
+  const task = doc.exercise.task
+  const score = task ? generateTask(doc).answer.score : generate(doc)
   relationships.push([score.focusChords, [...new Set(score.occurrences.map(occurrence => occurrence.chord))]])
-  if (row.reference.voices) {
+  if (task) {
+    assert.equal(row.reference.attempts.length, task.variants.length + 1, row.id)
+    for (const [i, ref] of row.reference.attempts.entries()) {
+      const { answer } = generateTask(doc, i)
+      if (ref.parts) checkPartReference(answer.score, ref)
+      else checkVoiceReference(answer.score, ref)
+    }
+  } else if (row.reference.voices) {
     checkVoiceReference(score, row.reference)
     checkVoiceReference(generate({ ...doc, exercise: { ...doc.exercise, reverse: true } }), row.reference, score)
   } else if (row.reference.strokes) {
@@ -235,8 +247,9 @@ imports.push(
   `export const wave7 = catalogue.slice(${previousCount}, ${previousCount + seventh.length})`,
   `export const wave8 = catalogue.slice(${previousCount + seventh.length}, ${previousCount + seventh.length + eighth.length})`,
   `export const wave9 = catalogue.slice(${previousCount + seventh.length + eighth.length}, ${previousCount + seventh.length + eighth.length + ninth.length})`,
-  `export const wave10 = catalogue.slice(${previousCount + seventh.length + eighth.length + ninth.length}, ${records.length - eleventh.length})`,
-  `export const wave11 = catalogue.slice(${records.length - eleventh.length})`,
+  `export const wave10 = catalogue.slice(${previousCount + seventh.length + eighth.length + ninth.length}, ${records.length - eleventh.length - twelfth.length})`,
+  `export const wave11 = catalogue.slice(${records.length - eleventh.length - twelfth.length}, ${records.length - twelfth.length})`,
+  `export const wave12 = catalogue.slice(${records.length - twelfth.length})`,
 )
 const aliasIds = new Set()
 for (const { id, name, target } of aliases) {

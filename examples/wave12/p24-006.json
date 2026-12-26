@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-006",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+          {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+          {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+          {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+          {"group": 2, "value": "whole", "tones": ["3"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E763",
+    "title": "Recognise the scale degree",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear the chords set up the key, then listen to the single note. Choose its scale degree.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "E4 is degree 3 above C, the home note.",
+        "choice": "Degree 3"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+                {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["6"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "A4 is degree 6 above C, the home note.",
+            "choice": "Degree 6"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+                {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "F4 is degree 4 above C, the home note.",
+            "choice": "Degree 4"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+                {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["2"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "D4 is degree 2 above C, the home note.",
+            "choice": "Degree 2"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+                {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["5"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "G4 is degree 5 above C, the home note.",
+            "choice": "Degree 5"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+                {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "C5 is degree 1 above C, the home note.",
+            "choice": "Degree 1"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+                {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+                {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "B4 is degree 7 above C, the home note.",
+            "choice": "Degree 7"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Degree 1",
+        "Degree 2",
+        "Degree 3",
+        "Degree 4",
+        "Degree 5",
+        "Degree 6",
+        "Degree 7"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

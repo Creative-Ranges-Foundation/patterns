@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-011",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "tones": ["2"]},
+          {"group": 1, "value": "half", "tones": ["4"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E768",
+    "title": "Tell two thirds apart",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear two notes rise from the same starting pitch. Choose the kind of third you hear.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Minor third. D and F4 are 3 semitones apart.",
+        "choice": "Minor third"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "half", "tones": ["2"]},
+                {"group": 1, "value": "half", "tones": ["#4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Major third. D and F#4 are 4 semitones apart.",
+            "choice": "Major third"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Major third",
+        "Minor third"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

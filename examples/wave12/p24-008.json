@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-008",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+          {"group": 1, "value": "quarter", "tones": ["4", "6", "1'"]},
+          {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+          {"group": 1, "value": "quarter", "tones": ["1", "3", "5"]},
+          {"group": 2, "value": "whole", "tones": ["7"]},
+          {"group": 3, "value": "whole", "tones": ["1'"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E765",
+    "title": "Finish the leading note",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "sing",
+      "prompt": "Hear the key and listen for the last single note. Sing the note one semitone above it at the clicks.",
+      "heard": {
+        "groups": [
+          1,
+          2
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": false
+      },
+      "answer": {
+        "text": "B rises a semitone to C, the tonic."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["2", "#4", "6"]},
+                {"group": 1, "value": "quarter", "tones": ["5", "7", "2'"]},
+                {"group": 1, "value": "quarter", "tones": ["6", "#1'", "3'"]},
+                {"group": 1, "value": "quarter", "tones": ["2", "#4", "6"]},
+                {"group": 2, "value": "whole", "tones": ["#1"]},
+                {"group": 3, "value": "whole", "tones": ["2"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "C-sharp rises a semitone to D, the tonic."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

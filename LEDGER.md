@@ -920,21 +920,21 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P24-001 | Pitch matching |  | proposed |
-| P24-002 | Ascending intervals |  | proposed |
-| P24-003 | Descending intervals |  | proposed |
-| P24-004 | Harmonic intervals |  | proposed |
-| P24-005 | Interval inversion |  | proposed |
-| P24-006 | Scale degrees |  | proposed |
-| P24-007 | Tonic identification |  | proposed |
-| P24-008 | Leading-note resolution |  | proposed |
-| P24-009 | Tendency tones |  | proposed |
-| P24-010 | Major minor |  | proposed |
-| P24-011 | Major minor thirds |  | proposed |
-| P24-012 | Triad quality |  | proposed |
-| P24-013 | Seventh quality |  | proposed |
-| P24-014 | Inversion recognition |  | proposed |
-| P24-015 | Arpeggio identification |  | proposed |
+| P24-001 | Pitch matching |  | [example](examples/wave12/p24-001.json) |
+| P24-002 | Ascending intervals |  | [example](examples/wave12/p24-002.json) |
+| P24-003 | Descending intervals |  | [example](examples/wave12/p24-003.json) |
+| P24-004 | Harmonic intervals |  | [example](examples/wave12/p24-004.json) |
+| P24-005 | Interval inversion |  | [example](examples/wave12/p24-005.json) |
+| P24-006 | Scale degrees |  | [example](examples/wave12/p24-006.json) |
+| P24-007 | Tonic identification |  | [example](examples/wave12/p24-007.json) |
+| P24-008 | Leading-note resolution |  | [example](examples/wave12/p24-008.json) |
+| P24-009 | Tendency tones |  | [example](examples/wave12/p24-009.json) |
+| P24-010 | Major minor |  | [example](examples/wave12/p24-010.json) |
+| P24-011 | Major minor thirds |  | [example](examples/wave12/p24-011.json) |
+| P24-012 | Triad quality |  | [example](examples/wave12/p24-012.json) |
+| P24-013 | Seventh quality |  | [example](examples/wave12/p24-013.json) |
+| P24-014 | Inversion recognition |  | [example](examples/wave12/p24-014.json) |
+| P24-015 | Arpeggio identification |  | [example](examples/wave12/p24-015.json) |
 | P24-016 | Scale completion |  | proposed |
 | P24-017 | Missing note |  | proposed |
 | P24-018 | Melodic echo |  | proposed |
@@ -1785,4 +1785,24 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P20-040 · Trombone slide positions in B-flat | [E755 · Trombone slide positions in B-flat](examples/wave11/p20-040.json) | Intermediate | Awaiting teacher |
 | P20-041 · Breath points in a wind phrase | [E756 · Breath points in a wind phrase](examples/wave11/p20-041.json) | Intermediate | Awaiting teacher |
 | P20-042 · Long-tone crescendo and diminuendo | [E757 · Long-tone crescendo and diminuendo](examples/wave11/p20-042.json) | Intermediate | Awaiting teacher |
+
+## Wave 12
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P24-001 · Match one pitch | [E758 · Match one pitch](examples/wave12/p24-001.json) | Beginner | Awaiting teacher |
+| P24-002 · Ascending interval recognition | [E759 · Ascending interval recognition](examples/wave12/p24-002.json) | Intermediate | Awaiting teacher |
+| P24-003 · Descending interval recognition | [E760 · Descending interval recognition](examples/wave12/p24-003.json) | Intermediate | Awaiting teacher |
+| P24-004 · Harmonic interval recognition | [E761 · Harmonic interval recognition](examples/wave12/p24-004.json) | Intermediate | Awaiting teacher |
+| P24-005 · Interval pairs under inversion | [E762 · Interval pairs under inversion](examples/wave12/p24-005.json) | Intermediate | Awaiting teacher |
+| P24-006 · Recognise the scale degree | [E763 · Recognise the scale degree](examples/wave12/p24-006.json) | Intermediate | Awaiting teacher |
+| P24-007 · Find home from a phrase | [E764 · Find home from a phrase](examples/wave12/p24-007.json) | Intermediate | Awaiting teacher |
+| P24-008 · Finish the leading note | [E765 · Finish the leading note](examples/wave12/p24-008.json) | Beginner | Awaiting teacher |
+| P24-009 · Sing a tendency-tone resolution | [E766 · Sing a tendency-tone resolution](examples/wave12/p24-009.json) | Intermediate | Awaiting teacher |
+| P24-010 · Hear the mode of a fragment | [E767 · Hear the mode of a fragment](examples/wave12/p24-010.json) | Beginner | Awaiting teacher |
+| P24-011 · Tell two thirds apart | [E768 · Tell two thirds apart](examples/wave12/p24-011.json) | Beginner | Awaiting teacher |
+| P24-012 · Recognise triad quality | [E769 · Recognise triad quality](examples/wave12/p24-012.json) | Intermediate | Awaiting teacher |
+| P24-013 · Recognise seventh-chord quality | [E770 · Recognise seventh-chord quality](examples/wave12/p24-013.json) | Intermediate | Awaiting teacher |
+| P24-014 · Hear the inversion | [E771 · Hear the inversion](examples/wave12/p24-014.json) | Intermediate | Awaiting teacher |
+| P24-015 · Recognise an arpeggiated chord | [E772 · Recognise an arpeggiated chord](examples/wave12/p24-015.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

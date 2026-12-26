@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-012",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1", "3", "5"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E769",
+    "title": "Recognise triad quality",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Listen to three notes struck together. Choose the quality of the chord.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Major. From the root up, the chord stacks a major third, then a minor third.",
+        "choice": "Major"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b3", "5"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor. From the root up, the chord stacks a minor third, then a major third.",
+            "choice": "Minor"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b3", "b5"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Diminished. From the root up, the chord stacks two minor thirds.",
+            "choice": "Diminished"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "#5"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Augmented. From the root up, the chord stacks two major thirds.",
+            "choice": "Augmented"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Major",
+        "Minor",
+        "Diminished",
+        "Augmented"
+      ]
+    },
+    "tonic": "C4"
+  }
+}

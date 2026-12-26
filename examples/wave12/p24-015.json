@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-015",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E772",
+    "title": "Recognise an arpeggiated chord",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Listen to three notes in sequence. Choose the quality of the chord they would make together.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Major. The first and second gaps make a major third, then a minor third.",
+        "choice": "Major"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1"]},
+                {"group": 1, "value": "quarter", "tones": ["b3"]},
+                {"group": 1, "value": "quarter", "tones": ["5"]},
+                {"group": 1, "value": "quarter", "rest": true}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor. The first and second gaps make a minor third, then a major third.",
+            "choice": "Minor"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1"]},
+                {"group": 1, "value": "quarter", "tones": ["b3"]},
+                {"group": 1, "value": "quarter", "tones": ["b5"]},
+                {"group": 1, "value": "quarter", "rest": true}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Diminished. The first and second gaps make two minor thirds.",
+            "choice": "Diminished"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["1"]},
+                {"group": 1, "value": "quarter", "tones": ["3"]},
+                {"group": 1, "value": "quarter", "tones": ["#5"]},
+                {"group": 1, "value": "quarter", "rest": true}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Augmented. The first and second gaps make two major thirds.",
+            "choice": "Augmented"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Major",
+        "Minor",
+        "Diminished",
+        "Augmented"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

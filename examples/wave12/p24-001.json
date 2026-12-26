@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-001",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["2"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E758",
+    "title": "Match one pitch",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "echo",
+      "prompt": "Listen to one note. Sing it on “oo” when the clicks begin.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": false
+      },
+      "answer": {
+        "text": "D4 is the note to match. Compare its pitch with your sung note."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "F4 is the note to match. Compare its pitch with your sung note."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["6"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "A4 is the note to match. Compare its pitch with your sung note."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "C5 is the note to match. Compare its pitch with your sung note."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

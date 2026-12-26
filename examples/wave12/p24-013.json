@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-013",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1", "3", "5", "7"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E770",
+    "title": "Recognise seventh-chord quality",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear four notes together. Choose the chord quality by listening to the triad and the top note.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Major seventh. The notes form a major triad with a major seventh.",
+        "choice": "Major seventh"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5", "b7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Dominant seventh. The notes form a major triad with a minor seventh.",
+            "choice": "Dominant seventh"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b3", "5", "b7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Minor seventh. The notes form a minor triad with a minor seventh.",
+            "choice": "Minor seventh"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b3", "b5", "b7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Half-diminished seventh. The notes form a diminished triad with a minor seventh.",
+            "choice": "Half-diminished seventh"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "b3", "b5", "bb7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Diminished seventh. The notes form a diminished triad with a diminished seventh.",
+            "choice": "Diminished seventh"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Major seventh",
+        "Dominant seventh",
+        "Minor seventh",
+        "Half-diminished seventh",
+        "Diminished seventh"
+      ]
+    },
+    "tonic": "C4"
+  }
+}

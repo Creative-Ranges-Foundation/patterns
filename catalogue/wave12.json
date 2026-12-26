@@ -1,0 +1,1752 @@
+[
+  {
+    "id": "P24-001",
+    "slug": "p24-001",
+    "example": "wave12/p24-001",
+    "name": "Match one pitch",
+    "aliases": [
+      "P24-001"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing a steady note on one vowel.",
+    "objective": "Match a single pitch from memory.",
+    "instruction": "Listen to one note. Sing it on “oo” when the clicks begin.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:D4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-002",
+    "slug": "p24-002",
+    "example": "wave12/p24-002",
+    "name": "Ascending interval recognition",
+    "aliases": [
+      "P24-002"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise semitones and whole tones.",
+    "objective": "Hear interval size in this presentation.",
+    "instruction": "Listen to two notes rising. Choose the interval between them.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "24:C4",
+              "24:D4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:Eb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:Db4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:Ab4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:Bb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:B4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:F#4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-003",
+    "slug": "p24-003",
+    "example": "wave12/p24-003",
+    "name": "Descending interval recognition",
+    "aliases": [
+      "P24-003"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise semitones and whole tones.",
+    "objective": "Hear interval size in this presentation.",
+    "instruction": "Listen to two notes falling. Choose the interval between them.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "24:D4",
+              "24:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:Eb4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:Db4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:E4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:F4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:G4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:Ab4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:A4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:Bb4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:B4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C5",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:F#4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-004",
+    "slug": "p24-004",
+    "example": "wave12/p24-004",
+    "name": "Harmonic interval recognition",
+    "aliases": [
+      "P24-004"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise semitones and whole tones.",
+    "objective": "Hear interval size in this presentation.",
+    "instruction": "Listen to two notes together. Choose the interval between them.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4+D4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Eb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Db4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Ab4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Bb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+B4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+F#4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-005",
+    "slug": "p24-005",
+    "example": "wave12/p24-005",
+    "name": "Interval pairs under inversion",
+    "aliases": [
+      "P24-005"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Name intervals between two pitches.",
+    "objective": "Relate an interval to its inversion.",
+    "instruction": "Listen to two pairs. Name the first interval and then the interval made when its lower note moves up an octave.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "24:E4",
+              "24:G4"
+            ],
+            [
+              "24:G4",
+              "24:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:E4",
+                  "24:G4"
+                ],
+                [
+                  "24:G4",
+                  "24:E5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:D4"
+                ],
+                [
+                  "24:D4",
+                  "24:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:C4",
+                  "24:F4"
+                ],
+                [
+                  "24:F4",
+                  "24:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-006",
+    "slug": "p24-006",
+    "example": "wave12/p24-006",
+    "name": "Recognise the scale degree",
+    "aliases": [
+      "P24-006"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count degrees of a major scale from 1.",
+    "objective": "Hear a note against the remembered tonic.",
+    "instruction": "Hear the chords set up the key, then listen to the single note. Choose its scale degree.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:F4+A4+C5",
+              "12:G4+B4+D5",
+              "12:C4+E4+G4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:B4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-007",
+    "slug": "p24-007",
+    "example": "wave12/p24-007",
+    "name": "Find home from a phrase",
+    "aliases": [
+      "P24-007"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the home note in a simple major tune.",
+    "objective": "Infer the tonic from the way a tune leans and settles.",
+    "instruction": "Listen to the short tune. Sing its home note during the response clicks.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:C5"
+            ],
+            [
+              "12:F4",
+              "12:D4",
+              "12:B4",
+              "12:G4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:E4",
+                  "12:G4",
+                  "12:C5"
+                ],
+                [
+                  "12:F4",
+                  "12:D4",
+                  "12:B4",
+                  "12:G4"
+                ],
+                [
+                  "48:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:D4",
+                  "12:F#4",
+                  "12:A4",
+                  "12:F#4"
+                ],
+                [
+                  "12:G4",
+                  "12:E4",
+                  "12:C#4",
+                  "12:A4"
+                ],
+                [
+                  "48:D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-008",
+    "slug": "p24-008",
+    "example": "wave12/p24-008",
+    "name": "Finish the leading note",
+    "aliases": [
+      "P24-008"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing a semitone up.",
+    "objective": "Resolve a leading note to its tonic.",
+    "instruction": "Hear the key and listen for the last single note. Sing the note one semitone above it at the clicks.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:F4+A4+C5",
+              "12:G4+B4+D5",
+              "12:C4+E4+G4"
+            ],
+            [
+              "48:B4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:B4"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:D4+F#4+A4",
+                  "12:G4+B4+D5",
+                  "12:A4+C#5+E5",
+                  "12:D4+F#4+A4"
+                ],
+                [
+                  "48:C#4"
+                ],
+                [
+                  "48:D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-009",
+    "slug": "p24-009",
+    "example": "wave12/p24-009",
+    "name": "Sing a tendency-tone resolution",
+    "aliases": [
+      "P24-009"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sing from a named degree to the next scale note.",
+    "objective": "Associate a directed resolution with each scale degree.",
+    "instruction": "The chords establish the key. Hear one note on its own and sing its nearest familiar resolution, using 7–1, 4–3, 6–5 or 2–1.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:F4+A4+C5",
+              "12:G4+B4+D5",
+              "12:C4+E4+G4"
+            ],
+            [
+              "48:B4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:B4"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:A4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4+E4+G4",
+                  "12:F4+A4+C5",
+                  "12:G4+B4+D5",
+                  "12:C4+E4+G4"
+                ],
+                [
+                  "48:D4"
+                ],
+                [
+                  "48:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-010",
+    "slug": "p24-010",
+    "example": "wave12/p24-010",
+    "name": "Hear the mode of a fragment",
+    "aliases": [
+      "P24-010"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Know the first five notes of major and minor scales.",
+    "objective": "Use the third to distinguish two otherwise matching fragments.",
+    "instruction": "Hear the reference note, then the five-note fragment. Choose whether the fragment sounds major or minor.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "12:G4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "6:C4",
+                  "6:D4",
+                  "6:E4",
+                  "6:F4",
+                  "12:G4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "6:C4",
+                  "6:D4",
+                  "6:Eb4",
+                  "6:F4",
+                  "12:G4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-011",
+    "slug": "p24-011",
+    "example": "wave12/p24-011",
+    "name": "Tell two thirds apart",
+    "aliases": [
+      "P24-011"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Recognise an ascending third.",
+    "objective": "Distinguish the two widths of a third.",
+    "instruction": "Hear two notes rise from the same starting pitch. Choose the kind of third you hear.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "24:D4",
+              "24:F4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:D4",
+                  "24:F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "24:D4",
+                  "24:F#4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-012",
+    "slug": "p24-012",
+    "example": "wave12/p24-012",
+    "name": "Recognise triad quality",
+    "aliases": [
+      "P24-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Know the four basic triads.",
+    "objective": "Hear chord quality with a shared root and register.",
+    "instruction": "Listen to three notes struck together. Choose the quality of the chord.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Eb4+G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Eb4+Gb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G#4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-013",
+    "slug": "p24-013",
+    "example": "wave12/p24-013",
+    "name": "Recognise seventh-chord quality",
+    "aliases": [
+      "P24-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hear major, minor and diminished triads.",
+    "objective": "Distinguish the five common seventh qualities.",
+    "instruction": "Hear four notes together. Choose the chord quality by listening to the triad and the top note.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4+E4+G4+B4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4+B4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4+Bb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Eb4+G4+Bb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Eb4+Gb4+Bb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+Eb4+Gb4+Bbb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-014",
+    "slug": "p24-014",
+    "example": "wave12/p24-014",
+    "name": "Hear the inversion",
+    "aliases": [
+      "P24-014"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise the root, third and fifth of a major chord.",
+    "objective": "Hear chord position through the bass.",
+    "instruction": "Hear a root-position reference and then a second voicing of the same chord. Choose the position of the second voicing.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:C4+E4+G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:E4+G4+C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:G3+C4+E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-015",
+    "slug": "p24-015",
+    "example": "wave12/p24-015",
+    "name": "Recognise an arpeggiated chord",
+    "aliases": [
+      "P24-015"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Name the qualities of blocked triads.",
+    "objective": "Hear a chord through its separate notes.",
+    "instruction": "Listen to three notes in sequence. Choose the quality of the chord they would make together.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:E4",
+                  "12:G4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:Eb4",
+                  "12:G4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:Eb4",
+                  "12:Gb4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:E4",
+                  "12:G#4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  }
+]
