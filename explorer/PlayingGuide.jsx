@@ -14,6 +14,12 @@ function stroke(event) {
   return (event.accent ? '>' : '') + action
 }
 
+export function activeHarmony(score, group) {
+  return score.groups?.find(entry => entry.group === group)?.harmony ??
+    score.groups?.filter(entry => entry.group < group && entry.harmony)
+      .sort((a, b) => b.group - a.group)[0]?.harmony
+}
+
 export function groupSummary(score, group) {
   const [part] = score.parts
   const events = part.events.filter((event) => event.group === group)
@@ -69,7 +75,8 @@ function ChordShape({ shape }) {
 export function PlayingGuide({ score, position }) {
   const { parts, bar, exercise } = score
   const measures = score.measures?.map((measure, i) => ({
-    ...measure, degree: i + 1, chord: score.occurrences.find(chord => chord.onset === measure.onset)?.chord,
+    ...measure, degree: i + 1,
+    chord: activeHarmony(score, parts[0].events.find(event => event.onset === measure.onset)?.group)?.symbol,
   })) ?? score.occurrences
   const measureEvents = (part, measure) => part.events.filter(event => score.measures
     ? event.onset >= measure.onset && event.onset < measure.onset + measure.duration

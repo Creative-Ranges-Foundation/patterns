@@ -1,7 +1,7 @@
 import { StickingGuide } from './StickingGuide.jsx'
 import { percussionVoices } from '../src/voices.js'
 import { stickingText } from './sticking.js'
-import { PlayingGuide, groupSummary } from './PlayingGuide.jsx'
+import { PlayingGuide, groupSummary, activeHarmony } from './PlayingGuide.jsx'
 import React, { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
@@ -43,10 +43,9 @@ import { usePlayback } from './playback.js'
 
 const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.PepperScore })))
 const CrfTiles = lazy(() => import('crftiles').then((m) => ({ default: m.CrfTiles })))
-const engrave = { barsPerLine: 4, chordSymbols: true, noteNames: false }
-const pitchedEngrave = { ...engrave, barsPerLine: 2 }
-const chromaticEngrave = { ...engrave, barsPerLine: 1, zoom: 0.65 }
-const percussionEngrave = { ...engrave, barsPerLine: 1 }
+const engrave = { barsPerLine: 'auto', zoom: 0.65, chordSymbols: true, names: false }
+const percussionEngrave = { ...engrave, barsPerLine: 1, zoom: 'fit' }
+const engravingXML = xml => xml.replaceAll('<kind>major-seventh</kind>', '<kind text="maj7">major-seventh</kind>')
 const verovioBaseUrl = new URL('verovio/', location.href).href
 const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
 
@@ -133,9 +132,8 @@ function Preview({ result, player }) {
   const failure = failed?.result === result ? failed.viewer : ''
   const sheet = result.sheet ?? result.preview
   const sticking = ['snare', 'percussion'].includes(result.score.instrument)
-  const engraving = sticking ? percussionEngrave
-    : xml.includes('<accidental>') ? chromaticEngrave
-      : result.score.measures ? pitchedEngrave : engrave
+  const engraving = sticking ? percussionEngrave : engrave
+  const notation = useMemo(() => engravingXML(xml), [xml])
   const guide = sticking || (result.score.parts && !sheet)
   const tilesPane = useRef(null)
   const event = player.position?.event
@@ -161,7 +159,7 @@ function Preview({ result, player }) {
             <p role="alert">Unable to load notation. Try reloading this page.</p>
           ) : (
             <PepperScore
-              musicXml={xml}
+              musicXml={notation}
               clock={player.clock}
               chrome="none"
               persist={false}
@@ -392,7 +390,7 @@ function App() {
               <div className="groups">
                 {groups.map((g) => {
                   const events = result.score.events.filter((e) => e.group === g)
-                  const harmony = events[0].harmony
+                  const harmony = events[0].harmony ?? activeHarmony(result.score, g)
                   const notes = options.percussion ? result.score.voices.filter(name =>
                     events.some(e => e.voice === name && !e.rest)).map(name => percussionVoices[name].label).join(' · ')
                     : options.sticking ? events.map(stickingText).join(' ')
