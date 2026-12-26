@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 
-const cell = ({ duration, pitches, stroke, mute, accent }) => {
+const cell = ({ duration, pitches, stroke, mute, accent, technique }) => {
   const names = pitches.map((n) =>
     n.pitch + (n.string ? '@' + n.string + '/' + n.fret + (n.finger ? '/' + n.finger : '') : ''),
   )
   return duration + ':' + (names.join('+') || '-') + (stroke ? ':' + stroke + (mute ? 'x' : '') : '') +
-    (accent ? '>' : '')
+    (accent ? '>' : '') + (technique ? '~' + technique : '')
 }
 
 export function checkPartReference(score, reference, pendulum) {

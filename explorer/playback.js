@@ -1,3 +1,4 @@
+import { isUnpitched } from '../src/fretted.js'
 import { percussionBuffer, playPercussion } from './percussion.js'
 import { tickAtTime, timeAtTick, ticksPerQuarter } from '../src/timing.js'
 import { graceCues, playSnare, snareBuffer, snareCues } from './snare.js'
@@ -170,20 +171,24 @@ export function usePlayback(score) {
               }
             const pulse = duration * seconds
             const when = next + (event.onset - offset) * seconds
-            if (event.mute) {
+            if (event.mute || isUnpitched(event.technique)) {
               mutedStroke(when, event.accent)
               continue
             }
+            if (event.technique === 'slap') mutedStroke(when, false)
+            const gate = { 'palm-mute': 0.35, staccato: 0.48 }[event.technique ?? event.articulation] ?? 1
             const pitches = event.stroke
               ? [...event.pitches].sort((a, b) => event.stroke === 'D' ? b.string - a.string : a.string - b.string)
               : event.pitches
             for (const [j, pitch] of pitches.entries()) {
               const voice = ctx.createOscillator()
-              voice.type = 'triangle'
+              voice.type = event.technique === 'harmonic' ? 'sine' : event.technique === 'pop' ? 'sawtooth' : 'triangle'
               voice.frequency.value = 440 * 2 ** ((pitch.midi - 69) / 12)
               const spread = event.stroke ? j * Math.min(0.006, pulse / (2 * pitches.length)) : 0
-              sound(voice, (event.accent ? 0.34 : 0.19) / Math.sqrt(pitches.length), when + spread,
-                pulse - spread, Math.min(0.008, (pulse - spread) / 2), undefined, Boolean(parts && event.tie))
+              const length = (pulse - spread) * gate
+              const gain = event.technique === 'pop' ? 0.22 : event.accent ? 0.34 : 0.19
+              sound(voice, gain / Math.sqrt(pitches.length), when + spread,
+                length, Math.min(0.008, length / 2), undefined, Boolean(parts && (event.tie || event.technique === 'let-ring')))
             }
           }
         }

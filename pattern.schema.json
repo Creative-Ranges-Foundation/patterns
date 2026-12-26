@@ -199,6 +199,35 @@
                   "maxItems": 8
                 }
               ]
+            },
+            "technique": {
+              "enum": [
+                "palm-mute",
+                "slap",
+                "pop",
+                "harmonic",
+                "staccato",
+                "let-ring"
+              ]
+            },
+            "stroke": {
+              "enum": [
+                "D",
+                "U"
+              ]
+            },
+            "fingers": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "enum": [
+                  "p",
+                  "i",
+                  "m",
+                  "a"
+                ]
+              }
             }
           }
         },
@@ -210,6 +239,30 @@
           ],
           "properties": {
             "rest": {
+              "const": true
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "technique"
+          ],
+          "properties": {
+            "technique": {
+              "enum": [
+                "dead",
+                "percussion"
+              ]
+            },
+            "stroke": {
+              "enum": [
+                "D",
+                "U"
+              ]
+            },
+            "accent": {
               "const": true
             }
           }
@@ -326,6 +379,35 @@
                   "maxItems": 8
                 }
               ]
+            },
+            "technique": {
+              "enum": [
+                "palm-mute",
+                "slap",
+                "pop",
+                "harmonic",
+                "staccato",
+                "let-ring"
+              ]
+            },
+            "stroke": {
+              "enum": [
+                "D",
+                "U"
+              ]
+            },
+            "fingers": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "enum": [
+                  "p",
+                  "i",
+                  "m",
+                  "a"
+                ]
+              }
             }
           }
         },
@@ -362,6 +444,55 @@
               ]
             },
             "rest": {
+              "const": true
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "group",
+            "value",
+            "technique"
+          ],
+          "properties": {
+            "group": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "value": {
+              "enum": [
+                "whole",
+                "half",
+                "dotted-half",
+                "quarter",
+                "dotted-quarter",
+                "eighth",
+                "dotted-eighth",
+                "16th",
+                "32nd",
+                "quarter-triplet",
+                "eighth-triplet",
+                "16th-triplet",
+                "swing-long",
+                "swing-short"
+              ]
+            },
+            "technique": {
+              "enum": [
+                "dead",
+                "percussion"
+              ]
+            },
+            "stroke": {
+              "enum": [
+                "D",
+                "U"
+              ]
+            },
+            "accent": {
               "const": true
             }
           }
@@ -457,7 +588,9 @@
           "enum": [
             "guitar",
             "piano",
-            "bass"
+            "bass",
+            "ukulele",
+            "banjo"
           ]
         },
         "spelling": { "const": "simple" },
