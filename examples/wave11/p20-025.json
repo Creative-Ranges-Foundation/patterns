@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-025",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "trumpet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Four beats"
+      },
+      {
+        "label": "Hold"
+      },
+      {
+        "label": "Breathe"
+      },
+      {
+        "label": "Six beats"
+      },
+      {
+        "label": "Hold"
+      },
+      {
+        "label": "Hold"
+      },
+      {
+        "label": "Breathe"
+      },
+      {
+        "label": "Eight beats"
+      },
+      {
+        "label": "Hold"
+      },
+      {
+        "label": "Hold"
+      },
+      {
+        "label": "Hold"
+      },
+      {
+        "label": "Breathe"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "tie": true, "tones": ["1"]},
+          {"group": 2, "value": "half", "breath": true, "tones": ["1"]},
+          {"group": 3, "value": "half", "rest": true},
+          {"group": 4, "value": "half", "tie": true, "tones": ["1"]},
+          {"group": 5, "value": "half", "tie": true, "tones": ["1"]},
+          {"group": 6, "value": "half", "breath": true, "tones": ["1"]},
+          {"group": 7, "value": "half", "rest": true},
+          {"group": 8, "value": "half", "tie": true, "tones": ["1"]},
+          {"group": 9, "value": "half", "tie": true, "tones": ["1"]},
+          {"group": 10, "value": "half", "tie": true, "tones": ["1"]},
+          {"group": 11, "value": "half", "breath": true, "tones": ["1"]},
+          {"group": 12, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E740",
+    "title": "Four-, six- and eight-beat long tones",
+    "bpm": 60,
+    "meter": [
+      2,
+      4
+    ],
+    "tonic": "Bb3"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-028",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "flute",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ka"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ka"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ka"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["7,"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ka"}, "tones": ["7,"]}
+        ]
+      }
+    ],
+    "reverseReason": "Each double-tongued pair starts with ta."
+  },
+  "exercise": {
+    "id": "E743",
+    "title": "Double tonguing ta-ka",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "F4"
+  }
+}

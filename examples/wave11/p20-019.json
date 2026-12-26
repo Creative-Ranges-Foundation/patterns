@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-019",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Major scale"
+      },
+      {
+        "label": "Major triad"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "do"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "re"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "mi"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "fa"}, "tones": ["4"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "sol"}, "tones": ["5"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "la"}, "tones": ["6"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ti"}, "tones": ["7"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "do"}, "tones": ["1'"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "do"}, "tones": ["1"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "mi"}, "tones": ["3"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "sol"}, "tones": ["5"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "do"}, "tones": ["1'"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E734",
+    "title": "Movable do scale and triad",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

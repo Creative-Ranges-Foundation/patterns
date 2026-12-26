@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-029",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "flute",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ka"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ka"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ka"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ta"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth-triplet", "lyric": {"text": "ka"}, "tones": ["2"]}
+        ]
+      }
+    ],
+    "reverseReason": "Every triplet starts with the two ta strokes."
+  },
+  "exercise": {
+    "id": "E744",
+    "title": "Triple tonguing ta-ta-ka",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "F4"
+  }
+}

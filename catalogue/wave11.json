@@ -2451,5 +2451,566 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P20-019",
+    "slug": "p20-019",
+    "example": "wave11/p20-019",
+    "name": "Movable do scale and triad",
+    "aliases": [
+      "P20-019"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Match a tonic and its octave.",
+    "objective": "Name the degrees as you sing the scale and triad.",
+    "instruction": "Sing do through ti to the upper do. In the second bar keep the same do as you sing just the triad and octave.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5"
+            ],
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-020",
+    "slug": "p20-020",
+    "example": "wave11/p20-020",
+    "name": "Eight notes on ah",
+    "aliases": [
+      "P20-020"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing a short connected scale figure.",
+    "objective": "Carry a single vowel through eight changes of pitch.",
+    "instruction": "Begin ah on C and keep it through the turn at G. Finish the vowel on the last C.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "6:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-021",
+    "slug": "p20-021",
+    "example": "wave11/p20-021",
+    "name": "Sing the call and response",
+    "aliases": [
+      "P20-021"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Echo a two-note call.",
+    "objective": "Answer a rising question with a falling line.",
+    "instruction": "Listen to the first bar. Use the pitches printed under Response in the guide to sing back in time.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "12:C4",
+              "24:G4",
+              "12:-"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "24:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-022",
+    "slug": "p20-022",
+    "example": "wave11/p20-022",
+    "name": "Singing in thirds",
+    "aliases": [
+      "P20-022"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hold a line while another singer moves.",
+    "objective": "Hear the same melody over and under a third.",
+    "instruction": "Sing the melody first. Try the lower third in bar one and the upper third in bar two while the melody stays put.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "melody",
+          "bars": [
+            [
+              "12:E4",
+              "12:F4",
+              "12:G4",
+              "12:E4"
+            ],
+            [
+              "12:E4",
+              "12:F4",
+              "12:G4",
+              "12:E4"
+            ]
+          ]
+        },
+        {
+          "name": "harmony",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:C4"
+            ],
+            [
+              "12:G4",
+              "12:A4",
+              "12:B4",
+              "12:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-023",
+    "slug": "p20-023",
+    "example": "wave11/p20-023",
+    "name": "Singing in sixths",
+    "aliases": [
+      "P20-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sing a line against a second voice in thirds.",
+    "objective": "Keep a lower sixth in tune through a short turn.",
+    "instruction": "Listen for both arrivals on E and G below the melody. Keep your own line steady as the other singer turns.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "melody",
+          "bars": [
+            [
+              "12:C5",
+              "12:B4",
+              "12:A4",
+              "12:G4"
+            ]
+          ]
+        },
+        {
+          "name": "harmony",
+          "bars": [
+            [
+              "12:E4",
+              "12:D4",
+              "12:C4",
+              "12:B3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-024",
+    "slug": "p20-024",
+    "example": "wave11/p20-024",
+    "name": "Melody against a fifth drone",
+    "aliases": [
+      "P20-024"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hold a note against a nearby moving pitch.",
+    "objective": "Hear each note against a sustained tonic and fifth.",
+    "instruction": "Have two voices hold C and G while the melody moves. Check the pull of F before settling back onto E.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "melody",
+          "bars": [
+            [
+              "12:E4",
+              "12:F4",
+              "12:A4",
+              "12:E4"
+            ]
+          ]
+        },
+        {
+          "name": "harmony",
+          "bars": [
+            [
+              "48:C4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-025",
+    "slug": "p20-025",
+    "example": "wave11/p20-025",
+    "name": "Four-, six- and eight-beat long tones",
+    "aliases": [
+      "P20-025"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Start a comfortable sustained note.",
+    "objective": "Keep one pitch through increasing durations.",
+    "instruction": "Count each tied bar into the next. Release before the silent bar and take a fresh breath before the next length.",
+    "instruments": [
+      "trumpet",
+      "horn",
+      "trombone",
+      "flute",
+      "clarinet",
+      "alto"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "24:Bb3="
+            ],
+            [
+              "24:Bb3"
+            ],
+            [
+              "24:-"
+            ],
+            [
+              "24:Bb3="
+            ],
+            [
+              "24:Bb3="
+            ],
+            [
+              "24:Bb3"
+            ],
+            [
+              "24:-"
+            ],
+            [
+              "24:Bb3="
+            ],
+            [
+              "24:Bb3="
+            ],
+            [
+              "24:Bb3="
+            ],
+            [
+              "24:Bb3"
+            ],
+            [
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-026",
+    "slug": "p20-026",
+    "example": "wave11/p20-026",
+    "name": "Repeated da tonguing",
+    "aliases": [
+      "P20-026"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sustain one easy note on the instrument.",
+    "objective": "Restart the pitch cleanly with a light da.",
+    "instruction": "Keep the air moving through each da. Release the second group for the marked breath.",
+    "instruments": [
+      "flute",
+      "clarinet",
+      "alto",
+      "trumpet",
+      "horn",
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:F4",
+              "6:F4",
+              "6:F4",
+              "6:F4",
+              "24:-"
+            ],
+            [
+              "6:G4",
+              "6:G4",
+              "6:G4",
+              "6:F4",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-027",
+    "slug": "p20-027",
+    "example": "wave11/p20-027",
+    "name": "Single tonguing at three speeds",
+    "aliases": [
+      "P20-027"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Articulate da evenly on one pitch.",
+    "objective": "Retain one tongue stroke as subdivisions get faster.",
+    "instruction": "Use ta for every note. Keep the same quarter pulse as notes change from quarters to eighths to sixteenths.",
+    "instruments": [
+      "clarinet",
+      "flute",
+      "alto",
+      "trumpet",
+      "horn",
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:E4",
+              "12:E4",
+              "12:E4",
+              "12:E4"
+            ],
+            [
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4"
+            ],
+            [
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-028",
+    "slug": "p20-028",
+    "example": "wave11/p20-028",
+    "name": "Double tonguing ta-ka",
+    "aliases": [
+      "P20-028"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Alternate ta and ka slowly on one pitch.",
+    "objective": "Match the volume of the two articulations.",
+    "instruction": "Take ta then ka on each pair. Listen for ka to match ta when the pitch changes to G.",
+    "instruments": [
+      "flute",
+      "trumpet",
+      "horn",
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:F4",
+              "6:F4",
+              "6:G4",
+              "6:G4",
+              "6:F4",
+              "6:F4",
+              "6:E4",
+              "6:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-029",
+    "slug": "p20-029",
+    "example": "wave11/p20-029",
+    "name": "Triple tonguing ta-ta-ka",
+    "aliases": [
+      "P20-029"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a triplet with single tonguing.",
+    "objective": "Repeat the same three tongue strokes over a moving line.",
+    "instruction": "Use ta-ta-ka on every numbered beat. Keep the second ta in the middle of the triplet.",
+    "instruments": [
+      "flute",
+      "trumpet",
+      "horn",
+      "trombone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "4:F4",
+              "4:F4",
+              "4:F4",
+              "4:G4",
+              "4:G4",
+              "4:G4",
+              "4:A4",
+              "4:A4",
+              "4:A4",
+              "4:G4",
+              "4:G4",
+              "4:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-030",
+    "slug": "p20-030",
+    "example": "wave11/p20-030",
+    "name": "Slur two, tongue two",
+    "aliases": [
+      "P20-030"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Slur two adjacent scale notes.",
+    "objective": "Separate two single attacks after each slur.",
+    "instruction": "Tongue the first note of the slur, connect the second, then say ta on each of the next two notes.",
+    "instruments": [
+      "flute",
+      "clarinet",
+      "alto"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

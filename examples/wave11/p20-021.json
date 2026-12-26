@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-021",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Call"
+      },
+      {
+        "label": "Response"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "lyric": {"text": "hel", "syllabic": "begin"}, "tones": ["1"]},
+          {"group": 1, "value": "half", "lyric": {"text": "lo", "syllabic": "end"}, "tones": ["5"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "lyric": {"text": "I"}, "tones": ["3"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "hear"}, "tones": ["2"]},
+          {"group": 2, "value": "half", "lyric": {"text": "you"}, "tones": ["1"]}
+        ]
+      }
+    ],
+    "reverseReason": "The response follows the call, and each word has a fixed syllable order."
+  },
+  "exercise": {
+    "id": "E736",
+    "title": "Sing the call and response",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

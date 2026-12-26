@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-027",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "clarinet",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Quarter notes"
+      },
+      {
+        "label": "Eighth notes"
+      },
+      {
+        "label": "Sixteenth notes"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]},
+          {"group": 3, "value": "16th", "lyric": {"text": "ta"}, "tones": ["1"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E742",
+    "title": "Single tonguing at three speeds",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "E4"
+  }
+}

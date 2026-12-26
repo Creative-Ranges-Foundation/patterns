@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-020",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "One ah across eight notes"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "ah", "extend": "start"}, "slur": "start", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"extend": "continue"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"extend": "continue"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"extend": "continue"}, "tones": ["5"]},
+          {"group": 1, "value": "eighth", "lyric": {"extend": "continue"}, "tones": ["4"]},
+          {"group": 1, "value": "eighth", "lyric": {"extend": "continue"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"extend": "continue"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"extend": "stop"}, "fermata": true, "slur": "stop", "tones": ["1"]}
+        ]
+      }
+    ],
+    "reverseReason": "Ah starts on the first note and then extends through the written phrase."
+  },
+  "exercise": {
+    "id": "E735",
+    "title": "Eight notes on ah",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

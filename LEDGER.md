@@ -725,18 +725,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P20-016 | Consonants |  | [example](examples/wave11/p20-016.json) |
 | P20-017 | Staccato syllables |  | [example](examples/wave11/p20-017.json) |
 | P20-018 | Legato syllables |  | [example](examples/wave11/p20-018.json) |
-| P20-019 | Solfege |  | proposed |
-| P20-020 | Melismas |  | proposed |
-| P20-021 | Call and response |  | proposed |
-| P20-022 | Harmony thirds |  | proposed |
-| P20-023 | Harmony sixths |  | proposed |
-| P20-024 | Drone and melody |  | proposed |
-| P20-025 | Long tones |  | proposed |
-| P20-026 | Repeated tonguing |  | proposed |
-| P20-027 | Single tonguing |  | proposed |
-| P20-028 | Double tonguing |  | proposed |
-| P20-029 | Triple tonguing |  | proposed |
-| P20-030 | Slur two tongue two |  | proposed |
+| P20-019 | Solfege |  | [example](examples/wave11/p20-019.json) |
+| P20-020 | Melismas |  | [example](examples/wave11/p20-020.json) |
+| P20-021 | Call and response |  | [example](examples/wave11/p20-021.json) |
+| P20-022 | Harmony thirds |  | [example](examples/wave11/p20-022.json) |
+| P20-023 | Harmony sixths |  | [example](examples/wave11/p20-023.json) |
+| P20-024 | Drone and melody |  | [example](examples/wave11/p20-024.json) |
+| P20-025 | Long tones |  | [example](examples/wave11/p20-025.json) |
+| P20-026 | Repeated tonguing |  | [example](examples/wave11/p20-026.json) |
+| P20-027 | Single tonguing |  | [example](examples/wave11/p20-027.json) |
+| P20-028 | Double tonguing |  | [example](examples/wave11/p20-028.json) |
+| P20-029 | Triple tonguing |  | [example](examples/wave11/p20-029.json) |
+| P20-030 | Slur two tongue two |  | [example](examples/wave11/p20-030.json) |
 | P20-031 | Tongue two slur two |  | proposed |
 | P20-032 | Slur three tongue one |  | proposed |
 | P20-033 | Groups of four |  | proposed |
@@ -1761,4 +1761,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P20-016 · Five consonant onsets | [E731 · Five consonant onsets](examples/wave11/p20-016.json) | Beginner | Awaiting teacher |
 | P20-017 · Short ha arpeggio | [E732 · Short ha arpeggio](examples/wave11/p20-017.json) | Beginner | Awaiting teacher |
 | P20-018 · Connected lah scale | [E733 · Connected lah scale](examples/wave11/p20-018.json) | Beginner | Awaiting teacher |
+| P20-019 · Movable do scale and triad | [E734 · Movable do scale and triad](examples/wave11/p20-019.json) | Beginner | Awaiting teacher |
+| P20-020 · Eight notes on ah | [E735 · Eight notes on ah](examples/wave11/p20-020.json) | Beginner | Awaiting teacher |
+| P20-021 · Sing the call and response | [E736 · Sing the call and response](examples/wave11/p20-021.json) | Beginner | Awaiting teacher |
+| P20-022 · Singing in thirds | [E737 · Singing in thirds](examples/wave11/p20-022.json) | Intermediate | Awaiting teacher |
+| P20-023 · Singing in sixths | [E738 · Singing in sixths](examples/wave11/p20-023.json) | Intermediate | Awaiting teacher |
+| P20-024 · Melody against a fifth drone | [E739 · Melody against a fifth drone](examples/wave11/p20-024.json) | Intermediate | Awaiting teacher |
+| P20-025 · Four-, six- and eight-beat long tones | [E740 · Four-, six- and eight-beat long tones](examples/wave11/p20-025.json) | Intermediate | Awaiting teacher |
+| P20-026 · Repeated da tonguing | [E741 · Repeated da tonguing](examples/wave11/p20-026.json) | Intermediate | Awaiting teacher |
+| P20-027 · Single tonguing at three speeds | [E742 · Single tonguing at three speeds](examples/wave11/p20-027.json) | Intermediate | Awaiting teacher |
+| P20-028 · Double tonguing ta-ka | [E743 · Double tonguing ta-ka](examples/wave11/p20-028.json) | Intermediate | Awaiting teacher |
+| P20-029 · Triple tonguing ta-ta-ka | [E744 · Triple tonguing ta-ta-ka](examples/wave11/p20-029.json) | Intermediate | Awaiting teacher |
+| P20-030 · Slur two, tongue two | [E745 · Slur two, tongue two](examples/wave11/p20-030.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

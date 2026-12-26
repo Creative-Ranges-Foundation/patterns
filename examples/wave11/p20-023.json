@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-023",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Sixth below"
+      }
+    ],
+    "parts": [
+      {
+        "name": "melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1'"]},
+          {"group": 1, "value": "quarter", "tones": ["7"]},
+          {"group": 1, "value": "quarter", "tones": ["6"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]}
+        ]
+      },
+      {
+        "name": "harmony",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["7,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E738",
+    "title": "Singing in sixths",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

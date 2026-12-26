@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-026",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "flute",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "One pitch"
+      },
+      {
+        "label": "Return to F"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "da"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "da"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "da"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "da"}, "tones": ["1"]},
+          {"group": 1, "value": "half", "rest": true},
+          {"group": 2, "value": "eighth", "lyric": {"text": "da"}, "tones": ["2"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "da"}, "tones": ["2"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "da"}, "tones": ["2"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "da"}, "breath": true, "tones": ["1"]},
+          {"group": 2, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E741",
+    "title": "Repeated da tonguing",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "F4"
+  }
+}
