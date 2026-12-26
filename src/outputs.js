@@ -1,3 +1,4 @@
+import { writeAccidentals } from './accidentals.js'
 import { percussionVoices } from './voices.js'
 import { beatStarts, ticksPerQuarter } from './timing.js'
 
@@ -66,7 +67,10 @@ function noteXML(pitch, index, event, type, phase, layout) {
 export function musicXML(score) {
   if (score.instrument === 'snare') return percussionXML(score)
   if (score.instrument === 'percussion') return voicesXML(score)
-  if (score.parts) return partsXML(score)
+  return writeAccidentals(score.parts ? partsXML(score) : lineXML(score))
+}
+
+function lineXML(score) {
   const { exercise, events, fifths, bar } = score
   const {
     title,

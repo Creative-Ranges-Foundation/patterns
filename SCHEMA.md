@@ -91,6 +91,8 @@ Catalogue parts references list events in bar order. `12:C4+E4` is a quarter-not
 
 Progression scores write the key signature from the exercise tonic, using minor when the tonic chord is minor. Short notes are beamed within each beat. In a two-voice guitar part the fingers are voice 1 with stems up and the thumb is voice 2 with stems down.
 
+Every pitched score writes its accidentals explicitly, because readers such as Verovio draw only the signs a file asks for. A sign lasts to the barline on its own line or space, across all voices on that staff. Tied notes need no repeat.
+
 ## Wave 5 sticking
 
 Set `input: "sticking"`, `operation: "rudiment"` and `alternate` on the pattern. Each step carries a written `value` and a `hand` of `R` or `L`. A rest carries only `value` and `rest: true`. The exercise takes an ID, title, quarter-note bpm, meter, repeat count and optional reverse. Each repeat is a group. The passage must fill whole bars and written strokes and tuplets must fit inside the bar.
