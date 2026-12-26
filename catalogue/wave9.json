@@ -3750,5 +3750,1325 @@
         "C"
       ]
     }
+  },
+  {
+    "id": "P16-010",
+    "slug": "p16-010",
+    "example": "wave9/p16-010",
+    "name": "Accented straight eighth strums",
+    "aliases": [
+      "P16-010"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Alternate downstrokes and upstrokes",
+    "objective": "Count continuous eighth notes with a backbeat accent.",
+    "instruction": "Say one and two and. Accent the downstrokes on two and four without changing the size of the other strokes.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D>",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D>",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D>",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D>",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D>",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D>",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D>",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D>",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-012",
+    "slug": "p16-012",
+    "example": "wave9/p16-012",
+    "name": "Shuffle strum with muted backbeats",
+    "aliases": [
+      "P16-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Feel a long–short shuffle",
+    "objective": "Keep the shuffle while muting the numbered backbeats.",
+    "instruction": "Let the upstroke arrive late in each beat. On two and four, brush the damped strings for a dry click.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "8:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "4:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "8:-:D>~dead",
+              "4:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "8:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "4:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "8:-:D>~dead",
+              "4:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "8:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "4:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "8:-:D>~dead",
+              "4:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "8:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "4:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "8:-:D>~dead",
+              "4:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "8:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "8:-:D>~dead",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "8:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "8:-:D>~dead",
+              "4:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "8:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "4:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "8:-:D>~dead",
+              "4:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "8:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "4:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "8:-:D>~dead",
+              "4:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-013",
+    "slug": "p16-013",
+    "example": "wave9/p16-013",
+    "name": "Funk sixteenths with muted strokes",
+    "aliases": [
+      "P16-013"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Keep a sixteenth-note strumming motion",
+    "objective": "Separate a few voiced chords from muted strokes within one bar.",
+    "instruction": "Keep the wrist moving in this funk reduction. Sound the chord on one, the and of two and the last sixteenth of four.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D>",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D>",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D>",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D>",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-014",
+    "slug": "p16-014",
+    "example": "wave9/p16-014",
+    "name": "Continuous muted sixteenth strums",
+    "aliases": [
+      "P16-014"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Damp all the strings with the fretting hand",
+    "objective": "Keep the subdivision audible without voicing a chord.",
+    "instruction": "Let the forearm swing through all sixteen clicks. Accent the first click of two and four while the fretting hand stays soft.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead"
+            ],
+            [
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead"
+            ],
+            [
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead"
+            ],
+            [
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead",
+              "3:-:D>~dead",
+              "3:-:U~dead",
+              "3:-:D~dead",
+              "3:-:U~dead"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-015",
+    "slug": "p16-015",
+    "example": "wave9/p16-015",
+    "name": "Backbeat chuck",
+    "aliases": [
+      "P16-015"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Alternate a voiced brush and a muted brush",
+    "objective": "Make the backbeat audible with a single damped stroke.",
+    "instruction": "Strum the chord on one and three. On two and four let the fret hand release for a short chuck.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:-:D>~dead",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:-:D>~dead"
+            ],
+            [
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:-:D>~dead",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:-:D>~dead"
+            ],
+            [
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:-:D>~dead",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:-:D>~dead"
+            ],
+            [
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:-:D>~dead",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:-:D>~dead"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-016",
+    "slug": "p16-016",
+    "example": "wave9/p16-016",
+    "name": "Palm-muted root–fifth eighths",
+    "aliases": [
+      "P16-016"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate the root and lower fifth",
+    "objective": "Keep low eighths pitched with a short palm-muted decay.",
+    "instruction": "Rest the edge of the picking hand near the bridge. Let the root and fifth retain their pitches as you shorten the notes.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3~palm-mute",
+              "6:G2@6/3~palm-mute",
+              "6:C3@5/3~palm-mute",
+              "6:G2@6/3~palm-mute",
+              "6:C3@5/3~palm-mute",
+              "6:G2@6/3~palm-mute",
+              "6:C3@5/3~palm-mute",
+              "6:G2@6/3~palm-mute"
+            ],
+            [
+              "6:A2@5/0~palm-mute",
+              "6:E3@4/2~palm-mute",
+              "6:A2@5/0~palm-mute",
+              "6:E3@4/2~palm-mute",
+              "6:A2@5/0~palm-mute",
+              "6:E3@4/2~palm-mute",
+              "6:A2@5/0~palm-mute",
+              "6:E3@4/2~palm-mute"
+            ],
+            [
+              "6:F3@4/3~palm-mute",
+              "6:C3@5/3~palm-mute",
+              "6:F3@4/3~palm-mute",
+              "6:C3@5/3~palm-mute",
+              "6:F3@4/3~palm-mute",
+              "6:C3@5/3~palm-mute",
+              "6:F3@4/3~palm-mute",
+              "6:C3@5/3~palm-mute"
+            ],
+            [
+              "6:G2@6/3~palm-mute",
+              "6:D3@4/0~palm-mute",
+              "6:G2@6/3~palm-mute",
+              "6:D3@4/0~palm-mute",
+              "6:G2@6/3~palm-mute",
+              "6:D3@4/0~palm-mute",
+              "6:G2@6/3~palm-mute",
+              "6:D3@4/0~palm-mute"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-017",
+    "slug": "p16-017",
+    "example": "wave9/p16-017",
+    "name": "Alternating bass with strums",
+    "aliases": [
+      "P16-017"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Pick out two bass strings from a chord grip",
+    "objective": "Alternate a sung bass and a light chord brush.",
+    "instruction": "Play the root on one and the fifth on three. Keep the chord brushes on two and four above the bass.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:G2@6/3",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "12:A2@5/0",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:E3@4/2",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "12:F3@4/3",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:C3@5/3",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D"
+            ],
+            [
+              "12:G2@6/3",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:D3@4/0",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-019",
+    "slug": "p16-019",
+    "example": "wave9/p16-019",
+    "name": "Bass, downstroke and upstroke",
+    "aliases": [
+      "P16-019"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a bass note followed by a brush",
+    "objective": "Keep a steady bass pulse with two quick brushes.",
+    "instruction": "Give the bass a full beat. Fit the down–up pair into the next beat without speeding up the return to the bass.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "12:C3@5/3",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:A2@5/0",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "12:A2@5/0",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:F3@4/3",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "12:F3@4/3",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "12:G2@6/3",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "12:G2@6/3",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-020",
+    "slug": "p16-020",
+    "example": "wave9/p16-020",
+    "name": "Folk strum with a held finish",
+    "aliases": [
+      "P16-020"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Change between C, Am, F and G",
+    "objective": "Keep time through a down, down–up, down–up figure.",
+    "instruction": "In this folk reduction, count four while the last upstroke rings. Start the next bar with a fresh downstroke.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "12:-"
+            ],
+            [
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "12:-"
+            ],
+            [
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "12:-"
+            ],
+            [
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-021",
+    "slug": "p16-021",
+    "example": "wave9/p16-021",
+    "name": "Island strum",
+    "aliases": [
+      "P16-021"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hold a C, Am, F or G shape on ukulele",
+    "objective": "Keep the hand moving while two eighth-note strokes are skipped.",
+    "instruction": "In this island-strum reduction, play D, D U, U D U. Keep the silent and of one and beat three in the wrist motion.",
+    "instruments": [
+      "ukulele",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:G4@4/0+C4@3/0+E4@2/0+C5@1/3:D",
+              "6:-",
+              "6:G4@4/0+C4@3/0+E4@2/0+C5@1/3:D",
+              "6:G4@4/0+C4@3/0+E4@2/0+C5@1/3:U",
+              "6:-",
+              "6:G4@4/0+C4@3/0+E4@2/0+C5@1/3:U",
+              "6:G4@4/0+C4@3/0+E4@2/0+C5@1/3:D",
+              "6:G4@4/0+C4@3/0+E4@2/0+C5@1/3:U"
+            ],
+            [
+              "6:A4@4/2+C4@3/0+E4@2/0+A4@1/0:D",
+              "6:-",
+              "6:A4@4/2+C4@3/0+E4@2/0+A4@1/0:D",
+              "6:A4@4/2+C4@3/0+E4@2/0+A4@1/0:U",
+              "6:-",
+              "6:A4@4/2+C4@3/0+E4@2/0+A4@1/0:U",
+              "6:A4@4/2+C4@3/0+E4@2/0+A4@1/0:D",
+              "6:A4@4/2+C4@3/0+E4@2/0+A4@1/0:U"
+            ],
+            [
+              "6:A4@4/2+C4@3/0+F4@2/1+A4@1/0:D",
+              "6:-",
+              "6:A4@4/2+C4@3/0+F4@2/1+A4@1/0:D",
+              "6:A4@4/2+C4@3/0+F4@2/1+A4@1/0:U",
+              "6:-",
+              "6:A4@4/2+C4@3/0+F4@2/1+A4@1/0:U",
+              "6:A4@4/2+C4@3/0+F4@2/1+A4@1/0:D",
+              "6:A4@4/2+C4@3/0+F4@2/1+A4@1/0:U"
+            ],
+            [
+              "6:G4@4/0+D4@3/2+G4@2/3+B4@1/2:D",
+              "6:-",
+              "6:G4@4/0+D4@3/2+G4@2/3+B4@1/2:D",
+              "6:G4@4/0+D4@3/2+G4@2/3+B4@1/2:U",
+              "6:-",
+              "6:G4@4/0+D4@3/2+G4@2/3+B4@1/2:U",
+              "6:G4@4/0+D4@3/2+G4@2/3+B4@1/2:D",
+              "6:G4@4/0+D4@3/2+G4@2/3+B4@1/2:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-022",
+    "slug": "p16-022",
+    "example": "wave9/p16-022",
+    "name": "Reggae backbeat skank",
+    "aliases": [
+      "P16-022"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Land a dry chord attack on a numbered beat",
+    "objective": "Leave space around clipped chords on two and four.",
+    "instruction": "Count one and three through the rests. Use a brief stroke on two and four in this reggae reduction.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:-",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D~staccato",
+              "12:-",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D~staccato"
+            ],
+            [
+              "12:-",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D~staccato",
+              "12:-",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D~staccato"
+            ],
+            [
+              "12:-",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D~staccato",
+              "12:-",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D~staccato"
+            ],
+            [
+              "12:-",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D~staccato",
+              "12:-",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D~staccato"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-023",
+    "slug": "p16-023",
+    "example": "wave9/p16-023",
+    "name": "Ska offbeat upstrokes",
+    "aliases": [
+      "P16-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count ands evenly through rests",
+    "objective": "Keep short upstrokes on all four eighth-note offbeats.",
+    "instruction": "In this ska reduction, count the numbered beats silently and touch the strings on each and. Keep the four upstrokes equal.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:-",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U~staccato",
+              "6:-",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U~staccato",
+              "6:-",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U~staccato",
+              "6:-",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U~staccato"
+            ],
+            [
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U~staccato",
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U~staccato",
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U~staccato",
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U~staccato"
+            ],
+            [
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U~staccato",
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U~staccato",
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U~staccato",
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U~staccato"
+            ],
+            [
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U~staccato",
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U~staccato",
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U~staccato",
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U~staccato"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-024",
+    "slug": "p16-024",
+    "example": "wave9/p16-024",
+    "name": "Bossa nova bass and brush",
+    "aliases": [
+      "P16-024"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a low guitar bass under light chord brushes",
+    "objective": "Separate two bass attacks from offbeat chord strokes.",
+    "instruction": "Start the bar with a bass note, then brush on the and of two and the and of four. Keep the sound small in this bossa reduction.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3",
+              "6:-",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:G2@6/3",
+              "6:-",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:A2@5/0",
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:E3@4/2",
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:F3@4/3",
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:C3@5/3",
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "12:G2@6/3",
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:D3@4/0",
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-025",
+    "slug": "p16-025",
+    "example": "wave9/p16-025",
+    "name": "Rumba strums with a muted stroke",
+    "aliases": [
+      "P16-025"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady down–up motion with rests",
+    "objective": "Hear a muted stroke as part of a syncopated strum cycle.",
+    "instruction": "In this rumba reduction, play the first downstroke lightly, brush up after two and make the beat-three mute the driest sound.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:-",
+              "6:-",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:-:D>~dead",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:-",
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:-:D>~dead",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:-",
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:-:D>~dead",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:-",
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:-:D>~dead",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-027",
+    "slug": "p16-027",
+    "example": "wave9/p16-027",
+    "name": "Ballad strum in 12/8",
+    "aliases": [
+      "P16-027"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count four groups of three eighths",
+    "objective": "Keep the long compound pulse under light subdivisions.",
+    "instruction": "In this ballad reduction, count one-la-li through each dotted beat. Let the brush on the last eighth lift into the next beat.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-028",
+    "slug": "p16-028",
+    "example": "wave9/p16-028",
+    "name": "Gallop strums",
+    "aliases": [
+      "P16-028"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Read eighths and sixteenths in one beat",
+    "objective": "Play long–short–short with a clear pulse.",
+    "instruction": "Start each beat with a downstroke on the eighth. Keep the down–up sixteenths at the end of the beat close together.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U"
+            ],
+            [
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U"
+            ],
+            [
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-029",
+    "slug": "p16-029",
+    "example": "wave9/p16-029",
+    "name": "Reverse gallop strums",
+    "aliases": [
+      "P16-029"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a regular gallop",
+    "objective": "Start each beat with two quick strokes and finish with an eighth.",
+    "instruction": "Use down–up for the sixteenths and down for the longer note. Compare the space after each beat with the regular gallop.",
+    "instruments": [
+      "guitar",
+      "ukulele"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "3:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:U",
+              "6:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "3:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:U",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D"
+            ],
+            [
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "3:F3@4/3+A3@3/2+C4@2/1+F4@1/1:U",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D"
+            ],
+            [
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "3:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:U",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P16-030",
+    "slug": "p16-030",
+    "example": "wave9/p16-030",
+    "name": "Chord anticipations across the barline",
+    "aliases": [
+      "P16-030"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Read ties across barlines",
+    "objective": "Shift the chord on the last eighth and sustain it through one.",
+    "instruction": "Change to the next grip on the and of four. Let it ring through the first beat, then resume the strum on two.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "strum",
+          "bars": [
+            [
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "12:C3@5/3+E3@4/2+G3@3/0+C4@2/1+E4@1/0:D",
+              "6:-",
+              "6:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0"
+            ],
+            [
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "12:A2@5/0+E3@4/2+A3@3/2+C4@2/1+E4@1/0:D",
+              "6:-",
+              "6:F3@4/3+A3@3/2+C4@2/1+F4@1/1"
+            ],
+            [
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "12:F3@4/3+A3@3/2+C4@2/1+F4@1/1:D",
+              "6:-",
+              "6:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3"
+            ],
+            [
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D",
+              "12:G2@6/3+B2@5/2+D3@4/0+G3@3/0+B3@2/0+G4@1/3:D"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
   }
 ]

@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-010",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "D"},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U"},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "D", "accent": true},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U"},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "D"},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U"},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "D", "accent": true},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U"},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "D"},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U"},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "D", "accent": true},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U"},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "D"},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U"},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "D", "accent": true},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U"},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "D"},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U"},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "D", "accent": true},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U"},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "D"},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U"},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "D", "accent": true},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U"},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "D"},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U"},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "D", "accent": true},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U"},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "D"},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U"},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "D", "accent": true},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U"}
+        ]
+      }
+    ],
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E549",
+    "title": "Accented straight eighth strums",
+    "bpm": 74,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

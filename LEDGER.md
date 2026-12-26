@@ -537,27 +537,27 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P16-007 | Muted backbeat | `DUXUDUXU` | [example](examples/wave4/p16-007.json) |
 | P16-008 | Waltz | `D-DUDU` | [example](examples/wave4/p16-008.json) |
 | P16-009 | Sixteenths | `DUDU DUDU DUDU DUDU` | [example](examples/wave4/p16-009.json) |
-| P16-010 | Straight eighths |  | proposed |
+| P16-010 | Straight eighths |  | [example](examples/wave9/p16-010.json) |
 | P16-011 | Swung eighths |  | [example](examples/wave4/p16-011.json) |
-| P16-012 | Shuffle |  | proposed |
-| P16-013 | Funk sixteenths |  | proposed |
-| P16-014 | Muted sixteenths |  | proposed |
-| P16-015 | Chuck |  | proposed |
-| P16-016 | Palm-muted eighths |  | proposed |
-| P16-017 | Alternating bass |  | proposed |
+| P16-012 | Shuffle |  | [example](examples/wave9/p16-012.json) |
+| P16-013 | Funk sixteenths |  | [example](examples/wave9/p16-013.json) |
+| P16-014 | Muted sixteenths |  | [example](examples/wave9/p16-014.json) |
+| P16-015 | Chuck |  | [example](examples/wave9/p16-015.json) |
+| P16-016 | Palm-muted eighths |  | [example](examples/wave9/p16-016.json) |
+| P16-017 | Alternating bass |  | [example](examples/wave9/p16-017.json) |
 | P16-018 | Boom chick |  | [example](examples/wave4/p16-018.json) |
-| P16-019 | Bass strum up |  | proposed |
-| P16-020 | Folk |  | proposed |
-| P16-021 | Island |  | proposed |
-| P16-022 | Reggae skank |  | proposed |
-| P16-023 | Ska |  | proposed |
-| P16-024 | Bossa nova |  | proposed |
-| P16-025 | Rumba |  | proposed |
+| P16-019 | Bass strum up |  | [example](examples/wave9/p16-019.json) |
+| P16-020 | Folk |  | [example](examples/wave9/p16-020.json) |
+| P16-021 | Island |  | [example](examples/wave9/p16-021.json) |
+| P16-022 | Reggae skank |  | [example](examples/wave9/p16-022.json) |
+| P16-023 | Ska |  | [example](examples/wave9/p16-023.json) |
+| P16-024 | Bossa nova |  | [example](examples/wave9/p16-024.json) |
+| P16-025 | Rumba |  | [example](examples/wave9/p16-025.json) |
 | P16-026 | 6/8 ballad |  | [example](examples/wave4/p16-026.json) |
-| P16-027 | 12/8 ballad |  | proposed |
-| P16-028 | Gallop |  | proposed |
-| P16-029 | Reverse gallop |  | proposed |
-| P16-030 | Anticipations |  | proposed |
+| P16-027 | 12/8 ballad |  | [example](examples/wave9/p16-027.json) |
+| P16-028 | Gallop |  | [example](examples/wave9/p16-028.json) |
+| P16-029 | Reverse gallop |  | [example](examples/wave9/p16-029.json) |
+| P16-030 | Anticipations |  | [example](examples/wave9/p16-030.json) |
 
 ## 17 Fingerpicking
 
@@ -1566,4 +1566,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P15-037 · Two-bar montuno in 2–3 son clave | [E546 · Two-bar montuno in 2–3 son clave](examples/wave9/p15-037.json) | Advanced | Awaiting teacher |
 | P15-039 · Syncopated keyboard stabs | [E547 · Syncopated keyboard stabs](examples/wave9/p15-039.json) | Intermediate | Awaiting teacher |
 | P15-040 · Soft chord pad under a melody | [E548 · Soft chord pad under a melody](examples/wave9/p15-040.json) | Intermediate | Awaiting teacher |
+| P16-010 · Accented straight eighth strums | [E549 · Accented straight eighth strums](examples/wave9/p16-010.json) | Beginner | Awaiting teacher |
+| P16-012 · Shuffle strum with muted backbeats | [E550 · Shuffle strum with muted backbeats](examples/wave9/p16-012.json) | Intermediate | Awaiting teacher |
+| P16-013 · Funk sixteenths with muted strokes | [E551 · Funk sixteenths with muted strokes](examples/wave9/p16-013.json) | Advanced | Awaiting teacher |
+| P16-014 · Continuous muted sixteenth strums | [E552 · Continuous muted sixteenth strums](examples/wave9/p16-014.json) | Intermediate | Awaiting teacher |
+| P16-015 · Backbeat chuck | [E553 · Backbeat chuck](examples/wave9/p16-015.json) | Beginner | Awaiting teacher |
+| P16-016 · Palm-muted root–fifth eighths | [E554 · Palm-muted root–fifth eighths](examples/wave9/p16-016.json) | Intermediate | Awaiting teacher |
+| P16-017 · Alternating bass with strums | [E555 · Alternating bass with strums](examples/wave9/p16-017.json) | Intermediate | Awaiting teacher |
+| P16-019 · Bass, downstroke and upstroke | [E556 · Bass, downstroke and upstroke](examples/wave9/p16-019.json) | Intermediate | Awaiting teacher |
+| P16-020 · Folk strum with a held finish | [E557 · Folk strum with a held finish](examples/wave9/p16-020.json) | Beginner | Awaiting teacher |
+| P16-021 · Island strum | [E558 · Island strum](examples/wave9/p16-021.json) | Intermediate | Awaiting teacher |
+| P16-022 · Reggae backbeat skank | [E559 · Reggae backbeat skank](examples/wave9/p16-022.json) | Intermediate | Awaiting teacher |
+| P16-023 · Ska offbeat upstrokes | [E560 · Ska offbeat upstrokes](examples/wave9/p16-023.json) | Intermediate | Awaiting teacher |
+| P16-024 · Bossa nova bass and brush | [E561 · Bossa nova bass and brush](examples/wave9/p16-024.json) | Advanced | Awaiting teacher |
+| P16-025 · Rumba strums with a muted stroke | [E562 · Rumba strums with a muted stroke](examples/wave9/p16-025.json) | Intermediate | Awaiting teacher |
+| P16-027 · Ballad strum in 12/8 | [E563 · Ballad strum in 12/8](examples/wave9/p16-027.json) | Intermediate | Awaiting teacher |
+| P16-028 · Gallop strums | [E564 · Gallop strums](examples/wave9/p16-028.json) | Intermediate | Awaiting teacher |
+| P16-029 · Reverse gallop strums | [E565 · Reverse gallop strums](examples/wave9/p16-029.json) | Intermediate | Awaiting teacher |
+| P16-030 · Chord anticipations across the barline | [E566 · Chord anticipations across the barline](examples/wave9/p16-030.json) | Advanced | Awaiting teacher |
 <!-- /pilot -->

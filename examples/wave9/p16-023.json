@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P16-023",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "strum",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "stroke": "U", "technique": "staccato"},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U", "technique": "staccato"},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U", "technique": "staccato"},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U", "technique": "staccato"},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "stroke": "U", "technique": "staccato"},
+          {"group": 4, "value": "eighth", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U", "technique": "staccato"},
+          {"group": 4, "value": "eighth", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U", "technique": "staccato"},
+          {"group": 4, "value": "eighth", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U", "technique": "staccato"},
+          {"group": 4, "value": "eighth", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "stroke": "U", "technique": "staccato"}
+        ]
+      }
+    ],
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E560",
+    "title": "Ska offbeat upstrokes",
+    "bpm": 88,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
