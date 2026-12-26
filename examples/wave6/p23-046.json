@@ -1,0 +1,280 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-046",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "snare",
+        "steps": [
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E290",
+    "title": "Paradiddle permutations",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-017",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "dotted-quarter"
+          },
+          {
+            "value": "dotted-quarter"
+          },
+          {
+            "value": "dotted-quarter"
+          },
+          {
+            "value": "dotted-quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E258",
+    "title": "Compound short long",
+    "bpm": 60,
+    "meter": [
+      6,
+      8
+    ]
+  }
+}

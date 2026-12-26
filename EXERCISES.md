@@ -46,3 +46,9 @@ E020–E099 are listed with the corresponding pattern IDs in the [generated refe
 ## Wave 5
 
 [E213–E252](LEDGER.md#wave-5) cover the 40 snare rudiments. The [independent references](catalogue/wave5.json) record the onset, duration, hand, accents and grace notes of each stroke in the first figure, plus lead alternation. Each exercise fills two bars at its starting tempo. Ask teachers to check the spacing of flams and drags, evenness of doubles and placement of accents on a pad or snare. Forward and reverse use the same exercise ID.
+
+## Wave 6
+
+[E253–E300](LEDGER.md#wave-6) cover the remaining rhythm, sticking and kit exercises. The [references](catalogue/wave6.json) record bar-relative onsets on the 840-tick grid, hands where assigned, accents and selected held durations. Each entry belongs to one voice. Empty bars in a reference have no new attacks.
+
+Try E254 for five even taps to a beat, E282 for five right-hand taps over four left-hand beats, and E287 for the tempo change. Try E298 with the two feet first before adding ride and snare. For E300, balance the paradiddle accents against the kick and check that the hi-hat foot and the snare can land together. Forward and reverse use the same exercise IDs. Aliases point to the existing exercise.

@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-012",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "tuplet": {
+              "count": 7,
+              "inTimeOf": 4,
+              "value": "16th"
+            },
+            "steps": [
+              {},
+              {},
+              {},
+              {},
+              {},
+              {},
+              {}
+            ]
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "tuplet": {
+              "count": 7,
+              "inTimeOf": 4,
+              "value": "16th"
+            },
+            "steps": [
+              {},
+              {},
+              {},
+              {},
+              {},
+              {},
+              {}
+            ]
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E256",
+    "title": "Septuplets",
+    "bpm": 48,
+    "meter": [
+      2,
+      4
+    ]
+  }
+}

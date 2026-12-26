@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-047",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E271",
+    "title": "Tresillo",
+    "bpm": 68,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

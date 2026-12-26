@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-039",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E265",
+    "title": "Accents in sevens",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

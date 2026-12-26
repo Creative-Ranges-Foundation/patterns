@@ -1,0 +1,345 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-038",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E264",
+    "title": "Accents in fives",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

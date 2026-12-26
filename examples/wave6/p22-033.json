@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-033",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E260",
+    "title": "Delayed attacks",
+    "bpm": 62,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

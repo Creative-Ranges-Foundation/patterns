@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-061",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "tuplet": {
+              "count": 3,
+              "inTimeOf": 2,
+              "value": "eighth"
+            },
+            "steps": [
+              {},
+              {},
+              {}
+            ]
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "tuplet": {
+              "count": 3,
+              "inTimeOf": 2,
+              "value": "eighth"
+            },
+            "steps": [
+              {},
+              {},
+              {}
+            ]
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E285",
+    "title": "Subdivision pyramid",
+    "bpm": 50,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

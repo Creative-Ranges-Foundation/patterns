@@ -13,6 +13,7 @@ Each rule has a stable ledger ID. Keep the ID when changing the key, tempo or ex
 | scale | stack | Start on each degree once and stack zero-based offsets 0,2,4 or 0,2,4,6. Derive chord identities from the spelled intervals | [Diatonic triads](examples/triads.json) |
 | scale | sequence | Apply ordered zero-based offsets at each degree, or use `starts: "tonic-only"` to play the [five-note walk](examples/walk.json) once. This does not assert harmony | [Thirds](examples/thirds.json) |
 | rhythm | timed | Repeat a cell with per-step durations, rests, ties and accents | [Shuffle](examples/wave3/p22-015.json) |
+| percussion | voices | Independent unpitched percussion lines | [Four limb coordination](examples/wave6/p23-054.json) |
 | rhythm | pulse | Repeat a grid of hit and rest steps on a reference pitch | [Rhythm cell](examples/rhythm.json) |
 
 A chord position of 3 means the fifth of a triad. A scale offset of 3 means the fourth member starting from the current degree. For a pentatonic sequence the octave repeats after five members. Stacks require seven degrees.
@@ -102,3 +103,17 @@ Set `input: "sticking"`, `operation: "rudiment"` and `alternate` on the pattern.
 New results carry `resolution: 840` ticks per quarter. The timing helper defaults to 12 when `resolution` is absent. Older results retain their existing fields. Resolution 840 provides exact integer ticks for 32nds and subdivisions by three, five and seven.
 
 Catalogue references describe one figure in `onset:duration:sticking` tokens using the 840-tick grid. For example, `420:210:>llR` is a right-hand accent at tick 420 with two left-hand graces at that tick, each of zero duration. A dash denotes a rest and `z` denotes a buzz. The independent reference also declares whether the repeat swaps hands.
+
+## Wave 6 percussion voices
+
+Set `input: "percussion"` and `operation: "voices"`. Supply an ordered array of voices. Each voice has a unique `name`, optional default `hand` of `R` or `L` and a list of `steps`. The names are `clap`, `pulse`, `right`, `left`, `snare`, `kick`, `hat`, `ride`, `tom1`, `tom2`, `floor` and `hatfoot`. Each name sets the score position, notehead and playback sound. The pulse uses a quiet click.
+
+A normal step has a `value` from the Wave 5 values, including 32nds, and may override the hand or use a grace, double, buzz, accent or rest. A grace needs a hand so the opposite hand can play it. Use `tie: true` on every step that connects to the next step in that voice. A tie can cross a barline but the written notes on either side must fit their measures. The continuation must have the same hand and use no new attack marks. Rests carry no stroke marks.
+
+For an explicit tuplet write `{ "tuplet": { "count": 5, "inTimeOf": 4, "value": "16th" }, "steps": [{}, {}, {}, {}, {}] }`. The child steps inherit the written duration and may carry stroke marks. The tuplet must fit wholly inside a bar. An explicit tuplet accepts straight or dotted written values. Triplet values used directly in a voice are grouped in threes. The generator starts at 840 ticks per quarter and chooses a larger multiple if a requested tuplet needs it. Tick resolution is limited to 1,000,000 per quarter.
+
+Each exercise supplies ID, title, bpm, meter and optional reverse. The voice lengths must match and fill whole bars. An optional `bars` list gives the exact bar sequence. Each entry can override `meter`, supply additive beat `groups` in denominator units and specify `tempoRatio: [new, old]` at the barline. For example, `[4, 3]` turns a 60 bpm quarter into 80 bpm and gives the new quarter the duration of the old dotted eighth. Use the exercise bpm for the first bar. Later bars without a ratio retain the current tempo.
+
+Results carry ordered voice names, an onset-sorted event list and bars with meter, optional beat groups, effective tempo and tick positions. Simultaneous strokes retain their voice order. Reversal mirrors each voice, reverses the bar and beat-group order, swaps tie and tuplet endpoints and inverts the tempo ratios at the mirrored barlines. An ornament on a tied attack follows the attack to the start of the reversed tie chain. Playback uses each bar's effective tempo and keeps grace strokes just before their parent stroke. MusicXML writes unpitched parts on one five-line percussion staff. Native Tiles reports unpitched percussion voices as unsupported.
+
+The Wave 6 references list independent attacks by voice and bar. `168R>` is an accented right-hand attack at tick 168 in its bar. `2940~1260` indicates an attack beginning at tick 2940 and holding for 1260 ticks, which may extend into the next bar. Blank text means no attacks in that bar.

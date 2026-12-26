@@ -1,0 +1,168 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-048",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "snare",
+        "steps": [
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L",
+            "accent": true
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E292",
+    "title": "Accented doubles",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

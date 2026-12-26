@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-059",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "16th",
+            "tie": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "eighth",
+            "tie": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          },
+          {
+            "value": "dotted-eighth"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E283",
+    "title": "Dotted eighth cross-rhythm",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

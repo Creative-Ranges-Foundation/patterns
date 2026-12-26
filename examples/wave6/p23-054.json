@@ -1,0 +1,149 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-054",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "ride",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ],
+        "hand": "R"
+      },
+      {
+        "name": "snare",
+        "steps": [
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          }
+        ],
+        "hand": "L"
+      },
+      {
+        "name": "kick",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "hatfoot",
+        "steps": [
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E298",
+    "title": "Four limb coordination",
+    "bpm": 55,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

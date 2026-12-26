@@ -1,0 +1,117 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-053",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "snare",
+        "steps": [
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "eighth",
+            "hand": "L"
+          }
+        ]
+      },
+      {
+        "name": "kick",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E297",
+    "title": "Kick and hand",
+    "bpm": 55,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

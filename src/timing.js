@@ -29,3 +29,14 @@ export function timeAtTick(score, tick) {
   return score.bars.reduce((seconds, bar) =>
     seconds + Math.max(0, Math.min(bar.duration, tick - bar.onset)) * 60 / (ticksPerQuarter(score) * bar.bpm), 0)
 }
+
+export function tickAtTime(score, seconds) {
+  for (const bar of score.bars) {
+    const rate = ticksPerQuarter(score) * bar.bpm / 60
+    const length = bar.duration / rate
+    if (seconds <= length) return bar.onset + Math.max(0, seconds) * rate
+    seconds -= length
+  }
+  const last = score.bars.at(-1)
+  return last.onset + last.duration
+}

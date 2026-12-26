@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-058",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "right",
+        "steps": [
+          {
+            "tuplet": {
+              "count": 5,
+              "inTimeOf": 4,
+              "value": "quarter"
+            },
+            "steps": [
+              {},
+              {},
+              {},
+              {},
+              {}
+            ]
+          },
+          {
+            "tuplet": {
+              "count": 5,
+              "inTimeOf": 4,
+              "value": "quarter"
+            },
+            "steps": [
+              {},
+              {},
+              {},
+              {},
+              {}
+            ]
+          }
+        ],
+        "hand": "R"
+      },
+      {
+        "name": "left",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ],
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E282",
+    "title": "5 against 4",
+    "bpm": 48,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

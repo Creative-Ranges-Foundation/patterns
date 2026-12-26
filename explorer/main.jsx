@@ -1,4 +1,5 @@
 import { StickingGuide } from './StickingGuide.jsx'
+import { percussionVoices } from '../src/voices.js'
 import { stickingText } from './sticking.js'
 import { PlayingGuide, groupSummary } from './PlayingGuide.jsx'
 import React, { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react'
@@ -119,7 +120,7 @@ function Preview({ result, player }) {
   const [failure, setFailure] = useState('')
   const { xml, reason } = result
   const sheet = result.sheet ?? result.preview
-  const sticking = result.score.instrument === 'snare'
+  const sticking = ['snare', 'percussion'].includes(result.score.instrument)
   const guide = sticking || (result.score.parts && !sheet)
   const tilesPane = useRef(null)
   const event = player.position?.event
@@ -352,7 +353,7 @@ function App() {
                 <div className="track">
                   <strong>{result.input.exercise.title}</strong>
                   <span>
-                    {result.score.exercise.meter.join('/')} time <b>·</b> {result.score.events.length}{' '}
+                    {result.score.bars ? [...new Set(result.score.bars.map(bar => bar.meter.join('/')))].join(' → ') : result.score.exercise.meter.join('/')} time <b>·</b> {result.score.events.length}{' '}
                     pulses <b>·</b> {result.input.pattern.id}
                   </span>
                 </div>
@@ -373,18 +374,21 @@ function App() {
                 {groups.map((g) => {
                   const events = result.score.events.filter((e) => e.group === g)
                   const harmony = events[0].harmony
-                  const notes = options.sticking ? events.map(stickingText).join(' ')
+                  const notes = options.percussion ? result.score.voices.filter(name =>
+                    events.some(e => e.voice === name && !e.rest)).map(name => percussionVoices[name].label).join(' · ')
+                    : options.sticking ? events.map(stickingText).join(' ')
                     : result.score.parts ? groupSummary(result.score, g) : events
                     .flatMap((e) => (e.pitches.length ? e.pitches.map((n) => pretty(n.name)) : ['–']))
                     .join(' ')
+                  const label = options.percussion ? 'Bar ' : options.sticking ? 'Figure ' : 'Group '
                   return (
                     <button
                       key={g}
                       className={position?.group === g ? 'current' : ''}
                       onClick={() => player.play(g)}
-                      title={(options.sticking ? 'Play figure ' : 'Play group ') + g}
+                      title={'Play ' + label.toLowerCase() + g}
                     >
-                      <strong>{harmony ? pretty(harmony.symbol) : (options.sticking ? 'Figure ' : 'Group ') + g}</strong>
+                      <strong>{harmony ? pretty(harmony.symbol) : label + g}</strong>
                       <span>{notes}</span>
                     </button>
                   )

@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-049",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "snare",
+        "steps": [
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E293",
+    "title": "Right hand lead",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

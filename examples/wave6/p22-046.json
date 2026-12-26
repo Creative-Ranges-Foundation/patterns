@@ -1,0 +1,159 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-046",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "accent": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E270",
+    "title": "Four threes and a four",
+    "bpm": 52,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

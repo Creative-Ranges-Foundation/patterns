@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-032",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "half",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth",
+            "tie": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "half",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E259",
+    "title": "Barline anticipation",
+    "bpm": 62,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

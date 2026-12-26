@@ -2,7 +2,7 @@
 
 These 821 teaching ideas include variations, aliases and exercise prompts. The initial 244 is a planning target across 16 categories before consolidation. A dash means no initial allocation. Keep IDs stable when sorting. Append new IDs within each category. Track each item here as proposed → defined → example → reviewed, or link it to a shared definition with “alias of ID”. Review requires a teacher to check the musical result and each claimed output. Example means a fixture exists, not a working generator.
 
-There are 245 example patterns awaiting teacher review, including [40 snare rudiments](#wave-5).
+There are 293 example patterns awaiting teacher review and six aliases. See [Wave 6](#wave-6) for the final rhythm and sticking exercises. There are 522 rows still proposed.
 
 Numbers in compact runs are single degrees, with spaces between groups. In spaced formulas, 10 is a tenth. Accidentals modify major-scale degrees. Scale sequences index the chosen scale instead. P/i/m/a indicate picking fingers, D/U strokes, X a mute and - a skipped stroke. These are teaching sketches. Use explicit typed arrays for implementation.
 
@@ -796,18 +796,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P22-003 | Quarter |  | [example](examples/wave3/p22-003.json) |
 | P22-004 | Eighth |  | [example](examples/wave3/p22-004.json) |
 | P22-005 | Sixteenth |  | [example](examples/wave3/p22-005.json) |
-| P22-006 | Thirty-second |  | proposed |
+| P22-006 | Thirty-second |  | [example](examples/wave6/p22-006.json) |
 | P22-007 | Eighth triplets |  | [example](examples/triplets.json) |
 | P22-008 | Quarter triplets |  | [example](examples/wave3/p22-008.json) |
 | P22-009 | Sixteenth triplets |  | [example](examples/wave3/p22-009.json) |
-| P22-010 | Quintuplets |  | proposed |
-| P22-011 | Sextuplets |  | proposed |
-| P22-012 | Septuplets |  | proposed |
-| P22-013 | Straight eighths |  | proposed |
+| P22-010 | Quintuplets |  | [example](examples/wave6/p22-010.json) |
+| P22-011 | Sextuplets |  | [example](examples/wave6/p22-011.json) |
+| P22-012 | Septuplets |  | [example](examples/wave6/p22-012.json) |
+| P22-013 | Straight eighths |  | alias of P22-004 |
 | P22-014 | Swung eighths |  | [example](examples/wave3/p22-014.json) |
 | P22-015 | Shuffle |  | [example](examples/wave3/p22-015.json) |
-| P22-016 | Long short |  | proposed |
-| P22-017 | Short long |  | proposed |
+| P22-016 | Long short |  | [example](examples/wave6/p22-016.json) |
+| P22-017 | Short long |  | [example](examples/wave6/p22-017.json) |
 | P22-018 | Dotted eighth sixteenth |  | [example](examples/wave3/p22-018.json) |
 | P22-019 | Sixteenth dotted eighth |  | [example](examples/wave3/p22-019.json) |
 | P22-020 | Eighth two sixteenths |  | [example](examples/wave3/p22-020.json) |
@@ -817,43 +817,43 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P22-024 | Two eighths quarter |  | [example](examples/wave3/p22-024.json) |
 | P22-025 | Eighth quarter eighth |  | [example](examples/wave3/p22-025.json) |
 | P22-026 | Eighth quarter quarter eighth |  | [example](examples/wave3/p22-026.json) |
-| P22-027 | Gallop |  | proposed |
-| P22-028 | Reverse gallop |  | proposed |
+| P22-027 | Gallop |  | alias of P22-020 |
+| P22-028 | Reverse gallop |  | alias of P22-021 |
 | P22-029 | Ties |  | [example](examples/wave3/p22-029.json) |
 | P22-030 | Offbeat eighths |  | [example](examples/wave3/p22-030.json) |
 | P22-031 | Offbeat sixteenths |  | [example](examples/wave3/p22-031.json) |
-| P22-032 | Anticipation |  | proposed |
-| P22-033 | Delay |  | proposed |
+| P22-032 | Anticipation |  | [example](examples/wave6/p22-032.json) |
+| P22-033 | Delay |  | [example](examples/wave6/p22-033.json) |
 | P22-034 | Notes and rests |  | [example](examples/rhythm.json) |
-| P22-035 | Groups of two |  | proposed |
-| P22-036 | Groups of three |  | proposed |
-| P22-037 | Groups of four |  | proposed |
-| P22-038 | Groups of five |  | proposed |
-| P22-039 | Groups of seven |  | proposed |
+| P22-035 | Groups of two |  | [example](examples/wave6/p22-035.json) |
+| P22-036 | Groups of three |  | [example](examples/wave6/p22-036.json) |
+| P22-037 | Groups of four |  | [example](examples/wave6/p22-037.json) |
+| P22-038 | Groups of five |  | [example](examples/wave6/p22-038.json) |
+| P22-039 | Groups of seven |  | [example](examples/wave6/p22-039.json) |
 | P22-040 | 3+3+2 |  | [example](examples/wave3/p22-040.json) |
 | P22-041 | 3+2+3 |  | [example](examples/wave3/p22-041.json) |
-| P22-042 | 2+3+3 |  | proposed |
-| P22-043 | 2+2+3 |  | proposed |
-| P22-044 | 3+2+2 |  | proposed |
-| P22-045 | 2+3+2 |  | proposed |
-| P22-046 | 3+3+3+3+4 |  | proposed |
-| P22-047 | Tresillo |  | proposed |
-| P22-048 | Cinquillo |  | proposed |
-| P22-049 | Hemiola |  | proposed |
-| P22-050 | Displaced accents |  | proposed |
-| P22-051 | Rotating accents |  | proposed |
-| P22-052 | Additive |  | proposed |
-| P22-053 | Subtractive |  | proposed |
-| P22-054 | 2 against 3 |  | proposed |
-| P22-055 | 3 against 2 |  | proposed |
-| P22-056 | 3 against 4 |  | proposed |
-| P22-057 | 4 against 3 |  | proposed |
-| P22-058 | 5 against 4 |  | proposed |
-| P22-059 | Cross-rhythms |  | proposed |
-| P22-060 | Polymetric loops |  | proposed |
-| P22-061 | Subdivision pyramid |  | proposed |
-| P22-062 | Subdivision ladder |  | proposed |
-| P22-063 | Metric modulation |  | proposed |
+| P22-042 | 2+3+3 |  | [example](examples/wave6/p22-042.json) |
+| P22-043 | 2+2+3 |  | [example](examples/wave6/p22-043.json) |
+| P22-044 | 3+2+2 |  | [example](examples/wave6/p22-044.json) |
+| P22-045 | 2+3+2 |  | [example](examples/wave6/p22-045.json) |
+| P22-046 | 3+3+3+3+4 |  | [example](examples/wave6/p22-046.json) |
+| P22-047 | Tresillo |  | [example](examples/wave6/p22-047.json) |
+| P22-048 | Cinquillo |  | [example](examples/wave6/p22-048.json) |
+| P22-049 | Hemiola |  | [example](examples/wave6/p22-049.json) |
+| P22-050 | Displaced accents |  | [example](examples/wave6/p22-050.json) |
+| P22-051 | Rotating accents |  | [example](examples/wave6/p22-051.json) |
+| P22-052 | Additive |  | [example](examples/wave6/p22-052.json) |
+| P22-053 | Subtractive |  | [example](examples/wave6/p22-053.json) |
+| P22-054 | 2 against 3 |  | [example](examples/wave6/p22-054.json) |
+| P22-055 | 3 against 2 |  | [example](examples/wave6/p22-055.json) |
+| P22-056 | 3 against 4 |  | [example](examples/wave6/p22-056.json) |
+| P22-057 | 4 against 3 |  | [example](examples/wave6/p22-057.json) |
+| P22-058 | 5 against 4 |  | [example](examples/wave6/p22-058.json) |
+| P22-059 | Cross-rhythms |  | [example](examples/wave6/p22-059.json) |
+| P22-060 | Polymetric loops |  | [example](examples/wave6/p22-060.json) |
+| P22-061 | Subdivision pyramid |  | [example](examples/wave6/p22-061.json) |
+| P22-062 | Subdivision ladder |  | [example](examples/wave6/p22-062.json) |
+| P22-063 | Metric modulation |  | [example](examples/wave6/p22-063.json) |
 
 ## 23 Rudiments and sticking
 
@@ -899,22 +899,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P23-038 | Single ratamacue |  | [example](examples/wave5/p23-038.json) |
 | P23-039 | Double ratamacue |  | [example](examples/wave5/p23-039.json) |
 | P23-040 | Triple ratamacue |  | [example](examples/wave5/p23-040.json) |
-| P23-041 | Alternating singles |  | proposed |
-| P23-042 | Alternating doubles |  | proposed |
-| P23-043 | Alternating triples |  | proposed |
-| P23-044 | Inverted paradiddles |  | proposed |
-| P23-045 | Reverse paradiddles |  | proposed |
-| P23-046 | Paradiddle permutations |  | proposed |
-| P23-047 | Accented singles |  | proposed |
-| P23-048 | Accented doubles |  | proposed |
-| P23-049 | Right lead |  | proposed |
-| P23-050 | Left lead |  | proposed |
-| P23-051 | Hand to foot |  | proposed |
-| P23-052 | Linear |  | proposed |
-| P23-053 | Kick and hand |  | proposed |
-| P23-054 | Four limbs |  | proposed |
-| P23-055 | Around the kit |  | proposed |
-| P23-056 | Rudiments over ostinato |  | proposed |
+| P23-041 | Alternating singles |  | alias of P23-001 |
+| P23-042 | Alternating doubles |  | alias of P23-006 |
+| P23-043 | Alternating triples |  | alias of P23-005 |
+| P23-044 | Inverted paradiddles |  | [example](examples/wave6/p23-044.json) |
+| P23-045 | Reverse paradiddles |  | [example](examples/wave6/p23-045.json) |
+| P23-046 | Paradiddle permutations |  | [example](examples/wave6/p23-046.json) |
+| P23-047 | Accented singles |  | [example](examples/wave6/p23-047.json) |
+| P23-048 | Accented doubles |  | [example](examples/wave6/p23-048.json) |
+| P23-049 | Right lead |  | [example](examples/wave6/p23-049.json) |
+| P23-050 | Left lead |  | [example](examples/wave6/p23-050.json) |
+| P23-051 | Hand to foot |  | [example](examples/wave6/p23-051.json) |
+| P23-052 | Linear |  | [example](examples/wave6/p23-052.json) |
+| P23-053 | Kick and hand |  | [example](examples/wave6/p23-053.json) |
+| P23-054 | Four limbs |  | [example](examples/wave6/p23-054.json) |
+| P23-055 | Around the kit |  | [example](examples/wave6/p23-055.json) |
+| P23-056 | Rudiments over ostinato |  | [example](examples/wave6/p23-056.json) |
 
 ## 24 Musicianship and ear training
 
@@ -1250,4 +1250,57 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P23-038 · Single ratamacue | [E250 · Single ratamacue](examples/wave5/p23-038.json) | Intermediate | Awaiting teacher |
 | P23-039 · Double ratamacue | [E251 · Double ratamacue](examples/wave5/p23-039.json) | Advanced | Awaiting teacher |
 | P23-040 · Triple ratamacue | [E252 · Triple ratamacue](examples/wave5/p23-040.json) | Advanced | Awaiting teacher |
+
+## Wave 6
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P22-006 · Thirty-second bursts | [E253 · Thirty-second bursts](examples/wave6/p22-006.json) | Advanced | Awaiting teacher |
+| P22-010 · Quintuplets | [E254 · Quintuplets](examples/wave6/p22-010.json) | Advanced | Awaiting teacher |
+| P22-011 · Sextuplets | [E255 · Sextuplets](examples/wave6/p22-011.json) | Advanced | Awaiting teacher |
+| P22-012 · Septuplets | [E256 · Septuplets](examples/wave6/p22-012.json) | Advanced | Awaiting teacher |
+| P22-016 · Compound long short | [E257 · Compound long short](examples/wave6/p22-016.json) | Intermediate | Awaiting teacher |
+| P22-017 · Compound short long | [E258 · Compound short long](examples/wave6/p22-017.json) | Intermediate | Awaiting teacher |
+| P22-032 · Barline anticipation | [E259 · Barline anticipation](examples/wave6/p22-032.json) | Intermediate | Awaiting teacher |
+| P22-033 · Delayed attacks | [E260 · Delayed attacks](examples/wave6/p22-033.json) | Intermediate | Awaiting teacher |
+| P22-035 · Accents in twos | [E261 · Accents in twos](examples/wave6/p22-035.json) | Intermediate | Awaiting teacher |
+| P22-036 · Accents in threes | [E262 · Accents in threes](examples/wave6/p22-036.json) | Advanced | Awaiting teacher |
+| P22-037 · Accents in fours | [E263 · Accents in fours](examples/wave6/p22-037.json) | Intermediate | Awaiting teacher |
+| P22-038 · Accents in fives | [E264 · Accents in fives](examples/wave6/p22-038.json) | Advanced | Awaiting teacher |
+| P22-039 · Accents in sevens | [E265 · Accents in sevens](examples/wave6/p22-039.json) | Advanced | Awaiting teacher |
+| P22-042 · Two three three | [E266 · Two three three](examples/wave6/p22-042.json) | Intermediate | Awaiting teacher |
+| P22-043 · Two two three | [E267 · Two two three](examples/wave6/p22-043.json) | Intermediate | Awaiting teacher |
+| P22-044 · Three two two | [E268 · Three two two](examples/wave6/p22-044.json) | Intermediate | Awaiting teacher |
+| P22-045 · Two three two | [E269 · Two three two](examples/wave6/p22-045.json) | Intermediate | Awaiting teacher |
+| P22-046 · Four threes and a four | [E270 · Four threes and a four](examples/wave6/p22-046.json) | Intermediate | Awaiting teacher |
+| P22-047 · Tresillo rhythm | [E271 · Tresillo](examples/wave6/p22-047.json) | Intermediate | Awaiting teacher |
+| P22-048 · Cinquillo | [E272 · Cinquillo](examples/wave6/p22-048.json) | Intermediate | Awaiting teacher |
+| P22-049 · Two-bar hemiola | [E273 · Two-bar hemiola](examples/wave6/p22-049.json) | Intermediate | Awaiting teacher |
+| P22-050 · Displaced accents | [E274 · Displaced accents](examples/wave6/p22-050.json) | Intermediate | Awaiting teacher |
+| P22-051 · Rotating accents | [E275 · Rotating accents](examples/wave6/p22-051.json) | Intermediate | Awaiting teacher |
+| P22-052 · Additive note groups | [E276 · Additive note groups](examples/wave6/p22-052.json) | Intermediate | Awaiting teacher |
+| P22-053 · Subtractive note groups | [E277 · Subtractive note groups](examples/wave6/p22-053.json) | Intermediate | Awaiting teacher |
+| P22-054 · 2 against 3 | [E278 · 2 against 3](examples/wave6/p22-054.json) | Advanced | Awaiting teacher |
+| P22-055 · 3 against 2 | [E279 · 3 against 2](examples/wave6/p22-055.json) | Advanced | Awaiting teacher |
+| P22-056 · 3 against 4 | [E280 · 3 against 4](examples/wave6/p22-056.json) | Advanced | Awaiting teacher |
+| P22-057 · 4 against 3 | [E281 · 4 against 3](examples/wave6/p22-057.json) | Advanced | Awaiting teacher |
+| P22-058 · 5 against 4 | [E282 · 5 against 4](examples/wave6/p22-058.json) | Advanced | Awaiting teacher |
+| P22-059 · Dotted eighth cross-rhythm | [E283 · Dotted eighth cross-rhythm](examples/wave6/p22-059.json) | Advanced | Awaiting teacher |
+| P22-060 · Three and four eighth-note loops | [E284 · Three and four eighth-note loops](examples/wave6/p22-060.json) | Advanced | Awaiting teacher |
+| P22-061 · Subdivision pyramid | [E285 · Subdivision pyramid](examples/wave6/p22-061.json) | Advanced | Awaiting teacher |
+| P22-062 · Subdivision ladder | [E286 · Subdivision ladder](examples/wave6/p22-062.json) | Advanced | Awaiting teacher |
+| P22-063 · Dotted eighth metric modulation | [E287 · Dotted eighth metric modulation](examples/wave6/p22-063.json) | Advanced | Awaiting teacher |
+| P23-044 · Inverted paradiddles | [E288 · Inverted paradiddles](examples/wave6/p23-044.json) | Intermediate | Awaiting teacher |
+| P23-045 · Reverse paradiddles | [E289 · Reverse paradiddles](examples/wave6/p23-045.json) | Intermediate | Awaiting teacher |
+| P23-046 · Paradiddle permutations | [E290 · Paradiddle permutations](examples/wave6/p23-046.json) | Intermediate | Awaiting teacher |
+| P23-047 · Accented singles | [E291 · Accented singles](examples/wave6/p23-047.json) | Intermediate | Awaiting teacher |
+| P23-048 · Accented doubles | [E292 · Accented doubles](examples/wave6/p23-048.json) | Intermediate | Awaiting teacher |
+| P23-049 · Right hand lead | [E293 · Right hand lead](examples/wave6/p23-049.json) | Intermediate | Awaiting teacher |
+| P23-050 · Left hand lead | [E294 · Left hand lead](examples/wave6/p23-050.json) | Intermediate | Awaiting teacher |
+| P23-051 · Hands to foot | [E295 · Hands to foot](examples/wave6/p23-051.json) | Intermediate | Awaiting teacher |
+| P23-052 · Linear kit groove | [E296 · Linear kit groove](examples/wave6/p23-052.json) | Intermediate | Awaiting teacher |
+| P23-053 · Kick and hand | [E297 · Kick and hand](examples/wave6/p23-053.json) | Intermediate | Awaiting teacher |
+| P23-054 · Four limb coordination | [E298 · Four limb coordination](examples/wave6/p23-054.json) | Intermediate | Awaiting teacher |
+| P23-055 · Around the kit | [E299 · Around the kit](examples/wave6/p23-055.json) | Intermediate | Awaiting teacher |
+| P23-056 · Paradiddles over feet | [E300 · Paradiddles over feet](examples/wave6/p23-056.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

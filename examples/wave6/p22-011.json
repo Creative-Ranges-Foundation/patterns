@@ -1,0 +1,81 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-011",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "tuplet": {
+              "count": 6,
+              "inTimeOf": 4,
+              "value": "16th"
+            },
+            "steps": [
+              {
+                "accent": true
+              },
+              {},
+              {},
+              {},
+              {},
+              {}
+            ]
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "tuplet": {
+              "count": 6,
+              "inTimeOf": 4,
+              "value": "16th"
+            },
+            "steps": [
+              {
+                "accent": true
+              },
+              {},
+              {},
+              {},
+              {},
+              {}
+            ]
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E255",
+    "title": "Sextuplets",
+    "bpm": 48,
+    "meter": [
+      2,
+      4
+    ]
+  }
+}

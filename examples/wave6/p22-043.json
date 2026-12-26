@@ -1,0 +1,135 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-043",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E267",
+    "title": "Two two three",
+    "bpm": 62,
+    "meter": [
+      7,
+      8
+    ],
+    "bars": [
+      {
+        "groups": [
+          2,
+          2,
+          3
+        ]
+      },
+      {
+        "groups": [
+          2,
+          2,
+          3
+        ]
+      }
+    ]
+  }
+}

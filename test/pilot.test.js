@@ -1,3 +1,4 @@
+import { checkVoiceReference } from '../scripts/voice-references.js'
 import { checkStrokeReference } from '../scripts/stroke-references.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
@@ -14,6 +15,12 @@ for (const row of catalogue.filter((entry) => !entry.reference.parts))
     if (pilot.includes(row) || wave2.includes(row)) assert.ok(forward.sheet)
     for (const reverse of [false, true]) {
       const result = build({ ...settings, reverse })
+      if (row.reference.voices) {
+        checkVoiceReference(result.score, row.reference, forward.score)
+        assert.match(result.reason, /unpitched percussion voices/)
+        assert.equal(result.sheet, undefined)
+        continue
+      }
       if (row.reference.strokes) {
         checkStrokeReference(result.score, row.reference)
         assert.match(result.reason, /unpitched percussion/)

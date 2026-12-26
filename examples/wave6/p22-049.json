@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-049",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "half"
+          },
+          {
+            "value": "quarter",
+            "tie": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "half"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E273",
+    "title": "Two-bar hemiola",
+    "bpm": 64,
+    "meter": [
+      3,
+      4
+    ]
+  }
+}

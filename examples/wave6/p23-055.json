@@ -1,0 +1,231 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-055",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "snare",
+        "steps": [
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "tom1",
+        "steps": [
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "half",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "half",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "tom2",
+        "steps": [
+          {
+            "value": "half",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "half",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "floor",
+        "steps": [
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E299",
+    "title": "Around the kit",
+    "bpm": 55,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

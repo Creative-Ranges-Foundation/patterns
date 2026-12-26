@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-051",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "snare",
+        "steps": [
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "hand": "R"
+          },
+          {
+            "value": "16th",
+            "hand": "L"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "kick",
+        "steps": [
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E295",
+    "title": "Hands to foot",
+    "bpm": 55,
+    "meter": [
+      4,
+      4
+    ]
+  }
+}

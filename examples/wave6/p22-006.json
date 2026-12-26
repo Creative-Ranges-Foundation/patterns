@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-006",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "32nd"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E253",
+    "title": "Thirty-second bursts",
+    "bpm": 44,
+    "meter": [
+      2,
+      4
+    ]
+  }
+}

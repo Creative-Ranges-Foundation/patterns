@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "P22-006",
+    "slug": "thirty-second-bursts",
+    "example": "wave6/p22-006",
+    "name": "Thirty-second bursts",
+    "aliases": [
+      "thirty-second bursts practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Even sixteenths at a slow tempo.",
+    "objective": "Fit eight equal taps into one beat and land on the next.",
+    "instruction": "Tap lightly with alternating fingers and stop the flurry on beat two.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 105 210 315 420 525 630 735 840",
+            "0 105 210 315 420 525 630 735 840"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840",
+            "0 840"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-010",
+    "slug": "quintuplets",
+    "example": "wave6/p22-010",
+    "name": "Quintuplets",
+    "aliases": [
+      "quintuplets practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Five even taps without a click.",
+    "objective": "Divide a quarter into five equal attacks.",
+    "instruction": "Count to five on beat one and clap once on beat two.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 168 336 504 672 840",
+            "0 168 336 504 672 840"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840",
+            "0 840"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-011",
+    "slug": "sextuplets",
+    "example": "wave6/p22-011",
+    "name": "Sextuplets",
+    "aliases": [
+      "sextuplets practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Two even triplet groups in a beat.",
+    "objective": "Hear the six notes as one subdivision group.",
+    "instruction": "Give the first note weight and keep all five following notes light.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 140 280 420 560 700 840",
+            "0> 140 280 420 560 700 840"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840",
+            "0 840"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-012",
+    "slug": "septuplets",
+    "example": "wave6/p22-012",
+    "name": "Septuplets",
+    "aliases": [
+      "septuplets practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Comfortable quintuplets at a slow tempo.",
+    "objective": "Place seven even attacks before the next beat.",
+    "instruction": "Use a seven-syllable count and check the next quarter against the click.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 120 240 360 480 600 720 840",
+            "0 120 240 360 480 600 720 840"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840",
+            "0 840"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-016",
+    "slug": "compound-long-short",
+    "example": "wave6/p22-016",
+    "name": "Compound long short",
+    "aliases": [
+      "compound long short practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count two dotted-quarter beats in 6/8.",
+    "objective": "Divide each beat into a quarter then an eighth.",
+    "instruction": "Say “ONE and a TWO and a” and clap on each number and each “a”.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1260 2100",
+            "0 840 1260 2100"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 1260",
+            "0 1260"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-017",
+    "slug": "compound-short-long",
+    "example": "wave6/p22-017",
+    "name": "Compound short long",
+    "aliases": [
+      "compound short long practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count compound beats in three subdivisions.",
+    "objective": "Place the long note on the second subdivision.",
+    "instruction": "Clap on the numbers and the “and”, leaving “a” inside the long note.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 420 1260 1680",
+            "0 420 1260 1680"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 1260",
+            "0 1260"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-032",
+    "slug": "barline-anticipation",
+    "example": "wave6/p22-032",
+    "name": "Barline anticipation",
+    "aliases": [
+      "barline anticipation practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate the “and” of four.",
+    "objective": "Start before a barline and carry the sound over beat one.",
+    "instruction": "Clap late in bar one and leave the next downbeat to the pulse.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "2940~1260",
+            ""
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-033",
+    "slug": "delayed-attacks",
+    "example": "wave6/p22-033",
+    "name": "Delayed attacks",
+    "aliases": [
+      "delayed attacks practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count eighth-note offbeats.",
+    "objective": "Delay the attacks after beats one and three.",
+    "instruction": "Keep counting during each held note and wait for the “and” to clap.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "420~1260 2100~1260",
+            "420~1260 2100~1260"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-035",
+    "slug": "accents-in-twos",
+    "example": "wave6/p22-035",
+    "name": "Accents in twos",
+    "aliases": [
+      "accents in twos practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count straight sixteenths.",
+    "objective": "Hear pairs inside each beat.",
+    "instruction": "Give the first note of each pair a small lift.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 210 420> 630 840> 1050 1260> 1470 1680> 1890 2100> 2310 2520> 2730 2940> 3150",
+            "0> 210 420> 630 840> 1050 1260> 1470 1680> 1890 2100> 2310 2520> 2730 2940> 3150"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-036",
+    "slug": "accents-in-threes",
+    "example": "wave6/p22-036",
+    "name": "Accents in threes",
+    "aliases": [
+      "accents in threes practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play unaccented sixteenths continuously.",
+    "objective": "Track a three-note accent across four-note beats.",
+    "instruction": "Count beats aloud and follow the accent across all three bars.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 210 420 630> 840 1050 1260> 1470 1680 1890> 2100 2310 2520> 2730 2940 3150>",
+            "0 210 420> 630 840 1050> 1260 1470 1680> 1890 2100 2310> 2520 2730 2940> 3150",
+            "0 210> 420 630 840> 1050 1260 1470> 1680 1890 2100> 2310 2520 2730> 2940 3150"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-037",
+    "slug": "accents-in-fours",
+    "example": "wave6/p22-037",
+    "name": "Accents in fours",
+    "aliases": [
+      "accents in fours practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play four even taps per beat.",
+    "objective": "Put the first sixteenth of each beat in the foreground.",
+    "instruction": "Keep the other three taps equally soft.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 210 420 630 840> 1050 1260 1470 1680> 1890 2100 2310 2520> 2730 2940 3150",
+            "0> 210 420 630 840> 1050 1260 1470 1680> 1890 2100 2310 2520> 2730 2940 3150"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-038",
+    "slug": "accents-in-fives",
+    "example": "wave6/p22-038",
+    "name": "Accents in fives",
+    "aliases": [
+      "accents in fives practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Maintain an even sixteenth-note stream.",
+    "objective": "Track the five-note accent cycle until it meets the downbeat.",
+    "instruction": "Count five between accents and use the click to keep the beat in place.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 210 420 630 840 1050> 1260 1470 1680 1890 2100> 2310 2520 2730 2940 3150>",
+            "0 210 420 630 840> 1050 1260 1470 1680 1890> 2100 2310 2520 2730 2940> 3150",
+            "0 210 420 630> 840 1050 1260 1470 1680> 1890 2100 2310 2520 2730> 2940 3150",
+            "0 210 420> 630 840 1050 1260 1470> 1680 1890 2100 2310 2520> 2730 2940 3150",
+            "0 210> 420 630 840 1050 1260> 1470 1680 1890 2100 2310> 2520 2730 2940 3150"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-039",
+    "slug": "accents-in-sevens",
+    "example": "wave6/p22-039",
+    "name": "Accents in sevens",
+    "aliases": [
+      "accents in sevens practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play eight steady taps per bar.",
+    "objective": "Carry the seven-eighth accent past every barline.",
+    "instruction": "Follow the accent as it moves one eighth earlier in each new bar.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 420 840 1260 1680 2100 2520 2940>",
+            "0 420 840 1260 1680 2100 2520> 2940",
+            "0 420 840 1260 1680 2100> 2520 2940",
+            "0 420 840 1260 1680> 2100 2520 2940",
+            "0 420 840 1260> 1680 2100 2520 2940",
+            "0 420 840> 1260 1680 2100 2520 2940",
+            "0 420> 840 1260 1680 2100 2520 2940"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-042",
+    "slug": "two-three-three",
+    "example": "wave6/p22-042",
+    "name": "Two three three",
+    "aliases": [
+      "two three three practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep eight eighth notes even.",
+    "objective": "Hear a short group followed by two long ones.",
+    "instruction": "Say “one two, one two three, one two three” with the accents.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 420 840> 1260 1680 2100> 2520 2940",
+            "0> 420 840> 1260 1680 2100> 2520 2940"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 420 840 1260 1680 2100 2520 2940",
+            "0 420 840 1260 1680 2100 2520 2940"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-043",
+    "slug": "two-two-three",
+    "example": "wave6/p22-043",
+    "name": "Two two three",
+    "aliases": [
+      "two two three practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count seven even eighths.",
+    "objective": "Place the long group at the end of a 7/8 bar.",
+    "instruction": "Keep two short steps and a long step in each cycle.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 420 840> 1260 1680> 2100 2520",
+            "0> 420 840> 1260 1680> 2100 2520"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 420 840 1260 1680 2100 2520",
+            "0 420 840 1260 1680 2100 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-044",
+    "slug": "three-two-two",
+    "example": "wave6/p22-044",
+    "name": "Three two two",
+    "aliases": [
+      "three two two practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a steady 7/8 pulse.",
+    "objective": "Place the long group on the downbeat.",
+    "instruction": "Let the first group span three eighths and make both following groups shorter.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 420 840 1260> 1680 2100> 2520",
+            "0> 420 840 1260> 1680 2100> 2520"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 420 840 1260 1680 2100 2520",
+            "0 420 840 1260 1680 2100 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-045",
+    "slug": "two-three-two",
+    "example": "wave6/p22-045",
+    "name": "Two three two",
+    "aliases": [
+      "two three two practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count short and long groups in 7/8.",
+    "objective": "Place the long group in the middle.",
+    "instruction": "Listen for the two short groups on either side of the long group.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 420 840> 1260 1680 2100> 2520",
+            "0> 420 840> 1260 1680 2100> 2520"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 420 840 1260 1680 2100 2520",
+            "0 420 840 1260 1680 2100 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-046",
+    "slug": "four-threes-and-a-four",
+    "example": "wave6/p22-046",
+    "name": "Four threes and a four",
+    "aliases": [
+      "four threes and a four practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count four sixteenths in a beat.",
+    "objective": "Fit four three-note groups and one four-note group into 4/4.",
+    "instruction": "Make the fifth accent land on beat four.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 210 420 630> 840 1050 1260> 1470 1680 1890> 2100 2310 2520> 2730 2940 3150",
+            "0> 210 420 630> 840 1050 1260> 1470 1680 1890> 2100 2310 2520> 2730 2940 3150"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-047",
+    "slug": "tresillo",
+    "example": "wave6/p22-047",
+    "name": "Tresillo rhythm",
+    "aliases": [
+      "tresillo practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count eight eighth notes.",
+    "objective": "Place the three attacks at 3+3+2 intervals.",
+    "instruction": "Clap once for each entry and keep the spaces quiet.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 1260 2520",
+            "0 1260 2520"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-048",
+    "slug": "cinquillo",
+    "example": "wave6/p22-048",
+    "name": "Cinquillo",
+    "aliases": [
+      "cinquillo practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play tresillo over quarters.",
+    "objective": "Place the five cinquillo attacks against a steady pulse.",
+    "instruction": "Start slowly and keep both adjacent pairs at the same eighth-note rate.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1260 2100 2520",
+            "0 840 1260 2100 2520"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-049",
+    "slug": "two-bar-hemiola",
+    "example": "wave6/p22-049",
+    "name": "Two-bar hemiola",
+    "aliases": [
+      "two-bar hemiola practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count two bars of 3/4 without hesitation.",
+    "objective": "Hear three half-note strokes over six quarter-note beats.",
+    "instruction": "Clap every other beat and let the second clap carry through the middle barline.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0~1680 1680~1680",
+            "840~1680"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680",
+            "0 840 1680"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-050",
+    "slug": "displaced-accents",
+    "example": "wave6/p22-050",
+    "name": "Displaced accents",
+    "aliases": [
+      "displaced accents practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep four sixteenths under each click.",
+    "objective": "Hold the accent one sixteenth after every beat.",
+    "instruction": "Say “e” with each accent while tapping an even stream.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 210> 420 630 840 1050> 1260 1470 1680 1890> 2100 2310 2520 2730> 2940 3150",
+            "0 210> 420 630 840 1050> 1260 1470 1680 1890> 2100 2310 2520 2730> 2940 3150"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-051",
+    "slug": "rotating-accents",
+    "example": "wave6/p22-051",
+    "name": "Rotating accents",
+    "aliases": [
+      "rotating accents practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Clap each sixteenth subdivision on demand.",
+    "objective": "Move the accent from the first to the fourth sixteenth over four beats.",
+    "instruction": "Say “one, e, and, a” as the accent moves.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 210 420 630 840 1050> 1260 1470 1680 1890 2100> 2310 2520 2730 2940 3150>",
+            "0> 210 420 630 840 1050> 1260 1470 1680 1890 2100> 2310 2520 2730 2940 3150>"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-052",
+    "slug": "additive-note-groups",
+    "example": "wave6/p22-052",
+    "name": "Additive note groups",
+    "aliases": [
+      "additive note groups practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count four sixteenth positions in each beat.",
+    "objective": "Grow the phrase by one denser beat at a time.",
+    "instruction": "Fill the beginning of each beat, then wait through the remaining subdivisions.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0",
+            "0 840 1050",
+            "0 840 1050 1680 1890 2100",
+            "0 840 1050 1680 1890 2100 2520 2730 2940 3150"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0",
+            "0 840",
+            "0 840 1680",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-053",
+    "slug": "subtractive-note-groups",
+    "example": "wave6/p22-053",
+    "name": "Subtractive note groups",
+    "aliases": [
+      "subtractive note groups practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the four-beat additive phrase.",
+    "objective": "Remove the final beat one phrase at a time.",
+    "instruction": "Keep the early beats identical as the phrase shortens.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1050 1680 1890 2100 2520 2730 2940 3150",
+            "0 840 1050 1680 1890 2100",
+            "0 840 1050",
+            "0"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680",
+            "0 840",
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-054",
+    "slug": "ratio-2-against-3",
+    "example": "wave6/p22-054",
+    "name": "2 against 3",
+    "aliases": [
+      "2 against 3 practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play each hand separately at an even rate.",
+    "objective": "Fit 2 right-hand taps over 3 left-hand beats.",
+    "instruction": "Put the second right tap halfway between left taps two and three.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "right",
+          "bars": [
+            "0R 1260R",
+            "0R 1260R"
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            "0L 840L 1680L",
+            "0L 840L 1680L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-055",
+    "slug": "ratio-3-against-2",
+    "example": "wave6/p22-055",
+    "name": "3 against 2",
+    "aliases": [
+      "3 against 2 practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play each hand separately at an even rate.",
+    "objective": "Fit 3 right-hand taps over 2 left-hand beats.",
+    "instruction": "Put the second left tap between the second and third right taps.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "right",
+          "bars": [
+            "0R 560R 1120R",
+            "0R 560R 1120R"
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            "0L 840L",
+            "0L 840L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-056",
+    "slug": "ratio-3-against-4",
+    "example": "wave6/p22-056",
+    "name": "3 against 4",
+    "aliases": [
+      "3 against 4 practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play each hand separately at an even rate.",
+    "objective": "Fit 3 right-hand taps over 4 left-hand beats.",
+    "instruction": "Keep four left taps steady while spacing the three right taps evenly.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "right",
+          "bars": [
+            "0R 1120R 2240R",
+            "0R 1120R 2240R"
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            "0L 840L 1680L 2520L",
+            "0L 840L 1680L 2520L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-057",
+    "slug": "ratio-4-against-3",
+    "example": "wave6/p22-057",
+    "name": "4 against 3",
+    "aliases": [
+      "4 against 3 practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play each hand separately at an even rate.",
+    "objective": "Fit 4 right-hand taps over 3 left-hand beats.",
+    "instruction": "Keep the left-hand count steady while fitting four taps in the right hand.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "right",
+          "bars": [
+            "0R 630R 1260R 1890R",
+            "0R 630R 1260R 1890R"
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            "0L 840L 1680L",
+            "0L 840L 1680L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-058",
+    "slug": "ratio-5-against-4",
+    "example": "wave6/p22-058",
+    "name": "5 against 4",
+    "aliases": [
+      "5 against 4 practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play each hand separately at an even rate.",
+    "objective": "Fit 5 right-hand taps over 4 left-hand beats.",
+    "instruction": "Listen for the right hand moving from just before beat two toward the next downbeat.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "right",
+          "bars": [
+            "0R 672R 1344R 2016R 2688R",
+            "0R 672R 1344R 2016R 2688R"
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            "0L 840L 1680L 2520L",
+            "0L 840L 1680L 2520L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-059",
+    "slug": "dotted-eighth-cross-rhythm",
+    "example": "wave6/p22-059",
+    "name": "Dotted eighth cross-rhythm",
+    "aliases": [
+      "dotted eighth cross-rhythm practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Count sixteenths under a quarter-note pulse.",
+    "objective": "Keep a dotted-eighth cycle through three 4/4 bars.",
+    "instruction": "Tap every third sixteenth and let the click mark quarters throughout.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 630 1260 1890 2520 3150~630",
+            "420 1050 1680 2310 2940~630",
+            "210 840 1470 2100 2730"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-060",
+    "slug": "three-and-four-eighth-note-loops",
+    "example": "wave6/p22-060",
+    "name": "Three and four eighth-note loops",
+    "aliases": [
+      "three and four eighth-note loops practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Count an even stream of twelve eighths.",
+    "objective": "Hear the three- and four-eighth loops separate and realign.",
+    "instruction": "Start both loops together and listen for the point where both reset.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 1260",
+            "0 1260"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 1680",
+            "840"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-061",
+    "slug": "subdivision-pyramid",
+    "example": "wave6/p22-061",
+    "name": "Subdivision pyramid",
+    "aliases": [
+      "subdivision pyramid practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Switch between duplets and triplets on the beat.",
+    "objective": "Increase the subdivisions from one to four then return to one.",
+    "instruction": "Let each new count start on a click and use the last beat to reset.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1260 1680 1960 2240 2520 2730 2940 3150",
+            "0 280 560 840 1260 1680"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-062",
+    "slug": "subdivision-ladder",
+    "example": "wave6/p22-062",
+    "name": "Subdivision ladder",
+    "aliases": [
+      "subdivision ladder practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Clap subdivisions one through four at a steady tempo.",
+    "objective": "Increase the rate from one to six attacks per beat.",
+    "instruction": "Keep the beat length constant while raising the count on each click.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1260 1680 1960 2240",
+            "0 210 420 630 840 1008 1176 1344 1512 1680 1820 1960 2100 2240 2380"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680",
+            "0 840 1680"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P22-063",
+    "slug": "dotted-eighth-metric-modulation",
+    "example": "wave6/p22-063",
+    "name": "Dotted eighth metric modulation",
+    "aliases": [
+      "dotted eighth metric modulation practice"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Maintain three-sixteenth accents over quarter notes.",
+    "objective": "Use the old dotted-eighth duration as the new quarter.",
+    "instruction": "Internalise the accent spacing in bar one and use that interval between quarter notes in bar two.",
+    "instruments": [
+      "body percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 210 420 630> 840 1050 1260> 1470 1680 1890> 2100 2310",
+            "0> 840> 1680> 2520>"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-044",
+    "slug": "inverted-paradiddles",
+    "example": "wave6/p23-044",
+    "name": "Inverted paradiddles",
+    "aliases": [
+      "inverted paradiddles practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play an even single paradiddle.",
+    "objective": "Move the two taps of each double to the middle of the four-note group.",
+    "instruction": "Keep the second and third strokes low so the leading accent stays clear.",
+    "instruments": [
+      "practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R> 210L 420L 630R 840L> 1050R 1260R 1470L 1680R> 1890L 2100L 2310R 2520L> 2730R 2940R 3150L",
+            "0R> 210L 420L 630R 840L> 1050R 1260R 1470L 1680R> 1890L 2100L 2310R 2520L> 2730R 2940R 3150L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-045",
+    "slug": "reverse-paradiddles",
+    "example": "wave6/p23-045",
+    "name": "Reverse paradiddles",
+    "aliases": [
+      "reverse paradiddles practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a controlled double with either hand.",
+    "objective": "Start each group with a doubled lead.",
+    "instruction": "Accent the first stroke but keep the second stroke of that same hand quiet.",
+    "instruments": [
+      "practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R> 210R 420L 630R 840L> 1050L 1260R 1470L 1680R> 1890R 2100L 2310R 2520L> 2730L 2940R 3150L",
+            "0R> 210R 420L 630R 840L> 1050L 1260R 1470L 1680R> 1890R 2100L 2310R 2520L> 2730L 2940R 3150L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-046",
+    "slug": "paradiddle-permutations",
+    "example": "wave6/p23-046",
+    "name": "Paradiddle permutations",
+    "aliases": [
+      "paradiddle permutations practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Know the single, inverted and reverse stickings.",
+    "objective": "Switch sticking sequences without interrupting sixteenths.",
+    "instruction": "Read ahead to the first two hands of each new bar.",
+    "instruments": [
+      "practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R 210L 420R 630R 840L 1050R 1260L 1470L 1680R 1890L 2100R 2310R 2520L 2730R 2940L 3150L",
+            "0R 210L 420L 630R 840L 1050R 1260R 1470L 1680R 1890L 2100L 2310R 2520L 2730R 2940R 3150L",
+            "0R 210R 420L 630R 840L 1050L 1260R 1470L 1680R 1890R 2100L 2310R 2520L 2730L 2940R 3150L",
+            "0R 210L 420R 630L 840L 1050R 1260L 1470R 1680R 1890L 2100R 2310L 2520L 2730R 2940L 3150R"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-047",
+    "slug": "accented-singles",
+    "example": "wave6/p23-047",
+    "name": "Accented singles",
+    "aliases": [
+      "accented singles practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed alternating sixteenths.",
+    "objective": "Rotate the accent across all four subdivisions.",
+    "instruction": "Keep the hand sequence fixed and lift only the next accented stick.",
+    "instruments": [
+      "practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R> 210L 420R 630L 840R 1050L> 1260R 1470L 1680R 1890L 2100R> 2310L 2520R 2730L 2940R 3150L>",
+            "0R> 210L 420R 630L 840R 1050L> 1260R 1470L 1680R 1890L 2100R> 2310L 2520R 2730L 2940R 3150L>"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-048",
+    "slug": "accented-doubles",
+    "example": "wave6/p23-048",
+    "name": "Accented doubles",
+    "aliases": [
+      "accented doubles practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a double stroke with each hand.",
+    "objective": "Accentuate only the first of each pair.",
+    "instruction": "Use a low rebound for the second stroke before changing hands.",
+    "instruments": [
+      "practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R> 210R 420L> 630L 840R> 1050R 1260L> 1470L 1680R> 1890R 2100L> 2310L 2520R> 2730R 2940L> 3150L",
+            "0R> 210R 420L> 630L 840R> 1050R 1260L> 1470L 1680R> 1890R 2100L> 2310L 2520R> 2730R 2940L> 3150L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-049",
+    "slug": "right-hand-lead",
+    "example": "wave6/p23-049",
+    "name": "Right hand lead",
+    "aliases": [
+      "right hand lead practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count eighth plus two sixteenths.",
+    "objective": "Maintain a right lead in a mixed-duration figure.",
+    "instruction": "Let the right stick set the beat, then play the fast pair R L.",
+    "instruments": [
+      "practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R 420R 630L 840R 1260R 1470L 1680R 2100R 2310L 2520R 2940R 3150L",
+            "0R 420R 630L 840R 1260R 1470L 1680R 2100R 2310L 2520R 2940R 3150L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-050",
+    "slug": "left-hand-lead",
+    "example": "wave6/p23-050",
+    "name": "Left hand lead",
+    "aliases": [
+      "left hand lead practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count eighth plus two sixteenths.",
+    "objective": "Maintain a left lead in a mixed-duration figure.",
+    "instruction": "Start each beat with the left stick and keep both final sixteenths light.",
+    "instruments": [
+      "practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0L 420L 630R 840L 1260L 1470R 1680L 2100L 2310R 2520L 2940L 3150R",
+            "0L 420L 630R 840L 1260L 1470R 1680L 2100L 2310R 2520L 2940L 3150R"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-051",
+    "slug": "hands-to-foot",
+    "example": "wave6/p23-051",
+    "name": "Hands to foot",
+    "aliases": [
+      "hands to foot practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play isolated kick doubles at a slow tempo.",
+    "objective": "Pass an even four-note figure from hands to foot.",
+    "instruction": "Keep the two kick strokes as close together as the two hand strokes.",
+    "instruments": [
+      "drum kit"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R 210L 840R 1050L 1680R 1890L 2520R 2730L",
+            "0R 210L 840R 1050L 1680R 1890L 2520R 2730L"
+          ]
+        },
+        {
+          "name": "kick",
+          "bars": [
+            "420 630 1260 1470 2100 2310 2940 3150",
+            "420 630 1260 1470 2100 2310 2940 3150"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-052",
+    "slug": "linear-kit-groove",
+    "example": "wave6/p23-052",
+    "name": "Linear kit groove",
+    "aliases": [
+      "linear kit groove practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Strike hat, snare and kick individually on cue.",
+    "objective": "Place three different kit sounds consecutively without overlap.",
+    "instruction": "Leave the fourth subdivision silent and prepare the hat during the gap.",
+    "instruments": [
+      "drum kit"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "hat",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        },
+        {
+          "name": "snare",
+          "bars": [
+            "210L 1050L 1890L 2730L",
+            "210L 1050L 1890L 2730L"
+          ]
+        },
+        {
+          "name": "kick",
+          "bars": [
+            "420 1260 2100 2940",
+            "420 1260 2100 2940"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-053",
+    "slug": "kick-and-hand",
+    "example": "wave6/p23-053",
+    "name": "Kick and hand",
+    "aliases": [
+      "kick and hand practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep an eighth-note snare roll steady.",
+    "objective": "Align kick quarters with every other snare stroke.",
+    "instruction": "Listen for a single combined attack each time the kick joins the right hand.",
+    "instruments": [
+      "drum kit"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R 420L 840R 1260L 1680R 2100L 2520R 2940L",
+            "0R 420L 840R 1260L 1680R 2100L 2520R 2940L"
+          ]
+        },
+        {
+          "name": "kick",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-054",
+    "slug": "four-limb-coordination",
+    "example": "wave6/p23-054",
+    "name": "Four limb coordination",
+    "aliases": [
+      "four limb coordination practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play ride quarters with a kick on one and three.",
+    "objective": "Layer the left hand and hi-hat foot on two and four.",
+    "instruction": "Practise the feet together before adding the snare backbeat.",
+    "instruments": [
+      "drum kit"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "ride",
+          "bars": [
+            "0R 840R 1680R 2520R",
+            "0R 840R 1680R 2520R"
+          ]
+        },
+        {
+          "name": "snare",
+          "bars": [
+            "840L 2520L",
+            "840L 2520L"
+          ]
+        },
+        {
+          "name": "kick",
+          "bars": [
+            "0 1680",
+            "0 1680"
+          ]
+        },
+        {
+          "name": "hatfoot",
+          "bars": [
+            "840 2520",
+            "840 2520"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-055",
+    "slug": "around-the-kit",
+    "example": "wave6/p23-055",
+    "name": "Around the kit",
+    "aliases": [
+      "around the kit practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Alternate hands cleanly on a single drum.",
+    "objective": "Move through four drums without disturbing the sixteenths.",
+    "instruction": "Look ahead to the next drum during the last two taps on the current drum.",
+    "instruments": [
+      "drum kit"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R 210L 420R 630L",
+            "0R 210L 420R 630L"
+          ]
+        },
+        {
+          "name": "tom1",
+          "bars": [
+            "840R 1050L 1260R 1470L",
+            "840R 1050L 1260R 1470L"
+          ]
+        },
+        {
+          "name": "tom2",
+          "bars": [
+            "1680R 1890L 2100R 2310L",
+            "1680R 1890L 2100R 2310L"
+          ]
+        },
+        {
+          "name": "floor",
+          "bars": [
+            "2520R 2730L 2940R 3150L",
+            "2520R 2730L 2940R 3150L"
+          ]
+        }
+      ]
+    }
+  },
+  {
+    "id": "P23-056",
+    "slug": "paradiddles-over-feet",
+    "example": "wave6/p23-056",
+    "name": "Paradiddles over feet",
+    "aliases": [
+      "paradiddles over feet practice"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a single paradiddle without the feet.",
+    "objective": "Maintain the paradiddle over a quarter-note kick and backbeat hi-hat foot.",
+    "instruction": "Add the kick first, then close the hat whenever the lead hand is left.",
+    "instruments": [
+      "drum kit"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "voices": [
+        {
+          "name": "snare",
+          "bars": [
+            "0R> 210L 420R 630R 840L> 1050R 1260L 1470L 1680R> 1890L 2100R 2310R 2520L> 2730R 2940L 3150L",
+            "0R> 210L 420R 630R 840L> 1050R 1260L 1470L 1680R> 1890L 2100R 2310R 2520L> 2730R 2940L 3150L"
+          ]
+        },
+        {
+          "name": "kick",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        },
+        {
+          "name": "hatfoot",
+          "bars": [
+            "840 2520",
+            "840 2520"
+          ]
+        }
+      ]
+    }
+  }
+]

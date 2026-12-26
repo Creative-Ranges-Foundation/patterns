@@ -1,17 +1,21 @@
 const graceSpacing = 0.03
 
+export function graceCues(event, when, previous) {
+  const graces = event.graces ?? []
+  const step = Math.min(graceSpacing, (when - previous) / (graces.length + 1))
+  return graces.map(({ hand }, grace) => ({ hand, grace, when: when - step * (graces.length - grace) }))
+}
+
 // Preserve the drag rhythm when there is only room for a tighter grace pair.
 export function snareCues(events, seconds, start, previous = -Infinity) {
   const origin = events[0].onset
   return events.flatMap((event, index) => {
     const when = start + (event.onset - origin) * seconds
     if (!event.hand) return [{ index, when }]
-    const graces = event.graces ?? []
-    const step = Math.min(graceSpacing, (when - previous) / (graces.length + 1))
+    const graces = graceCues(event, when, previous)
     previous = when
     return [
-      ...graces.map(({ hand }, grace) =>
-        ({ hand, index, grace, when: when - step * (graces.length - grace) })),
+      ...graces.map(grace => ({ index, ...grace })),
       { hand: event.hand, index, when, accent: event.accent, buzz: event.buzz },
     ]
   })

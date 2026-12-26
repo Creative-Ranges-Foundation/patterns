@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-060",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "dotted-quarter",
+            "rest": true
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E284",
+    "title": "Three and four eighth-note loops",
+    "bpm": 56,
+    "meter": [
+      6,
+      8
+    ]
+  }
+}

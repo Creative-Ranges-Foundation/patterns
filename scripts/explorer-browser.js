@@ -1,3 +1,4 @@
+import { checkVoices } from './explorer-voices.js'
 import { checkRudiments } from './explorer-rudiments.js'
 import { build, preset } from '../explorer/model.js'
 import assert from 'node:assert/strict'
@@ -127,7 +128,7 @@ try {
     await choose('Collection', 'wave1')
     assert.equal(await results.count(), 89)
     for (const [name, count] of Object.entries({
-      P22: 25,
+      P22: 60,
       wave3: 25,
       wave4: 54,
       P14: 15,
@@ -274,8 +275,9 @@ try {
     await p.close()
   }
   await Promise.all(widths.flatMap(width => [
-    ...(mode === '--wave5' ? [] : [legacy(width)]),
-    ...(mode === '--legacy' ? [] : [checkRudiments(browser, url, width, range)]),
+    ...(!mode || mode === '--legacy' ? [legacy(width)] : []),
+    ...(!mode || mode === '--wave5' ? [checkRudiments(browser, url, width, range)] : []),
+    ...(!mode || mode === '--wave6' ? [checkVoices(browser, url, width, range)] : []),
   ]))
 } finally {
   await browser.close()

@@ -38,7 +38,7 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 
 ## Wave 5 progress
 
-[40 snare rudiments](LEDGER.md#wave-5) bring the library to 245 patterns. P23-041 onward remains proposed. Each new exercise uses two bars. Its sticking and accent design was checked against public descriptions of the rudiments. The practice figures use the brief's timing and lead choices. [PAS rudiment index](https://pas.org/rudiments/) · [MuseScore sticking chart](https://musescore.com/articles/materials/drums/drum-rudiments) · [MetronoTuner accent chart](https://metronotuner.com/en/drums/rudiments/) · [Guitar Composers ToolBox chart](https://guitarcomposerstoolbox.com/drum-rudiments/)
+[40 snare rudiments](LEDGER.md#wave-5) bring the library to 245 patterns. Wave 6 covers P23-041 onward. Each new exercise uses two bars. Its sticking and accent design was checked against public descriptions of the rudiments. The practice figures use the brief's timing and lead choices. [PAS rudiment index](https://pas.org/rudiments/) · [MuseScore sticking chart](https://musescore.com/articles/materials/drums/drum-rudiments) · [MetronoTuner accent chart](https://metronotuner.com/en/drums/rudiments/) · [Guitar Composers ToolBox chart](https://guitarcomposerstoolbox.com/drum-rudiments/)
 
 | IDs | Reference differences and practice choices |
 |---|---|
@@ -51,6 +51,22 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 | 030 | The middle diddle divides an eighth into two written sixteenths. Diddles occupying a sixteenth write as two 32nds. |
 | 034 | Lesson 25 is also taught with alternating leads. This exercise keeps one lead and accents the last stroke. |
 | 036–037 | Accent practice varies between sources. These exercises mark the opening stroke and keep the dragged strokes low, as in the brief. [MetronoTuner drag paradiddle 1](https://metronotuner.com/en/drums/rudiments/drag-paradiddle-1/) · [MetronoTuner drag paradiddle 2](https://metronotuner.com/en/drums/rudiments/drag-paradiddle-2/) · [Drumeo drag paradiddle 1](https://www.drumeo.com/beat/?p=9435) |
+
+## Wave 6 progress
+
+[48 new exercises](LEDGER.md#wave-6) bring the library to 293 patterns awaiting teacher review. Six aliases close the remaining rows in categories 22 and 23, for 299 accounted-for IDs across the full corpus. The rhythm and sticking categories have 113 distinct examples and six aliases between them.
+
+| IDs | Timing and alias choices |
+|---|---|
+| P22-006, 010–012 | Each quick subdivision and its quarter-note landing fill one 2/4 bar. Repeat for two bars. |
+| P22-013, 027–028 | Straight eighths reuse P22-004. Gallop and reverse gallop reuse the eighth–sixteenth–sixteenth and sixteenth–sixteenth–eighth figures of P22-020 and P22-021. |
+| P22-035–039 | The cycles of three, five and seven need three, five and seven bars to realign at the next downbeat. The two- and four-note groups fit two bars. |
+| P22-052–053 | Four phrase lengths need ten beats. Give each phrase its own measure, from 1/4 to 4/4 for additive and in the opposite order for subtractive. Fill unused subdivisions with rests. |
+| P22-054–058 | Use one bar per cycle. The number of left-hand strokes determines the meter. Both hands begin together and come together at the start of the second bar. |
+| P22-059–060 | Dotted eighths and quarters take three bars of 4/4 to return together. The three- and four-eighth loops take twelve eighths, written as two 6/8 bars. Loop the exercise to hear the reset. |
+| P22-061–063 | The seven-beat pyramid ends with a rest in two bars of 4/4. The six-beat ladder takes two bars of 3/4. The modulation uses a 3/4 lead-in so the dotted-eighth accent spacing continues across the change to 4/4. |
+| P23-041–043 | Alternating singles, doubles and triples reuse P23-001, P23-006 and P23-005. |
+| P23-046, 052 | Keep the four written permutations in four separate bars. In the linear groove, the hat, snare and kick use the first three sixteenths of each beat and the last sixteenth is a rest. |
 
 ## Work through the queue
 
@@ -65,7 +81,7 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 
 | Wave | Contents |
 |---|---|
-| 6 | Remaining rhythm (22) and sticking, limb and kit patterns (23) |
+| 6 | Complete: rhythm, sticking, limb and kit patterns in 22 and 23 |
 | 7 | Remaining arpeggios to triads (01–06), pentatonic to cells (08–11) |
 | 8 | Extended harmony, jazz, pedals (07, 12, 13) |
 | 9 | Remaining bass, keyboard, strumming, fingerpicking (14–17) |

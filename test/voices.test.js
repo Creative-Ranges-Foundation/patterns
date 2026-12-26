@@ -40,6 +40,10 @@ test('tempo and meter mirror with tied notes, rest, accent and drag in a tuplet'
   const reversed = reversePercussion(score)
   assert.deepEqual(reversed.bars.map(b => b.bpm), [80, 60])
   assert.deepEqual(reversed.bars[1].tempoRatio, [3, 4])
+  const drag = reversed.events.find(e => e.graces?.length === 2)
+  assert.equal(drag.tie, 'start')
+  assert.equal(drag.accent, true)
+  assert.deepEqual(drag.graces.map(e => e.onset), [drag.onset, drag.onset])
   assert.equal(timeAtTick(reversed, score.resolution), 0.75)
   assert.equal(timeAtTick(reversed, score.resolution * 3), 2.75)
   assert.deepEqual(reversePercussion(reversed), score)
@@ -62,4 +66,21 @@ test('rejects incomplete bars, duplicate voices, malformed tuplets and invalid t
   assert.throws(() => generate(input([voice('clap', [{ ...q, rest: true, accent: true }, q, q, q])])), /rest/i)
   assert.throws(() => generate(input([full], { bars: [{ tempoRatio: [2, 1] }] })), /first bar/i)
   assert.throws(() => generate(input([full], { bars: [{ groups: [2, 3] }] })), /groups/)
+})
+
+test('three- and four-eighth loops first realign at twelve eighths', () => {
+  const e = { value: 'eighth' }
+  const silence = { ...e, rest: true }
+  const doc = input([
+    voice('clap', Array.from({ length: 4 }, () => [e, silence, silence]).flat()),
+    voice('pulse', Array.from({ length: 3 }, () => [e, silence, silence, silence]).flat()),
+  ], { meter: [6, 8] })
+  const score = generate(doc)
+  const eighth = score.resolution / 2
+  const hits = name => score.events.filter(e => e.voice === name && !e.rest).map(e => e.onset / eighth)
+  assert.deepEqual(hits('clap'), [0, 3, 6, 9])
+  assert.deepEqual(hits('pulse'), [0, 4, 8])
+  assert.deepEqual(hits('clap').filter(onset => hits('pulse').includes(onset)), [0])
+  const finalBar = score.bars.at(-1)
+  assert.equal((finalBar.onset + finalBar.duration) / eighth, 12)
 })

@@ -131,6 +131,25 @@ function placeEvents(lines, bars) {
   }).sort((a, b) => a.onset - b.onset)
 }
 
+function reverseLine(events, total) {
+  let attack
+  return mirrorStrokes(events, total).map(event => {
+    if (event.tuplet) event.tuplet = event.tuplet === 'start' ? 'stop' : 'start'
+    if (event.tie === 'stop') {
+      // An ornament belongs to the attack of a sustained sound.
+      attack = event
+      event.tie = 'start'
+    } else if (event.tie === 'start') {
+      const { accent, buzz, graces, ...continuation } = event
+      if (accent) attack.accent = accent
+      if (buzz) attack.buzz = buzz
+      if (graces) attack.graces = graces.map(grace => ({ ...grace, onset: attack.onset }))
+      return { ...continuation, tie: 'stop' }
+    }
+    return event
+  })
+}
+
 export function reversePercussion(score) {
   const total = score.bars.at(-1).onset + score.bars.at(-1).duration
   const bars = score.bars.toReversed().map(({ onset, duration, groups, tempoRatio, ...bar }, i) => {
@@ -139,11 +158,7 @@ export function reversePercussion(score) {
       ...(groups && { groups: groups.toReversed() }),
       ...(nextRatio && { tempoRatio: nextRatio.toReversed() }) }
   })
-  const lines = score.voices.map(name => mirrorStrokes(score.events.filter(e => e.voice === name), total)
-    .map(event => ({ ...event,
-      ...(event.tuplet && { tuplet: event.tuplet === 'start' ? 'stop' : 'start' }),
-      ...(event.tie && { tie: { start: 'stop', stop: 'start', continue: 'continue' }[event.tie] }),
-    })))
+  const lines = score.voices.map(name => reverseLine(score.events.filter(e => e.voice === name), total))
   return { ...score, bars, events: placeEvents(lines, bars) }
 }
 

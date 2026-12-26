@@ -8,9 +8,15 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 6
+
+Choose **Pattern library → Wave 6** for 48 rhythm, sticking and kit exercises in the 293-pattern library. **Kit** collects the six drum-kit exercises. Try [quintuplets](examples/wave6/p22-010.json), [five against four](examples/wave6/p22-058.json) or [paradiddles over feet](examples/wave6/p23-056.json). Search an alias name or ID to find its original exercise. Use Tempo, Reverse and Loop with the beat grid, or play a bar on its own.
+
+Run `npm run wave6` to write the teacher review pack to `out/wave6`, or supply a new destination after `--`. Run `node scripts/check-outputs.js --wave6 out/wave6` to render the 96 scores and check the [independent references](catalogue/wave6.json). The pack includes exercise JSON, timed events and MusicXML in both directions. Teacher review is pending.
+
 ## Wave 5
 
-Choose **Pattern library → Wave 5** or **Rudiments** for 40 snare exercises in the 245-pattern library. Try the [five stroke roll](examples/wave5/p23-007.json), [flamacue](examples/wave5/p23-023.json) or [triple ratamacue](examples/wave5/p23-040.json). Figure buttons play the displayed sticking. Use Tempo, Reverse and Loop to practise with the two-hand guide.
+Choose **Pattern library → Wave 5** or **Rudiments** for 40 snare exercises from Wave 5. Try the [five stroke roll](examples/wave5/p23-007.json), [flamacue](examples/wave5/p23-023.json) or [triple ratamacue](examples/wave5/p23-040.json). Figure buttons play the displayed sticking. Use Tempo, Reverse and Loop to practise with the two-hand guide.
 
 Run `npm run wave5` to write a review pack to `out/wave5`, or pass a new folder after `--`. Run `node scripts/check-outputs.js --wave5 out/wave5` to compare both directions with [hand-written references](catalogue/wave5.json) and render all 80 MusicXML scores. The scores and guides include accents, buzzes, flams and drags. Teacher review is pending.
 
@@ -86,7 +92,7 @@ Start with the seven diatonic triads of C major. Select a different key or scale
 
 ### Explorer verification
 
-Run `npm test` for generator and selector tests. After building, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`. In another terminal run `npx playwright install chromium` if needed and `npm run test:explorer`. Set CHROMIUM to a local executable to use an installed browser, or pass another preview URL after `--`. The browser test checks both viewers, playback highlights, looping, unavailable sheets, downloads and URL restoration at desktop and phone widths. Run `node scripts/check-rhythm-playback.js` with the same optional URL to check Web Audio attack times for swing and ties. These checks do not assess physical audio quality.
+Run `npm test` for generator and selector tests. After building, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`. In another terminal run `npx playwright install chromium` if needed and `npm run test:explorer`. Set CHROMIUM to a local executable to use an installed browser, or pass another preview URL after `--`. The browser test checks both viewers, playback highlights, looping, unavailable sheets, downloads and URL restoration at desktop and phone widths. Run `node scripts/check-rhythm-playback.js` with the same optional URL to check Web Audio attack times for swing, ties, graces, polyrhythm and metric modulation. These checks do not assess physical audio quality.
 
 ## Generate an exercise
 

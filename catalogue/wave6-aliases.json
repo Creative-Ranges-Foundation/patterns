@@ -1,0 +1,32 @@
+[
+  {
+    "id": "P22-013",
+    "target": "P22-004",
+    "name": "Straight eighths"
+  },
+  {
+    "id": "P22-027",
+    "target": "P22-020",
+    "name": "Gallop"
+  },
+  {
+    "id": "P22-028",
+    "target": "P22-021",
+    "name": "Reverse gallop"
+  },
+  {
+    "id": "P23-041",
+    "target": "P23-001",
+    "name": "Alternating singles"
+  },
+  {
+    "id": "P23-042",
+    "target": "P23-006",
+    "name": "Alternating doubles"
+  },
+  {
+    "id": "P23-043",
+    "target": "P23-005",
+    "name": "Alternating triples"
+  }
+]

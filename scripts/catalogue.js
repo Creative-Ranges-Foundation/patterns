@@ -4,6 +4,7 @@ import Ajv from 'ajv'
 import original from '../catalogue/pilot.json' with { type: 'json' }
 import { generate } from '../src/index.js'
 import { checkStrokeReference } from './stroke-references.js'
+import { checkVoiceReference } from './voice-references.js'
 import { checkPartReference } from './part-references.js'
 
 import added from '../catalogue/wave1.json' with { type: 'json' }
@@ -11,19 +12,23 @@ import second from '../catalogue/wave2.json' with { type: 'json' }
 import third from '../catalogue/wave3.json' with { type: 'json' }
 import fourth from '../catalogue/wave4.json' with { type: 'json' }
 import fifth from '../catalogue/wave5.json' with { type: 'json' }
-const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth]
+import sixth from '../catalogue/wave6.json' with { type: 'json' }
+import aliases from '../catalogue/wave6-aliases.json' with { type: 'json' }
+const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth, ...sixth]
 assert.deepEqual(fifth.map(row => row.id),
   Array.from({ length: 40 }, (_, i) => 'P23-' + String(i + 1).padStart(3, '0')))
 assert.deepEqual(['P14', 'P15', 'P16', 'P17'].map((prefix) =>
   fourth.filter((row) => row.id.startsWith(prefix + '-')).length), [15, 15, 12, 12])
 assert.equal(third.length, 23)
-assert.equal(records.filter((row) => row.id.startsWith('P22-')).length, 25)
+assert.equal(records.filter(row => row.id.startsWith('P22-') && !sixth.includes(row)).length, 25)
+assert.deepEqual(['P22', 'P23'].map(prefix => sixth.filter(row => row.id.startsWith(prefix)).length), [35, 13])
+assert.equal(aliases.length, 6)
 const text = { type: 'string', pattern: '\\S' }
 const list = { type: 'array', minItems: 1, uniqueItems: true, items: text }
 const properties = {
   id: { type: 'string', pattern: '^P[0-9]{2}-[0-9]{3}$' },
   slug: { type: 'string', pattern: '^[a-z][a-z0-9-]*$' },
-  example: { type: 'string', pattern: '^(wave[12345]/)?[a-z][a-z0-9-]*$' },
+  example: { type: 'string', pattern: '^(wave[123456]/)?[a-z][a-z0-9-]*$' },
   name: text,
   aliases: list,
   level: { enum: ['Beginner', 'Intermediate', 'Advanced'] },
@@ -37,12 +42,24 @@ const properties = {
     additionalProperties: false,
     required: ['chords'],
     oneOf: [
-      { required: ['notes', 'ticks'], not: { anyOf: [{ required: ['parts'] }, { required: ['strokes'] }] } },
-      { required: ['parts'], not: { anyOf: [{ required: ['notes'] }, { required: ['ticks'] }, { required: ['strokes'] }] } },
-      { required: ['strokes', 'alternate'], not: { anyOf: [{ required: ['notes'] }, { required: ['ticks'] }, { required: ['parts'] }] } },
+      { required: ['notes', 'ticks'], not: { anyOf: [{ required: ['parts'] }, { required: ['strokes'] }, { required: ['voices'] }] } },
+      { required: ['parts'], not: { anyOf: [{ required: ['notes'] }, { required: ['ticks'] }, { required: ['strokes'] }, { required: ['voices'] }] } },
+      { required: ['strokes', 'alternate'], not: { anyOf: [{ required: ['notes'] }, { required: ['ticks'] }, { required: ['parts'] }, { required: ['voices'] }] } },
+      { required: ['voices'], not: { anyOf: [{ required: ['notes'] }, { required: ['ticks'] }, { required: ['parts'] }, { required: ['strokes'] }] } },
     ],
     dependencies: { alternate: ['strokes'] },
     properties: {
+      voices: {
+        type: 'array', minItems: 1, items: {
+          type: 'object', required: ['name', 'bars'], additionalProperties: false,
+          properties: {
+            name: text,
+            bars: { type: 'array', minItems: 1, items: {
+              type: 'string', pattern: '^(?:[0-9]+[RL]?>?(?:~[0-9]+)?(?: [0-9]+[RL]?>?(?:~[0-9]+)?)*)?$',
+            } },
+          },
+        },
+      },
       alternate: { type: 'boolean' },
       strokes: { type: 'array', minItems: 1, items: {
         type: 'string', pattern: '^\\d+:[1-9]\\d*:(?:-|>?[lr]{0,2}[RL]z?)$',
@@ -72,8 +89,8 @@ const properties = {
 }
 const validate = new Ajv().compile({
   type: 'array',
-  minItems: 245,
-  maxItems: 245,
+  minItems: 293,
+  maxItems: 293,
   items: { type: 'object', required: Object.keys(properties), additionalProperties: false, properties },
 })
 assert.ok(validate(records), JSON.stringify(validate.errors))
@@ -103,7 +120,9 @@ const imports = [
   "import third from './wave3.json' with {type:'json'}",
   "import fourth from './wave4.json' with {type:'json'}",
   "import fifth from './wave5.json' with {type:'json'}",
-  'const records = [...original,...added,...second,...third,...fourth,...fifth]',
+  "import sixth from './wave6.json' with {type:'json'}",
+  "export {default as catalogueAliases} from './wave6-aliases.json' with {type:'json'}",
+  'const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth]',
 ]
 const summary = [
   '## Twelve-pattern pilot',
@@ -116,18 +135,22 @@ let ledger = read('LEDGER.md')
 for (const [i, row] of records.entries()) {
   if (i === original.length) summary.push('', '## Wave 1 additions', '', ...summary.slice(2, 4))
   if (i === original.length + added.length) summary.push('', '## Wave 2', '', ...summary.slice(2, 4))
-  if (i === records.length - third.length - fourth.length - fifth.length)
+  if (i === records.length - third.length - fourth.length - fifth.length - sixth.length)
     summary.push('', '## Wave 3 additions', '', ...summary.slice(2, 4))
-  if (i === records.length - fourth.length - fifth.length)
+  if (i === records.length - fourth.length - fifth.length - sixth.length)
     summary.push('', '## Wave 4', '', ...summary.slice(2, 4))
-  if (i === records.length - fifth.length) summary.push('', '## Wave 5', '', ...summary.slice(2, 4))
+  if (i === records.length - fifth.length - sixth.length) summary.push('', '## Wave 5', '', ...summary.slice(2, 4))
+  if (i === records.length - sixth.length) summary.push('', '## Wave 6', '', ...summary.slice(2, 4))
   const file = 'examples/' + row.example + '.json'
   const doc = JSON.parse(read(file))
   assert.equal(doc.pattern.id, row.id)
   assert.ok(!ids.has(doc.exercise.id))
   ids.add(doc.exercise.id)
   const score = generate(doc)
-  if (row.reference.strokes) {
+  if (row.reference.voices) {
+    checkVoiceReference(score, row.reference)
+    checkVoiceReference(generate({ ...doc, exercise: { ...doc.exercise, reverse: true } }), row.reference, score)
+  } else if (row.reference.strokes) {
     checkStrokeReference(score, row.reference)
     checkStrokeReference(generate({ ...doc, exercise: { ...doc.exercise, reverse: true } }), row.reference)
   } else if (row.reference.parts) {
@@ -155,7 +178,7 @@ for (const [i, row] of records.entries()) {
     row.id,
   )
   let onset = 0
-  for (const e of score.events) {
+  for (const e of score.voices ? score.events.filter(event => event.voice === score.voices[0]) : score.events) {
     assert.equal(e.onset, onset)
     onset += e.duration
   }
@@ -174,11 +197,23 @@ imports.push(
   'export const pilot = catalogue.slice(0,original.length)',
   'export const wave1Additions = catalogue.slice(original.length, original.length + added.length)',
   'export const wave2 = catalogue.slice(original.length + added.length, original.length + added.length + second.length)',
-  'export const wave4 = catalogue.slice(-fourth.length - fifth.length, -fifth.length)',
-  'export const wave5 = catalogue.slice(-fifth.length)',
-  "export const wave3 = catalogue.filter(row=>row.id.startsWith('P22-'))",
+  'export const wave4 = catalogue.slice(-fourth.length - fifth.length - sixth.length, -fifth.length - sixth.length)',
+  'export const wave5 = catalogue.slice(-fifth.length - sixth.length, -sixth.length)',
+  'export const wave6 = catalogue.slice(-sixth.length)',
+  "export const kit = wave6.filter(row=>row.instruments.includes('drum kit'))",
+  "export const wave3 = catalogue.slice(0, -sixth.length).filter(row=>row.id.startsWith('P22-'))",
   'export const wave1 = catalogue.filter(row=>/^P0[1-6]-/.test(row.id))',
 )
+const aliasIds = new Set()
+for (const { id, name, target } of aliases) {
+  assert.ok(!aliasIds.has(id) && !records.some(row => row.id === id), id)
+  assert.ok(records.some(row => row.id === target), target)
+  aliasIds.add(id)
+  const line = ledger.split('\n').find(s => s.startsWith('| ' + id + ' | ' + name + ' |'))
+  assert.ok(line, id)
+  ledger = ledger.replace(line, line.replace(/\| [^|]* \|$/, `| alias of ${target} |`))
+}
+assert.doesNotMatch(ledger, /^\| P(?:22|23)-[0-9]{3} \|.*\| proposed \|$/m)
 sync('catalogue/index.js', imports.join('\n') + '\n')
 const marker = '<!-- pilot -->'
 const end = '<!-- /pilot -->'

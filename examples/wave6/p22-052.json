@@ -1,0 +1,225 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P22-052",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th",
+            "rest": true
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          },
+          {
+            "value": "16th"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E276",
+    "title": "Additive note groups",
+    "bpm": 54,
+    "meter": [
+      1,
+      4
+    ],
+    "bars": [
+      {
+        "meter": [
+          1,
+          4
+        ]
+      },
+      {
+        "meter": [
+          2,
+          4
+        ]
+      },
+      {
+        "meter": [
+          3,
+          4
+        ]
+      },
+      {
+        "meter": [
+          4,
+          4
+        ]
+      }
+    ]
+  }
+}

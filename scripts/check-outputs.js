@@ -4,7 +4,9 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot, wave1Additions, wave2, wave3, wave4, wave5 } from '../catalogue/index.js'
+import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6 } from '../catalogue/index.js'
+import { checkVoiceReference } from './voice-references.js'
+import { percussionVoices } from '../src/voices.js'
 import { checkStrokeReference } from './stroke-references.js'
 import { ticksPerQuarter } from '../src/timing.js'
 import { checkPartReference } from './part-references.js'
@@ -13,9 +15,10 @@ import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.j
 const [, , first, second] = process.argv
 const onlyWave4 = first === '--wave4'
 const onlyWave5 = first === '--wave5'
-const verovioDist = onlyWave4 || onlyWave5 ? 'node_modules/pepperscore/dist/verovio' : second
+const onlyWave6 = first === '--wave6'
+const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 ? 'node_modules/pepperscore/dist/verovio' : second
 if (!verovioDist)
-  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4 or --wave5 [pack directory]')
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5 or --wave6 [pack directory]')
 const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
 const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
 const toolkit = new VerovioToolkit(await create())
@@ -290,7 +293,76 @@ function checkWave5(pack) {
   console.log({ wave5Rendered: scores, wave5Playable: 0, visibleSticking, graceCount, accentCount, tupletCount, buzzCount })
 }
 
-if (onlyWave5) checkWave5(second)
+function checkWave6(pack) {
+  let rendered = 0
+  let noteheads = 0
+  let tupletNumbers = 0
+  let ties = 0
+  for (const row of wave6) {
+    const forward = generate(row.document)
+    for (const reverse of [false, true]) {
+      const { exercise } = row.document
+      const base = pack && resolve(pack, row.id + '-' + row.slug, exercise.id + (reverse ? '_rev' : ''))
+      const read = (suffix) => readFileSync(base + suffix, 'utf8')
+      const doc = base ? JSON.parse(read('.json')) : { ...row.document, exercise: { ...exercise, reverse } }
+      assert.equal(Boolean(doc.exercise.reverse), reverse)
+      const score = generate(doc)
+      checkVoiceReference(score, row.reference, forward)
+      const xml = musicXML(score)
+      if (base) {
+        assert.equal(read('.musicxml'), xml)
+        assert.deepEqual(JSON.parse(read('.events.json')), score)
+      }
+      assert.throws(() => tiles(score), (error) => {
+        assert.ok(error instanceof UnsupportedTilesError)
+        assert.match(error.message, /unpitched percussion voices/)
+        if (base) assert.equal(read('.tiles-unavailable.txt').trim(), error.message)
+        return true
+      })
+      assert.doesNotMatch(xml, /<key>|<pitch>/)
+      assert.ok(toolkit.loadData(xml), row.id)
+      const svg = Array.from({ length: toolkit.getPageCount() }, (_, i) => toolkit.renderToSVG(i + 1)).join('')
+      const measures = svg.split('class="measure">').slice(1)
+      assert.equal(measures.length, score.bars.length, row.id)
+      for (const [i, measure] of measures.entries()) {
+        const staff = measure.match(/class="staff">\s*<path d="M\d+ (\d+) L[^>]*>\s*<path d="M\d+ (\d+)/)
+        assert.ok(staff, row.id)
+        const top = Number(staff[1])
+        const stepSize = (Number(staff[2]) - top) / 2
+        const layers = measure.split('class="layer">').slice(1)
+        assert.equal(layers.length, score.voices.length, row.id)
+        for (const [j, layer] of layers.entries()) {
+          const voice = score.voices[j]
+          const { head, position: [pitch, octave] } = percussionVoices[voice]
+          const offset = 7 * (5 - Number(octave)) + 'CDEFGAB'.indexOf('F') - 'CDEFGAB'.indexOf(pitch)
+          const events = score.events.filter(event => event.voice === voice && event.group === i + 1)
+          const notes = Array.from(layer.matchAll(/class="notehead">\s*<use xlink:href="#(E[0-9A-F]+)-[^"]+" transform="translate\(\d+, (\d+)\)/g))
+          assert.equal(notes.length, events.reduce((sum, event) => sum + (!event.rest ? 1 + (event.graces?.length ?? 0) : 0), 0), row.id)
+          for (const [, glyph, y] of notes) {
+            assert.equal(Number(y), top + offset * stepSize, row.id + ' ' + voice + ' staff position')
+            if (head === 'x') assert.match(glyph, /^(E0A[789]|E0B6)$/, row.id + ' cross notehead')
+            else assert.match(glyph, /^E0A[234]$/, row.id + ' standard notehead')
+          }
+          const digits = Array.from(layer.matchAll(/class="tupletNum">([\s\S]*?)<\/g>/g), ([, number]) =>
+            [...number.matchAll(/href="#E88([0-9])-/g)].map(([, digit]) => digit).join(''))
+          assert.deepEqual(digits, events.filter(e => e.tuplet === 'start').map(e => String(e.ratio[0])), row.id)
+          assert.equal([...layer.matchAll(/class="tupletBracket"/g)].length, digits.length, row.id)
+          noteheads += notes.length
+          tupletNumbers += digits.length
+        }
+      }
+      const visibleTies = [...svg.matchAll(/class="tie(?: [^"]*)?"/g)].length
+      assert.ok(visibleTies >= score.events.filter(e => e.tie === 'start' || e.tie === 'continue').length, row.id + ' visible ties')
+      ties += visibleTies
+      rendered++
+    }
+  }
+  assert.equal(rendered, 96)
+  console.log({ wave6Rendered: rendered, wave6Playable: 0, noteheads, tupletNumbers, ties })
+}
+
+if (onlyWave6) checkWave6(second)
+else if (onlyWave5) checkWave5(second)
 else {
   if (!onlyWave4) checkLegacy(first)
   checkWave4(onlyWave4 ? second : undefined)

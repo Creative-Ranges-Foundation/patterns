@@ -10,6 +10,7 @@ try {
     window.voices = []
     window.clicks = []
     window.snare = []
+    window.hits = []
     const scheduled = new WeakMap()
     const peaks = new WeakMap()
     const amps = new WeakMap()
@@ -43,6 +44,7 @@ try {
     AudioBufferSourceNode.prototype.start = function (t) {
       window.clicks.push(t)
       const gain = amps.get(this)
+      window.hits.push({ when: t, gain: peaks.get(gain), length: this.buffer.length })
       if (pans.has(gain)) window.snare.push({ when: t, now: this.context.currentTime,
         gain: peaks.get(gain), pan: pans.get(gain).value, channels: this.buffer.numberOfChannels })
       return click.call(this, t)
@@ -122,6 +124,30 @@ try {
   assert.deepEqual(buzz.slice(0, 4).map(stroke => stroke[0]), [0, 19, 38, 57])
   assert.ok(buzz.slice(1, 4).every((stroke, i) => stroke[1] < buzz[i][1]))
   console.log('Wave 5 Web Audio grace timing, loop, fast clamp, accents, buzz decay and mono source passed')
+  async function playVoices(pattern, reverse = false) {
+    await p.goto(url + '/?pattern=' + pattern + '&tempo=60&reverse=' + reverse)
+    await p.getByRole('button', { name: 'Play exercise', exact: true }).click()
+    await p.waitForFunction(() => window.hits.length > 0)
+    const { hits, attacks } = await p.evaluate(() => ({ hits: window.hits, attacks: window.attacks }))
+    assert.deepEqual(attacks, [], 'Percussion uses synthesized audio buffers')
+    const first = Math.min(...hits.map(h => h.when))
+    return hits.map(h => ({ ...h, ms: Math.round((h.when - first) * 1000) }))
+  }
+  for (const reverse of [false, true]) {
+    const hits = await playVoices('ratio-5-against-4', reverse)
+    const split = [...new Set(hits.map(hit => hit.length))]
+    assert.equal(split.length, 2)
+    assert.deepEqual(split.map(length => hits.filter(hit => hit.length === length).map(hit => hit.ms)),
+      [[0, 800, 1600, 2400, 3200, 4000, 4800, 5600, 6400, 7200], [0, 1000, 2000, 3000, 4000, 5000, 6000, 7000]])
+  }
+  const modulated = await playVoices('dotted-eighth-metric-modulation')
+  assert.deepEqual(modulated.filter(hit => hit.gain < 0.1).map(hit => hit.ms), [0, 1000, 2000, 3000, 3750, 4500, 5250])
+  assert.deepEqual(modulated.filter(hit => hit.gain > 0.6).map(hit => hit.ms), [0, 750, 1500, 2250, 3000, 3750, 4500, 5250])
+  const reversedModulation = await playVoices('dotted-eighth-metric-modulation', true)
+  assert.deepEqual(reversedModulation.filter(hit => hit.gain < 0.1).map(hit => hit.ms), [0, 750, 1500, 2250, 3000, 4000, 5000])
+  const tie = await playVoices('barline-anticipation')
+  assert.deepEqual(tie.filter(hit => hit.gain > 0.1).map(hit => hit.ms), [3500])
+  console.log('Wave 6 Web Audio passed for 5:4 in both directions, metric modulation in both directions and barline anticipation')
 } finally {
   await browser.close()
 }

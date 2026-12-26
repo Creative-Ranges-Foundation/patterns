@@ -87,3 +87,26 @@
   background: white;
   border-radius: 0.15rem;
 }
+
+.sticking-guide__bar h3 small {
+  margin-left: 0.35rem;
+  color: var(--muted);
+  font-size: 0.8rem;
+}
+
+.sticking-guide__grid--voices {
+  background: none;
+}
+
+.sticking-guide__division,
+.sticking-guide__playhead {
+  position: absolute;
+  inset-block: 0;
+  width: 1px;
+  background: var(--line);
+}
+
+.sticking-guide__playhead {
+  width: 2px;
+  background: var(--purple);
+}
