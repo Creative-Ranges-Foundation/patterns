@@ -63,7 +63,7 @@
         "countIn": true
       },
       "answer": {
-        "text": "In bar one the first clap falls after the sung E begins. In bar two sustain C while you clap on beat three."
+        "text": "In bar one the first clap falls after the sung E begins. In bar two C and the last clap land together on beat three, and C holds through beat four."
       },
       "variants": [],
       "reverseReason": "The prompt and response have a fixed order."

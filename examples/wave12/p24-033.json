@@ -12,7 +12,8 @@
         "steps": [
           {"group": 1, "value": "whole", "tones": ["1'"]},
           {"group": 2, "value": "whole", "tones": ["1'"]},
-          {"group": 3, "value": "whole", "tones": ["7"]}
+          {"group": 3, "value": "whole", "tones": ["1'"]},
+          {"group": 4, "value": "whole", "tones": ["7"]}
         ]
       },
       {
@@ -20,8 +21,9 @@
         "clef": "G",
         "steps": [
           {"group": 1, "value": "whole", "tones": ["3"]},
-          {"group": 2, "value": "whole", "tones": ["4"]},
-          {"group": 3, "value": "whole", "tones": ["2"]}
+          {"group": 2, "value": "whole", "tones": ["3"]},
+          {"group": 3, "value": "whole", "tones": ["4"]},
+          {"group": 4, "value": "whole", "tones": ["2"]}
         ]
       },
       {
@@ -30,7 +32,8 @@
         "steps": [
           {"group": 1, "value": "whole", "tones": ["5,"]},
           {"group": 2, "value": "whole", "tones": ["6,"]},
-          {"group": 3, "value": "whole", "tones": ["5,"]}
+          {"group": 3, "value": "whole", "tones": ["6,"]},
+          {"group": 4, "value": "whole", "tones": ["5,"]}
         ]
       },
       {
@@ -38,8 +41,9 @@
         "clef": "F",
         "steps": [
           {"group": 1, "value": "whole", "tones": ["1,"]},
-          {"group": 2, "value": "whole", "tones": ["4,,"]},
-          {"group": 3, "value": "whole", "tones": ["5,,"]}
+          {"group": 2, "value": "whole", "tones": ["6,,"]},
+          {"group": 3, "value": "whole", "tones": ["4,,"]},
+          {"group": 4, "value": "whole", "tones": ["5,,"]}
         ]
       }
     ],
@@ -52,6 +56,9 @@
       },
       {
         "label": "Bar 3"
+      },
+      {
+        "label": "Bar 4"
       }
     ]
   },
@@ -147,7 +154,8 @@
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["5"]},
                 {"group": 2, "value": "whole", "tones": ["5"]},
-                {"group": 3, "value": "whole", "tones": ["5"]}
+                {"group": 3, "value": "whole", "tones": ["5"]},
+                {"group": 4, "value": "whole", "tones": ["5"]}
               ]
             },
             {
@@ -155,8 +163,9 @@
               "clef": "G",
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["7,"]},
-                {"group": 2, "value": "whole", "tones": ["1"]},
-                {"group": 3, "value": "whole", "tones": ["7,"]}
+                {"group": 2, "value": "whole", "tones": ["7,"]},
+                {"group": 3, "value": "whole", "tones": ["1"]},
+                {"group": 4, "value": "whole", "tones": ["7,"]}
               ]
             },
             {
@@ -165,7 +174,8 @@
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["2,"]},
                 {"group": 2, "value": "whole", "tones": ["3,"]},
-                {"group": 3, "value": "whole", "tones": ["2,"]}
+                {"group": 3, "value": "whole", "tones": ["3,"]},
+                {"group": 4, "value": "whole", "tones": ["2,"]}
               ]
             },
             {
@@ -173,8 +183,9 @@
               "clef": "F",
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["5,,"]},
-                {"group": 2, "value": "whole", "tones": ["1,,"]},
-                {"group": 3, "value": "whole", "tones": ["5,,"]}
+                {"group": 2, "value": "whole", "tones": ["3,,"]},
+                {"group": 3, "value": "whole", "tones": ["1,,"]},
+                {"group": 4, "value": "whole", "tones": ["5,,"]}
               ]
             }
           ],
@@ -191,6 +202,9 @@
             },
             {
               "label": "Bar 3"
+            },
+            {
+              "label": "Bar 4"
             }
           ]
         },
@@ -264,7 +278,8 @@
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["5"]},
                 {"group": 2, "value": "whole", "tones": ["5"]},
-                {"group": 3, "value": "whole", "tones": ["#4"]}
+                {"group": 3, "value": "whole", "tones": ["5"]},
+                {"group": 4, "value": "whole", "tones": ["#4"]}
               ]
             },
             {
@@ -272,8 +287,9 @@
               "clef": "G",
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["7,"]},
-                {"group": 2, "value": "whole", "tones": ["1"]},
-                {"group": 3, "value": "whole", "tones": ["6,"]}
+                {"group": 2, "value": "whole", "tones": ["7,"]},
+                {"group": 3, "value": "whole", "tones": ["1"]},
+                {"group": 4, "value": "whole", "tones": ["6,"]}
               ]
             },
             {
@@ -282,7 +298,8 @@
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["2,"]},
                 {"group": 2, "value": "whole", "tones": ["3,"]},
-                {"group": 3, "value": "whole", "tones": ["2,"]}
+                {"group": 3, "value": "whole", "tones": ["3,"]},
+                {"group": 4, "value": "whole", "tones": ["2,"]}
               ]
             },
             {
@@ -290,8 +307,9 @@
               "clef": "F",
               "steps": [
                 {"group": 1, "value": "whole", "tones": ["5,,"]},
-                {"group": 2, "value": "whole", "tones": ["1,,"]},
-                {"group": 3, "value": "whole", "tones": ["2,,"]}
+                {"group": 2, "value": "whole", "tones": ["3,,"]},
+                {"group": 3, "value": "whole", "tones": ["1,,"]},
+                {"group": 4, "value": "whole", "tones": ["2,,"]}
               ]
             }
           ],
@@ -308,6 +326,9 @@
             },
             {
               "label": "Bar 3"
+            },
+            {
+              "label": "Bar 4"
             }
           ]
         }

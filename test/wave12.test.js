@@ -122,6 +122,7 @@ test('four-part cadences have ordered voices without moving in parallel fifths o
       }
     }
     if (number(row) < 31) continue
+    assert.equal(columns.length, 4, row.id + ' length must not hint at the cadence')
     const [penultimate, last] = columns.slice(-2).map(chord => (chord.at(-1) - tonic + 12) % 12)
     const cadence = last === 7 ? 'Imperfect' : last === 9 ? 'Interrupted' : penultimate === 5 ? 'Plagal' : 'Perfect'
     assert.equal(cadence, answer.choice, row.id)
