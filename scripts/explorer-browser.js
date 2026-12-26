@@ -136,18 +136,18 @@ try {
       P16: 12,
       P17: 12,
       wave2: 36,
-      P08: 8,
-      P09: 8,
-      P10: 10,
-      P11: 10,
+      P08: 22,
+      P09: 23,
+      P10: 25,
+      P11: 15,
     })) {
       await choose('Collection', name)
       assert.equal(await results.count(), count)
     }
     await choose('Collection', 'P06')
-    assert.equal(await results.count(), 10)
+    assert.equal(await results.count(), 26)
     await choose('Collection', 'P01')
-    assert.equal(await results.count(), 25)
+    assert.equal(await results.count(), 42)
     await choose('Collection', 'pilot')
     assert.equal(await results.count(), 12)
     await choose('Reference chord', 'Dm')

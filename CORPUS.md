@@ -68,6 +68,16 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 | P23-041–043 | Alternating singles, doubles and triples reuse P23-001, P23-006 and P23-005. |
 | P23-046, 052 | Keep the four written permutations in four separate bars. In the linear groove, the hat, snare and kick use the first three sixteenths of each beat and the last sixteenth is a rest. |
 
+## Wave 7 progress
+
+[114 pitched examples](LEDGER.md#wave-7) and [11 aliases with reasons](catalogue/wave7-aliases.json) close every row in categories 01–06 and 08–11. The library has 407 unique examples awaiting teacher review and 17 aliases.
+
+- P01-031 uses the major seventh named in the ledger. P01-038 uses the dominant seventh. Major and dominant thirteenths contain the ninth and leave out the eleventh. The minor thirteenth retains both.
+- P04-026, P04-027, P06-012 and P06-013 cross an enharmonic pivot during their full cycles. These spellings keep the player in a practical register and avoid a chain of double accidentals.
+- P08-019 practises perfect fourths rooted on major pentatonic tones. The upper notes can extend beyond the pentatonic collection.
+- P09-007 uses a sixteenth-note curl. P09-017 uses slurs and a written slide cue for the lower pitch in the dyad. P09-025 puts the inversions in the bass and the upper triads in the other part.
+- P10-018 and P10-019 remain separate from P06-010 and P06-011 because they break each triad into three attacks. P11-007–010 use the arpeggio references for the matching chord-tone cells.
+
 ## Work through the queue
 
 | Wave | Ledger categories | Initial allocation | Work needed |
@@ -82,7 +92,7 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 | Wave | Contents |
 |---|---|
 | 6 | Complete: rhythm, sticking, limb and kit patterns in 22 and 23 |
-| 7 | Remaining arpeggios to triads (01–06), pentatonic to cells (08–11) |
+| 7 | Complete: arpeggios to triads (01–06), pentatonic to cells (08–11) |
 | 8 | Extended harmony, jazz, pedals (07, 12, 13) |
 | 9 | Remaining bass, keyboard, strumming, fingerpicking (14–17) |
 | 10 | Fretted technique and bowed strings (18, 21) |

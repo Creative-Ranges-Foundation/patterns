@@ -2,7 +2,7 @@
 
 These 821 teaching ideas include variations, aliases and exercise prompts. The initial 244 is a planning target across 16 categories before consolidation. A dash means no initial allocation. Keep IDs stable when sorting. Append new IDs within each category. Track each item here as proposed → defined → example → reviewed, or link it to a shared definition with “alias of ID”. Review requires a teacher to check the musical result and each claimed output. Example means a fixture exists, not a working generator.
 
-There are 293 example patterns awaiting teacher review and six aliases. See [Wave 6](#wave-6) for the final rhythm and sticking exercises. There are 522 rows still proposed.
+There are 407 example patterns awaiting teacher review and 17 aliases. [Wave 7](#wave-7) closes the pitched studies in categories 01–06 and 08–11. There are 397 rows still proposed.
 
 Numbers in compact runs are single degrees, with spaces between groups. In spaced formulas, 10 is a tenth. Accidentals modify major-scale degrees. Scale sequences index the chosen scale instead. P/i/m/a indicate picking fingers, D/U strokes, X a mute and - a skipped stroke. These are teaching sketches. Use explicit typed arrays for implementation.
 

@@ -8,9 +8,17 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 7
+
+**Pattern library → Wave 7** contains 114 pitched studies. Eleven aliases lead to existing exercises. The full library has 407 examples. Filter by family or search by name, alias or ID. A pattern ID in a link works in any case.
+
+Try [the contrary-motion duet](examples/wave7/p04-014.json), [minor pentatonic box sequences](examples/wave7/p08-013.json), [twelve-bar walking blues](examples/wave7/p09-014.json) or [the major thirteenth arpeggio](examples/wave7/p01-032.json). The playing guide shows simultaneous parts and guitar frets. Single-line exercises support native Note·Tiles where the sheet can preserve the notes and timing.
+
+Run `npm run wave7` for the review pack in `out/wave7`. Check all 228 scores and their references with `node scripts/check-outputs.js --wave7 out/wave7`. All exercises await teacher review.
+
 ## Wave 6
 
-Choose **Pattern library → Wave 6** for 48 rhythm, sticking and kit exercises in the 293-pattern library. **Kit** collects the six drum-kit exercises. Try [quintuplets](examples/wave6/p22-010.json), [five against four](examples/wave6/p22-058.json) or [paradiddles over feet](examples/wave6/p23-056.json). Search an alias name or ID to find its original exercise. Use Tempo, Reverse and Loop with the beat grid, or play a bar on its own.
+Choose **Pattern library → Wave 6** for 48 rhythm, sticking and kit exercises. **Kit** collects the six drum-kit exercises. Try [quintuplets](examples/wave6/p22-010.json), [five against four](examples/wave6/p22-058.json) or [paradiddles over feet](examples/wave6/p23-056.json). Search an alias name or ID to find its original exercise. Use Tempo, Reverse and Loop with the beat grid, or play a bar on its own.
 
 Run `npm run wave6` to write the teacher review pack to `out/wave6`, or supply a new destination after `--`. Run `node scripts/check-outputs.js --wave6 out/wave6` to render the 96 scores and check the [independent references](catalogue/wave6.json). The pack includes exercise JSON, timed events and MusicXML in both directions. Teacher review is pending.
 

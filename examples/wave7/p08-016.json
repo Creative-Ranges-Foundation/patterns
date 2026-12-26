@@ -61,14 +61,14 @@
             "group": 1,
             "value": "eighth",
             "tones": [
-              "6"
+              "9"
             ]
           },
           {
             "group": 1,
             "value": "eighth",
             "tones": [
-              "12"
+              "17"
             ]
           }
         ]
@@ -77,7 +77,7 @@
   },
   "exercise": {
     "id": "E373",
-    "title": "Pentatonic · Octave displacement",
+    "title": "Pentatonic \u00b7 Octave displacement",
     "bpm": 66,
     "meter": [
       4,

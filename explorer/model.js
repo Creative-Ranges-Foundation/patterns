@@ -32,7 +32,7 @@ export function linkedSettings(input) {
   }
 }
 
-const arpeggios = catalogue.filter((row) => row.id.startsWith('P01-'))
+const arpeggios = catalogue.filter(row => row.id.startsWith('P01-') && row.document.pattern.input === 'chord')
 export function preset(row) {
   const { pattern, exercise } = row.document
   return normalize({
@@ -48,6 +48,7 @@ export function preset(row) {
         : pattern.quality,
     rhythm: exercise.duration,
     tempo: exercise.bpm,
+    block: exercise.texture === 'block',
   })
 }
 export const scales = {
@@ -89,6 +90,8 @@ export function choices(s) {
   const rule = entries[s.pattern]?.document.pattern
   if (rule?.operation === 'rudiment' || rule?.operation === 'voices')
     return { sticking: true, percussion: rule.operation === 'voices', stack: false, scale: {}, quality: {}, rhythm: {} }
+  if (rule?.operation === 'score')
+    return { pitchedScore: true, stack: false, scale: {}, quality: {}, rhythm: {} }
   if (rule?.operation === 'parts')
     return { progression: true, stack: false, scale: {}, quality: {}, rhythm: {} }
   const stack = rule?.operation === 'stack'
@@ -144,7 +147,7 @@ export function normalize(input) {
     if (Object.hasOwn(opts, input[field])) s[field] = input[field]
   }
   if (/^[A-G][b#]?$/.test(input.key)) s.key = input.key
-  if (choices(s).sticking)
+  if (choices(s).sticking || choices(s).pitchedScore)
     s.tempo = entries[s.pattern].document.exercise.bpm
   if (Number.isInteger(+input.tempo) && +input.tempo >= 40 && +input.tempo <= 180) s.tempo = +input.tempo
   s.reverse = input.reverse === true || input.reverse === 'true'
@@ -181,17 +184,24 @@ const enharmonics = [
   ['B', 'Cb'],
 ]
 export function keysFor(s) {
-  const { chord, pulse, progression } = choices(s)
+  const { chord, pulse, progression, pitchedScore } = choices(s)
   const home = progression && entries[s.pattern].document.exercise
-  const minor = home
+  const minor = pitchedScore ? entries[s.pattern].document.pattern.mode === 'minor' : home
     ? home.tonic[0] === home.progression[0].root[0] && home.progression[0].quality.startsWith('minor')
     : chord ? s.chord.includes('minor') : !pulse && s.scale.includes('minor')
   return enharmonics.map((names, i) => names[Number(minor && [1, 8].includes(i))])
 }
 
 export function build(s) {
-  const { chord, pulse, progression, sticking } = choices(s)
+  const { chord, pulse, progression, sticking, pitchedScore } = choices(s)
   const source = entries[s.pattern].document
+  if (pitchedScore) {
+    const tonic = s.key + source.exercise.tonic.at(-1)
+    const title = source.exercise.title + (tonic === source.exercise.tonic ? '' : ' · ' + pretty(s.key)) +
+      (s.reverse ? ' · Reverse' : '')
+    return prepare({ ...source, exercise: { ...source.exercise, tonic, title, bpm: s.tempo,
+      ...(s.reverse && { reverse: true }) } })
+  }
   if (progression || sticking) {
     const input = sticking
       ? { ...source, exercise: { ...source.exercise } }
@@ -287,7 +297,7 @@ function prepare(input) {
     if (!(error instanceof UnsupportedTilesError)) throw error
     result.reason = error.message
     if (
-      score.parts ? score.instrument === 'bass'
+      score.parts ? score.instrument === 'bass' || (score.measures && score.instrument !== 'guitar')
         : /register|leap/.test(error.message) || pattern.operation === 'timed' ||
           exercise.rhythm?.operation === 'timed'
     ) {

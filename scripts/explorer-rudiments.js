@@ -28,7 +28,7 @@ export async function checkRudiments(browser, url, width, range) {
     await open()
     for (const key of ['P23', 'wave5']) {
       await collection.selectOption(key)
-      assert.equal(await results.count(), 40)
+      assert.equal(await results.count(), key === 'P23' ? 53 : 40)
     }
     const rows = wave5.slice(...range)
     assert.ok(rows.length)

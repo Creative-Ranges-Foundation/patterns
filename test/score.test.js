@@ -12,7 +12,7 @@ const document = {
       { name: 'upper', clef: 'G', steps: [
         { group: 1, value: 'quarter', tones: ['b3'], slur: 'start' },
         { group: 1, value: 'quarter', tones: ['#4'], slur: 'stop' },
-        { group: 1, value: 'quarter', tones: ["1'"], tie: true },
+        { group: 1, value: 'quarter', tones: ["1'"], tie: true, accent: true },
         { group: 1, value: 'quarter', tones: ['8'] },
       ] },
       { name: 'lower', clef: 'F', steps: [{ group: 1, value: 'whole', tones: ['1,'] }] },
@@ -42,6 +42,7 @@ test('score mirrors all voices with ties and slurs intact', () => {
   assert.deepEqual(pitches, ['C5', 'C5', 'F#4', 'Eb4'])
   assert.deepEqual(reverse.parts[0].events.map(event => [event.tie, event.slur]),
     [['start', undefined], ['stop', undefined], [undefined, 'start'], [undefined, 'stop']])
+  assert.deepEqual(reverse.parts[0].events.map(event => Boolean(event.accent)), [true, false, false, false])
   assert.equal(reverse.parts[1].events[0].onset, 0)
   assert.match(musicXML(reverse), /<staves>2<\/staves>/)
 })
@@ -74,4 +75,38 @@ test('score keeps a pickup, supports tuplets and exports uniform monophony', () 
   input.pattern.parts[0].steps = ['1', '2', 'b3', '4'].map(tone => ({ group: 1, value: 'eighth', tones: [tone] }))
   delete input.exercise.pickup
   assert.equal(tiles(generate(input)).items.filter(item => item.type === 'note').length, 4)
+})
+
+test('scale-relative parts transpose and mirror together across the Wave 7 catalogue', async () => {
+  const { wave7 } = await import('../catalogue/index.js')
+  const { build, keysFor, preset } = await import('../explorer/model.js')
+  for (const row of wave7.filter(row => row.document.pattern.operation === 'score')) {
+    const state = preset(row)
+    const original = build(state).score
+    for (const key of keysFor(state)) {
+      const { score } = build({ ...state, key })
+      const backwards = build({ ...state, key, reverse: true }).score
+      assert.equal(score.root.name, key, row.id)
+      assert.ok(Math.abs(score.fifths) <= 7)
+      const shift = score.root.midi - original.root.midi
+      for (const [i, part] of score.parts.entries()) {
+        const total = part.events.at(-1).onset + part.events.at(-1).duration
+        const pitches = event => event.pitches.map(pitch => pitch.midi)
+        assert.deepEqual(part.events.map(event => pitches(event).map(midi => midi - shift)),
+          original.parts[i].events.map(pitches), row.id + ' ' + key)
+        assert.deepEqual(backwards.parts[i].events.map(({ onset, duration }) => [onset, duration]),
+          part.events.toReversed().map(({ onset, duration }) => [total - onset - duration, duration]), row.id)
+        assert.deepEqual(backwards.parts[i].events.map(pitches), part.events.toReversed().map(pitches), row.id)
+      }
+    }
+  }
+})
+
+test('score rejects out-of-range and ambiguous fret assignments', () => {
+  const input = structuredClone(document)
+  input.pattern.range = [60, 61]
+  assert.throws(() => generate(input), /declared pitch range/)
+  delete input.pattern.range
+  input.pattern.parts[0].steps[0].string = 1
+  assert.throws(() => generate(input), /string and fret/)
 })

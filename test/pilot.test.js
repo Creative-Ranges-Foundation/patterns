@@ -29,7 +29,7 @@ for (const row of catalogue.filter((entry) => !entry.reference.parts))
       }
       const expected = reverse ? [...row.reference.notes].reverse() : row.reference.notes
       assert.deepEqual(
-        result.score.events.map((event) => event.pitches[0]?.pitch ?? '-'),
+        result.score.events.map(event => event.pitches.map(pitch => pitch.pitch).join('+') || '-'),
         expected,
       )
       const ticks = Array.isArray(row.reference.ticks)
@@ -44,6 +44,12 @@ for (const row of catalogue.filter((entry) => !entry.reference.parts))
         result.score.events.map((e) => e.onset),
         ticks.map((_, i) => ticks.slice(0, i).reduce((a, b) => a + b, 0)),
       )
+      if (row.document.exercise.texture === 'block') {
+        assert.match(result.reason, /single line/)
+        assert.equal(result.sheet, undefined)
+        assert.equal(result.xml.match(/<note>/g).length, expected.flatMap(note => note.split('+')).length)
+        continue
+      }
       const sheet = result.sheet ?? result.preview
       assert.ok(sheet)
       assert.deepEqual(

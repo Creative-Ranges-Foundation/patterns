@@ -231,6 +231,9 @@ for (const { id, name, target } of aliases) {
   ledger = ledger.replace(line, line.replace(/\| [^|]* \|$/, `| alias of ${target} |`))
 }
 assert.doesNotMatch(ledger, /^\| P(?:22|23)-[0-9]{3} \|.*\| proposed \|$/m)
+assert.equal(seventh.length + seventhAliases.length, 125)
+assert.ok(seventhAliases.every(alias => alias.reason))
+assert.doesNotMatch(ledger, /^\| P(?:0[1-689]|1[01])-[0-9]{3} \|.*\| proposed \|$/m)
 sync('catalogue/index.js', imports.join('\n') + '\n')
 const marker = '<!-- pilot -->'
 const end = '<!-- /pilot -->'

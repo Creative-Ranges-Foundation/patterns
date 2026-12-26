@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6 } from '../catalogue/index.js'
+import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7 } from '../catalogue/index.js'
 import { checkVoiceReference } from './voice-references.js'
 import { percussionVoices } from '../src/voices.js'
 import { checkStrokeReference } from './stroke-references.js'
@@ -16,9 +16,10 @@ const [, , first, second] = process.argv
 const onlyWave4 = first === '--wave4'
 const onlyWave5 = first === '--wave5'
 const onlyWave6 = first === '--wave6'
-const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 ? 'node_modules/pepperscore/dist/verovio' : second
+const onlyWave7 = first === '--wave7'
+const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 || onlyWave7 ? 'node_modules/pepperscore/dist/verovio' : second
 if (!verovioDist)
-  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5 or --wave6 [pack directory]')
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5, --wave6 or --wave7 [pack directory]')
 const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
 const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
 const toolkit = new VerovioToolkit(await create())
@@ -351,6 +352,16 @@ function checkWave6(pack) {
           tupletNumbers += digits.length
         }
       }
+      if (['P22-058', 'P23-056'].includes(row.id)) {
+        for (const [, note] of xml.matchAll(/<note[^>]*>([\s\S]*?)<\/note>/g)) {
+          if (!note.includes('<fingering')) continue
+          const up = note.includes('<stem>up</stem>')
+          assert.match(note, new RegExp('<fingering placement="' + (up ? 'above' : 'below') + '">[RL]</fingering>'), row.id)
+        }
+      }
+      if (row.id === 'P22-060') {
+        assert.ok(xml.includes('<note print-object="no"><rest>'), row.id)
+      }
       if (row.id === 'P23-054') {
         assert.equal([...xml.matchAll(/print-object="no"/g)].length, 12)
         assert.doesNotMatch(svg, /class="rest"/, 'Inactive kit voices must not obscure sounding notes')
@@ -365,7 +376,65 @@ function checkWave6(pack) {
   console.log({ wave6Rendered: rendered, wave6Playable: 0, noteheads, tupletNumbers, ties })
 }
 
-if (onlyWave6) checkWave6(second)
+function checkWave7(pack) {
+  let rendered = 0
+  let playable = 0
+  let noteheads = 0
+  const counts = (svg, name) => [...svg.matchAll(new RegExp('class="' + name + '(?: [^"]*)?"', 'g'))].length
+  for (const row of wave7) {
+    for (const reverse of [false, true]) {
+      const base = pack && resolve(pack, row.id + '-' + row.slug, row.document.exercise.id + (reverse ? '_rev' : ''))
+      const read = suffix => readFileSync(base + suffix, 'utf8')
+      const input = base ? JSON.parse(read('.json')) : {
+        ...row.document, exercise: { ...row.document.exercise, ...(reverse && { reverse }) },
+      }
+      assert.equal(Boolean(input.exercise.reverse), reverse, row.id)
+      const score = generate(input)
+      if (base) assert.deepEqual(JSON.parse(read('.events.json')), score, row.id)
+      if (row.reference.parts) checkPartReference(score, row.reference)
+      else {
+        const notes = reverse ? row.reference.notes.toReversed() : row.reference.notes
+        assert.deepEqual(score.events.map(event => event.pitches.map(pitch => pitch.pitch).join('+') || '-'), notes, row.id)
+        const ticks = row.reference.ticks
+        assert.deepEqual(score.events.map(event => event.duration),
+          Array.isArray(ticks) ? reverse ? ticks.toReversed() : ticks : notes.map(() => ticks), row.id)
+        assert.deepEqual(score.occurrences.map(occurrence => occurrence.chord),
+          reverse ? row.reference.chords.toReversed() : row.reference.chords, row.id)
+      }
+      const xml = musicXML(score)
+      if (base) assert.equal(read('.musicxml'), xml, row.id)
+      assert.ok(toolkit.loadData(xml), row.id)
+      const pages = toolkit.getPageCount()
+      assert.ok(pages > 0, row.id)
+      const svg = Array.from({ length: pages }, (_, i) => toolkit.renderToSVG(i + 1)).join('')
+      const events = score.parts?.flatMap(part => part.events) ?? score.events
+      const heads = events.reduce((sum, event) => sum + event.pitches.length, 0)
+      assert.equal(counts(svg, 'notehead'), heads, row.id)
+      if (events.some(event => event.slur)) assert.ok(counts(svg, 'slur'), row.id)
+      if (score.instrument === 'guitar') {
+        assert.equal([...xml.matchAll(/<fret>/g)].length, heads, row.id)
+        assert.equal([...xml.matchAll(/<string>/g)].length, heads, row.id)
+      }
+      noteheads += heads
+      try {
+        const sheet = tiles(score)
+        if (base) assert.deepEqual(JSON.parse(read('.tiles.json')), sheet, row.id)
+        assert.deepEqual(sheet.midi.map(note => note.midi),
+          events.flatMap(event => event.pitches.map(pitch => pitch.midi)), row.id)
+        playable++
+      } catch (error) {
+        if (!(error instanceof UnsupportedTilesError)) throw error
+        if (base) assert.equal(read('.tiles-unavailable.txt').trim(), error.message, row.id)
+      }
+      rendered++
+    }
+  }
+  assert.equal(rendered, 228)
+  console.log({ wave7Rendered: rendered, wave7Playable: playable, noteheads })
+}
+
+if (onlyWave7) checkWave7(second)
+else if (onlyWave6) checkWave6(second)
 else if (onlyWave5) checkWave5(second)
 else {
   if (!onlyWave4) checkLegacy(first)

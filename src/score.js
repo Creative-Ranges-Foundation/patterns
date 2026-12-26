@@ -57,17 +57,23 @@ function tonicFor(tonic, mode) {
 }
 
 function register(root, pattern) {
-  const offsets = pattern.parts.flatMap(part => part.steps.flatMap(step =>
-    (step.steps ?? [step]).flatMap(hit => hit.tones?.map(degreeOffset) ?? [])))
+  const hits = pattern.parts.flatMap(part => part.steps.flatMap(step => step.steps ?? [step]))
+    .filter(step => !step.rest)
+  const offsets = hits.flatMap(hit => hit.tones.map(degreeOffset))
   if (!offsets.length) throw new Error('A score requires at least one pitch')
-  const frets = pattern.parts.flatMap(part => part.steps.flatMap(step => (step.steps ?? [step]).flatMap(hit =>
-    hit.string == null ? [] : hit.tones.map((tone, i) => ({
-      offset: degreeOffset(tone)[1], open: tuning[(Array.isArray(hit.string) ? hit.string[i] : hit.string) - 1],
-    })))))
+  const frets = hits.flatMap(hit => {
+    if (hit.string == null && hit.fret == null) return []
+    const strings = Array.isArray(hit.string) ? hit.string : [hit.string]
+    const frets = Array.isArray(hit.fret) ? hit.fret : [hit.fret]
+    if (strings.length !== hit.tones.length || frets.length !== hit.tones.length ||
+        strings.includes(undefined) || frets.includes(undefined))
+      throw new Error('Each fretted tone needs a string and fret')
+    return hit.tones.map((tone, i) => ({ offset: degreeOffset(tone)[1], open: tuning[strings[i] - 1] }))
+  })
   const [low, high] = pattern.range ?? (pattern.instrument === 'guitar' ? [40, 88] : [21, 108])
   const differences = offsets.map(([, semitones]) => semitones)
-  const min = Math.ceil(Math.max(low - Math.min(...differences), ...frets.map(fret => fret.open - fret.offset)) / 12 - root.midi / 12)
-  const max = Math.floor(Math.min(high - Math.max(...differences), ...frets.map(fret => fret.open + 24 - fret.offset)) / 12 - root.midi / 12)
+  const min = Math.ceil((Math.max(low - Math.min(...differences), ...frets.map(fret => fret.open - fret.offset)) - root.midi) / 12)
+  const max = Math.floor((Math.min(high - Math.max(...differences), ...frets.map(fret => fret.open + 24 - fret.offset)) - root.midi) / 12)
   if (min > max || low > high) throw new RangeError('Score does not fit the declared pitch range')
   // Hold the written octave unless it exceeds the requested range.
   const octave = Math.max(min, Math.min(0, max))
@@ -82,7 +88,6 @@ function pitchesFor(step, root, source) {
     const pitch = transpose(root, letter, distance)
     const string = at(step.string, i)
     const fret = at(step.fret, i)
-    if ((string == null) !== (fret == null)) throw new Error('Each fretted tone needs a string and fret')
     if (string == null) return { ...pitch, ...(step.finger != null && { finger: step.finger }) }
     if (source.midi + distance !== tuning[string - 1] + fret) throw new Error('Fret does not sound the written reference tone')
     return { ...pitch, string, fret: pitch.midi - tuning[string - 1], ...(step.finger != null && { finger: step.finger }) }
@@ -126,6 +131,19 @@ function lineEvents(line, timing, root, source) {
 }
 
 const end = event => event.onset + event.duration
+
+function reverseLine(events, total) {
+  let attack
+  return events.toReversed().map(original => {
+    const event = mirror(original, total)
+    if (event.tie === 'start') attack = event
+    if (event.tie !== 'stop') return event
+    const { accent, articulation, ...continuation } = event
+    if (accent) attack.accent = accent
+    if (articulation) attack.articulation = articulation
+    return continuation
+  })
+}
 function boundaries(events, groups) {
   const starts = events.filter((event, i) => events[i - 1]?.group !== event.group)
   if (starts.length !== groups.length || starts.some((event, i) => event.group !== i + 1))
@@ -175,7 +193,7 @@ export function generateScore(pattern, exercise) {
     groups = groups.toReversed().map(group => ({ ...group, onset: total - end(group) }))
     measures.reverse()
     for (const measure of measures) measure.onset = total - end(measure)
-    for (const part of parts) part.events = part.events.toReversed().map(event => mirror(event, total))
+    for (const part of parts) part.events = reverseLine(part.events, total)
   }
   return { patternId: pattern.id, exercise: { ...exercise }, ...timing, ticksPerQuarter: ticksPerQuarter(timing),
     bar, mode: pattern.mode, measures, groups, fifths: keyFifths(tonic, pattern.mode), root,

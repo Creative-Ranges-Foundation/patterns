@@ -1,11 +1,10 @@
 import React, { useRef, useState } from 'react'
 import { BookOpen, ChevronRight, X } from 'lucide-react'
-import { pilot, catalogue, catalogueAliases, kit, wave2, wave3, wave4, wave5, wave6 } from '../catalogue/index.js'
-import { generate } from '../src/index.js'
+import { pilot, catalogue, catalogueAliases, kit, wave2, wave3, wave4, wave5, wave6, wave7, wave1 } from '../catalogue/index.js'
 import { preset, pretty } from './model.js'
 import './pilot.css'
 
-const categories = {
+export const categories = {
   P01: 'Arpeggios',
   P02: 'Broken chords',
   P03: 'Scale sequences',
@@ -25,10 +24,10 @@ const categories = {
   P23: 'Rudiments',
 }
 const examples = catalogue.map((row) => {
-  const score = generate(row.document)
   const aliasNames = catalogueAliases.filter(alias => alias.target === row.id).flatMap(alias => [alias.id, alias.name])
-  return { ...row, aliasNames, focus: score.focusChords, contains: score.occurrences.map((o) => o.chord) }
+  return { ...row, aliasNames }
 })
+const counts = Object.fromEntries(Object.keys(categories).map(id => [id, examples.filter(row => row.id.startsWith(id)).length]))
 const chords = [...new Set(examples.flatMap((row) => row.contains))].sort()
 export function Pilot({ select }) {
   const dialog = useRef(null)
@@ -36,11 +35,11 @@ export function Pilot({ select }) {
   const [query, setQuery] = useState('')
   const [chord, setChord] = useState('')
   const [scope, setScope] = useState('contains')
-  const collection = { pilot, wave2, wave3, wave4, wave5, wave6, kit, P23: wave5 }[family]
+  const collection = { pilot, wave1, wave2, wave3, wave4, wave5, wave6, wave7, kit }[family]
   const filtered = examples.filter(
     (row) =>
       (!family || (collection ? collection.some((p) => p.id === row.id)
-        : family === 'wave1' ? /^P0[1-6]-/.test(row.id) : row.id.startsWith(family))) &&
+        : row.id.startsWith(family))) &&
       (!chord || row[scope].includes(chord)) &&
       [row.id, row.name, row.level, row.document.exercise.title, ...row.aliases, ...row.aliasNames, ...row.instruments]
         .join(' ')
@@ -69,11 +68,12 @@ export function Pilot({ select }) {
               <option value="wave4">Wave 4</option>
               <option value="wave5">Wave 5</option>
               <option value="wave6">Wave 6</option>
+              <option value="wave7">Wave 7 · {wave7.length}</option>
               <option value="kit">Kit</option>
               <option value="pilot">Original pilot</option>
               {Object.entries(categories).map(([id, name]) => (
                 <option key={id} value={id}>
-                  {name}
+                  {name} · {counts[id]}
                 </option>
               ))}
             </select>
@@ -93,7 +93,7 @@ export function Pilot({ select }) {
             <input
               type="search"
               aria-label="Search patterns"
-              placeholder="Name, alias, level or instrument"
+              placeholder="Name, alias, ID or instrument"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
             />

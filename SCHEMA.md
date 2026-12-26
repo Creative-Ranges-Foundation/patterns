@@ -13,6 +13,7 @@ Each rule has a stable ledger ID. Keep the ID when changing the key, tempo or ex
 | scale | stack | Start on each degree once and stack zero-based offsets 0,2,4 or 0,2,4,6. Derive chord identities from the spelled intervals | [Diatonic triads](examples/triads.json) |
 | scale | sequence | Apply ordered zero-based offsets at each degree, or use `starts: "tonic-only"` to play the [five-note walk](examples/walk.json) once. This does not assert harmony | [Thirds](examples/thirds.json) |
 | rhythm | timed | Repeat a cell with per-step durations, rests, ties and accents | [Shuffle](examples/wave3/p22-015.json) |
+| tonic | score | Written scale-relative pitched parts | [Contrary motion](examples/wave7/p04-014.json) |
 | percussion | voices | Independent unpitched percussion lines | [Four limb coordination](examples/wave6/p23-054.json) |
 | rhythm | pulse | Repeat a grid of hit and rest steps on a reference pitch | [Rhythm cell](examples/rhythm.json) |
 
@@ -117,3 +118,13 @@ Each exercise supplies ID, title, bpm, meter and optional reverse. The voice len
 Results carry ordered voice names, an onset-sorted event list and bars with meter, optional beat groups, effective tempo and tick positions. Simultaneous strokes retain their voice order. Reversal mirrors each voice, reverses the bar and beat-group order, swaps tie and tuplet endpoints and inverts the tempo ratios at the mirrored barlines. An ornament on a tied attack follows the attack to the start of the reversed tie chain. Playback uses each bar's effective tempo and keeps grace strokes just before their parent stroke. MusicXML writes the voices on one five-line percussion staff. An inactive kit voice uses hidden rests when another voice plays during those rests. Native Tiles reports unpitched percussion voices as unsupported.
 
 The Wave 6 references list independent attacks by voice and bar. `168R>` is an accented right-hand attack at tick 168 in its bar. `2940~1260` indicates an attack beginning at tick 2940 and holding for 1260 ticks, which may extend into the next bar. Blank text means no attacks in that bar.
+
+## Scale-relative scores
+
+Use `input: "tonic"` and `operation: "score"` for a written passage with one or more parts. A part has a unique name, a G, F or C clef and ordered steps. Each step has a one-based group, a written value and either `tones` or `rest: true`. The matching group has a label and can have a chord with a degree root and a quality from the chord table. Group boundaries agree across parts. Groups and measures are independent.
+
+A tone uses the tonic's major-scale degree for its letter. Use `b3`, `#4`, `bb7`, `9`, `1'` or `1,` for altered, compound, raised or lowered degrees. `mode` sets the key signature. Changing `exercise.tonic` transposes the written intervals, using an enharmonic tonic if needed to stay within seven signature accidentals. An optional `range` gives inclusive MIDI limits. The engine can shift the entire passage by octaves to fit.
+
+Parts fill the same whole measures. An optional `exercise.pickup` lists note values that add up to the length of a short opening measure. Each step can use a whole through 32nd note, dotted half, quarter or eighth, triplets or swing. For other tuplets, supply the group, `tuplet: { count, inTimeOf, value }` and the same number of nested steps. The renderer places the tuplet in one measure.
+
+Use `tie: true` to continue into the next identical attack. Optional slur endpoints are `start`, `stop` and `stop-start`. Reversing mirrors the parts, measures and groups together and exchanges tie and slur endpoints. Text and articulation travel with the original note. Add `string` and `fret` for a guitar note, or matching arrays for simultaneous tones. Set `fretTonic` to the key and octave in which those frets were authored. Alternate keys recalculate the frets on the specified strings. The guide shows fret numbers by string.

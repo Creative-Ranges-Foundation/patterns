@@ -52,3 +52,7 @@ E020–E099 are listed with the corresponding pattern IDs in the [generated refe
 [E253–E300](LEDGER.md#wave-6) cover the remaining rhythm, sticking and kit exercises. The [references](catalogue/wave6.json) record bar-relative onsets on the 840-tick grid, hands where assigned, accents and selected held durations. Each entry belongs to one voice. Empty bars in a reference have no new attacks.
 
 Try E254 for five even taps to a beat, E282 for five right-hand taps over four left-hand beats, and E287 for the tempo change. Try E298 with the two feet first before adding ride and snare. For E300, balance the paradiddle accents against the kick and check that the hi-hat foot and the snare can land together. Forward and reverse use the same exercise IDs. Aliases point to the existing exercise.
+
+## Wave 7
+
+[E301–E414](LEDGER.md#wave-7) cover 114 pitched examples in ten families. The [reference pitches, frets and durations](catalogue/wave7.json) use the written starting key. Eleven [aliases](catalogue/wave7-aliases.json) reuse existing exercises. The twelve-bar walk is a single forward and reverse exercise. Guitar boxes carry string and fret positions. Teacher review is pending.

@@ -26,7 +26,7 @@ import '@fontsource-variable/space-grotesk'
 import 'pepperscore/style.css'
 import 'crftiles/style.css'
 import './style.css'
-import { Pilot, TeachingNote } from './Pilot.jsx'
+import { categories, Pilot, TeachingNote } from './Pilot.jsx'
 import {
   entries,
   preset,
@@ -48,13 +48,20 @@ const percussionEngrave = { ...engrave, barsPerLine: 1 }
 const verovioBaseUrl = new URL('verovio/', location.href).href
 const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
 
-function Field({ label, value, options, onChange }) {
+const patternOptions = Object.entries(categories).map(([id, name]) =>
+  [name, Object.entries(entries).filter(([, row]) => row.id.startsWith(id)).map(([slug]) => [slug, patterns[slug]])])
+
+function Field({ label, value, options, groups, onChange }) {
   return (
     <label className="field">
       {label}
       <span>
         <select value={value} onChange={(e) => onChange(e.target.value)}>
-          {Object.entries(options).map(([id, text]) => (
+          {groups ? groups.map(([name, entries]) => (
+            <optgroup key={name} label={name}>
+              {entries.map(([id, text]) => <option key={id} value={id}>{text}</option>)}
+            </optgroup>
+          )) : Object.entries(options).map(([id, text]) => (
             <option key={id} value={id}>
               {text}
             </option>
@@ -118,8 +125,10 @@ function Export({ result }) {
 }
 
 function Preview({ result, player }) {
-  const [failure, setFailure] = useState('')
+  const [failed, setFailed] = useState(null)
+  const [renderedXml, setRenderedXml] = useState(null)
   const { xml, reason } = result
+  const failure = failed?.result === result ? failed.viewer : ''
   const sheet = result.sheet ?? result.preview
   const sticking = ['snare', 'percussion'].includes(result.score.instrument)
   const guide = sticking || (result.score.parts && !sheet)
@@ -137,7 +146,7 @@ function Preview({ result, player }) {
   }, [event, sheet])
   return (
     <div className="panes">
-      <section className="panel">
+      <section className="panel" aria-busy={renderedXml !== xml && failure !== 'score'}>
         <h2>
           <Music2 />
           PepperScore <small>Notation</small>
@@ -154,7 +163,8 @@ function Preview({ result, player }) {
               audio={false}
               settings={sticking ? percussionEngrave : engrave}
               verovioBaseUrl={verovioBaseUrl}
-              onError={() => setFailure('score')}
+              onRender={() => setRenderedXml(xml)}
+              onError={() => setFailed({ result, viewer: 'score' })}
             />
           )}
         </Suspense>
@@ -183,7 +193,7 @@ function Preview({ result, player }) {
                 mode="static"
                 chrome="none"
                 tileSize={result.input.pattern.id === 'P06-001' ? 108 : 96}
-                onError={() => setFailure('tiles')}
+                onError={() => setFailed({ result, viewer: 'tiles' })}
               />
             )}
           </Suspense>
@@ -278,18 +288,18 @@ function App() {
         </div>
         {unknown && <p className="notice" role="status">Pattern not found. Showing Diatonic triads.</p>}
         <section aria-label="Exercise settings" className="settings">
-          {field('Pattern', 'pattern', patterns)}
+          <Field label="Pattern" value={s.pattern} groups={patternOptions} onChange={value => choose('pattern', value)} />
           {!options.sticking && field(
             options.chord || options.pulse ? 'Root' : 'Key',
             'key',
             Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
           )}
-          {options.sticking || options.progression || options.pulse || options.tonic
+          {options.sticking || options.progression || options.pitchedScore || options.pulse || options.tonic
             ? null
             : options.chord
               ? field('Chord', 'chord', options.quality)
               : field('Scale', 'scale', options.scale)}
-          {!options.progression && !options.sticking && field('Rhythm', 'rhythm', options.rhythm)}
+          {!options.progression && !options.pitchedScore && !options.sticking && field('Rhythm', 'rhythm', options.rhythm)}
           {options.stack && (
             <Field
               label="Texture"
@@ -384,6 +394,7 @@ function App() {
                     : result.score.parts ? groupSummary(result.score, g) : events
                     .flatMap((e) => (e.pitches.length ? e.pitches.map((n) => pretty(n.name)) : ['–']))
                     .join(' ')
+                  const groupName = result.score.groups?.find(group => group.group === g)?.label
                   const label = options.percussion ? 'Bar ' : options.sticking ? 'Figure ' : 'Group '
                   return (
                     <button
@@ -392,7 +403,7 @@ function App() {
                       onClick={() => player.play(g)}
                       title={'Play ' + label.toLowerCase() + g}
                     >
-                      <strong>{harmony ? pretty(harmony.symbol) : label + g}</strong>
+                      <strong>{harmony ? pretty(harmony.symbol) : groupName ?? label + g}</strong>
                       <span>{notes}</span>
                     </button>
                   )
@@ -404,7 +415,7 @@ function App() {
               />
             </section>
             {player.error && <p role="alert">{player.error}</p>}
-            <Preview key={JSON.stringify(s)} result={result} player={player} />
+            <Preview result={result} player={player} />
           </>
         )}
       </main>

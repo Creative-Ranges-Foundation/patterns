@@ -2,14 +2,78 @@
   "version": 1,
   "pattern": {
     "id": "P04-011",
-    "input": "scale",
-    "operation": "sequence",
-    "starts": "each-degree-once",
-    "offsets": [
-      0,
-      2
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
     ],
-    "overflow": "continue-up"
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1",
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "2",
+              "4"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "4",
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5",
+              "7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "7",
+              "9"
+            ]
+          }
+        ]
+      }
+    ]
   },
   "exercise": {
     "id": "E325",
@@ -19,9 +83,6 @@
       7,
       4
     ],
-    "tonic": "C4",
-    "scale": "major",
-    "duration": "quarter",
-    "texture": "block"
+    "tonic": "C4"
   }
 }
