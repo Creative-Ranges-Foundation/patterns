@@ -132,11 +132,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E409",
-    "title": "Chromatic · Alternating approaches",
+    "title": "Chromatic alternating approaches",
     "bpm": 66,
     "meter": [
       4,

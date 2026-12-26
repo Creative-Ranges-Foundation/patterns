@@ -40,7 +40,7 @@
             "group": 1,
             "value": "quarter",
             "tones": [
-              "bb7"
+              "6"
             ]
           },
           {
@@ -52,11 +52,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E339",
-    "title": "Interval study · Minor third cycle",
+    "title": "Minor third cycle",
     "bpm": 66,
     "meter": [
       5,

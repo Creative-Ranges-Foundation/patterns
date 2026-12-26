@@ -142,11 +142,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E354",
-    "title": "Triads · Chromatic ascent",
+    "title": "Triads in chromatic ascent",
     "bpm": 66,
     "meter": [
       4,

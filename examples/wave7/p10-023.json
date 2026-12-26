@@ -77,11 +77,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E407",
-    "title": "Chromatic · Approach chord tones",
+    "title": "Chromatic approach chord tones",
     "bpm": 66,
     "meter": [
       4,

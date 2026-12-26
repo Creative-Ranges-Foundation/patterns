@@ -80,6 +80,27 @@ function register(root, pattern) {
   return transpose(root, octave * 7, octave * 12)
 }
 
+function simplePitch(pitch) {
+  if (Math.abs(pitch.alter) < 2) return pitch
+  const candidate = parsePitch(pitchClasses[pitch.midi % 12] + pitch.octave)
+  return transpose(candidate, (pitch.midi - candidate.midi) / 12 * 7, pitch.midi - candidate.midi)
+}
+
+function simpleStack(pitches) {
+  if (pitches.length === 1 || pitches.every(pitch => Math.abs(pitch.alter) < 2))
+    return pitches.map(simplePitch)
+  // Move a whole voicing to an enharmonic root when that keeps its intervals intact.
+  for (const shift of [-1, 1]) {
+    try {
+      const stack = pitches.map(pitch => transpose(pitch, shift, 0))
+      if (stack.every(pitch => Math.abs(pitch.alter) < 2)) return stack
+    } catch (error) {
+      if (!(error instanceof RangeError)) throw error
+    }
+  }
+  return pitches.map(simplePitch)
+}
+
 function pitchesFor(step, root, source) {
   if (step.rest) return []
   const at = (value, i) => Array.isArray(value) ? value[i] : value
@@ -99,12 +120,13 @@ function pitchesFor(step, root, source) {
   return pitches
 }
 
-function lineEvents(line, timing, root, source) {
+function lineEvents(line, timing, root, source, simple) {
   let onset = 0
   let continuation
   let slur = false
   const events = line.flatMap(({ steps, ratio }, id) => steps.map((step, i) => {
-    const pitches = pitchesFor(step, root, source)
+    const written = pitchesFor(step, root, source)
+    const pitches = simple ? simpleStack(written) : written
     const { value, group, rest, accent, tie, articulation, text } = step
     const duration = durationOf(step, timing, ratio)
     if (continuation && (!pitches.length || pitches.map(p => p.pitch).join() !== continuation ||
@@ -159,7 +181,7 @@ export function generateScore(pattern, exercise) {
   const lines = pattern.parts.map(part => cells(part.steps))
   const timing = resolution(lines, pickup)
   const parts = pattern.parts.map(({ name, clef }, i) => ({
-    name, clef, events: lineEvents(lines[i], timing, root, source),
+    name, clef, events: lineEvents(lines[i], timing, root, source, pattern.spelling === 'simple'),
   }))
   if (new Set(parts.map(part => part.name)).size !== parts.length) throw new Error('Duplicate score part name')
   const starts = boundaries(parts[0].events, pattern.groups)
@@ -185,9 +207,11 @@ export function generateScore(pattern, exercise) {
         throw new Error('Score note or tuplet crosses a barline')
     }
   }
+  const spell = pattern.spelling === 'simple' ? simplePitch : pitch => pitch
+  const degree = token => spell(transpose(root, ...degreeOffset(token)))
   let groups = pattern.groups.map(({ label, chord }, i) => ({
     group: i + 1, onset: starts[i], duration: starts[i + 1] - starts[i], label,
-    ...(chord && { harmony: harmony(transpose(root, ...degreeOffset(chord.root)), chord.quality) }),
+    ...(chord && { harmony: harmony(degree(chord.root), chord.quality, chord.bass && degree(chord.bass)) }),
   }))
   if (exercise.reverse) {
     groups = groups.toReversed().map(group => ({ ...group, onset: total - end(group) }))

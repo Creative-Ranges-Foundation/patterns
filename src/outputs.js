@@ -6,7 +6,7 @@ function escape(text) {
   return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 }
 
-function harmonyXML({ root, kind }) {
+function harmonyXML({ root, kind, bass }) {
   const alter = root.alter ? `<root-alter>${root.alter}</root-alter>` : ''
   const [base, degree, change] = {
     'augmented-major-seventh': ['augmented', 7, 0],
@@ -26,6 +26,10 @@ function harmonyXML({ root, kind }) {
     'dominant-sharp-eleventh': ['dominant', 11, 1],
   }[kind] ?? [kind]
   let content = `<kind>${base}</kind>`
+  if (bass) {
+    const bassAlter = bass.alter ? `<bass-alter>${bass.alter}</bass-alter>` : ''
+    content += `<bass><bass-step>${bass.step}</bass-step>${bassAlter}</bass>`
+  }
   if (degree)
     content += `<degree><degree-value>${degree}</degree-value><degree-alter>${change}</degree-alter><degree-type>${degree === 5 ? 'alter' : 'add'}</degree-type></degree>`
   return `<harmony><root><root-step>${root.step}</root-step>${alter}</root>${content}</harmony>`
@@ -282,7 +286,7 @@ function partsXML(score) {
   const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name))
     : measures ? parts : [...parts].reverse() // The upper voice comes first so its rests sit above the thumb.
   const clefs = (separate ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
-    `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${piano || measures ? '' : '<clef-octave-change>-1</clef-octave-change>'}</clef>`,
+    `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${grandStaff || piano || (measures && instrument !== 'guitar') ? '' : '<clef-octave-change>-1</clef-octave-change>'}</clef>`,
   ).join('')
   const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar' }[instrument] ?? 'Study'
   const lines = [

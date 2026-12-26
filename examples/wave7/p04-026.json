@@ -117,11 +117,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E340",
-    "title": "Interval study · Fourth cycle",
+    "title": "Fourth cycle",
     "bpm": 66,
     "meter": [
       4,

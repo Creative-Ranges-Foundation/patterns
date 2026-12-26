@@ -7,7 +7,10 @@
     "mode": "major",
     "groups": [
       {
-        "label": "Study"
+        "label": "First bar"
+      },
+      {
+        "label": "Second bar"
       }
     ],
     "parts": [
@@ -43,7 +46,7 @@
             ]
           },
           {
-            "group": 1,
+            "group": 2,
             "value": "quarter",
             "tones": [
               "#4",
@@ -52,24 +55,30 @@
             ]
           },
           {
-            "group": 1,
+            "group": 2,
             "value": "quarter",
             "tones": [
-              "#5",
-              "#7",
-              "#9"
+              "b6",
+              "8",
+              "b10"
             ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "rest": true
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E352",
-    "title": "Triads · Parallel major",
+    "title": "Parallel major triads",
     "bpm": 66,
     "meter": [
-      5,
+      3,
       4
     ],
     "tonic": "C4"

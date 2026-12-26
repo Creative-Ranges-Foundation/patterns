@@ -79,8 +79,8 @@ export function transpose(root, steps, semitones) {
   return note((index % 7 + 7) % 7, root.octave + Math.floor(index / 7), root.midi + semitones)
 }
 
-export function harmony(root, kind) {
-  return { root, kind, symbol: root.name + chords[kind][0] }
+export function harmony(root, kind, bass) {
+  return { root, kind, ...(bass && { bass }), symbol: root.name + chords[kind][0] + (bass ? "/" + bass.name : "") }
 }
 
 function analyseStack(notes) {

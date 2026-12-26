@@ -30,8 +30,8 @@
             "group": 1,
             "value": "quarter",
             "tones": [
-              "#1",
-              "#3"
+              "b2",
+              "4"
             ]
           },
           {
@@ -73,11 +73,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E337",
-    "title": "Interval study · Fixed chromatic intervals",
+    "title": "Fixed chromatic intervals",
     "bpm": 66,
     "meter": [
       4,

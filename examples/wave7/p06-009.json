@@ -7,7 +7,10 @@
     "mode": "minor",
     "groups": [
       {
-        "label": "Study"
+        "label": "First bar"
+      },
+      {
+        "label": "Second bar"
       }
     ],
     "parts": [
@@ -43,7 +46,7 @@
             ]
           },
           {
-            "group": 1,
+            "group": 2,
             "value": "quarter",
             "tones": [
               "#4",
@@ -52,24 +55,30 @@
             ]
           },
           {
-            "group": 1,
+            "group": 2,
             "value": "quarter",
             "tones": [
               "#5",
               "7",
               "#9"
             ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "rest": true
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E353",
-    "title": "Triads · Parallel minor",
+    "title": "Parallel minor triads",
     "bpm": 66,
     "meter": [
-      5,
+      3,
       4
     ],
     "tonic": "C4"

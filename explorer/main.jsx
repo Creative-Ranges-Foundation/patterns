@@ -44,6 +44,7 @@ import { usePlayback } from './playback.js'
 const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.PepperScore })))
 const CrfTiles = lazy(() => import('crftiles').then((m) => ({ default: m.CrfTiles })))
 const engrave = { barsPerLine: 4, chordSymbols: true, noteNames: false }
+const pitchedEngrave = { ...engrave, barsPerLine: 2 }
 const percussionEngrave = { ...engrave, barsPerLine: 1 }
 const verovioBaseUrl = new URL('verovio/', location.href).href
 const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
@@ -161,7 +162,7 @@ function Preview({ result, player }) {
               chrome="none"
               persist={false}
               audio={false}
-              settings={sticking ? percussionEngrave : engrave}
+              settings={sticking ? percussionEngrave : score.measures ? pitchedEngrave : engrave}
               verovioBaseUrl={verovioBaseUrl}
               onRender={() => setRenderedXml(xml)}
               onError={() => setFailed({ result, viewer: 'score' })}

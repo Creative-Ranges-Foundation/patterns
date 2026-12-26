@@ -155,11 +155,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E406",
-    "title": "Chromatic · Expansion and contraction",
+    "title": "Chromatic expansion and contraction",
     "bpm": 66,
     "meter": [
       4,

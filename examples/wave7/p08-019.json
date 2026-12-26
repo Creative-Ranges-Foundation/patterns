@@ -7,10 +7,10 @@
     "mode": "major",
     "groups": [
       {
-        "label": "Phrase 1"
+        "label": "Fourth pairs"
       },
       {
-        "label": "Phrase 2"
+        "label": "Tonic"
       }
     ],
     "parts": [
@@ -18,20 +18,6 @@
         "name": "line",
         "clef": "G",
         "steps": [
-          {
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "1"
-            ]
-          },
-          {
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "4"
-            ]
-          },
           {
             "group": 1,
             "value": "eighth",
@@ -75,14 +61,14 @@
             ]
           },
           {
-            "group": 2,
+            "group": 1,
             "value": "eighth",
             "tones": [
               "6"
             ]
           },
           {
-            "group": 2,
+            "group": 1,
             "value": "eighth",
             "tones": [
               "9"
@@ -90,9 +76,9 @@
           },
           {
             "group": 2,
-            "value": "dotted-half",
+            "value": "whole",
             "tones": [
-              "1"
+              "8"
             ]
           }
         ]
@@ -101,7 +87,7 @@
   },
   "exercise": {
     "id": "E376",
-    "title": "Pentatonic · Fourths",
+    "title": "Fourths pentatonic study",
     "bpm": 66,
     "meter": [
       4,

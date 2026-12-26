@@ -77,28 +77,28 @@
             "group": 2,
             "value": "quarter",
             "tones": [
-              "#1"
+              "b2"
             ]
           },
           {
             "group": 3,
             "value": "quarter",
             "tones": [
-              "#5"
+              "b6"
             ]
           },
           {
             "group": 3,
             "value": "quarter",
             "tones": [
-              "#2"
+              "b3"
             ]
           },
           {
             "group": 3,
             "value": "quarter",
             "tones": [
-              "#6"
+              "b7"
             ]
           },
           {
@@ -117,11 +117,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E341",
-    "title": "Interval study · Fifth cycle",
+    "title": "Fifth cycle",
     "bpm": 66,
     "meter": [
       4,

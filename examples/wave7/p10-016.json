@@ -138,11 +138,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E400",
-    "title": "Chromatic · Sixths",
+    "title": "Chromatic sixths",
     "bpm": 66,
     "meter": [
       2,

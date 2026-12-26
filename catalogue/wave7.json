@@ -3,14 +3,14 @@
     "id": "P01-026",
     "slug": "p01-026",
     "example": "wave7/p01-026",
-    "name": "Arpeggio · Dominant ninth",
+    "name": "Dominant ninth arpeggio",
     "aliases": [
       "Dominant ninth"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the ninth against the lifted dominant seventh.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Hear the minor seventh lead into the ninth and let the top D ring.",
     "instruments": [
       "piano",
       "keyboard"
@@ -40,14 +40,14 @@
     "id": "P01-027",
     "slug": "p01-027",
     "example": "wave7/p01-027",
-    "name": "Arpeggio · Minor ninth",
+    "name": "Minor ninth arpeggio",
     "aliases": [
       "Minor ninth"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the natural ninth above a minor seventh.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Give E-flat and B-flat equal weight before you settle on D.",
     "instruments": [
       "piano",
       "keyboard"
@@ -77,14 +77,14 @@
     "id": "P01-028",
     "slug": "p01-028",
     "example": "wave7/p01-028",
-    "name": "Arpeggio · Minor major ninth",
+    "name": "Minor major ninth arpeggio",
     "aliases": [
       "Minor major ninth"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the major seventh inside the minor sound.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Listen for B natural directly below the top D against the minor triad.",
     "instruments": [
       "piano",
       "keyboard"
@@ -114,14 +114,14 @@
     "id": "P01-029",
     "slug": "p01-029",
     "example": "wave7/p01-029",
-    "name": "Arpeggio · Dominant eleventh",
+    "name": "Dominant eleventh arpeggio",
     "aliases": [
       "Dominant eleventh"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the fourth rubbing against the major third.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Play E and F clearly enough to hear the tension across the octaves.",
     "instruments": [
       "piano",
       "keyboard"
@@ -152,14 +152,14 @@
     "id": "P01-030",
     "slug": "p01-030",
     "example": "wave7/p01-030",
-    "name": "Arpeggio · Minor eleventh",
+    "name": "Minor eleventh arpeggio",
     "aliases": [
       "Minor eleventh"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the eleventh above the minor third.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Follow the minor seventh through D to F and sustain the eleventh.",
     "instruments": [
       "piano",
       "keyboard"
@@ -190,14 +190,14 @@
     "id": "P01-031",
     "slug": "p01-031",
     "example": "wave7/p01-031",
-    "name": "Arpeggio · Major 7#11",
+    "name": "Major 7#11 arpeggio",
     "aliases": [
       "Major 7#11"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the raised fourth on a major seventh chord.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Hear how the top F-sharp brightens the major seventh underneath.",
     "instruments": [
       "piano",
       "keyboard"
@@ -227,14 +227,14 @@
     "id": "P01-032",
     "slug": "p01-032",
     "example": "wave7/p01-032",
-    "name": "Arpeggio · Major thirteenth",
+    "name": "Major thirteenth arpeggio",
     "aliases": [
       "Major thirteenth"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the gap from ninth to thirteenth.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Give the upper D and A direction without inserting F between them.",
     "instruments": [
       "piano",
       "keyboard"
@@ -265,14 +265,14 @@
     "id": "P01-033",
     "slug": "p01-033",
     "example": "wave7/p01-033",
-    "name": "Arpeggio · Dominant thirteenth",
+    "name": "Dominant thirteenth arpeggio",
     "aliases": [
       "Dominant thirteenth"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the thirteenth over a lowered seventh.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Keep B-flat audible as you move through D to the top A.",
     "instruments": [
       "piano",
       "keyboard"
@@ -303,14 +303,14 @@
     "id": "P01-034",
     "slug": "p01-034",
     "example": "wave7/p01-034",
-    "name": "Arpeggio · Minor thirteenth",
+    "name": "Minor thirteenth arpeggio",
     "aliases": [
       "Minor thirteenth"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the natural thirteenth over a minor chord.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Play D, F and A as a single rising gesture above B-flat.",
     "instruments": [
       "piano",
       "keyboard"
@@ -342,14 +342,14 @@
     "id": "P01-035",
     "slug": "p01-035",
     "example": "wave7/p01-035",
-    "name": "Arpeggio · Dominant 7b9",
+    "name": "Dominant 7b9 arpeggio",
     "aliases": [
       "Dominant 7b9"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the lowered ninth a semitone above the root class.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Lean into the D-flat and listen to its half-step tension against C.",
     "instruments": [
       "piano",
       "keyboard"
@@ -379,14 +379,14 @@
     "id": "P01-036",
     "slug": "p01-036",
     "example": "wave7/p01-036",
-    "name": "Arpeggio · Dominant 7#9",
+    "name": "Dominant 7#9 arpeggio",
     "aliases": [
       "Dominant 7#9"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the raised ninth next to the major third.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Keep E natural clear low in the chord so the upper D-sharp sounds as a separate tension.",
     "instruments": [
       "piano",
       "keyboard"
@@ -416,14 +416,14 @@
     "id": "P01-037",
     "slug": "p01-037",
     "example": "wave7/p01-037",
-    "name": "Arpeggio · Dominant 7b13",
+    "name": "Dominant 7b13 arpeggio",
     "aliases": [
       "Dominant 7b13"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the lowered thirteenth against the fifth.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Sing the top A-flat first, then find it above the dominant seventh.",
     "instruments": [
       "piano",
       "keyboard"
@@ -453,14 +453,14 @@
     "id": "P01-038",
     "slug": "p01-038",
     "example": "wave7/p01-038",
-    "name": "Arpeggio · Dominant 7#11",
+    "name": "Dominant 7#11 arpeggio",
     "aliases": [
       "Dominant 7#11"
     ],
     "level": "Advanced",
     "prerequisite": "Play a root-position triad evenly.",
     "objective": "Hear the raised fourth above the dominant seventh.",
-    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruction": "Listen for the tritone between C and the top F-sharp after the B-flat.",
     "instruments": [
       "piano",
       "keyboard"
@@ -490,7 +490,7 @@
     "id": "P01-039",
     "slug": "p01-039",
     "example": "wave7/p01-039",
-    "name": "Arpeggio · Continuous inversions",
+    "name": "Continuous inversions arpeggio",
     "aliases": [
       "Continuous inversions"
     ],
@@ -543,7 +543,7 @@
     "id": "P01-040",
     "slug": "p01-040",
     "example": "wave7/p01-040",
-    "name": "Arpeggio · Open position",
+    "name": "Open position arpeggio",
     "aliases": [
       "Open position"
     ],
@@ -573,7 +573,7 @@
     "id": "P01-041",
     "slug": "p01-041",
     "example": "wave7/p01-041",
-    "name": "Arpeggio · Spread triads",
+    "name": "Spread triads arpeggio",
     "aliases": [
       "Spread triads"
     ],
@@ -626,7 +626,7 @@
     "id": "P01-042",
     "slug": "p01-042",
     "example": "wave7/p01-042",
-    "name": "Arpeggio · Diatonic arpeggios through a key",
+    "name": "Diatonic arpeggios through a key",
     "aliases": [
       "Diatonic arpeggios through a key"
     ],
@@ -704,7 +704,7 @@
     "id": "P02-014",
     "slug": "p02-014",
     "example": "wave7/p02-014",
-    "name": "Broken chord · Alternating root",
+    "name": "Alternating root broken chord",
     "aliases": [
       "Alternating root"
     ],
@@ -734,7 +734,7 @@
     "id": "P02-015",
     "slug": "p02-015",
     "example": "wave7/p02-015",
-    "name": "Broken chord · Alternating octave",
+    "name": "Alternating octave broken chord",
     "aliases": [
       "Alternating octave"
     ],
@@ -764,7 +764,7 @@
     "id": "P02-017",
     "slug": "p02-017",
     "example": "wave7/p02-017",
-    "name": "Broken chord · Alternating seventh",
+    "name": "Alternating seventh broken chord",
     "aliases": [
       "Alternating seventh"
     ],
@@ -794,7 +794,7 @@
     "id": "P03-021",
     "slug": "p03-021",
     "example": "wave7/p03-021",
-    "name": "Scale cell · Expanding",
+    "name": "Expanding scale cells",
     "aliases": [
       "Expanding"
     ],
@@ -840,7 +840,7 @@
     "id": "P03-022",
     "slug": "p03-022",
     "example": "wave7/p03-022",
-    "name": "Scale cell · Contracting",
+    "name": "Contracting scale cells",
     "aliases": [
       "Contracting"
     ],
@@ -863,20 +863,21 @@
               "6:D4",
               "6:E4",
               "6:F4",
-              "18:G4"
+              "24:G4"
             ],
             [
               "6:C4",
               "6:D4",
               "6:E4",
               "6:F4",
-              "18:-"
+              "24:-"
             ],
             [
               "6:C4",
               "6:D4",
               "6:E4",
-              "24:-"
+              "24:-",
+              "6:-"
             ]
           ]
         }
@@ -888,7 +889,7 @@
     "id": "P03-023",
     "slug": "p03-023",
     "example": "wave7/p03-023",
-    "name": "Scale cell · Displaced triples",
+    "name": "Displaced triples scale cells",
     "aliases": [
       "Displaced triples"
     ],
@@ -934,7 +935,7 @@
     "id": "P03-024",
     "slug": "p03-024",
     "example": "wave7/p03-024",
-    "name": "Scale cell · Displaced fours",
+    "name": "Displaced fours scale cells",
     "aliases": [
       "Displaced fours"
     ],
@@ -980,7 +981,7 @@
     "id": "P04-011",
     "slug": "p04-011",
     "example": "wave7/p04-011",
-    "name": "Interval study · Harmonic intervals",
+    "name": "Harmonic intervals",
     "aliases": [
       "Harmonic intervals"
     ],
@@ -1002,10 +1003,13 @@
               "12:C4+E4",
               "12:D4+F4",
               "12:E4+G4",
-              "12:F4+A4",
+              "12:F4+A4"
+            ],
+            [
               "12:G4+B4",
               "12:A4+C5",
-              "12:B4+D5"
+              "12:B4+D5",
+              "12:-"
             ]
           ]
         }
@@ -1017,7 +1021,7 @@
     "id": "P04-012",
     "slug": "p04-012",
     "example": "wave7/p04-012",
-    "name": "Interval study · Compound intervals",
+    "name": "Compound intervals",
     "aliases": [
       "Compound intervals"
     ],
@@ -1039,10 +1043,13 @@
               "12:C4+E5",
               "12:D4+F5",
               "12:E4+G5",
-              "12:F4+A5",
+              "12:F4+A5"
+            ],
+            [
               "12:G4+B5",
               "12:A4+C6",
-              "12:B4+D6"
+              "12:B4+D6",
+              "12:-"
             ]
           ]
         }
@@ -1054,7 +1061,7 @@
     "id": "P04-013",
     "slug": "p04-013",
     "example": "wave7/p04-013",
-    "name": "Interval study · Parallel motion",
+    "name": "Parallel motion",
     "aliases": [
       "Parallel motion"
     ],
@@ -1111,7 +1118,7 @@
     "id": "P04-014",
     "slug": "p04-014",
     "example": "wave7/p04-014",
-    "name": "Interval study · Contrary motion",
+    "name": "Contrary motion",
     "aliases": [
       "Contrary motion"
     ],
@@ -1168,7 +1175,7 @@
     "id": "P04-015",
     "slug": "p04-015",
     "example": "wave7/p04-015",
-    "name": "Interval study · Expanding",
+    "name": "Expanding intervals",
     "aliases": [
       "Expanding"
     ],
@@ -1224,7 +1231,7 @@
     "id": "P04-016",
     "slug": "p04-016",
     "example": "wave7/p04-016",
-    "name": "Interval study · Contracting",
+    "name": "Contracting intervals",
     "aliases": [
       "Contracting"
     ],
@@ -1280,7 +1287,7 @@
     "id": "P04-017",
     "slug": "p04-017",
     "example": "wave7/p04-017",
-    "name": "Interval study · Thirds and fourths",
+    "name": "Thirds and fourths",
     "aliases": [
       "Thirds and fourths"
     ],
@@ -1336,7 +1343,7 @@
     "id": "P04-018",
     "slug": "p04-018",
     "example": "wave7/p04-018",
-    "name": "Interval study · Thirds and fifths",
+    "name": "Thirds and fifths",
     "aliases": [
       "Thirds and fifths"
     ],
@@ -1392,7 +1399,7 @@
     "id": "P04-019",
     "slug": "p04-019",
     "example": "wave7/p04-019",
-    "name": "Interval study · Fourths and fifths",
+    "name": "Fourths and fifths",
     "aliases": [
       "Fourths and fifths"
     ],
@@ -1448,7 +1455,7 @@
     "id": "P04-020",
     "slug": "p04-020",
     "example": "wave7/p04-020",
-    "name": "Interval study · Seconds and thirds",
+    "name": "Seconds and thirds",
     "aliases": [
       "Seconds and thirds"
     ],
@@ -1504,7 +1511,7 @@
     "id": "P04-021",
     "slug": "p04-021",
     "example": "wave7/p04-021",
-    "name": "Interval study · Interval chains",
+    "name": "Interval chains",
     "aliases": [
       "Interval chains"
     ],
@@ -1553,7 +1560,7 @@
     "id": "P04-022",
     "slug": "p04-022",
     "example": "wave7/p04-022",
-    "name": "Interval study · Inversion pairs",
+    "name": "Inversion pairs",
     "aliases": [
       "Inversion pairs"
     ],
@@ -1617,7 +1624,7 @@
     "id": "P04-023",
     "slug": "p04-023",
     "example": "wave7/p04-023",
-    "name": "Interval study · Fixed chromatic intervals",
+    "name": "Fixed chromatic intervals",
     "aliases": [
       "Fixed chromatic intervals"
     ],
@@ -1637,7 +1644,7 @@
           "bars": [
             [
               "12:C4+E4",
-              "12:C#4+E#4",
+              "12:Db4+F4",
               "12:D4+F#4",
               "12:Eb4+G4"
             ],
@@ -1656,7 +1663,7 @@
     "id": "P04-024",
     "slug": "p04-024",
     "example": "wave7/p04-024",
-    "name": "Interval study · Major third cycle",
+    "name": "Major third cycle",
     "aliases": [
       "Major third cycle"
     ],
@@ -1684,7 +1691,7 @@
     "id": "P04-025",
     "slug": "p04-025",
     "example": "wave7/p04-025",
-    "name": "Interval study · Minor third cycle",
+    "name": "Minor third cycle",
     "aliases": [
       "Minor third cycle"
     ],
@@ -1706,7 +1713,7 @@
               "12:C4",
               "12:Eb4",
               "12:Gb4",
-              "12:Bbb4",
+              "12:A4",
               "12:C5"
             ]
           ]
@@ -1719,7 +1726,7 @@
     "id": "P04-026",
     "slug": "p04-026",
     "example": "wave7/p04-026",
-    "name": "Interval study · Fourth cycle",
+    "name": "Fourth cycle",
     "aliases": [
       "Fourth cycle"
     ],
@@ -1768,7 +1775,7 @@
     "id": "P04-027",
     "slug": "p04-027",
     "example": "wave7/p04-027",
-    "name": "Interval study · Fifth cycle",
+    "name": "Fifth cycle",
     "aliases": [
       "Fifth cycle"
     ],
@@ -1796,12 +1803,12 @@
               "12:E4",
               "12:B4",
               "12:F#4",
-              "12:C#4"
+              "12:Db4"
             ],
             [
-              "12:G#4",
-              "12:D#4",
-              "12:A#4",
+              "12:Ab4",
+              "12:Eb4",
+              "12:Bb4",
               "12:F4"
             ],
             [
@@ -1817,7 +1824,7 @@
     "id": "P04-028",
     "slug": "p04-028",
     "example": "wave7/p04-028",
-    "name": "Interval study · Tritone cycle",
+    "name": "Tritone cycle",
     "aliases": [
       "Tritone cycle"
     ],
@@ -1844,7 +1851,7 @@
     "id": "P05-013",
     "slug": "p05-013",
     "example": "wave7/p05-013",
-    "name": "Five-finger study · Middle anchor",
+    "name": "Middle anchor five-finger study",
     "aliases": [
       "Middle anchor"
     ],
@@ -1876,7 +1883,7 @@
     "id": "P05-014",
     "slug": "p05-014",
     "example": "wave7/p05-014",
-    "name": "Five-finger study · Repeated pairs",
+    "name": "Repeated pairs five-finger study",
     "aliases": [
       "Repeated pairs"
     ],
@@ -1910,7 +1917,7 @@
     "id": "P05-015",
     "slug": "p05-015",
     "example": "wave7/p05-015",
-    "name": "Five-finger study · Repeated triples",
+    "name": "Repeated triples five-finger study",
     "aliases": [
       "Repeated triples"
     ],
@@ -1943,7 +1950,7 @@
     "id": "P05-016",
     "slug": "p05-016",
     "example": "wave7/p05-016",
-    "name": "Five-finger study · Outside in",
+    "name": "Outside in five-finger study",
     "aliases": [
       "Outside in"
     ],
@@ -1972,7 +1979,7 @@
     "id": "P05-017",
     "slug": "p05-017",
     "example": "wave7/p05-017",
-    "name": "Five-finger study · Inside out",
+    "name": "Inside out five-finger study",
     "aliases": [
       "Inside out"
     ],
@@ -2001,7 +2008,7 @@
     "id": "P05-018",
     "slug": "p05-018",
     "example": "wave7/p05-018",
-    "name": "Five-finger study · Pyramid",
+    "name": "Pyramid five-finger study",
     "aliases": [
       "Pyramid"
     ],
@@ -2062,7 +2069,7 @@
     "id": "P05-020",
     "slug": "p05-020",
     "example": "wave7/p05-020",
-    "name": "Five-finger study · Minor five-note",
+    "name": "Minor five-note study",
     "aliases": [
       "Minor five-note"
     ],
@@ -2095,7 +2102,7 @@
     "id": "P06-006",
     "slug": "p06-006",
     "example": "wave7/p06-006",
-    "name": "Triads · Inversion cycle",
+    "name": "Triads in inversion cycle",
     "aliases": [
       "Inversion cycle"
     ],
@@ -2135,7 +2142,7 @@
     "id": "P06-007",
     "slug": "p06-007",
     "example": "wave7/p06-007",
-    "name": "Triads · Closest inversion",
+    "name": "Triads in closest inversion",
     "aliases": [
       "Closest inversion"
     ],
@@ -2174,7 +2181,7 @@
     "id": "P06-008",
     "slug": "p06-008",
     "example": "wave7/p06-008",
-    "name": "Triads · Parallel major",
+    "name": "Parallel major triads",
     "aliases": [
       "Parallel major"
     ],
@@ -2195,9 +2202,12 @@
             [
               "12:C4+E4+G4",
               "12:D4+F#4+A4",
-              "12:E4+G#4+B4",
+              "12:E4+G#4+B4"
+            ],
+            [
               "12:F#4+A#4+C#5",
-              "12:G#4+B#4+D#5"
+              "12:Ab4+C5+Eb5",
+              "12:-"
             ]
           ]
         }
@@ -2209,7 +2219,7 @@
     "id": "P06-009",
     "slug": "p06-009",
     "example": "wave7/p06-009",
-    "name": "Triads · Parallel minor",
+    "name": "Parallel minor triads",
     "aliases": [
       "Parallel minor"
     ],
@@ -2230,9 +2240,12 @@
             [
               "12:C4+Eb4+G4",
               "12:D4+F4+A4",
-              "12:E4+G4+B4",
+              "12:E4+G4+B4"
+            ],
+            [
               "12:F#4+A4+C#5",
-              "12:G#4+B4+D#5"
+              "12:G#4+B4+D#5",
+              "12:-"
             ]
           ]
         }
@@ -2244,7 +2257,7 @@
     "id": "P06-010",
     "slug": "p06-010",
     "example": "wave7/p06-010",
-    "name": "Triads · Chromatic ascent",
+    "name": "Triads in chromatic ascent",
     "aliases": [
       "Chromatic ascent"
     ],
@@ -2293,7 +2306,7 @@
     "id": "P06-011",
     "slug": "p06-011",
     "example": "wave7/p06-011",
-    "name": "Triads · Chromatic descent",
+    "name": "Triads in chromatic descent",
     "aliases": [
       "Chromatic descent"
     ],
@@ -2342,7 +2355,7 @@
     "id": "P06-012",
     "slug": "p06-012",
     "example": "wave7/p06-012",
-    "name": "Triads · Circle of fourths",
+    "name": "Triads in circle of fourths",
     "aliases": [
       "Circle of fourths"
     ],
@@ -2401,7 +2414,7 @@
     "id": "P06-013",
     "slug": "p06-013",
     "example": "wave7/p06-013",
-    "name": "Triads · Circle of fifths",
+    "name": "Triads in circle of fifths",
     "aliases": [
       "Circle of fifths"
     ],
@@ -2429,7 +2442,7 @@
               "12:E4+G#4+B4",
               "12:B4+D#5+F#5",
               "12:F#4+A#4+C#5",
-              "12:C#4+E#4+G#4"
+              "12:Db4+F4+Ab4"
             ],
             [
               "12:Ab4+C5+Eb5",
@@ -2448,7 +2461,7 @@
         "E",
         "B",
         "F#",
-        "C#",
+        "Db",
         "Ab",
         "Eb",
         "Bb",
@@ -2460,7 +2473,7 @@
     "id": "P06-014",
     "slug": "p06-014",
     "example": "wave7/p06-014",
-    "name": "Triads · Relative pairs",
+    "name": "Triads in relative pairs",
     "aliases": [
       "Relative pairs"
     ],
@@ -2507,7 +2520,7 @@
     "id": "P06-015",
     "slug": "p06-015",
     "example": "wave7/p06-015",
-    "name": "Triads · Parallel pairs",
+    "name": "Triads in parallel pairs",
     "aliases": [
       "Parallel pairs"
     ],
@@ -2554,7 +2567,7 @@
     "id": "P06-016",
     "slug": "p06-016",
     "example": "wave7/p06-016",
-    "name": "Triads · Alternating qualities",
+    "name": "Triads in alternating qualities",
     "aliases": [
       "Alternating qualities"
     ],
@@ -2593,7 +2606,7 @@
     "id": "P06-018",
     "slug": "p06-018",
     "example": "wave7/p06-018",
-    "name": "Triads · Closed",
+    "name": "Closed triads",
     "aliases": [
       "Closed"
     ],
@@ -2614,7 +2627,8 @@
         "F4+A4+C5",
         "G4+B4+D5",
         "A4+C5+E5",
-        "B4+D5+F5"
+        "B4+D5+F5",
+        "-"
       ],
       "ticks": 12,
       "chords": [
@@ -2632,7 +2646,7 @@
     "id": "P06-019",
     "slug": "p06-019",
     "example": "wave7/p06-019",
-    "name": "Triads · Spread",
+    "name": "Spread triads",
     "aliases": [
       "Spread"
     ],
@@ -2653,7 +2667,8 @@
         "F4+C5+A5",
         "G4+D5+B5",
         "A4+E5+C6",
-        "B4+F5+D6"
+        "B4+F5+D6",
+        "-"
       ],
       "ticks": 12,
       "chords": [
@@ -2671,7 +2686,7 @@
     "id": "P06-020",
     "slug": "p06-020",
     "example": "wave7/p06-020",
-    "name": "Triads · Triad pairs",
+    "name": "Triad pairs",
     "aliases": [
       "Triad pairs"
     ],
@@ -2710,7 +2725,7 @@
     "id": "P06-021",
     "slug": "p06-021",
     "example": "wave7/p06-021",
-    "name": "Triads · Upper structures",
+    "name": "Triads in upper structures",
     "aliases": [
       "Upper structures"
     ],
@@ -2754,7 +2769,7 @@
     "id": "P06-022",
     "slug": "p06-022",
     "example": "wave7/p06-022",
-    "name": "Triads · Pedal note",
+    "name": "Triads in pedal note",
     "aliases": [
       "Pedal note"
     ],
@@ -2796,7 +2811,7 @@
     "id": "P08-009",
     "slug": "p08-009",
     "example": "wave7/p08-009",
-    "name": "Pentatonic · Descending pairs",
+    "name": "Descending pairs pentatonic study",
     "aliases": [
       "Descending pairs"
     ],
@@ -2830,7 +2845,7 @@
     "id": "P08-010",
     "slug": "p08-010",
     "example": "wave7/p08-010",
-    "name": "Pentatonic · Triplet sequences",
+    "name": "Triplet sequences pentatonic study",
     "aliases": [
       "Triplet sequences"
     ],
@@ -2869,7 +2884,7 @@
     "id": "P08-011",
     "slug": "p08-011",
     "example": "wave7/p08-011",
-    "name": "Pentatonic · Four-note cells",
+    "name": "Four-note cells pentatonic study",
     "aliases": [
       "Four-note cells"
     ],
@@ -2913,7 +2928,7 @@
     "id": "P08-012",
     "slug": "p08-012",
     "example": "wave7/p08-012",
-    "name": "Pentatonic · String pairs",
+    "name": "String pairs pentatonic study",
     "aliases": [
       "String pairs"
     ],
@@ -2970,7 +2985,7 @@
     "id": "P08-013",
     "slug": "p08-013",
     "example": "wave7/p08-013",
-    "name": "Pentatonic · Box sequences",
+    "name": "Box sequences pentatonic study",
     "aliases": [
       "Box sequences"
     ],
@@ -3035,7 +3050,7 @@
     "id": "P08-014",
     "slug": "p08-014",
     "example": "wave7/p08-014",
-    "name": "Pentatonic · Position shifts",
+    "name": "Position shifts pentatonic study",
     "aliases": [
       "Position shifts"
     ],
@@ -3074,7 +3089,7 @@
     "id": "P08-015",
     "slug": "p08-015",
     "example": "wave7/p08-015",
-    "name": "Pentatonic · Position connections",
+    "name": "Position connections pentatonic study",
     "aliases": [
       "Position connections"
     ],
@@ -3133,7 +3148,7 @@
     "id": "P08-016",
     "slug": "p08-016",
     "example": "wave7/p08-016",
-    "name": "Pentatonic · Octave displacement",
+    "name": "Octave displacement pentatonic study",
     "aliases": [
       "Octave displacement"
     ],
@@ -3171,7 +3186,7 @@
     "id": "P08-017",
     "slug": "p08-017",
     "example": "wave7/p08-017",
-    "name": "Pentatonic · Major minor interchange",
+    "name": "Major minor interchange pentatonic study",
     "aliases": [
       "Major minor interchange"
     ],
@@ -3215,7 +3230,7 @@
     "id": "P08-018",
     "slug": "p08-018",
     "example": "wave7/p08-018",
-    "name": "Pentatonic · Double stops",
+    "name": "Double stops pentatonic study",
     "aliases": [
       "Double stops"
     ],
@@ -3254,7 +3269,7 @@
     "id": "P08-019",
     "slug": "p08-019",
     "example": "wave7/p08-019",
-    "name": "Pentatonic · Fourths",
+    "name": "Fourths pentatonic study",
     "aliases": [
       "Fourths"
     ],
@@ -3273,19 +3288,17 @@
           "name": "line",
           "bars": [
             [
-              "6:C4",
-              "6:F4",
               "6:D4",
               "6:G4",
               "6:E4",
               "6:A4",
               "6:G4",
-              "6:C5"
+              "6:C5",
+              "6:A4",
+              "6:D5"
             ],
             [
-              "6:A4",
-              "6:D5",
-              "36:C4"
+              "48:C5"
             ]
           ]
         }
@@ -3297,7 +3310,7 @@
     "id": "P08-020",
     "slug": "p08-020",
     "example": "wave7/p08-020",
-    "name": "Pentatonic · Pedal",
+    "name": "Pedal pentatonic study",
     "aliases": [
       "Pedal"
     ],
@@ -3331,7 +3344,7 @@
     "id": "P08-021",
     "slug": "p08-021",
     "example": "wave7/p08-021",
-    "name": "Pentatonic · Call and response",
+    "name": "Call and response pentatonic study",
     "aliases": [
       "Call and response"
     ],
@@ -3386,7 +3399,7 @@
     "id": "P08-022",
     "slug": "p08-022",
     "example": "wave7/p08-022",
-    "name": "Pentatonic · Target notes",
+    "name": "Target notes pentatonic study",
     "aliases": [
       "Target notes"
     ],
@@ -3448,7 +3461,7 @@
     "id": "P09-007",
     "slug": "p09-007",
     "example": "wave7/p09-007",
-    "name": "Blues · Blues curl",
+    "name": "Blues curl",
     "aliases": [
       "Blues curl"
     ],
@@ -3484,7 +3497,7 @@
     "id": "P09-008",
     "slug": "p09-008",
     "example": "wave7/p09-008",
-    "name": "Blues · Turnaround",
+    "name": "Blues turnaround",
     "aliases": [
       "Turnaround"
     ],
@@ -3529,7 +3542,7 @@
     "id": "P09-009",
     "slug": "p09-009",
     "example": "wave7/p09-009",
-    "name": "Blues · Descending chromatic turnaround",
+    "name": "Blues descending chromatic turnaround",
     "aliases": [
       "Descending chromatic turnaround"
     ],
@@ -3573,7 +3586,7 @@
     "id": "P09-010",
     "slug": "p09-010",
     "example": "wave7/p09-010",
-    "name": "Blues · Ascending chromatic turnaround",
+    "name": "Blues ascending chromatic turnaround",
     "aliases": [
       "Ascending chromatic turnaround"
     ],
@@ -3617,7 +3630,7 @@
     "id": "P09-011",
     "slug": "p09-011",
     "example": "wave7/p09-011",
-    "name": "Blues · Contrary turnaround",
+    "name": "Blues contrary turnaround",
     "aliases": [
       "Contrary turnaround"
     ],
@@ -3664,7 +3677,7 @@
     "id": "P09-014",
     "slug": "p09-014",
     "example": "wave7/p09-014",
-    "name": "Blues · Walking blues",
+    "name": "Walking blues",
     "aliases": [
       "Walking blues"
     ],
@@ -3777,7 +3790,7 @@
     "id": "P09-016",
     "slug": "p09-016",
     "example": "wave7/p09-016",
-    "name": "Blues · Dominant seventh fills",
+    "name": "Blues dominant seventh fills",
     "aliases": [
       "Dominant seventh fills"
     ],
@@ -3830,7 +3843,7 @@
     "id": "P09-017",
     "slug": "p09-017",
     "example": "wave7/p09-017",
-    "name": "Blues · Double stops",
+    "name": "Blues double stops",
     "aliases": [
       "Double stops"
     ],
@@ -3873,7 +3886,7 @@
     "id": "P09-018",
     "slug": "p09-018",
     "example": "wave7/p09-018",
-    "name": "Blues · Sixths",
+    "name": "Blues sixths",
     "aliases": [
       "Sixths"
     ],
@@ -3916,7 +3929,7 @@
     "id": "P09-019",
     "slug": "p09-019",
     "example": "wave7/p09-019",
-    "name": "Blues · Thirds",
+    "name": "Blues thirds",
     "aliases": [
       "Thirds"
     ],
@@ -3959,7 +3972,7 @@
     "id": "P09-021",
     "slug": "p09-021",
     "example": "wave7/p09-021",
-    "name": "Blues · Question and answer",
+    "name": "Blues question and answer",
     "aliases": [
       "Question and answer"
     ],
@@ -4004,7 +4017,7 @@
     "id": "P09-022",
     "slug": "p09-022",
     "example": "wave7/p09-022",
-    "name": "Blues · Chord-tone targeting",
+    "name": "Blues chord-tone targeting",
     "aliases": [
       "Chord-tone targeting"
     ],
@@ -4054,7 +4067,7 @@
     "id": "P09-023",
     "slug": "p09-023",
     "example": "wave7/p09-023",
-    "name": "Blues · Sequences over changes",
+    "name": "Blues sequences over changes",
     "aliases": [
       "Sequences over changes"
     ],
@@ -4107,7 +4120,7 @@
     "id": "P09-024",
     "slug": "p09-024",
     "example": "wave7/p09-024",
-    "name": "Blues · Minor resolutions",
+    "name": "Blues minor resolutions",
     "aliases": [
       "Minor resolutions"
     ],
@@ -4154,7 +4167,7 @@
     "id": "P09-025",
     "slug": "p09-025",
     "example": "wave7/p09-025",
-    "name": "Blues · Gospel movement",
+    "name": "Gospel movement",
     "aliases": [
       "Gospel movement"
     ],
@@ -4197,10 +4210,10 @@
         }
       ],
       "chords": [
-        "C",
+        "C/E",
         "F",
         "F#dim",
-        "C"
+        "C/G"
       ]
     }
   },
@@ -4208,7 +4221,7 @@
     "id": "P10-011",
     "slug": "p10-011",
     "example": "wave7/p10-011",
-    "name": "Chromatic · Reverse enclosure",
+    "name": "Chromatic reverse enclosure",
     "aliases": [
       "Reverse enclosure"
     ],
@@ -4235,7 +4248,7 @@
     "id": "P10-012",
     "slug": "p10-012",
     "example": "wave7/p10-012",
-    "name": "Chromatic · Passing",
+    "name": "Chromatic passing",
     "aliases": [
       "Passing"
     ],
@@ -4262,7 +4275,7 @@
     "id": "P10-013",
     "slug": "p10-013",
     "example": "wave7/p10-013",
-    "name": "Chromatic · Side-slip",
+    "name": "Chromatic side-slip",
     "aliases": [
       "Side-slip"
     ],
@@ -4299,7 +4312,7 @@
     "id": "P10-014",
     "slug": "p10-014",
     "example": "wave7/p10-014",
-    "name": "Chromatic · Thirds",
+    "name": "Chromatic thirds",
     "aliases": [
       "Thirds"
     ],
@@ -4320,8 +4333,8 @@
             [
               "6:C4",
               "6:E4",
-              "6:C#4",
-              "6:E#4"
+              "6:Db4",
+              "6:F4"
             ],
             [
               "6:D4",
@@ -4351,7 +4364,7 @@
     "id": "P10-015",
     "slug": "p10-015",
     "example": "wave7/p10-015",
-    "name": "Chromatic · Fourths",
+    "name": "Chromatic fourths",
     "aliases": [
       "Fourths"
     ],
@@ -4403,7 +4416,7 @@
     "id": "P10-016",
     "slug": "p10-016",
     "example": "wave7/p10-016",
-    "name": "Chromatic · Sixths",
+    "name": "Chromatic sixths",
     "aliases": [
       "Sixths"
     ],
@@ -4455,7 +4468,7 @@
     "id": "P10-017",
     "slug": "p10-017",
     "example": "wave7/p10-017",
-    "name": "Chromatic · Octaves",
+    "name": "Chromatic octaves",
     "aliases": [
       "Octaves"
     ],
@@ -4507,7 +4520,7 @@
     "id": "P10-018",
     "slug": "p10-018",
     "example": "wave7/p10-018",
-    "name": "Chromatic · Triads up",
+    "name": "Chromatic triads up",
     "aliases": [
       "Triads up"
     ],
@@ -4584,7 +4597,7 @@
     "id": "P10-019",
     "slug": "p10-019",
     "example": "wave7/p10-019",
-    "name": "Chromatic · Triads down",
+    "name": "Chromatic triads down",
     "aliases": [
       "Triads down"
     ],
@@ -4661,7 +4674,7 @@
     "id": "P10-020",
     "slug": "p10-020",
     "example": "wave7/p10-020",
-    "name": "Chromatic · Four-note groups",
+    "name": "Chromatic four-note groups",
     "aliases": [
       "Four-note groups"
     ],
@@ -4719,7 +4732,7 @@
     "id": "P10-021",
     "slug": "p10-021",
     "example": "wave7/p10-021",
-    "name": "Chromatic · Wedge",
+    "name": "Chromatic wedge",
     "aliases": [
       "Wedge"
     ],
@@ -4776,7 +4789,7 @@
     "id": "P10-022",
     "slug": "p10-022",
     "example": "wave7/p10-022",
-    "name": "Chromatic · Expansion and contraction",
+    "name": "Chromatic expansion and contraction",
     "aliases": [
       "Expansion and contraction"
     ],
@@ -4839,7 +4852,7 @@
     "id": "P10-023",
     "slug": "p10-023",
     "example": "wave7/p10-023",
-    "name": "Chromatic · Approach chord tones",
+    "name": "Chromatic approach chord tones",
     "aliases": [
       "Approach chord tones"
     ],
@@ -4879,7 +4892,7 @@
     "id": "P10-024",
     "slug": "p10-024",
     "example": "wave7/p10-024",
-    "name": "Chromatic · Approach scale degrees",
+    "name": "Chromatic approach scale degrees",
     "aliases": [
       "Approach scale degrees"
     ],
@@ -4927,7 +4940,7 @@
     "id": "P10-025",
     "slug": "p10-025",
     "example": "wave7/p10-025",
-    "name": "Chromatic · Alternating approaches",
+    "name": "Chromatic alternating approaches",
     "aliases": [
       "Alternating approaches"
     ],
@@ -4975,7 +4988,7 @@
     "id": "P11-015",
     "slug": "p11-015",
     "example": "wave7/p11-015",
-    "name": "Digital cell · Ascending neighbour",
+    "name": "Ascending neighbour digital cell",
     "aliases": [
       "Ascending neighbour"
     ],
@@ -5003,7 +5016,7 @@
     "id": "P11-016",
     "slug": "p11-016",
     "example": "wave7/p11-016",
-    "name": "Digital cell · Descending neighbour",
+    "name": "Descending neighbour digital cell",
     "aliases": [
       "Descending neighbour"
     ],
@@ -5031,7 +5044,7 @@
     "id": "P11-017",
     "slug": "p11-017",
     "example": "wave7/p11-017",
-    "name": "Digital cell · Leap and resolve",
+    "name": "Leap and resolve digital cell",
     "aliases": [
       "Leap and resolve"
     ],
@@ -5059,7 +5072,7 @@
     "id": "P11-018",
     "slug": "p11-018",
     "example": "wave7/p11-018",
-    "name": "Digital cell · Enclosure",
+    "name": "Enclosure digital cell",
     "aliases": [
       "Enclosure"
     ],
@@ -5087,7 +5100,7 @@
     "id": "P11-019",
     "slug": "p11-019",
     "example": "wave7/p11-019",
-    "name": "Digital cell · Tonic resolution",
+    "name": "Tonic resolution digital cell",
     "aliases": [
       "Tonic resolution"
     ],

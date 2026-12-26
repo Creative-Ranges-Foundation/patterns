@@ -62,11 +62,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E397",
-    "title": "Chromatic · Side-slip",
+    "title": "Chromatic side-slip",
     "bpm": 66,
     "meter": [
       3,

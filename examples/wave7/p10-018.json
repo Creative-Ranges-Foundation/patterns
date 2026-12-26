@@ -238,11 +238,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E402",
-    "title": "Chromatic · Triads up",
+    "title": "Chromatic triads up",
     "bpm": 66,
     "meter": [
       3,

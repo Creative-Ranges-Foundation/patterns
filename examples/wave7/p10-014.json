@@ -42,14 +42,14 @@
             "group": 1,
             "value": "eighth",
             "tones": [
-              "#1"
+              "b2"
             ]
           },
           {
             "group": 1,
             "value": "eighth",
             "tones": [
-              "#3"
+              "4"
             ]
           },
           {
@@ -138,11 +138,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E398",
-    "title": "Chromatic · Thirds",
+    "title": "Chromatic thirds",
     "bpm": 66,
     "meter": [
       2,

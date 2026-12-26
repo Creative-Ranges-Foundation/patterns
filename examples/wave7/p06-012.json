@@ -206,11 +206,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E356",
-    "title": "Triads · Circle of fourths",
+    "title": "Triads in circle of fourths",
     "bpm": 66,
     "meter": [
       4,

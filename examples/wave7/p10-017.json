@@ -138,11 +138,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E401",
-    "title": "Chromatic · Octaves",
+    "title": "Chromatic octaves",
     "bpm": 66,
     "meter": [
       2,

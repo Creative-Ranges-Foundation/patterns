@@ -1308,118 +1308,118 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | Pattern | Reference exercise | Level | Review |
 |---|---|---|---|
-| P01-026 · Arpeggio · Dominant ninth | [E301 · Arpeggio · Dominant ninth](examples/wave7/p01-026.json) | Advanced | Awaiting teacher |
-| P01-027 · Arpeggio · Minor ninth | [E302 · Arpeggio · Minor ninth](examples/wave7/p01-027.json) | Advanced | Awaiting teacher |
-| P01-028 · Arpeggio · Minor major ninth | [E303 · Arpeggio · Minor major ninth](examples/wave7/p01-028.json) | Advanced | Awaiting teacher |
-| P01-029 · Arpeggio · Dominant eleventh | [E304 · Arpeggio · Dominant eleventh](examples/wave7/p01-029.json) | Advanced | Awaiting teacher |
-| P01-030 · Arpeggio · Minor eleventh | [E305 · Arpeggio · Minor eleventh](examples/wave7/p01-030.json) | Advanced | Awaiting teacher |
-| P01-031 · Arpeggio · Major 7#11 | [E306 · Arpeggio · Major 7#11](examples/wave7/p01-031.json) | Advanced | Awaiting teacher |
-| P01-032 · Arpeggio · Major thirteenth | [E307 · Arpeggio · Major thirteenth](examples/wave7/p01-032.json) | Advanced | Awaiting teacher |
-| P01-033 · Arpeggio · Dominant thirteenth | [E308 · Arpeggio · Dominant thirteenth](examples/wave7/p01-033.json) | Advanced | Awaiting teacher |
-| P01-034 · Arpeggio · Minor thirteenth | [E309 · Arpeggio · Minor thirteenth](examples/wave7/p01-034.json) | Advanced | Awaiting teacher |
-| P01-035 · Arpeggio · Dominant 7b9 | [E310 · Arpeggio · Dominant 7b9](examples/wave7/p01-035.json) | Advanced | Awaiting teacher |
-| P01-036 · Arpeggio · Dominant 7#9 | [E311 · Arpeggio · Dominant 7#9](examples/wave7/p01-036.json) | Advanced | Awaiting teacher |
-| P01-037 · Arpeggio · Dominant 7b13 | [E312 · Arpeggio · Dominant 7b13](examples/wave7/p01-037.json) | Advanced | Awaiting teacher |
-| P01-038 · Arpeggio · Dominant 7#11 | [E313 · Arpeggio · Dominant 7#11](examples/wave7/p01-038.json) | Advanced | Awaiting teacher |
-| P01-039 · Arpeggio · Continuous inversions | [E314 · Arpeggio · Continuous inversions](examples/wave7/p01-039.json) | Intermediate | Awaiting teacher |
-| P01-040 · Arpeggio · Open position | [E315 · Arpeggio · Open position](examples/wave7/p01-040.json) | Intermediate | Awaiting teacher |
-| P01-041 · Arpeggio · Spread triads | [E316 · Arpeggio · Spread triads](examples/wave7/p01-041.json) | Intermediate | Awaiting teacher |
-| P01-042 · Arpeggio · Diatonic arpeggios through a key | [E317 · Arpeggio · Diatonic arpeggios through a key](examples/wave7/p01-042.json) | Intermediate | Awaiting teacher |
-| P02-014 · Broken chord · Alternating root | [E318 · Broken chord · Alternating root](examples/wave7/p02-014.json) | Intermediate | Awaiting teacher |
-| P02-015 · Broken chord · Alternating octave | [E319 · Broken chord · Alternating octave](examples/wave7/p02-015.json) | Intermediate | Awaiting teacher |
-| P02-017 · Broken chord · Alternating seventh | [E320 · Broken chord · Alternating seventh](examples/wave7/p02-017.json) | Intermediate | Awaiting teacher |
-| P03-021 · Scale cell · Expanding | [E321 · Scale cell · Expanding](examples/wave7/p03-021.json) | Intermediate | Awaiting teacher |
-| P03-022 · Scale cell · Contracting | [E322 · Scale cell · Contracting](examples/wave7/p03-022.json) | Intermediate | Awaiting teacher |
-| P03-023 · Scale cell · Displaced triples | [E323 · Scale cell · Displaced triples](examples/wave7/p03-023.json) | Intermediate | Awaiting teacher |
-| P03-024 · Scale cell · Displaced fours | [E324 · Scale cell · Displaced fours](examples/wave7/p03-024.json) | Intermediate | Awaiting teacher |
-| P04-011 · Interval study · Harmonic intervals | [E325 · Interval study · Harmonic intervals](examples/wave7/p04-011.json) | Intermediate | Awaiting teacher |
-| P04-012 · Interval study · Compound intervals | [E326 · Interval study · Compound intervals](examples/wave7/p04-012.json) | Intermediate | Awaiting teacher |
-| P04-013 · Interval study · Parallel motion | [E327 · Interval study · Parallel motion](examples/wave7/p04-013.json) | Intermediate | Awaiting teacher |
-| P04-014 · Interval study · Contrary motion | [E328 · Interval study · Contrary motion](examples/wave7/p04-014.json) | Intermediate | Awaiting teacher |
-| P04-015 · Interval study · Expanding | [E329 · Interval study · Expanding](examples/wave7/p04-015.json) | Intermediate | Awaiting teacher |
-| P04-016 · Interval study · Contracting | [E330 · Interval study · Contracting](examples/wave7/p04-016.json) | Intermediate | Awaiting teacher |
-| P04-017 · Interval study · Thirds and fourths | [E331 · Interval study · Thirds and fourths](examples/wave7/p04-017.json) | Intermediate | Awaiting teacher |
-| P04-018 · Interval study · Thirds and fifths | [E332 · Interval study · Thirds and fifths](examples/wave7/p04-018.json) | Intermediate | Awaiting teacher |
-| P04-019 · Interval study · Fourths and fifths | [E333 · Interval study · Fourths and fifths](examples/wave7/p04-019.json) | Intermediate | Awaiting teacher |
-| P04-020 · Interval study · Seconds and thirds | [E334 · Interval study · Seconds and thirds](examples/wave7/p04-020.json) | Intermediate | Awaiting teacher |
-| P04-021 · Interval study · Interval chains | [E335 · Interval study · Interval chains](examples/wave7/p04-021.json) | Intermediate | Awaiting teacher |
-| P04-022 · Interval study · Inversion pairs | [E336 · Interval study · Inversion pairs](examples/wave7/p04-022.json) | Intermediate | Awaiting teacher |
-| P04-023 · Interval study · Fixed chromatic intervals | [E337 · Interval study · Fixed chromatic intervals](examples/wave7/p04-023.json) | Intermediate | Awaiting teacher |
-| P04-024 · Interval study · Major third cycle | [E338 · Interval study · Major third cycle](examples/wave7/p04-024.json) | Intermediate | Awaiting teacher |
-| P04-025 · Interval study · Minor third cycle | [E339 · Interval study · Minor third cycle](examples/wave7/p04-025.json) | Intermediate | Awaiting teacher |
-| P04-026 · Interval study · Fourth cycle | [E340 · Interval study · Fourth cycle](examples/wave7/p04-026.json) | Intermediate | Awaiting teacher |
-| P04-027 · Interval study · Fifth cycle | [E341 · Interval study · Fifth cycle](examples/wave7/p04-027.json) | Intermediate | Awaiting teacher |
-| P04-028 · Interval study · Tritone cycle | [E342 · Interval study · Tritone cycle](examples/wave7/p04-028.json) | Intermediate | Awaiting teacher |
-| P05-013 · Five-finger study · Middle anchor | [E343 · Five-finger study · Middle anchor](examples/wave7/p05-013.json) | Beginner | Awaiting teacher |
-| P05-014 · Five-finger study · Repeated pairs | [E344 · Five-finger study · Repeated pairs](examples/wave7/p05-014.json) | Beginner | Awaiting teacher |
-| P05-015 · Five-finger study · Repeated triples | [E345 · Five-finger study · Repeated triples](examples/wave7/p05-015.json) | Beginner | Awaiting teacher |
-| P05-016 · Five-finger study · Outside in | [E346 · Five-finger study · Outside in](examples/wave7/p05-016.json) | Beginner | Awaiting teacher |
-| P05-017 · Five-finger study · Inside out | [E347 · Five-finger study · Inside out](examples/wave7/p05-017.json) | Beginner | Awaiting teacher |
-| P05-018 · Five-finger study · Pyramid | [E348 · Five-finger study · Pyramid](examples/wave7/p05-018.json) | Beginner | Awaiting teacher |
-| P05-020 · Five-finger study · Minor five-note | [E349 · Five-finger study · Minor five-note](examples/wave7/p05-020.json) | Beginner | Awaiting teacher |
-| P06-006 · Triads · Inversion cycle | [E350 · Triads · Inversion cycle](examples/wave7/p06-006.json) | Intermediate | Awaiting teacher |
-| P06-007 · Triads · Closest inversion | [E351 · Triads · Closest inversion](examples/wave7/p06-007.json) | Intermediate | Awaiting teacher |
-| P06-008 · Triads · Parallel major | [E352 · Triads · Parallel major](examples/wave7/p06-008.json) | Intermediate | Awaiting teacher |
-| P06-009 · Triads · Parallel minor | [E353 · Triads · Parallel minor](examples/wave7/p06-009.json) | Intermediate | Awaiting teacher |
-| P06-010 · Triads · Chromatic ascent | [E354 · Triads · Chromatic ascent](examples/wave7/p06-010.json) | Intermediate | Awaiting teacher |
-| P06-011 · Triads · Chromatic descent | [E355 · Triads · Chromatic descent](examples/wave7/p06-011.json) | Intermediate | Awaiting teacher |
-| P06-012 · Triads · Circle of fourths | [E356 · Triads · Circle of fourths](examples/wave7/p06-012.json) | Intermediate | Awaiting teacher |
-| P06-013 · Triads · Circle of fifths | [E357 · Triads · Circle of fifths](examples/wave7/p06-013.json) | Intermediate | Awaiting teacher |
-| P06-014 · Triads · Relative pairs | [E358 · Triads · Relative pairs](examples/wave7/p06-014.json) | Intermediate | Awaiting teacher |
-| P06-015 · Triads · Parallel pairs | [E359 · Triads · Parallel pairs](examples/wave7/p06-015.json) | Intermediate | Awaiting teacher |
-| P06-016 · Triads · Alternating qualities | [E360 · Triads · Alternating qualities](examples/wave7/p06-016.json) | Intermediate | Awaiting teacher |
-| P06-018 · Triads · Closed | [E361 · Triads · Closed](examples/wave7/p06-018.json) | Intermediate | Awaiting teacher |
-| P06-019 · Triads · Spread | [E362 · Triads · Spread](examples/wave7/p06-019.json) | Intermediate | Awaiting teacher |
-| P06-020 · Triads · Triad pairs | [E363 · Triads · Triad pairs](examples/wave7/p06-020.json) | Intermediate | Awaiting teacher |
-| P06-021 · Triads · Upper structures | [E364 · Triads · Upper structures](examples/wave7/p06-021.json) | Intermediate | Awaiting teacher |
-| P06-022 · Triads · Pedal note | [E365 · Triads · Pedal note](examples/wave7/p06-022.json) | Intermediate | Awaiting teacher |
-| P08-009 · Pentatonic · Descending pairs | [E366 · Pentatonic · Descending pairs](examples/wave7/p08-009.json) | Intermediate | Awaiting teacher |
-| P08-010 · Pentatonic · Triplet sequences | [E367 · Pentatonic · Triplet sequences](examples/wave7/p08-010.json) | Intermediate | Awaiting teacher |
-| P08-011 · Pentatonic · Four-note cells | [E368 · Pentatonic · Four-note cells](examples/wave7/p08-011.json) | Intermediate | Awaiting teacher |
-| P08-012 · Pentatonic · String pairs | [E369 · Pentatonic · String pairs](examples/wave7/p08-012.json) | Intermediate | Awaiting teacher |
-| P08-013 · Pentatonic · Box sequences | [E370 · Pentatonic · Box sequences](examples/wave7/p08-013.json) | Intermediate | Awaiting teacher |
-| P08-014 · Pentatonic · Position shifts | [E371 · Pentatonic · Position shifts](examples/wave7/p08-014.json) | Intermediate | Awaiting teacher |
-| P08-015 · Pentatonic · Position connections | [E372 · Pentatonic · Position connections](examples/wave7/p08-015.json) | Intermediate | Awaiting teacher |
-| P08-016 · Pentatonic · Octave displacement | [E373 · Pentatonic · Octave displacement](examples/wave7/p08-016.json) | Intermediate | Awaiting teacher |
-| P08-017 · Pentatonic · Major minor interchange | [E374 · Pentatonic · Major minor interchange](examples/wave7/p08-017.json) | Intermediate | Awaiting teacher |
-| P08-018 · Pentatonic · Double stops | [E375 · Pentatonic · Double stops](examples/wave7/p08-018.json) | Intermediate | Awaiting teacher |
-| P08-019 · Pentatonic · Fourths | [E376 · Pentatonic · Fourths](examples/wave7/p08-019.json) | Intermediate | Awaiting teacher |
-| P08-020 · Pentatonic · Pedal | [E377 · Pentatonic · Pedal](examples/wave7/p08-020.json) | Intermediate | Awaiting teacher |
-| P08-021 · Pentatonic · Call and response | [E378 · Pentatonic · Call and response](examples/wave7/p08-021.json) | Intermediate | Awaiting teacher |
-| P08-022 · Pentatonic · Target notes | [E379 · Pentatonic · Target notes](examples/wave7/p08-022.json) | Intermediate | Awaiting teacher |
-| P09-007 · Blues · Blues curl | [E380 · Blues · Blues curl](examples/wave7/p09-007.json) | Intermediate | Awaiting teacher |
-| P09-008 · Blues · Turnaround | [E381 · Blues · Turnaround](examples/wave7/p09-008.json) | Intermediate | Awaiting teacher |
-| P09-009 · Blues · Descending chromatic turnaround | [E382 · Blues · Descending chromatic turnaround](examples/wave7/p09-009.json) | Intermediate | Awaiting teacher |
-| P09-010 · Blues · Ascending chromatic turnaround | [E383 · Blues · Ascending chromatic turnaround](examples/wave7/p09-010.json) | Intermediate | Awaiting teacher |
-| P09-011 · Blues · Contrary turnaround | [E384 · Blues · Contrary turnaround](examples/wave7/p09-011.json) | Intermediate | Awaiting teacher |
-| P09-014 · Blues · Walking blues | [E385 · Blues · Walking blues](examples/wave7/p09-014.json) | Intermediate | Awaiting teacher |
-| P09-016 · Blues · Dominant seventh fills | [E386 · Blues · Dominant seventh fills](examples/wave7/p09-016.json) | Intermediate | Awaiting teacher |
-| P09-017 · Blues · Double stops | [E387 · Blues · Double stops](examples/wave7/p09-017.json) | Intermediate | Awaiting teacher |
-| P09-018 · Blues · Sixths | [E388 · Blues · Sixths](examples/wave7/p09-018.json) | Intermediate | Awaiting teacher |
-| P09-019 · Blues · Thirds | [E389 · Blues · Thirds](examples/wave7/p09-019.json) | Intermediate | Awaiting teacher |
-| P09-021 · Blues · Question and answer | [E390 · Blues · Question and answer](examples/wave7/p09-021.json) | Intermediate | Awaiting teacher |
-| P09-022 · Blues · Chord-tone targeting | [E391 · Blues · Chord-tone targeting](examples/wave7/p09-022.json) | Intermediate | Awaiting teacher |
-| P09-023 · Blues · Sequences over changes | [E392 · Blues · Sequences over changes](examples/wave7/p09-023.json) | Intermediate | Awaiting teacher |
-| P09-024 · Blues · Minor resolutions | [E393 · Blues · Minor resolutions](examples/wave7/p09-024.json) | Intermediate | Awaiting teacher |
-| P09-025 · Blues · Gospel movement | [E394 · Blues · Gospel movement](examples/wave7/p09-025.json) | Intermediate | Awaiting teacher |
-| P10-011 · Chromatic · Reverse enclosure | [E395 · Chromatic · Reverse enclosure](examples/wave7/p10-011.json) | Intermediate | Awaiting teacher |
-| P10-012 · Chromatic · Passing | [E396 · Chromatic · Passing](examples/wave7/p10-012.json) | Beginner | Awaiting teacher |
-| P10-013 · Chromatic · Side-slip | [E397 · Chromatic · Side-slip](examples/wave7/p10-013.json) | Intermediate | Awaiting teacher |
-| P10-014 · Chromatic · Thirds | [E398 · Chromatic · Thirds](examples/wave7/p10-014.json) | Intermediate | Awaiting teacher |
-| P10-015 · Chromatic · Fourths | [E399 · Chromatic · Fourths](examples/wave7/p10-015.json) | Intermediate | Awaiting teacher |
-| P10-016 · Chromatic · Sixths | [E400 · Chromatic · Sixths](examples/wave7/p10-016.json) | Intermediate | Awaiting teacher |
-| P10-017 · Chromatic · Octaves | [E401 · Chromatic · Octaves](examples/wave7/p10-017.json) | Intermediate | Awaiting teacher |
-| P10-018 · Chromatic · Triads up | [E402 · Chromatic · Triads up](examples/wave7/p10-018.json) | Intermediate | Awaiting teacher |
-| P10-019 · Chromatic · Triads down | [E403 · Chromatic · Triads down](examples/wave7/p10-019.json) | Intermediate | Awaiting teacher |
-| P10-020 · Chromatic · Four-note groups | [E404 · Chromatic · Four-note groups](examples/wave7/p10-020.json) | Intermediate | Awaiting teacher |
-| P10-021 · Chromatic · Wedge | [E405 · Chromatic · Wedge](examples/wave7/p10-021.json) | Intermediate | Awaiting teacher |
-| P10-022 · Chromatic · Expansion and contraction | [E406 · Chromatic · Expansion and contraction](examples/wave7/p10-022.json) | Intermediate | Awaiting teacher |
-| P10-023 · Chromatic · Approach chord tones | [E407 · Chromatic · Approach chord tones](examples/wave7/p10-023.json) | Intermediate | Awaiting teacher |
-| P10-024 · Chromatic · Approach scale degrees | [E408 · Chromatic · Approach scale degrees](examples/wave7/p10-024.json) | Intermediate | Awaiting teacher |
-| P10-025 · Chromatic · Alternating approaches | [E409 · Chromatic · Alternating approaches](examples/wave7/p10-025.json) | Intermediate | Awaiting teacher |
-| P11-015 · Digital cell · Ascending neighbour | [E410 · Digital cell · Ascending neighbour](examples/wave7/p11-015.json) | Beginner | Awaiting teacher |
-| P11-016 · Digital cell · Descending neighbour | [E411 · Digital cell · Descending neighbour](examples/wave7/p11-016.json) | Beginner | Awaiting teacher |
-| P11-017 · Digital cell · Leap and resolve | [E412 · Digital cell · Leap and resolve](examples/wave7/p11-017.json) | Beginner | Awaiting teacher |
-| P11-018 · Digital cell · Enclosure | [E413 · Digital cell · Enclosure](examples/wave7/p11-018.json) | Beginner | Awaiting teacher |
-| P11-019 · Digital cell · Tonic resolution | [E414 · Digital cell · Tonic resolution](examples/wave7/p11-019.json) | Beginner | Awaiting teacher |
+| P01-026 · Dominant ninth arpeggio | [E301 · Dominant ninth arpeggio](examples/wave7/p01-026.json) | Advanced | Awaiting teacher |
+| P01-027 · Minor ninth arpeggio | [E302 · Minor ninth arpeggio](examples/wave7/p01-027.json) | Advanced | Awaiting teacher |
+| P01-028 · Minor major ninth arpeggio | [E303 · Minor major ninth arpeggio](examples/wave7/p01-028.json) | Advanced | Awaiting teacher |
+| P01-029 · Dominant eleventh arpeggio | [E304 · Dominant eleventh arpeggio](examples/wave7/p01-029.json) | Advanced | Awaiting teacher |
+| P01-030 · Minor eleventh arpeggio | [E305 · Minor eleventh arpeggio](examples/wave7/p01-030.json) | Advanced | Awaiting teacher |
+| P01-031 · Major 7#11 arpeggio | [E306 · Major 7#11 arpeggio](examples/wave7/p01-031.json) | Advanced | Awaiting teacher |
+| P01-032 · Major thirteenth arpeggio | [E307 · Major thirteenth arpeggio](examples/wave7/p01-032.json) | Advanced | Awaiting teacher |
+| P01-033 · Dominant thirteenth arpeggio | [E308 · Dominant thirteenth arpeggio](examples/wave7/p01-033.json) | Advanced | Awaiting teacher |
+| P01-034 · Minor thirteenth arpeggio | [E309 · Minor thirteenth arpeggio](examples/wave7/p01-034.json) | Advanced | Awaiting teacher |
+| P01-035 · Dominant 7b9 arpeggio | [E310 · Dominant 7b9 arpeggio](examples/wave7/p01-035.json) | Advanced | Awaiting teacher |
+| P01-036 · Dominant 7#9 arpeggio | [E311 · Dominant 7#9 arpeggio](examples/wave7/p01-036.json) | Advanced | Awaiting teacher |
+| P01-037 · Dominant 7b13 arpeggio | [E312 · Dominant 7b13 arpeggio](examples/wave7/p01-037.json) | Advanced | Awaiting teacher |
+| P01-038 · Dominant 7#11 arpeggio | [E313 · Dominant 7#11 arpeggio](examples/wave7/p01-038.json) | Advanced | Awaiting teacher |
+| P01-039 · Continuous inversions arpeggio | [E314 · Continuous inversions arpeggio](examples/wave7/p01-039.json) | Intermediate | Awaiting teacher |
+| P01-040 · Open position arpeggio | [E315 · Open position arpeggio](examples/wave7/p01-040.json) | Intermediate | Awaiting teacher |
+| P01-041 · Spread triads arpeggio | [E316 · Spread triads arpeggio](examples/wave7/p01-041.json) | Intermediate | Awaiting teacher |
+| P01-042 · Diatonic arpeggios through a key | [E317 · Diatonic arpeggios through a key](examples/wave7/p01-042.json) | Intermediate | Awaiting teacher |
+| P02-014 · Alternating root broken chord | [E318 · Alternating root broken chord](examples/wave7/p02-014.json) | Intermediate | Awaiting teacher |
+| P02-015 · Alternating octave broken chord | [E319 · Alternating octave broken chord](examples/wave7/p02-015.json) | Intermediate | Awaiting teacher |
+| P02-017 · Alternating seventh broken chord | [E320 · Alternating seventh broken chord](examples/wave7/p02-017.json) | Intermediate | Awaiting teacher |
+| P03-021 · Expanding scale cells | [E321 · Expanding scale cells](examples/wave7/p03-021.json) | Intermediate | Awaiting teacher |
+| P03-022 · Contracting scale cells | [E322 · Contracting scale cells](examples/wave7/p03-022.json) | Intermediate | Awaiting teacher |
+| P03-023 · Displaced triples scale cells | [E323 · Displaced triples scale cells](examples/wave7/p03-023.json) | Intermediate | Awaiting teacher |
+| P03-024 · Displaced fours scale cells | [E324 · Displaced fours scale cells](examples/wave7/p03-024.json) | Intermediate | Awaiting teacher |
+| P04-011 · Harmonic intervals | [E325 · Harmonic intervals](examples/wave7/p04-011.json) | Intermediate | Awaiting teacher |
+| P04-012 · Compound intervals | [E326 · Compound intervals](examples/wave7/p04-012.json) | Intermediate | Awaiting teacher |
+| P04-013 · Parallel motion | [E327 · Parallel motion](examples/wave7/p04-013.json) | Intermediate | Awaiting teacher |
+| P04-014 · Contrary motion | [E328 · Contrary motion](examples/wave7/p04-014.json) | Intermediate | Awaiting teacher |
+| P04-015 · Expanding intervals | [E329 · Expanding intervals](examples/wave7/p04-015.json) | Intermediate | Awaiting teacher |
+| P04-016 · Contracting intervals | [E330 · Contracting intervals](examples/wave7/p04-016.json) | Intermediate | Awaiting teacher |
+| P04-017 · Thirds and fourths | [E331 · Thirds and fourths](examples/wave7/p04-017.json) | Intermediate | Awaiting teacher |
+| P04-018 · Thirds and fifths | [E332 · Thirds and fifths](examples/wave7/p04-018.json) | Intermediate | Awaiting teacher |
+| P04-019 · Fourths and fifths | [E333 · Fourths and fifths](examples/wave7/p04-019.json) | Intermediate | Awaiting teacher |
+| P04-020 · Seconds and thirds | [E334 · Seconds and thirds](examples/wave7/p04-020.json) | Intermediate | Awaiting teacher |
+| P04-021 · Interval chains | [E335 · Interval chains](examples/wave7/p04-021.json) | Intermediate | Awaiting teacher |
+| P04-022 · Inversion pairs | [E336 · Inversion pairs](examples/wave7/p04-022.json) | Intermediate | Awaiting teacher |
+| P04-023 · Fixed chromatic intervals | [E337 · Fixed chromatic intervals](examples/wave7/p04-023.json) | Intermediate | Awaiting teacher |
+| P04-024 · Major third cycle | [E338 · Major third cycle](examples/wave7/p04-024.json) | Intermediate | Awaiting teacher |
+| P04-025 · Minor third cycle | [E339 · Minor third cycle](examples/wave7/p04-025.json) | Intermediate | Awaiting teacher |
+| P04-026 · Fourth cycle | [E340 · Fourth cycle](examples/wave7/p04-026.json) | Intermediate | Awaiting teacher |
+| P04-027 · Fifth cycle | [E341 · Fifth cycle](examples/wave7/p04-027.json) | Intermediate | Awaiting teacher |
+| P04-028 · Tritone cycle | [E342 · Tritone cycle](examples/wave7/p04-028.json) | Intermediate | Awaiting teacher |
+| P05-013 · Middle anchor five-finger study | [E343 · Middle anchor five-finger study](examples/wave7/p05-013.json) | Beginner | Awaiting teacher |
+| P05-014 · Repeated pairs five-finger study | [E344 · Repeated pairs five-finger study](examples/wave7/p05-014.json) | Beginner | Awaiting teacher |
+| P05-015 · Repeated triples five-finger study | [E345 · Repeated triples five-finger study](examples/wave7/p05-015.json) | Beginner | Awaiting teacher |
+| P05-016 · Outside in five-finger study | [E346 · Outside in five-finger study](examples/wave7/p05-016.json) | Beginner | Awaiting teacher |
+| P05-017 · Inside out five-finger study | [E347 · Inside out five-finger study](examples/wave7/p05-017.json) | Beginner | Awaiting teacher |
+| P05-018 · Pyramid five-finger study | [E348 · Pyramid five-finger study](examples/wave7/p05-018.json) | Beginner | Awaiting teacher |
+| P05-020 · Minor five-note study | [E349 · Minor five-note study](examples/wave7/p05-020.json) | Beginner | Awaiting teacher |
+| P06-006 · Triads in inversion cycle | [E350 · Triads in inversion cycle](examples/wave7/p06-006.json) | Intermediate | Awaiting teacher |
+| P06-007 · Triads in closest inversion | [E351 · Triads in closest inversion](examples/wave7/p06-007.json) | Intermediate | Awaiting teacher |
+| P06-008 · Parallel major triads | [E352 · Parallel major triads](examples/wave7/p06-008.json) | Intermediate | Awaiting teacher |
+| P06-009 · Parallel minor triads | [E353 · Parallel minor triads](examples/wave7/p06-009.json) | Intermediate | Awaiting teacher |
+| P06-010 · Triads in chromatic ascent | [E354 · Triads in chromatic ascent](examples/wave7/p06-010.json) | Intermediate | Awaiting teacher |
+| P06-011 · Triads in chromatic descent | [E355 · Triads in chromatic descent](examples/wave7/p06-011.json) | Intermediate | Awaiting teacher |
+| P06-012 · Triads in circle of fourths | [E356 · Triads in circle of fourths](examples/wave7/p06-012.json) | Intermediate | Awaiting teacher |
+| P06-013 · Triads in circle of fifths | [E357 · Triads in circle of fifths](examples/wave7/p06-013.json) | Intermediate | Awaiting teacher |
+| P06-014 · Triads in relative pairs | [E358 · Triads in relative pairs](examples/wave7/p06-014.json) | Intermediate | Awaiting teacher |
+| P06-015 · Triads in parallel pairs | [E359 · Triads in parallel pairs](examples/wave7/p06-015.json) | Intermediate | Awaiting teacher |
+| P06-016 · Triads in alternating qualities | [E360 · Triads in alternating qualities](examples/wave7/p06-016.json) | Intermediate | Awaiting teacher |
+| P06-018 · Closed triads | [E361 · Closed triads](examples/wave7/p06-018.json) | Intermediate | Awaiting teacher |
+| P06-019 · Spread triads | [E362 · Spread triads](examples/wave7/p06-019.json) | Intermediate | Awaiting teacher |
+| P06-020 · Triad pairs | [E363 · Triad pairs](examples/wave7/p06-020.json) | Intermediate | Awaiting teacher |
+| P06-021 · Triads in upper structures | [E364 · Triads in upper structures](examples/wave7/p06-021.json) | Intermediate | Awaiting teacher |
+| P06-022 · Triads in pedal note | [E365 · Triads in pedal note](examples/wave7/p06-022.json) | Intermediate | Awaiting teacher |
+| P08-009 · Descending pairs pentatonic study | [E366 · Descending pairs pentatonic study](examples/wave7/p08-009.json) | Intermediate | Awaiting teacher |
+| P08-010 · Triplet sequences pentatonic study | [E367 · Triplet sequences pentatonic study](examples/wave7/p08-010.json) | Intermediate | Awaiting teacher |
+| P08-011 · Four-note cells pentatonic study | [E368 · Four-note cells pentatonic study](examples/wave7/p08-011.json) | Intermediate | Awaiting teacher |
+| P08-012 · String pairs pentatonic study | [E369 · String pairs pentatonic study](examples/wave7/p08-012.json) | Intermediate | Awaiting teacher |
+| P08-013 · Box sequences pentatonic study | [E370 · Box sequences pentatonic study](examples/wave7/p08-013.json) | Intermediate | Awaiting teacher |
+| P08-014 · Position shifts pentatonic study | [E371 · Position shifts pentatonic study](examples/wave7/p08-014.json) | Intermediate | Awaiting teacher |
+| P08-015 · Position connections pentatonic study | [E372 · Position connections pentatonic study](examples/wave7/p08-015.json) | Intermediate | Awaiting teacher |
+| P08-016 · Octave displacement pentatonic study | [E373 · Octave displacement pentatonic study](examples/wave7/p08-016.json) | Intermediate | Awaiting teacher |
+| P08-017 · Major minor interchange pentatonic study | [E374 · Major minor interchange pentatonic study](examples/wave7/p08-017.json) | Intermediate | Awaiting teacher |
+| P08-018 · Double stops pentatonic study | [E375 · Double stops pentatonic study](examples/wave7/p08-018.json) | Intermediate | Awaiting teacher |
+| P08-019 · Fourths pentatonic study | [E376 · Fourths pentatonic study](examples/wave7/p08-019.json) | Intermediate | Awaiting teacher |
+| P08-020 · Pedal pentatonic study | [E377 · Pedal pentatonic study](examples/wave7/p08-020.json) | Intermediate | Awaiting teacher |
+| P08-021 · Call and response pentatonic study | [E378 · Call and response pentatonic study](examples/wave7/p08-021.json) | Intermediate | Awaiting teacher |
+| P08-022 · Target notes pentatonic study | [E379 · Target notes pentatonic study](examples/wave7/p08-022.json) | Intermediate | Awaiting teacher |
+| P09-007 · Blues curl | [E380 · Blues curl](examples/wave7/p09-007.json) | Intermediate | Awaiting teacher |
+| P09-008 · Blues turnaround | [E381 · Blues turnaround](examples/wave7/p09-008.json) | Intermediate | Awaiting teacher |
+| P09-009 · Blues descending chromatic turnaround | [E382 · Blues descending chromatic turnaround](examples/wave7/p09-009.json) | Intermediate | Awaiting teacher |
+| P09-010 · Blues ascending chromatic turnaround | [E383 · Blues ascending chromatic turnaround](examples/wave7/p09-010.json) | Intermediate | Awaiting teacher |
+| P09-011 · Blues contrary turnaround | [E384 · Blues contrary turnaround](examples/wave7/p09-011.json) | Intermediate | Awaiting teacher |
+| P09-014 · Walking blues | [E385 · Walking blues](examples/wave7/p09-014.json) | Intermediate | Awaiting teacher |
+| P09-016 · Blues dominant seventh fills | [E386 · Blues dominant seventh fills](examples/wave7/p09-016.json) | Intermediate | Awaiting teacher |
+| P09-017 · Blues double stops | [E387 · Blues double stops](examples/wave7/p09-017.json) | Intermediate | Awaiting teacher |
+| P09-018 · Blues sixths | [E388 · Blues sixths](examples/wave7/p09-018.json) | Intermediate | Awaiting teacher |
+| P09-019 · Blues thirds | [E389 · Blues thirds](examples/wave7/p09-019.json) | Intermediate | Awaiting teacher |
+| P09-021 · Blues question and answer | [E390 · Blues question and answer](examples/wave7/p09-021.json) | Intermediate | Awaiting teacher |
+| P09-022 · Blues chord-tone targeting | [E391 · Blues chord-tone targeting](examples/wave7/p09-022.json) | Intermediate | Awaiting teacher |
+| P09-023 · Blues sequences over changes | [E392 · Blues sequences over changes](examples/wave7/p09-023.json) | Intermediate | Awaiting teacher |
+| P09-024 · Blues minor resolutions | [E393 · Blues minor resolutions](examples/wave7/p09-024.json) | Intermediate | Awaiting teacher |
+| P09-025 · Gospel movement | [E394 · Gospel movement](examples/wave7/p09-025.json) | Intermediate | Awaiting teacher |
+| P10-011 · Chromatic reverse enclosure | [E395 · Chromatic reverse enclosure](examples/wave7/p10-011.json) | Intermediate | Awaiting teacher |
+| P10-012 · Chromatic passing | [E396 · Chromatic passing](examples/wave7/p10-012.json) | Beginner | Awaiting teacher |
+| P10-013 · Chromatic side-slip | [E397 · Chromatic side-slip](examples/wave7/p10-013.json) | Intermediate | Awaiting teacher |
+| P10-014 · Chromatic thirds | [E398 · Chromatic thirds](examples/wave7/p10-014.json) | Intermediate | Awaiting teacher |
+| P10-015 · Chromatic fourths | [E399 · Chromatic fourths](examples/wave7/p10-015.json) | Intermediate | Awaiting teacher |
+| P10-016 · Chromatic sixths | [E400 · Chromatic sixths](examples/wave7/p10-016.json) | Intermediate | Awaiting teacher |
+| P10-017 · Chromatic octaves | [E401 · Chromatic octaves](examples/wave7/p10-017.json) | Intermediate | Awaiting teacher |
+| P10-018 · Chromatic triads up | [E402 · Chromatic triads up](examples/wave7/p10-018.json) | Intermediate | Awaiting teacher |
+| P10-019 · Chromatic triads down | [E403 · Chromatic triads down](examples/wave7/p10-019.json) | Intermediate | Awaiting teacher |
+| P10-020 · Chromatic four-note groups | [E404 · Chromatic four-note groups](examples/wave7/p10-020.json) | Intermediate | Awaiting teacher |
+| P10-021 · Chromatic wedge | [E405 · Chromatic wedge](examples/wave7/p10-021.json) | Intermediate | Awaiting teacher |
+| P10-022 · Chromatic expansion and contraction | [E406 · Chromatic expansion and contraction](examples/wave7/p10-022.json) | Intermediate | Awaiting teacher |
+| P10-023 · Chromatic approach chord tones | [E407 · Chromatic approach chord tones](examples/wave7/p10-023.json) | Intermediate | Awaiting teacher |
+| P10-024 · Chromatic approach scale degrees | [E408 · Chromatic approach scale degrees](examples/wave7/p10-024.json) | Intermediate | Awaiting teacher |
+| P10-025 · Chromatic alternating approaches | [E409 · Chromatic alternating approaches](examples/wave7/p10-025.json) | Intermediate | Awaiting teacher |
+| P11-015 · Ascending neighbour digital cell | [E410 · Ascending neighbour digital cell](examples/wave7/p11-015.json) | Beginner | Awaiting teacher |
+| P11-016 · Descending neighbour digital cell | [E411 · Descending neighbour digital cell](examples/wave7/p11-016.json) | Beginner | Awaiting teacher |
+| P11-017 · Leap and resolve digital cell | [E412 · Leap and resolve digital cell](examples/wave7/p11-017.json) | Beginner | Awaiting teacher |
+| P11-018 · Enclosure digital cell | [E413 · Enclosure digital cell](examples/wave7/p11-018.json) | Beginner | Awaiting teacher |
+| P11-019 · Tonic resolution digital cell | [E414 · Tonic resolution digital cell](examples/wave7/p11-019.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->

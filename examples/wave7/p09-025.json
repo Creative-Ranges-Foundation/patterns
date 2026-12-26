@@ -10,7 +10,8 @@
         "label": "Phrase 1",
         "chord": {
           "root": "1",
-          "quality": "major"
+          "quality": "major",
+          "bass": "3"
         }
       },
       {
@@ -31,7 +32,8 @@
         "label": "Phrase 4",
         "chord": {
           "root": "1",
-          "quality": "major"
+          "quality": "major",
+          "bass": "5"
         }
       }
     ],
@@ -116,7 +118,7 @@
   },
   "exercise": {
     "id": "E394",
-    "title": "Blues · Gospel movement",
+    "title": "Gospel movement",
     "bpm": 66,
     "meter": [
       4,

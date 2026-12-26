@@ -169,11 +169,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E404",
-    "title": "Chromatic · Four-note groups",
+    "title": "Chromatic four-note groups",
     "bpm": 66,
     "meter": [
       2,

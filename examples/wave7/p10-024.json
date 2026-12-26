@@ -132,11 +132,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E408",
-    "title": "Chromatic · Approach scale degrees",
+    "title": "Chromatic approach scale degrees",
     "bpm": 66,
     "meter": [
       4,

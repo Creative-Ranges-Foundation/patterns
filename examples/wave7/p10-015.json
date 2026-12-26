@@ -138,11 +138,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E399",
-    "title": "Chromatic · Fourths",
+    "title": "Chromatic fourths",
     "bpm": 66,
     "meter": [
       2,

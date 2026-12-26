@@ -138,11 +138,12 @@
           }
         ]
       }
-    ]
+    ],
+    "spelling": "simple"
   },
   "exercise": {
     "id": "E405",
-    "title": "Chromatic · Wedge",
+    "title": "Chromatic wedge",
     "bpm": 66,
     "meter": [
       4,

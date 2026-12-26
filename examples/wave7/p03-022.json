@@ -51,7 +51,7 @@
           },
           {
             "group": 1,
-            "value": "dotted-quarter",
+            "value": "half",
             "tones": [
               "5"
             ]
@@ -86,7 +86,7 @@
           },
           {
             "group": 2,
-            "value": "dotted-quarter",
+            "value": "half",
             "rest": true
           },
           {
@@ -114,6 +114,11 @@
             "group": 3,
             "value": "half",
             "rest": true
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "rest": true
           }
         ]
       }
@@ -121,11 +126,11 @@
   },
   "exercise": {
     "id": "E322",
-    "title": "Scale cell · Contracting",
+    "title": "Contracting scale cells",
     "bpm": 66,
     "meter": [
-      7,
-      8
+      4,
+      4
     ],
     "tonic": "C4"
   }
