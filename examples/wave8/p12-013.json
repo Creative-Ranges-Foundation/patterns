@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P12-013",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "2",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "3",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "4",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 5",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 6",
+        "chord": {
+          "root": "6",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 7",
+        "chord": {
+          "root": "7",
+          "quality": "half-diminished"
+        }
+      },
+      {
+        "label": "Chord 8",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "12"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "13"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "whole",
+            "tones": [
+              "8"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E451",
+    "title": "Descending diatonic seventh arpeggios",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

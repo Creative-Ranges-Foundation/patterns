@@ -368,19 +368,19 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P12-001 | Major bebop |  | proposed |
-| P12-002 | Dominant bebop |  | proposed |
-| P12-003 | Minor bebop |  | proposed |
-| P12-004 | Passing tones between chord tones |  | proposed |
-| P12-005 | Strong-beat chord tones |  | proposed |
-| P12-006 | Bebop enclosures |  | proposed |
-| P12-007 | Delayed resolution |  | proposed |
-| P12-008 | Double chromatic approaches |  | proposed |
-| P12-009 | Diatonic enclosures |  | proposed |
-| P12-010 | Mixed enclosures |  | proposed |
-| P12-011 | Arpeggio up scale down |  | proposed |
-| P12-012 | Scale up arpeggio down |  | proposed |
-| P12-013 | Descending sevenths |  | proposed |
+| P12-001 | Major bebop |  | [example](examples/wave8/p12-001.json) |
+| P12-002 | Dominant bebop |  | [example](examples/wave8/p12-002.json) |
+| P12-003 | Minor bebop |  | [example](examples/wave8/p12-003.json) |
+| P12-004 | Passing tones between chord tones |  | [example](examples/wave8/p12-004.json) |
+| P12-005 | Strong-beat chord tones |  | [example](examples/wave8/p12-005.json) |
+| P12-006 | Bebop enclosures |  | [example](examples/wave8/p12-006.json) |
+| P12-007 | Delayed resolution |  | [example](examples/wave8/p12-007.json) |
+| P12-008 | Double chromatic approaches |  | [example](examples/wave8/p12-008.json) |
+| P12-009 | Diatonic enclosures |  | [example](examples/wave8/p12-009.json) |
+| P12-010 | Mixed enclosures |  | [example](examples/wave8/p12-010.json) |
+| P12-011 | Arpeggio up scale down |  | [example](examples/wave8/p12-011.json) |
+| P12-012 | Scale up arpeggio down |  | [example](examples/wave8/p12-012.json) |
+| P12-013 | Descending sevenths |  | [example](examples/wave8/p12-013.json) |
 | P12-014 | Ninth to root |  | proposed |
 | P12-015 | Flat ninth to fifth |  | proposed |
 | P12-016 | Guide-tone connections |  | proposed |
@@ -1451,4 +1451,17 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P07-023 · Dominant resolutions around fourths | [E436 · Dominant resolutions around fourths](examples/wave8/p07-023.json) | Intermediate | Awaiting teacher |
 | P07-024 · Diminished passing chords | [E437 · Diminished passing chords](examples/wave8/p07-024.json) | Intermediate | Awaiting teacher |
 | P07-025 · Chromatic approach chords from above | [E438 · Chromatic approach chords from above](examples/wave8/p07-025.json) | Advanced | Awaiting teacher |
+| P12-001 · Descending major bebop scale | [E439 · Descending major bebop scale](examples/wave8/p12-001.json) | Intermediate | Awaiting teacher |
+| P12-002 · Descending dominant bebop scale | [E440 · Descending dominant bebop scale](examples/wave8/p12-002.json) | Intermediate | Awaiting teacher |
+| P12-003 · Descending Dorian bebop scale | [E441 · Descending Dorian bebop scale](examples/wave8/p12-003.json) | Intermediate | Awaiting teacher |
+| P12-004 · Passing tones through C7 | [E442 · Passing tones through C7](examples/wave8/p12-004.json) | Intermediate | Awaiting teacher |
+| P12-005 · Strong-beat targets on G7 | [E443 · Strong-beat targets on G7](examples/wave8/p12-005.json) | Intermediate | Awaiting teacher |
+| P12-006 · Enclose the root, third and fifth | [E444 · Enclose the root, third and fifth](examples/wave8/p12-006.json) | Intermediate | Awaiting teacher |
+| P12-007 · Enclosure delayed to beat two | [E445 · Enclosure delayed to beat two](examples/wave8/p12-007.json) | Intermediate | Awaiting teacher |
+| P12-008 · Double chromatic approaches | [E446 · Double chromatic approaches](examples/wave8/p12-008.json) | Intermediate | Awaiting teacher |
+| P12-009 · Diatonic enclosures | [E447 · Diatonic enclosures](examples/wave8/p12-009.json) | Intermediate | Awaiting teacher |
+| P12-010 · Mixed enclosures | [E448 · Mixed enclosures](examples/wave8/p12-010.json) | Advanced | Awaiting teacher |
+| P12-011 · Arpeggio up, scale down | [E449 · Arpeggio up, scale down](examples/wave8/p12-011.json) | Intermediate | Awaiting teacher |
+| P12-012 · Scale up, arpeggio down | [E450 · Scale up, arpeggio down](examples/wave8/p12-012.json) | Intermediate | Awaiting teacher |
+| P12-013 · Descending diatonic seventh arpeggios | [E451 · Descending diatonic seventh arpeggios](examples/wave8/p12-013.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

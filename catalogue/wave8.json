@@ -1393,5 +1393,657 @@
         "Cmaj7"
       ]
     }
+  },
+  {
+    "id": "P12-001",
+    "slug": "p12-001",
+    "example": "wave8/p12-001",
+    "name": "Descending major bebop scale",
+    "aliases": [
+      "P12-001"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Major scale and major sixth chords",
+    "objective": "Place the four C6 tones on beats in a descending scale.",
+    "instruction": "Count the A-flat as an offbeat between the sixth and fifth so C, A, G and E land on the beats.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C5",
+              "6:B4",
+              "6:A4",
+              "6:Ab4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C6"
+      ]
+    }
+  },
+  {
+    "id": "P12-002",
+    "slug": "p12-002",
+    "example": "wave8/p12-002",
+    "name": "Descending dominant bebop scale",
+    "aliases": [
+      "P12-002"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Mixolydian scale",
+    "objective": "Hear how the added natural seventh aligns the C7 chord tones.",
+    "instruction": "Keep the B natural light on the way to the B-flat on beat two.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C5",
+              "6:B4",
+              "6:Bb4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P12-003",
+    "slug": "p12-003",
+    "example": "wave8/p12-003",
+    "name": "Descending Dorian bebop scale",
+    "aliases": [
+      "P12-003"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Dorian scale and the minor sixth chord",
+    "objective": "Hear the natural third as a connector in a descending minor line.",
+    "instruction": "Hear A as the Dorian sixth on beat two and F as the eleventh on beat three. Keep E light before E-flat.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C5",
+              "6:Bb4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:Eb4",
+              "6:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cm6"
+      ]
+    }
+  },
+  {
+    "id": "P12-004",
+    "slug": "p12-004",
+    "example": "wave8/p12-004",
+    "name": "Passing tones through C7",
+    "aliases": [
+      "P12-004"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Dominant seventh arpeggios",
+    "objective": "Connect C7 chord tones with passing eighth notes.",
+    "instruction": "Sing C, E, G and B-flat first, then add the offbeats between them.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:Bb4",
+              "6:B4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P12-005",
+    "slug": "p12-005",
+    "example": "wave8/p12-005",
+    "name": "Strong-beat targets on G7",
+    "aliases": [
+      "P12-005"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "G7 chord tones above middle C",
+    "objective": "Keep a chord tone on every beat while varying the offbeats.",
+    "instruction": "Let G, B, D and F carry the pulse. Use A-flat as a short upper approach to G.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5",
+              "6:D5",
+              "6:E5",
+              "6:F5",
+              "6:Ab4"
+            ],
+            [
+              "48:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G7"
+      ]
+    }
+  },
+  {
+    "id": "P12-006",
+    "slug": "p12-006",
+    "example": "wave8/p12-006",
+    "name": "Enclose the root, third and fifth",
+    "aliases": [
+      "P12-006"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Semitone neighbours",
+    "objective": "Land on the root, third and fifth after short approaches.",
+    "instruction": "Hear the neighbours D-flat and B before C. F on beat three and A-flat on the next downbeat begin the other enclosures.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:Db4",
+              "6:B3",
+              "6:C4",
+              "6:G4",
+              "6:F4",
+              "6:D#4",
+              "6:E4",
+              "6:C4"
+            ],
+            [
+              "6:Ab4",
+              "6:F#4",
+              "36:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-007",
+    "slug": "p12-007",
+    "example": "wave8/p12-007",
+    "name": "Enclosure delayed to beat two",
+    "aliases": [
+      "P12-007"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Single chromatic enclosure",
+    "objective": "Delay an expected arrival by inserting a second upper neighbour.",
+    "instruction": "Hear the first A-flat on beat four. Repeat its enclosure in reverse order on the next downbeat so G arrives on beat two.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:E4",
+              "6:Ab4",
+              "6:F#4"
+            ],
+            [
+              "6:F#4",
+              "6:Ab4",
+              "36:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-008",
+    "slug": "p12-008",
+    "example": "wave8/p12-008",
+    "name": "Double chromatic approaches",
+    "aliases": [
+      "P12-008"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Ascending and descending semitones",
+    "objective": "Approach chord tones from two semitones away in either direction.",
+    "instruction": "Give the two ascending semitones equal weight before E. On bar two, A and D on the beats start descending approaches.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:-",
+              "6:Bb3",
+              "6:B3",
+              "6:C4",
+              "6:D4",
+              "6:D#4",
+              "6:E4",
+              "6:F4"
+            ],
+            [
+              "6:A4",
+              "6:Ab4",
+              "6:G4",
+              "6:Gb4",
+              "6:D4",
+              "6:Db4",
+              "6:C4",
+              "6:G3"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-009",
+    "slug": "p12-009",
+    "example": "wave8/p12-009",
+    "name": "Diatonic enclosures",
+    "aliases": [
+      "P12-009"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Diatonic upper and lower neighbours",
+    "objective": "Surround three targets using only notes of C major.",
+    "instruction": "The lower neighbours B, D and F sit on beats two and four or beat two of bar two. Connect them onward into the targets.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:-",
+              "6:D4",
+              "6:B3",
+              "6:C4",
+              "6:-",
+              "6:F4",
+              "6:D4",
+              "6:E4"
+            ],
+            [
+              "6:-",
+              "6:A4",
+              "6:F4",
+              "6:G4",
+              "6:C5",
+              "6:G4",
+              "6:E4",
+              "6:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-010",
+    "slug": "p12-010",
+    "example": "wave8/p12-010",
+    "name": "Mixed enclosures",
+    "aliases": [
+      "P12-010"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Diatonic enclosures",
+    "objective": "Combine a diatonic upper neighbour with a chromatic lower one.",
+    "instruction": "Hear D-sharp, F-sharp and B as the lower semitones on the beat before E, G and C.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:-",
+              "6:F4",
+              "6:D#4",
+              "6:E4",
+              "6:-",
+              "6:A4",
+              "6:F#4",
+              "6:G4"
+            ],
+            [
+              "6:-",
+              "6:D5",
+              "6:B4",
+              "6:C5",
+              "6:G4",
+              "6:A4",
+              "6:E4",
+              "6:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-011",
+    "slug": "p12-011",
+    "example": "wave8/p12-011",
+    "name": "Arpeggio up, scale down",
+    "aliases": [
+      "P12-011"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Dm7 and D natural minor",
+    "objective": "Link a rising Dm7 arpeggio to a descending D natural minor line.",
+    "instruction": "Keep the top D brief and listen for the descending scale to hit C, A, F and D on the beats.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:D4",
+              "6:F4",
+              "6:A4",
+              "6:C5",
+              "6:D5",
+              "6:A4",
+              "6:F4",
+              "6:D4"
+            ],
+            [
+              "6:C5",
+              "6:Bb4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "6:C4"
+            ],
+            [
+              "48:D4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7"
+      ]
+    }
+  },
+  {
+    "id": "P12-012",
+    "slug": "p12-012",
+    "example": "wave8/p12-012",
+    "name": "Scale up, arpeggio down",
+    "aliases": [
+      "P12-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "C major scale and Cmaj7 arpeggio",
+    "objective": "Change texture from adjacent scale notes to descending chord skips.",
+    "instruction": "Listen for the Cmaj7 tones to emerge on the beats before the line turns into a broken chord.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5"
+            ],
+            [
+              "6:B4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:B3"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-013",
+    "slug": "p12-013",
+    "example": "wave8/p12-013",
+    "name": "Descending diatonic seventh arpeggios",
+    "aliases": [
+      "P12-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Diatonic seventh-chord construction",
+    "objective": "Descend through the chord tones of all seven diatonic sevenths.",
+    "instruction": "Hear the seventh open each group and the root close it. Let C ring after the final diminished colour.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:B4",
+              "12:G4",
+              "12:E4",
+              "12:C4"
+            ],
+            [
+              "12:C5",
+              "12:A4",
+              "12:F4",
+              "12:D4"
+            ],
+            [
+              "12:D5",
+              "12:B4",
+              "12:G4",
+              "12:E4"
+            ],
+            [
+              "12:E5",
+              "12:C5",
+              "12:A4",
+              "12:F4"
+            ],
+            [
+              "12:F5",
+              "12:D5",
+              "12:B4",
+              "12:G4"
+            ],
+            [
+              "12:G5",
+              "12:E5",
+              "12:C5",
+              "12:A4"
+            ],
+            [
+              "12:A5",
+              "12:F5",
+              "12:D5",
+              "12:B4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7",
+        "Dm7",
+        "Em7",
+        "Fmaj7",
+        "G7",
+        "Am7",
+        "Bm7b5",
+        "Cmaj7"
+      ]
+    }
   }
 ]
