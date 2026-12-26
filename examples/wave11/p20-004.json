@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-004",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "First key"
+      },
+      {
+        "label": "Up one semitone"
+      },
+      {
+        "label": "Up two semitones"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["5"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["1'"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["5"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["3"]},
+          {"group": 1, "value": "half", "lyric": {"text": "loo"}, "breath": true, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["b2"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["4"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["b6"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["b2'"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["b6"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["4"]},
+          {"group": 2, "value": "half", "lyric": {"text": "loo"}, "breath": true, "tones": ["b2"]},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["2"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["#4"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["6"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["2'"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["6"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "loo"}, "tones": ["#4"]},
+          {"group": 3, "value": "half", "lyric": {"text": "loo"}, "tones": ["2"]},
+          {"group": 3, "value": "eighth", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E719",
+    "title": "Vocal octave arpeggio",
+    "bpm": 60,
+    "meter": [
+      11,
+      8
+    ],
+    "tonic": "C4"
+  }
+}

@@ -707,24 +707,24 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P20-001 | Three-note | `12321` | proposed |
-| P20-002 | Five-note | `123454321` | proposed |
-| P20-003 | Triad | `13531` | proposed |
-| P20-004 | Octave arpeggio | `1358531` | proposed |
-| P20-005 | Octave slide |  | proposed |
-| P20-006 | Descending five | `54321` | proposed |
-| P20-007 | Octave descent | `87654321` | proposed |
-| P20-008 | Pitch matching | `1111` | proposed |
-| P20-009 | Expansion | `12 13 14 15` | proposed |
-| P20-010 | Major minor | `1 3 5 / 1 b3 5` | proposed |
-| P20-011 | Humming |  | proposed |
-| P20-012 | Lip trill |  | proposed |
-| P20-013 | Tongue trill |  | proposed |
-| P20-014 | Sirens |  | proposed |
-| P20-015 | Vowels |  | proposed |
-| P20-016 | Consonants |  | proposed |
-| P20-017 | Staccato syllables |  | proposed |
-| P20-018 | Legato syllables |  | proposed |
+| P20-001 | Three-note | `12321` | [example](examples/wave11/p20-001.json) |
+| P20-002 | Five-note | `123454321` | [example](examples/wave11/p20-002.json) |
+| P20-003 | Triad | `13531` | [example](examples/wave11/p20-003.json) |
+| P20-004 | Octave arpeggio | `1358531` | [example](examples/wave11/p20-004.json) |
+| P20-005 | Octave slide |  | [example](examples/wave11/p20-005.json) |
+| P20-006 | Descending five | `54321` | [example](examples/wave11/p20-006.json) |
+| P20-007 | Octave descent | `87654321` | [example](examples/wave11/p20-007.json) |
+| P20-008 | Pitch matching | `1111` | [example](examples/wave11/p20-008.json) |
+| P20-009 | Expansion | `12 13 14 15` | [example](examples/wave11/p20-009.json) |
+| P20-010 | Major minor | `1 3 5 / 1 b3 5` | [example](examples/wave11/p20-010.json) |
+| P20-011 | Humming |  | [example](examples/wave11/p20-011.json) |
+| P20-012 | Lip trill |  | [example](examples/wave11/p20-012.json) |
+| P20-013 | Tongue trill |  | [example](examples/wave11/p20-013.json) |
+| P20-014 | Sirens |  | [example](examples/wave11/p20-014.json) |
+| P20-015 | Vowels |  | [example](examples/wave11/p20-015.json) |
+| P20-016 | Consonants |  | [example](examples/wave11/p20-016.json) |
+| P20-017 | Staccato syllables |  | [example](examples/wave11/p20-017.json) |
+| P20-018 | Legato syllables |  | [example](examples/wave11/p20-018.json) |
 | P20-019 | Solfege |  | proposed |
 | P20-020 | Melismas |  | proposed |
 | P20-021 | Call and response |  | proposed |
@@ -1743,4 +1743,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P19-035 · Mixed keys in E | [E713 · Mixed keys in E](examples/wave11/p19-035.json) | Intermediate | Awaiting teacher |
 | P19-036 · Piano two against three | [E714 · Piano two against three](examples/wave11/p19-036.json) | Intermediate | Awaiting teacher |
 | P19-037 · Piano three against four | [E715 · Piano three against four](examples/wave11/p19-037.json) | Intermediate | Awaiting teacher |
+| P20-001 · Three-note vocal turn | [E716 · Three-note vocal turn](examples/wave11/p20-001.json) | Beginner | Awaiting teacher |
+| P20-002 · Five-note vocal arch | [E717 · Five-note vocal arch](examples/wave11/p20-002.json) | Beginner | Awaiting teacher |
+| P20-003 · Vocal triad on no | [E718 · Vocal triad on no](examples/wave11/p20-003.json) | Beginner | Awaiting teacher |
+| P20-004 · Vocal octave arpeggio | [E719 · Vocal octave arpeggio](examples/wave11/p20-004.json) | Beginner | Awaiting teacher |
+| P20-005 · Octave glide and return | [E720 · Octave glide and return](examples/wave11/p20-005.json) | Beginner | Awaiting teacher |
+| P20-006 · Descending five on yah | [E721 · Descending five on yah](examples/wave11/p20-006.json) | Beginner | Awaiting teacher |
+| P20-007 · Octave descent on zoh | [E722 · Octave descent on zoh](examples/wave11/p20-007.json) | Beginner | Awaiting teacher |
+| P20-008 · Repeated pitch matching | [E723 · Repeated pitch matching](examples/wave11/p20-008.json) | Beginner | Awaiting teacher |
+| P20-009 · Expanding vocal intervals | [E724 · Expanding vocal intervals](examples/wave11/p20-009.json) | Beginner | Awaiting teacher |
+| P20-010 · Major and minor on the same root | [E725 · Major and minor on the same root](examples/wave11/p20-010.json) | Beginner | Awaiting teacher |
+| P20-011 · Humming a three-note turn | [E726 · Humming a three-note turn](examples/wave11/p20-011.json) | Beginner | Awaiting teacher |
+| P20-012 · Lip trill in rising thirds | [E727 · Lip trill in rising thirds](examples/wave11/p20-012.json) | Beginner | Awaiting teacher |
+| P20-013 · Tongue trill around a neighbour | [E728 · Tongue trill around a neighbour](examples/wave11/p20-013.json) | Beginner | Awaiting teacher |
+| P20-014 · Two short vocal sirens | [E729 · Two short vocal sirens](examples/wave11/p20-014.json) | Beginner | Awaiting teacher |
+| P20-015 · Five vowels on a pitch and a scale | [E730 · Five vowels on a pitch and a scale](examples/wave11/p20-015.json) | Beginner | Awaiting teacher |
+| P20-016 · Five consonant onsets | [E731 · Five consonant onsets](examples/wave11/p20-016.json) | Beginner | Awaiting teacher |
+| P20-017 · Short ha arpeggio | [E732 · Short ha arpeggio](examples/wave11/p20-017.json) | Beginner | Awaiting teacher |
+| P20-018 · Connected lah scale | [E733 · Connected lah scale](examples/wave11/p20-018.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->

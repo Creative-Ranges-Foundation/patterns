@@ -1,3 +1,4 @@
+import { winds } from '../src/study.js'
 import { bowed } from '../src/technique.js'
 import { stringPart } from './string-audio.js'
 import { isUnpitched } from '../src/fretted.js'
@@ -13,6 +14,7 @@ function soundingPart(events, start, end) {
   for (const event of events) {
     if (event.tie === 'continue' || event.tie === 'stop') {
       attacks.at(-1).duration += event.duration
+      if (event.dynamic) (attacks.at(-1).dynamicTimeline ??= []).push(event)
     } else {
       attacks.push({ ...event })
     }
@@ -20,7 +22,10 @@ function soundingPart(events, start, end) {
   return attacks.flatMap(event => {
     const onset = Math.max(start, event.onset)
     const release = Math.min(end, event.onset + event.duration)
-    return release > onset ? [{ ...event, onset, duration: release - onset }] : []
+    const latest = event.dynamicTimeline?.findLast(point => point.onset <= onset)
+    const dynamicTimeline = event.dynamicTimeline?.filter(point => point.onset > onset && point.onset < release)
+    return release > onset ? [{ ...event, onset, duration: release - onset,
+      dynamic: latest?.dynamic ?? event.dynamic, dynamicTimeline }] : []
   })
 }
 
@@ -102,11 +107,14 @@ export function usePlayback(score) {
         return Math.min(length, Math.max(0, now - percussionStart))
       }
       run.seconds = () => offsetTime + elapsed(ctx.currentTime)
-      function sound(voice, peak, when, pulse, attack, pan, sustain = false, arco = false) {
+      function sound(voice, peak, when, pulse, attack, pan, sustain = false, arco = false, envelope) {
         const amp = ctx.createGain()
         amp.gain.setValueAtTime(0, when)
         amp.gain.linearRampToValueAtTime(peak, when + attack)
-        if (arco) {
+        if (envelope?.length) {
+          for (const point of envelope) amp.gain.linearRampToValueAtTime(point.gain, point.time)
+          amp.gain.setValueAtTime(envelope.at(-1).gain, Math.max(envelope.at(-1).time, when + pulse * 0.9))
+        } else if (arco) {
           amp.gain.setValueAtTime(peak, when + pulse * 0.84)
         } else if (sustain && pulse > 0.25) {
           amp.gain.exponentialRampToValueAtTime(peak * 0.24, when + 0.18)
@@ -164,7 +172,8 @@ export function usePlayback(score) {
           next += length
           return
         }
-        if (score.patternId.startsWith('P18-') || Object.hasOwn(bowed, score.instrument)) {
+        if (score.patternId.startsWith('P18-') || Object.hasOwn(bowed, score.instrument) ||
+            score.instrument === 'voice' || Object.hasOwn(winds, score.instrument)) {
           for (const line of parts) stringPart(ctx, line, score.instrument, sound,
             event => next + (event.onset - offset) * seconds, seconds)
           next += length
@@ -186,7 +195,7 @@ export function usePlayback(score) {
               continue
             }
             if (event.technique === 'slap') mutedStroke(when, false)
-            const gate = { 'palm-mute': 0.35, staccato: 0.48 }[event.technique] ?? 1
+            const gate = { 'palm-mute': 0.35, staccato: 0.48 }[event.technique ?? event.articulation] ?? 1
             const pitches = event.stroke
               ? [...event.pitches].sort((a, b) => event.stroke === 'D' ? b.string - a.string : a.string - b.string)
               : event.pitches

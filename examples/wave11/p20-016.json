@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-016",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Consonant to ah"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "mah"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "nah"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "lah"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "vah"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "zah"}, "tones": ["2"]},
+          {"group": 1, "value": "dotted-quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E731",
+    "title": "Five consonant onsets",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

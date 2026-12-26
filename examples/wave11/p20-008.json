@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-008",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "First key"
+      },
+      {
+        "label": "Up one semitone"
+      },
+      {
+        "label": "Up two semitones"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"text": "mm"}, "breath": true, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "mm"}, "breath": true, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "lyric": {"text": "mm"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E723",
+    "title": "Repeated pitch matching",
+    "bpm": 60,
+    "meter": [
+      5,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

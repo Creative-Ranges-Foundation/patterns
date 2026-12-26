@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-005",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "First key"
+      },
+      {
+        "label": "Up one semitone"
+      },
+      {
+        "label": "Up two semitones"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "lyric": {"text": "oo", "extend": "start"}, "glide": true, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"extend": "continue"}, "glide": true, "tones": ["1'"]},
+          {"group": 1, "value": "quarter", "lyric": {"extend": "stop"}, "breath": true, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "lyric": {"text": "oo", "extend": "start"}, "glide": true, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "lyric": {"extend": "continue"}, "glide": true, "tones": ["b2'"]},
+          {"group": 2, "value": "quarter", "lyric": {"extend": "stop"}, "breath": true, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "lyric": {"text": "oo", "extend": "start"}, "glide": true, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "lyric": {"extend": "continue"}, "glide": true, "tones": ["2'"]},
+          {"group": 3, "value": "quarter", "lyric": {"extend": "stop"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "reverseReason": "Keep the vowel at the start of the continuous octave glide."
+  },
+  "exercise": {
+    "id": "E720",
+    "title": "Octave glide and return",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

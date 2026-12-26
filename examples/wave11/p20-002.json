@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-002",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "First key"
+      },
+      {
+        "label": "Up one semitone"
+      },
+      {
+        "label": "Up two semitones"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["4"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["5"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["4"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["2"]},
+          {"group": 1, "value": "half", "lyric": {"text": "moh"}, "breath": true, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["b2"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["b3"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["4"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["b5"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["b6"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["b5"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["4"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["b3"]},
+          {"group": 2, "value": "half", "lyric": {"text": "moh"}, "breath": true, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["2"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["3"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["#4"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["5"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["6"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["5"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["#4"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "moh"}, "tones": ["3"]},
+          {"group": 3, "value": "half", "lyric": {"text": "moh"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E717",
+    "title": "Five-note vocal arch",
+    "bpm": 60,
+    "meter": [
+      7,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

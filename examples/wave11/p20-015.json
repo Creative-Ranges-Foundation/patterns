@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-015",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "One pitch"
+      },
+      {
+        "label": "Five scale notes"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "ee"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "eh"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "oh"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "oo"}, "tones": ["3"]},
+          {"group": 1, "value": "dotted-quarter", "rest": true},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ee"}, "tones": ["1"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "eh"}, "tones": ["2"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["3"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "oh"}, "tones": ["4"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "oo"}, "tones": ["5"]},
+          {"group": 2, "value": "dotted-quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E730",
+    "title": "Five vowels on a pitch and a scale",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

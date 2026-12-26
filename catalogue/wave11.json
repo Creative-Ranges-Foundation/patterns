@@ -1613,5 +1613,843 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P20-001",
+    "slug": "p20-001",
+    "example": "wave11/p20-001",
+    "name": "Three-note vocal turn",
+    "aliases": [
+      "P20-001"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Match three adjacent notes.",
+    "objective": "Turn back through the middle pitch on ee.",
+    "instruction": "Sing mee on each note. Let the middle note lead back home, breathe, then match the next starting pitch.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:D4",
+              "24:C4",
+              "12:-"
+            ],
+            [
+              "6:Db4",
+              "6:Eb4",
+              "6:F4",
+              "6:Eb4",
+              "24:Db4",
+              "12:-"
+            ],
+            [
+              "6:D4",
+              "6:E4",
+              "6:F#4",
+              "6:E4",
+              "24:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-002",
+    "slug": "p20-002",
+    "example": "wave11/p20-002",
+    "name": "Five-note vocal arch",
+    "aliases": [
+      "P20-002"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing a three-note cell on one syllable.",
+    "objective": "Keep oh consistent across five steps.",
+    "instruction": "Let moh open into the same vowel going up and down. Take the rest before the next starting note.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "24:C4",
+              "12:-"
+            ],
+            [
+              "6:Db4",
+              "6:Eb4",
+              "6:F4",
+              "6:Gb4",
+              "6:Ab4",
+              "6:Gb4",
+              "6:F4",
+              "6:Eb4",
+              "24:Db4",
+              "12:-"
+            ],
+            [
+              "6:D4",
+              "6:E4",
+              "6:F#4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F#4",
+              "6:E4",
+              "24:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-003",
+    "slug": "p20-003",
+    "example": "wave11/p20-003",
+    "name": "Vocal triad on no",
+    "aliases": [
+      "P20-003"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Match the notes of a major triad.",
+    "objective": "Hear the middle pitch on either side of the fifth.",
+    "instruction": "Find the third once on the way up and again on the way down, then breathe before the key rises.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4",
+              "24:C4",
+              "6:-"
+            ],
+            [
+              "6:Db4",
+              "6:F4",
+              "6:Ab4",
+              "6:F4",
+              "24:Db4",
+              "6:-"
+            ],
+            [
+              "6:D4",
+              "6:F#4",
+              "6:A4",
+              "6:F#4",
+              "24:D4",
+              "6:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-004",
+    "slug": "p20-004",
+    "example": "wave11/p20-004",
+    "name": "Vocal octave arpeggio",
+    "aliases": [
+      "P20-004"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing a triad comfortably.",
+    "objective": "Place the top root above the lower arpeggio.",
+    "instruction": "Sing loo through the fifth into the upper root. Keep the same syllable as the arpeggio comes back down.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:C5",
+              "6:G4",
+              "6:E4",
+              "24:C4",
+              "6:-"
+            ],
+            [
+              "6:Db4",
+              "6:F4",
+              "6:Ab4",
+              "6:Db5",
+              "6:Ab4",
+              "6:F4",
+              "24:Db4",
+              "6:-"
+            ],
+            [
+              "6:D4",
+              "6:F#4",
+              "6:A4",
+              "6:D5",
+              "6:A4",
+              "6:F#4",
+              "24:D4",
+              "6:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-005",
+    "slug": "p20-005",
+    "example": "wave11/p20-005",
+    "name": "Octave glide and return",
+    "aliases": [
+      "P20-005"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find two comfortable targets an octave apart.",
+    "objective": "Slide continuously to the upper target and home.",
+    "instruction": "Start softly on oo and carry the sound all the way to the upper pitch. Turn there and glide back before breathing.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "12:C4",
+              "12:C5",
+              "12:C4",
+              "12:-"
+            ],
+            [
+              "12:Db4",
+              "12:Db5",
+              "12:Db4",
+              "12:-"
+            ],
+            [
+              "12:D4",
+              "12:D5",
+              "12:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-006",
+    "slug": "p20-006",
+    "example": "wave11/p20-006",
+    "name": "Descending five on yah",
+    "aliases": [
+      "P20-006"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Match the fifth above a given starting note.",
+    "objective": "Land on the root through four steps.",
+    "instruction": "Hear the starting fifth first, then bring yah down evenly one step at a time. Release the held root into the rest.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "24:C4",
+              "12:-"
+            ],
+            [
+              "6:Ab4",
+              "6:Gb4",
+              "6:F4",
+              "6:Eb4",
+              "24:Db4",
+              "12:-"
+            ],
+            [
+              "6:A4",
+              "6:G4",
+              "6:F#4",
+              "6:E4",
+              "24:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-007",
+    "slug": "p20-007",
+    "example": "wave11/p20-007",
+    "name": "Octave descent on zoh",
+    "aliases": [
+      "P20-007"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find an upper starting pitch you can sing easily.",
+    "objective": "Stay oriented through an eight-note descent.",
+    "instruction": "Listen for the two close steps on the way down. Set up each higher opening after the breath.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C5",
+              "6:B4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "6:C4",
+              "12:-"
+            ],
+            [
+              "6:Db5",
+              "6:C5",
+              "6:Bb4",
+              "6:Ab4",
+              "6:Gb4",
+              "6:F4",
+              "6:Eb4",
+              "6:Db4",
+              "12:-"
+            ],
+            [
+              "6:D5",
+              "6:C#5",
+              "6:B4",
+              "6:A4",
+              "6:G4",
+              "6:F#4",
+              "6:E4",
+              "6:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-008",
+    "slug": "p20-008",
+    "example": "wave11/p20-008",
+    "name": "Repeated pitch matching",
+    "aliases": [
+      "P20-008"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Match a single played pitch.",
+    "objective": "Keep four entries centred on one pitch.",
+    "instruction": "Listen before the first mm. Check that the last entry matches the first before you breathe and move up.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "12:C4",
+              "12:C4",
+              "12:C4",
+              "12:C4",
+              "12:-"
+            ],
+            [
+              "12:Db4",
+              "12:Db4",
+              "12:Db4",
+              "12:Db4",
+              "12:-"
+            ],
+            [
+              "12:D4",
+              "12:D4",
+              "12:D4",
+              "12:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-009",
+    "slug": "p20-009",
+    "example": "wave11/p20-009",
+    "name": "Expanding vocal intervals",
+    "aliases": [
+      "P20-009"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing the root repeatedly.",
+    "objective": "Hear second, third, fourth and fifth in relation to the same root.",
+    "instruction": "Come back to the same low neh for each pair. Let the upper note expand by one scale degree each time.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:C4",
+              "6:E4",
+              "6:C4",
+              "6:F4",
+              "6:C4",
+              "6:G4",
+              "12:-"
+            ],
+            [
+              "6:Db4",
+              "6:Eb4",
+              "6:Db4",
+              "6:F4",
+              "6:Db4",
+              "6:Gb4",
+              "6:Db4",
+              "6:Ab4",
+              "12:-"
+            ],
+            [
+              "6:D4",
+              "6:E4",
+              "6:D4",
+              "6:F#4",
+              "6:D4",
+              "6:G4",
+              "6:D4",
+              "6:A4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-010",
+    "slug": "p20-010",
+    "example": "wave11/p20-010",
+    "name": "Major and minor on the same root",
+    "aliases": [
+      "P20-010"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hear the root and fifth of a triad.",
+    "objective": "Change just the third between major and minor.",
+    "instruction": "Use ah for both arpeggios. Hear the first third, then find the second third a semitone lower before the next key.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "12:G4",
+              "6:C4",
+              "6:Eb4",
+              "12:G4",
+              "12:-"
+            ],
+            [
+              "6:Db4",
+              "6:F4",
+              "12:Ab4",
+              "6:Db4",
+              "6:E4",
+              "12:Ab4",
+              "12:-"
+            ],
+            [
+              "6:D4",
+              "6:F#4",
+              "12:A4",
+              "6:D4",
+              "6:F4",
+              "12:A4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-011",
+    "slug": "p20-011",
+    "example": "wave11/p20-011",
+    "name": "Humming a three-note turn",
+    "aliases": [
+      "P20-011"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Match a low starting pitch.",
+    "objective": "Carry a hum up and down through small steps.",
+    "instruction": "Hum through the connected notes and leave the final beat quiet for a breath.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:D4",
+              "6:C4",
+              "18:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-012",
+    "slug": "p20-012",
+    "example": "wave11/p20-012",
+    "name": "Lip trill in rising thirds",
+    "aliases": [
+      "P20-012"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Make a brief lip trill on one pitch.",
+    "objective": "Carry the trill through two small rises and a return.",
+    "instruction": "Start the lip trill quietly, rise from C to E to G, then return to E and rest.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-013",
+    "slug": "p20-013",
+    "example": "wave11/p20-013",
+    "name": "Tongue trill around a neighbour",
+    "aliases": [
+      "P20-013"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Try a short rolled r on a pitch that feels easy.",
+    "objective": "Carry the trill from E to F and back to D.",
+    "instruction": "Use a short rolled r if it comes easily. Keep the consonant going through the turn before releasing D.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:E4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-014",
+    "slug": "p20-014",
+    "example": "wave11/p20-014",
+    "name": "Two short vocal sirens",
+    "aliases": [
+      "P20-014"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Glide between comfortable nearby pitches.",
+    "objective": "Match two differently shaped glides in one register.",
+    "instruction": "Trace the lines on oo, first up a fifth and down a third, then down a third and up a fourth. Rest between traces.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "12:C4",
+              "12:G4",
+              "12:E4",
+              "12:-"
+            ],
+            [
+              "12:E4",
+              "12:C4",
+              "12:F4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-015",
+    "slug": "p20-015",
+    "example": "wave11/p20-015",
+    "name": "Five vowels on a pitch and a scale",
+    "aliases": [
+      "P20-015"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find one clear sung vowel.",
+    "objective": "Keep the pitch steady as the vowels change.",
+    "instruction": "Use the five vowels first on E, then one per step from C to G. Listen for the vowel change to sit on the centre of each note.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "18:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "18:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-016",
+    "slug": "p20-016",
+    "example": "wave11/p20-016",
+    "name": "Five consonant onsets",
+    "aliases": [
+      "P20-016"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing ah on a repeated note.",
+    "objective": "Change the onset while keeping the vowel and pitch familiar.",
+    "instruction": "Try mah, nah, lah, vah and zah. Let each consonant lead directly into the same ah.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:D4",
+              "6:D4",
+              "6:D4",
+              "6:D4",
+              "6:D4",
+              "18:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-017",
+    "slug": "p20-017",
+    "example": "wave11/p20-017",
+    "name": "Short ha arpeggio",
+    "aliases": [
+      "P20-017"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Match three notes of a triad.",
+    "objective": "Make light separated syllables on each arpeggio tone.",
+    "instruction": "Sing a short ha at each printed dot. Keep the final low note just as light as the high one.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "18:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P20-018",
+    "slug": "p20-018",
+    "example": "wave11/p20-018",
+    "name": "Connected lah scale",
+    "aliases": [
+      "P20-018"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing a five-note line steadily.",
+    "objective": "Connect the vowel through a descending line.",
+    "instruction": "Let the first l start each curve and carry ah across the remaining notes. Breathe between the two lines.",
+    "instruments": [
+      "voice"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "voice",
+          "bars": [
+            [
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "12:C4",
+              "12:-"
+            ],
+            [
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "6:C4",
+              "12:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-014",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Rise and fall"
+      },
+      {
+        "label": "Fall and rise"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "glide": true, "lyric": {"text": "oo", "extend": "start"}, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "glide": true, "lyric": {"extend": "continue"}, "tones": ["5"]},
+          {"group": 1, "value": "quarter", "lyric": {"extend": "stop"}, "tones": ["3"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "glide": true, "lyric": {"text": "oo", "extend": "start"}, "tones": ["3"]},
+          {"group": 2, "value": "quarter", "glide": true, "lyric": {"extend": "continue"}, "tones": ["1"]},
+          {"group": 2, "value": "quarter", "lyric": {"extend": "stop"}, "tones": ["4"]},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "reverseReason": "Keep the vowel at the start of each siren."
+  },
+  "exercise": {
+    "id": "E729",
+    "title": "Two short vocal sirens",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

@@ -32,7 +32,11 @@ export function studyVariant(document, choice) {
   const wind = winds[choice]
   if (!wind) throw new Error('Unknown wind instrument')
   let tonic = exercise.tonic
-  if (pattern.id === 'P20-034') tonic = 'E4'
+  if (pattern.id === 'P20-034') {
+    const parts = pattern.parts.map(part => ({ ...part, steps: part.steps.map(step =>
+      step.tones?.[0] === '#1' ? { ...step, tones: ["1'"] } : step) }))
+    return { pattern: { ...pattern, instrument: choice, parts }, exercise: { ...exercise, tonic: 'E4' } }
+  }
   if (choice === 'trombone') tonic = 'Bb2'
   if (choice === 'flute' && parsePitch(tonic).midi < 60) tonic = 'C4'
   return { exercise: { ...exercise, tonic }, pattern: { ...pattern, instrument: choice,
@@ -42,6 +46,7 @@ export function studyVariant(document, choice) {
 const endpoints = { start: 'stop', stop: 'start', 'stop-start': 'stop-start' }
 
 export function reverseStudy(events, original) {
+  for (const event of events) delete event.breath
   for (const [i, event] of events.entries()) {
     const source = original.length - i - 1
     const hit = original[source]
@@ -53,9 +58,11 @@ export function reverseStudy(events, original) {
       event.hairpin = start.hairpin === 'rise' ? 'fall' : 'rise'
     }
     if (event.glide) delete event.glide
-    if (event.breath) delete event.breath
     if (original[source - 1]?.glide) event.glide = true
-    if (original[source - 1]?.breath && i) events[i - 1].breath = true
+    if (hit.breath) {
+      const preceding = events.slice(0, i).findLast(note => note.pitches.length)
+      if (preceding) preceding.breath = true
+    }
     if (event.lyric?.extend) event.lyric = { ...event.lyric, extend: endpoints[event.lyric.extend] }
     if (event.pitches.some(note => note.keyFinger?.includes('–')))
       event.pitches = event.pitches.map(note => ({ ...note, keyFinger: note.keyFinger.split('–').reverse().join('–') }))

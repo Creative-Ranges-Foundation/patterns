@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-012",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Lip trill"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "brr"}, "slur": "start", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "brr"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "brr"}, "tones": ["5"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "brr"}, "slur": "stop", "tones": ["3"]},
+          {"group": 1, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E727",
+    "title": "Lip trill in rising thirds",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

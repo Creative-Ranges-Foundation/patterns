@@ -1,3 +1,4 @@
+import { dynamics, winds } from '../src/study.js'
 import { bowed } from '../src/technique.js'
 
 const frequency = midi => 440 * 2 ** ((midi - 69) / 12)
@@ -19,6 +20,7 @@ function vibratoCurve(parameter, pulses, when, duration) {
 }
 
 export function stringPart(ctx, line, instrument, sound, at, seconds) {
+  const breathPart = instrument === 'voice' || Object.hasOwn(winds, instrument)
   const bowedPart = Object.hasOwn(bowed, instrument)
   for (let i = 0; i < line.length; i++) {
     const event = line[i]
@@ -29,17 +31,26 @@ export function stringPart(ctx, line, instrument, sound, at, seconds) {
     const arco = bowedPart && event.technique !== 'pizzicato'
     const continuous = event.pitches.length === 1 && !short
     let end = i
-    while (continuous && line[end + 1]?.pitches.length === 1 &&
-           (line[end + 1].link || line[end + 1].sameBow && !line[end + 1].articulation &&
-           line[end + 1].technique !== 'portato')) end++
+    let slurring = false
+    while (continuous && line[end + 1]?.pitches.length === 1) {
+      const current = line[end]
+      const next = line[end + 1]
+      if (current.slur) slurring = current.slur !== 'stop'
+      if (!(current.glide || breathPart && slurring || next.link ||
+          next.sameBow && !next.articulation && next.technique !== 'portato')) break
+      end++
+    }
     for (const [j, pitch] of event.pitches.entries()) {
       const voice = ctx.createOscillator()
-      voice.type = arco ? 'triangle' : 'sine'
+      voice.type = arco || breathPart ? 'triangle' : 'sine'
       voice.frequency.value = frequency(pitch.midi)
       for (let k = i + 1; k <= end; k++) {
         const next = line[k]
         const hz = frequency(next.pitches[0].midi)
-        if (next.link === 'slide') {
+        if (line[k - 1].glide) {
+          voice.frequency.setValueAtTime(frequency(line[k - 1].pitches[0].midi), at(line[k - 1]))
+          voice.frequency.exponentialRampToValueAtTime(hz, at(next))
+        } else if (next.link === 'slide') {
           voice.frequency.setValueAtTime(frequency(line[k - 1].pitches[0].midi), at(next) - 0.04)
           voice.frequency.linearRampToValueAtTime(hz, at(next) + 0.03)
         } else voice.frequency.setValueAtTime(hz, at(next))
@@ -51,7 +62,9 @@ export function stringPart(ctx, line, instrument, sound, at, seconds) {
       if (event.vibrato) vibratoCurve(voice.detune, event.vibrato, when, pulse)
       const attack = arco ? event.articulation === 'strong-accent' ? 0.008 : event.sameBow ? 0.008 : 0.032 : 0.004
       const gain = (event.articulation === 'strong-accent' ? 0.3 : event.sameBow ? 0.15 : 0.2) / Math.sqrt(event.pitches.length)
-      sound(voice, gain, when + spread, pulse, Math.min(attack, pulse / 2), undefined, arco || end > i, arco)
+      const envelope = event.dynamicTimeline?.map(point => ({ time: at(point), gain: dynamics[point.dynamic] }))
+      sound(voice, (dynamics[event.dynamic] ?? gain), when + spread, pulse, Math.min(attack, pulse / 2),
+        undefined, arco || end > i, arco || breathPart, envelope)
     }
     i = end
   }

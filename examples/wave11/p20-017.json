@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-017",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Short ha"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "ha"}, "articulation": "staccato", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ha"}, "articulation": "staccato", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ha"}, "articulation": "staccato", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ha"}, "articulation": "staccato", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "ha"}, "articulation": "staccato", "tones": ["1"]},
+          {"group": 1, "value": "dotted-quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E732",
+    "title": "Short ha arpeggio",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

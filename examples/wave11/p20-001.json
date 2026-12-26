@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P20-001",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "voice",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "First key"
+      },
+      {
+        "label": "Up one semitone"
+      },
+      {
+        "label": "Up two semitones"
+      }
+    ],
+    "parts": [
+      {
+        "name": "voice",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["1"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["2"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["3"]},
+          {"group": 1, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["2"]},
+          {"group": 1, "value": "half", "lyric": {"text": "mee"}, "breath": true, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["b2"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["b3"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["4"]},
+          {"group": 2, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["b3"]},
+          {"group": 2, "value": "half", "lyric": {"text": "mee"}, "breath": true, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["2"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["3"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["#4"]},
+          {"group": 3, "value": "eighth", "lyric": {"text": "mee"}, "tones": ["3"]},
+          {"group": 3, "value": "half", "lyric": {"text": "mee"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E716",
+    "title": "Three-note vocal turn",
+    "bpm": 60,
+    "meter": [
+      5,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
