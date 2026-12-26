@@ -1,0 +1,323 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-002",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major-ninth"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "2",
+          "quality": "minor-ninth"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "3",
+          "quality": "minor-flat-ninth"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "4",
+          "quality": "major-ninth"
+        }
+      },
+      {
+        "label": "Chord 5",
+        "chord": {
+          "root": "5",
+          "quality": "dominant-ninth"
+        }
+      },
+      {
+        "label": "Chord 6",
+        "chord": {
+          "root": "6",
+          "quality": "minor-ninth"
+        }
+      },
+      {
+        "label": "Chord 7",
+        "chord": {
+          "root": "7",
+          "quality": "half-diminished-flat-ninth"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "half",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "half",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "half",
+            "tones": [
+              "12"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "half",
+            "tones": [
+              "13"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "12"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "half",
+            "tones": [
+              "14"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "13"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "half",
+            "tones": [
+              "15"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E415",
+    "title": "Diatonic ninth arpeggios",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

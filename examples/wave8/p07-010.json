@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P07-010",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "2",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "6",
+          "quality": "minor-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "2,",
+              "4,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "5,,",
+              "4,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "1,",
+              "3,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "6,,",
+              "5,"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E423",
+    "title": "Alternating shell voicings",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

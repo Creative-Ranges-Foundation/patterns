@@ -1,0 +1,659 @@
+[
+  {
+    "id": "P07-002",
+    "slug": "p07-002",
+    "example": "wave8/p07-002",
+    "name": "Diatonic ninth arpeggios",
+    "aliases": [
+      "P07-002"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Diatonic seventh arpeggios",
+    "objective": "Hear how a scale supplies a different kind of ninth on each degree.",
+    "instruction": "Give the F above Em7 and C above Bm7b5 time to ring as flat ninths.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:B4",
+              "24:D5"
+            ],
+            [
+              "6:D4",
+              "6:F4",
+              "6:A4",
+              "6:C5",
+              "24:E5"
+            ],
+            [
+              "6:E4",
+              "6:G4",
+              "6:B4",
+              "6:D5",
+              "24:F5"
+            ],
+            [
+              "6:F4",
+              "6:A4",
+              "6:C5",
+              "6:E5",
+              "24:G5"
+            ],
+            [
+              "6:G4",
+              "6:B4",
+              "6:D5",
+              "6:F5",
+              "24:A5"
+            ],
+            [
+              "6:A4",
+              "6:C5",
+              "6:E5",
+              "6:G5",
+              "24:B5"
+            ],
+            [
+              "6:B4",
+              "6:D5",
+              "6:F5",
+              "6:A5",
+              "24:C6"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj9",
+        "Dm9",
+        "Em7b9",
+        "Fmaj9",
+        "G9",
+        "Am9",
+        "Bm7b5b9"
+      ]
+    }
+  },
+  {
+    "id": "P07-003",
+    "slug": "p07-003",
+    "example": "wave8/p07-003",
+    "name": "Seventh-chord inversion cycle",
+    "aliases": [
+      "P07-003"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Root-position major seventh arpeggio",
+    "objective": "Play all four inversions as arpeggios and complete the octave.",
+    "instruction": "Hear the same Cmaj7 take on a different weight each time the lowest note changes.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:B4"
+            ],
+            [
+              "12:E4",
+              "12:G4",
+              "12:B4",
+              "12:C5"
+            ],
+            [
+              "12:G4",
+              "12:B4",
+              "12:C5",
+              "12:E5"
+            ],
+            [
+              "12:B4",
+              "12:C5",
+              "12:E5",
+              "12:G5"
+            ],
+            [
+              "12:C5",
+              "12:E5",
+              "12:G5",
+              "12:B5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P07-004",
+    "slug": "p07-004",
+    "example": "wave8/p07-004",
+    "name": "Seventh arpeggio permutations",
+    "aliases": [
+      "P07-004"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Cmaj7 arpeggio",
+    "objective": "Keep a steady pulse through four different orders of the same pitches.",
+    "instruction": "Keep the leap from C to B in the third bar the same length as a step.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:B4"
+            ],
+            [
+              "12:C4",
+              "12:G4",
+              "12:E4",
+              "12:B4"
+            ],
+            [
+              "12:C4",
+              "12:B4",
+              "12:E4",
+              "12:G4"
+            ],
+            [
+              "12:B4",
+              "12:G4",
+              "12:E4",
+              "12:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P07-005",
+    "slug": "p07-005",
+    "example": "wave8/p07-005",
+    "name": "Rootless ninth arpeggios",
+    "aliases": [
+      "P07-005"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Major and minor seventh arpeggios",
+    "objective": "Hear a complete ninth chord with the root separated from the upper notes.",
+    "instruction": "Let the left-hand root ring while the right hand starts each arpeggio on the third.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "12:F4",
+              "12:A4",
+              "12:C5",
+              "12:E5"
+            ],
+            [
+              "12:B4",
+              "12:D5",
+              "12:F5",
+              "12:A5"
+            ],
+            [
+              "12:E4",
+              "12:G4",
+              "12:B4",
+              "12:D5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:D3"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm9",
+        "G9",
+        "Cmaj9"
+      ]
+    }
+  },
+  {
+    "id": "P07-006",
+    "slug": "p07-006",
+    "example": "wave8/p07-006",
+    "name": "Guide-tone line",
+    "aliases": [
+      "P07-006"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate thirds and sevenths in a ii–V–I",
+    "objective": "Connect the seventh of each chord to the next chord’s third.",
+    "instruction": "Listen across the barlines for C to B and F to E.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "24:F4",
+              "24:C5"
+            ],
+            [
+              "24:B4",
+              "24:F4"
+            ],
+            [
+              "24:E4",
+              "24:B3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P07-007",
+    "slug": "p07-007",
+    "example": "wave8/p07-007",
+    "name": "Voice-led thirds and sevenths",
+    "aliases": [
+      "P07-007"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play guide tones separately",
+    "objective": "Voice-lead a two-note shell through ii–V–I.",
+    "instruction": "Hold the idea of two independent lines: C falls to B while F waits one bar before falling to E.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:F4+C5"
+            ],
+            [
+              "48:F4+B4"
+            ],
+            [
+              "48:E4+B4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P07-008",
+    "slug": "p07-008",
+    "example": "wave8/p07-008",
+    "name": "Third, seventh and ninth",
+    "aliases": [
+      "P07-008"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Shell voicings with a separate bass",
+    "objective": "Build an upper voicing in third–seventh–ninth order.",
+    "instruction": "Listen for the ninth at the top, especially the leap from E up to A on G9.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:F4+C5+E5"
+            ],
+            [
+              "48:B4+F5+A5"
+            ],
+            [
+              "48:E4+B4+D5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:D3"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm9",
+        "G9",
+        "Cmaj9"
+      ]
+    }
+  },
+  {
+    "id": "P07-009",
+    "slug": "p07-009",
+    "example": "wave8/p07-009",
+    "name": "Seventh, third and thirteenth",
+    "aliases": [
+      "P07-009"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Ninth voicings through ii–V–I",
+    "objective": "Place the seventh under the third and bring out the thirteenth.",
+    "instruction": "Sing B, E and A first so the thirteenths stay clear above the shells.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:C4+F4+B4"
+            ],
+            [
+              "48:F4+B4+E5"
+            ],
+            [
+              "48:B3+E4+A4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:D3"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P07-010",
+    "slug": "p07-010",
+    "example": "wave8/p07-010",
+    "name": "Alternating shell voicings",
+    "aliases": [
+      "P07-010"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find thirds and sevenths above low roots",
+    "objective": "Alternate the interval that defines each shell.",
+    "instruction": "Compare the warmer root and third on ii and I with the wider root and seventh on V and vi.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:D3+F3"
+            ],
+            [
+              "48:G2+F3"
+            ],
+            [
+              "48:C3+E3"
+            ],
+            [
+              "48:A2+G3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7",
+        "Am7"
+      ]
+    }
+  },
+  {
+    "id": "P07-011",
+    "slug": "p07-011",
+    "example": "wave8/p07-011",
+    "name": "Root–third–seventh voicings",
+    "aliases": [
+      "P07-011"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Diatonic seventh chords",
+    "objective": "Recognize diatonic seventh quality from the third and seventh above the root.",
+    "instruction": "Listen for the dominant shell on G between the major shell on F and the minor shell on A.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:C4+E4+B4"
+            ],
+            [
+              "48:D4+F4+C5"
+            ],
+            [
+              "48:E4+G4+D5"
+            ],
+            [
+              "48:F4+A4+E5"
+            ],
+            [
+              "48:G4+B4+F5"
+            ],
+            [
+              "48:A4+C5+G5"
+            ],
+            [
+              "48:B4+D5+A5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7",
+        "Dm7",
+        "Em7",
+        "Fmaj7",
+        "G7",
+        "Am7",
+        "Bm7b5"
+      ]
+    }
+  },
+  {
+    "id": "P07-012",
+    "slug": "p07-012",
+    "example": "wave8/p07-012",
+    "name": "Root–seventh–third voicings",
+    "aliases": [
+      "P07-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Root–third–seventh voicings",
+    "objective": "Invert the upper pair to make a spread shell on each degree.",
+    "instruction": "Release your stretch between chords and let the high third sound over the lower seventh.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:C3+B3+E4"
+            ],
+            [
+              "48:D3+C4+F4"
+            ],
+            [
+              "48:E3+D4+G4"
+            ],
+            [
+              "48:F3+E4+A4"
+            ],
+            [
+              "48:G3+F4+B4"
+            ],
+            [
+              "48:A3+G4+C5"
+            ],
+            [
+              "48:B3+A4+D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7",
+        "Dm7",
+        "Em7",
+        "Fmaj7",
+        "G7",
+        "Am7",
+        "Bm7b5"
+      ]
+    }
+  },
+  {
+    "id": "P07-013",
+    "slug": "p07-013",
+    "example": "wave8/p07-013",
+    "name": "Drop 2 major seventh",
+    "aliases": [
+      "P07-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Four close inversions of Cmaj7",
+    "objective": "Derive all four drop 2 voicings from close position.",
+    "instruction": "Find the second note from the top in each close inversion and send it down one octave.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "48:G3+C4+E4+B4"
+            ],
+            [
+              "48:B3+E4+G4+C5"
+            ],
+            [
+              "48:C4+G4+B4+E5"
+            ],
+            [
+              "48:E4+B4+C5+G5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7/G",
+        "Cmaj7/B",
+        "Cmaj7",
+        "Cmaj7/E"
+      ]
+    }
+  }
+]

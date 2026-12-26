@@ -540,7 +540,11 @@
                       "dominant-flat-ninth",
                       "dominant-sharp-ninth",
                       "dominant-flat-thirteenth",
-                      "dominant-sharp-eleventh"
+                      "dominant-sharp-eleventh",
+                      "minor-flat-ninth",
+                      "half-diminished-flat-ninth",
+                      "altered-dominant",
+                      "dominant-sharp-five"
                     ]
                   }
                 }

@@ -20,12 +20,15 @@ function harmonyXML({ root, kind, bass }) {
     'minor-major-ninth': ['major-minor', 9, 0],
     'dominant-11th': ['dominant-11th'],
     'major-sharp-eleventh': ['major-seventh', 11, 1],
+    'minor-flat-ninth': ['minor-seventh', 9, -1],
+    'half-diminished-flat-ninth': ['half-diminished', 9, -1],
+    'dominant-sharp-five': ['dominant', 5, 1],
     'dominant-flat-ninth': ['dominant', 9, -1],
     'dominant-sharp-ninth': ['dominant', 9, 1],
     'dominant-flat-thirteenth': ['dominant', 13, -1],
     'dominant-sharp-eleventh': ['dominant', 11, 1],
   }[kind] ?? [kind]
-  let content = `<kind>${base}</kind>`
+  let content = kind === 'altered-dominant' ? '<kind text="7alt">dominant</kind>' : `<kind>${base}</kind>`
   if (bass) {
     const bassAlter = bass.alter ? `<bass-alter>${bass.alter}</bass-alter>` : ''
     content += `<bass><bass-step>${bass.step}</bass-step>${bassAlter}</bass>`

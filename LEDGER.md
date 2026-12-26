@@ -228,18 +228,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | ID | Idea | Sketch | State |
 |---|---|---|---|
 | P07-001 | Diatonic sevenths |  | [example](examples/sevenths.json) |
-| P07-002 | Diatonic ninths |  | proposed |
-| P07-003 | Seventh inversion cycles |  | proposed |
-| P07-004 | Seventh permutations |  | proposed |
-| P07-005 | Rootless arpeggios |  | proposed |
-| P07-006 | Guide tones |  | proposed |
-| P07-007 | Thirds and sevenths |  | proposed |
-| P07-008 | Third seventh ninth |  | proposed |
-| P07-009 | Seventh third thirteenth |  | proposed |
-| P07-010 | Shell voicings |  | proposed |
-| P07-011 | Root third seventh |  | proposed |
-| P07-012 | Root seventh third |  | proposed |
-| P07-013 | Drop 2 |  | proposed |
+| P07-002 | Diatonic ninths |  | [example](examples/wave8/p07-002.json) |
+| P07-003 | Seventh inversion cycles |  | [example](examples/wave8/p07-003.json) |
+| P07-004 | Seventh permutations |  | [example](examples/wave8/p07-004.json) |
+| P07-005 | Rootless arpeggios |  | [example](examples/wave8/p07-005.json) |
+| P07-006 | Guide tones |  | [example](examples/wave8/p07-006.json) |
+| P07-007 | Thirds and sevenths |  | [example](examples/wave8/p07-007.json) |
+| P07-008 | Third seventh ninth |  | [example](examples/wave8/p07-008.json) |
+| P07-009 | Seventh third thirteenth |  | [example](examples/wave8/p07-009.json) |
+| P07-010 | Shell voicings |  | [example](examples/wave8/p07-010.json) |
+| P07-011 | Root third seventh |  | [example](examples/wave8/p07-011.json) |
+| P07-012 | Root seventh third |  | [example](examples/wave8/p07-012.json) |
+| P07-013 | Drop 2 |  | [example](examples/wave8/p07-013.json) |
 | P07-014 | Drop 3 |  | proposed |
 | P07-015 | Drop 2 and 4 |  | proposed |
 | P07-016 | Quartal |  | proposed |
@@ -1422,4 +1422,21 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P11-017 · Leap and resolve digital cell | [E412 · Leap and resolve digital cell](examples/wave7/p11-017.json) | Beginner | Awaiting teacher |
 | P11-018 · Enclosure digital cell | [E413 · Enclosure digital cell](examples/wave7/p11-018.json) | Beginner | Awaiting teacher |
 | P11-019 · Tonic resolution digital cell | [E414 · Tonic resolution digital cell](examples/wave7/p11-019.json) | Beginner | Awaiting teacher |
+
+## Wave 8
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P07-002 · Diatonic ninth arpeggios | [E415 · Diatonic ninth arpeggios](examples/wave8/p07-002.json) | Intermediate | Awaiting teacher |
+| P07-003 · Seventh-chord inversion cycle | [E416 · Seventh-chord inversion cycle](examples/wave8/p07-003.json) | Intermediate | Awaiting teacher |
+| P07-004 · Seventh arpeggio permutations | [E417 · Seventh arpeggio permutations](examples/wave8/p07-004.json) | Intermediate | Awaiting teacher |
+| P07-005 · Rootless ninth arpeggios | [E418 · Rootless ninth arpeggios](examples/wave8/p07-005.json) | Intermediate | Awaiting teacher |
+| P07-006 · Guide-tone line | [E419 · Guide-tone line](examples/wave8/p07-006.json) | Intermediate | Awaiting teacher |
+| P07-007 · Voice-led thirds and sevenths | [E420 · Voice-led thirds and sevenths](examples/wave8/p07-007.json) | Intermediate | Awaiting teacher |
+| P07-008 · Third, seventh and ninth | [E421 · Third, seventh and ninth](examples/wave8/p07-008.json) | Intermediate | Awaiting teacher |
+| P07-009 · Seventh, third and thirteenth | [E422 · Seventh, third and thirteenth](examples/wave8/p07-009.json) | Intermediate | Awaiting teacher |
+| P07-010 · Alternating shell voicings | [E423 · Alternating shell voicings](examples/wave8/p07-010.json) | Intermediate | Awaiting teacher |
+| P07-011 · Root–third–seventh voicings | [E424 · Root–third–seventh voicings](examples/wave8/p07-011.json) | Intermediate | Awaiting teacher |
+| P07-012 · Root–seventh–third voicings | [E425 · Root–seventh–third voicings](examples/wave8/p07-012.json) | Intermediate | Awaiting teacher |
+| P07-013 · Drop 2 major seventh | [E426 · Drop 2 major seventh](examples/wave8/p07-013.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->
