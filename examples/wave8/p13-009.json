@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P13-009",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E476",
+    "title": "Four-note ostinato",
+    "bpm": 68,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

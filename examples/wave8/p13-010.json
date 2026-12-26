@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P13-010",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "3",
+              "5",
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "4",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "5",
+              "7",
+              "9"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "3",
+              "5",
+              "8"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "1,"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E477",
+    "title": "Held tonic bass",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

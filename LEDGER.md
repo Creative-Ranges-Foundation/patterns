@@ -402,17 +402,17 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P13-001 | Tonic | `12131415` | proposed |
-| P13-002 | Dominant | `51525354` | proposed |
-| P13-003 | Upper tonic | `81828384` | proposed |
-| P13-004 | Tonic dominant | `1515` | proposed |
-| P13-005 | Moving upper | `13141516` | proposed |
-| P13-006 | Moving lower | `18283848` | proposed |
-| P13-007 | Broken fifth | `1585` | proposed |
-| P13-008 | Three-note | `125` | proposed |
-| P13-009 | Four-note | `1565` | proposed |
-| P13-010 | Sustained bass |  | proposed |
-| P13-011 | Sustained upper |  | proposed |
+| P13-001 | Tonic | `12131415` | [example](examples/wave8/p13-001.json) |
+| P13-002 | Dominant | `51525354` | [example](examples/wave8/p13-002.json) |
+| P13-003 | Upper tonic | `81828384` | [example](examples/wave8/p13-003.json) |
+| P13-004 | Tonic dominant | `1515` | [example](examples/wave8/p13-004.json) |
+| P13-005 | Moving upper | `13141516` | [example](examples/wave8/p13-005.json) |
+| P13-006 | Moving lower | `18283848` | [example](examples/wave8/p13-006.json) |
+| P13-007 | Broken fifth | `1585` | [example](examples/wave8/p13-007.json) |
+| P13-008 | Three-note | `125` | [example](examples/wave8/p13-008.json) |
+| P13-009 | Four-note | `1565` | [example](examples/wave8/p13-009.json) |
+| P13-010 | Sustained bass |  | [example](examples/wave8/p13-010.json) |
+| P13-011 | Sustained upper |  | [example](examples/wave8/p13-011.json) |
 | P13-012 | Double pedal |  | proposed |
 | P13-013 | Rhythmic pedal |  | proposed |
 | P13-014 | Drone and melody |  | proposed |
@@ -1480,4 +1480,15 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P12-027 · Major-third cycle through three tonics | [E465 · Major-third cycle through three tonics](examples/wave8/p12-027.json) | Advanced | Awaiting teacher |
 | P12-028 · Four approaches to E | [E466 · Four approaches to E](examples/wave8/p12-028.json) | Advanced | Awaiting teacher |
 | P12-029 · Three-beat motif across four | [E467 · Three-beat motif across four](examples/wave8/p12-029.json) | Advanced | Awaiting teacher |
+| P13-001 · Tonic between scale notes | [E468 · Tonic between scale notes](examples/wave8/p13-001.json) | Beginner | Awaiting teacher |
+| P13-002 · Dominant anchor | [E469 · Dominant anchor](examples/wave8/p13-002.json) | Beginner | Awaiting teacher |
+| P13-003 · Upper tonic anchor | [E470 · Upper tonic anchor](examples/wave8/p13-003.json) | Beginner | Awaiting teacher |
+| P13-004 · Tonic and dominant alternation | [E471 · Tonic and dominant alternation](examples/wave8/p13-004.json) | Beginner | Awaiting teacher |
+| P13-005 · Moving upper notes over tonic | [E472 · Moving upper notes over tonic](examples/wave8/p13-005.json) | Beginner | Awaiting teacher |
+| P13-006 · Moving lower notes under upper tonic | [E473 · Moving lower notes under upper tonic](examples/wave8/p13-006.json) | Beginner | Awaiting teacher |
+| P13-007 · Broken fifth with octave | [E474 · Broken fifth with octave](examples/wave8/p13-007.json) | Beginner | Awaiting teacher |
+| P13-008 · Three-note ostinato in 3/4 | [E475 · Three-note ostinato in 3/4](examples/wave8/p13-008.json) | Beginner | Awaiting teacher |
+| P13-009 · Four-note ostinato | [E476 · Four-note ostinato](examples/wave8/p13-009.json) | Beginner | Awaiting teacher |
+| P13-010 · Held tonic bass | [E477 · Held tonic bass](examples/wave8/p13-010.json) | Intermediate | Awaiting teacher |
+| P13-011 · Held top note | [E478 · Held top note](examples/wave8/p13-011.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

@@ -2892,5 +2892,495 @@
         "C6"
       ]
     }
+  },
+  {
+    "id": "P13-001",
+    "slug": "p13-001",
+    "example": "wave8/p13-001",
+    "name": "Tonic between scale notes",
+    "aliases": [
+      "P13-001"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Name the first five notes of C major",
+    "objective": "Keep a fixed low point while the upper notes move.",
+    "instruction": "Return to the same middle C each time and let the other notes climb.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:C4",
+              "12:E4"
+            ],
+            [
+              "12:C4",
+              "12:F4",
+              "12:C4",
+              "12:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-002",
+    "slug": "p13-002",
+    "example": "wave8/p13-002",
+    "name": "Dominant anchor",
+    "aliases": [
+      "P13-002"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the C major five-note position",
+    "objective": "Keep the dominant constant as the distance from below narrows.",
+    "instruction": "Return to G with the same weight after every lower note.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:G4",
+              "12:C4",
+              "12:G4",
+              "12:D4"
+            ],
+            [
+              "12:G4",
+              "12:E4",
+              "12:G4",
+              "12:F4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-003",
+    "slug": "p13-003",
+    "example": "wave8/p13-003",
+    "name": "Upper tonic anchor",
+    "aliases": [
+      "P13-003"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play the tonic in two octaves",
+    "objective": "Hear an upper pedal as a separate layer in a single line.",
+    "instruction": "Listen for the high C repeating above the line from C to F.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C5",
+              "12:C4",
+              "12:C5",
+              "12:D4"
+            ],
+            [
+              "12:C5",
+              "12:E4",
+              "12:C5",
+              "12:F4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-004",
+    "slug": "p13-004",
+    "example": "wave8/p13-004",
+    "name": "Tonic and dominant alternation",
+    "aliases": [
+      "P13-004"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find a perfect fifth above C",
+    "objective": "Establish a regular pulse with the tonic and dominant.",
+    "instruction": "Make each C and G the same length and check the fifth by ear.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:G4",
+              "12:C4",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:G4",
+              "12:C4",
+              "12:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-005",
+    "slug": "p13-005",
+    "example": "wave8/p13-005",
+    "name": "Moving upper notes over tonic",
+    "aliases": [
+      "P13-005"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Reach a sixth comfortably",
+    "objective": "Play third, fourth, fifth and sixth above a recurring tonic.",
+    "instruction": "Prepare the widening reaches from C without shortening the approach note.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:C4",
+              "12:F4"
+            ],
+            [
+              "12:C4",
+              "12:G4",
+              "12:C4",
+              "12:A4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-006",
+    "slug": "p13-006",
+    "example": "wave8/p13-006",
+    "name": "Moving lower notes under upper tonic",
+    "aliases": [
+      "P13-006"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Tonic octave and stepwise motion",
+    "objective": "Keep the approach to the upper tonic even as the leap narrows.",
+    "instruction": "Start each pair with the lower note and keep the returning high C light.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:C5",
+              "12:D4",
+              "12:C5"
+            ],
+            [
+              "12:E4",
+              "12:C5",
+              "12:F4",
+              "12:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-007",
+    "slug": "p13-007",
+    "example": "wave8/p13-007",
+    "name": "Broken fifth with octave",
+    "aliases": [
+      "P13-007"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play a fifth and octave from the same root",
+    "objective": "Make a repeating arpeggiated figure from an open fifth and octave.",
+    "instruction": "Listen to how G sits between the two Cs both on the way up and on the way down.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:G4",
+              "12:C5",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:G4",
+              "12:C5",
+              "12:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-008",
+    "slug": "p13-008",
+    "example": "wave8/p13-008",
+    "name": "Three-note ostinato in 3/4",
+    "aliases": [
+      "P13-008"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count quarter notes in 3/4",
+    "objective": "Repeat 1–2–5 inside a clear three-beat bar.",
+    "instruction": "Tap the first beat of each bar and let D and G follow at the same pace.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:D4",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:D4",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:D4",
+              "12:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-009",
+    "slug": "p13-009",
+    "example": "wave8/p13-009",
+    "name": "Four-note ostinato",
+    "aliases": [
+      "P13-009"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count quarter notes in 4/4",
+    "objective": "Keep 1–5–6–5 steady over repeated four-beat bars.",
+    "instruction": "Keep G even on beats two and four while A lifts the middle of the figure.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:G4",
+              "12:A4",
+              "12:G4"
+            ],
+            [
+              "12:C4",
+              "12:G4",
+              "12:A4",
+              "12:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-010",
+    "slug": "p13-010",
+    "example": "wave8/p13-010",
+    "name": "Held tonic bass",
+    "aliases": [
+      "P13-010"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "I, IV and V triads",
+    "objective": "Hear the tension of V directly above a sustained tonic.",
+    "instruction": "Keep the left-hand C down through all four bars and change chords with the right hand alone.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:F4+A4+C5"
+            ],
+            [
+              "48:G4+B4+D5"
+            ],
+            [
+              "48:E4+G4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P13-011",
+    "slug": "p13-011",
+    "example": "wave8/p13-011",
+    "name": "Held top note",
+    "aliases": [
+      "P13-011"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hold a key while the other hand changes",
+    "objective": "Hear the changing function of a single note above I–IV–V–I.",
+    "instruction": "Keep G ringing as the fourth goes by underneath. Listen to that added ninth against F.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:G4"
+            ],
+            [
+              "48:G4"
+            ],
+            [
+              "48:G4"
+            ],
+            [
+              "48:G4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3+E3"
+            ],
+            [
+              "48:F3+A3+C4"
+            ],
+            [
+              "48:G3+B3+D4"
+            ],
+            [
+              "48:C3+E3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
   }
 ]
