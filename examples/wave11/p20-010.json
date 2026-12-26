@@ -28,21 +28,21 @@
           {"group": 1, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["1"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["b3"]},
           {"group": 1, "value": "quarter", "lyric": {"text": "ah"}, "breath": true, "tones": ["5"]},
-          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "whole", "rest": true},
           {"group": 2, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["b2"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["4"]},
           {"group": 2, "value": "quarter", "lyric": {"text": "ah"}, "tones": ["b6"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["b2"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["3"]},
           {"group": 2, "value": "quarter", "lyric": {"text": "ah"}, "breath": true, "tones": ["b6"]},
-          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "whole", "rest": true},
           {"group": 3, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["2"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["#4"]},
           {"group": 3, "value": "quarter", "lyric": {"text": "ah"}, "tones": ["6"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["2"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "ah"}, "tones": ["4"]},
           {"group": 3, "value": "quarter", "lyric": {"text": "ah"}, "tones": ["6"]},
-          {"group": 3, "value": "quarter", "rest": true}
+          {"group": 3, "value": "whole", "rest": true}
         ]
       }
     ],
@@ -53,7 +53,7 @@
     "title": "Major and minor on the same root",
     "bpm": 60,
     "meter": [
-      5,
+      4,
       4
     ],
     "tonic": "C4"

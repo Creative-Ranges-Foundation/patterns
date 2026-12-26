@@ -328,7 +328,7 @@ function partsXML(score) {
   for (const [i, { onset, degree, duration = bar, implicit }] of (measures ?? occurrences).entries()) {
     lines.push(`    <measure number="${i + 1}"${implicit ? ' implicit="yes"' : ''}>`)
     if (i === 0) lines.push(
-      `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${separate ? `<staves>${voices.length}</staves>` : ''}${clefs}${interval}</attributes>`,
+      `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${separate ? `<staves>${voices.length}</staves>` : ''}${separate && instrument === 'voice' ? '<part-symbol>bracket</part-symbol>' : ''}${clefs}${interval}</attributes>`,
       `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
     )
     if (i === 0 && slapPop)
@@ -377,7 +377,7 @@ function partsXML(score) {
         if (fingers.length)
           direction(`<words halign="center" font-size="x-small">${fingers.join(' ')}</words>`, part.name === 'left' ? 'below' : 'above')
         if (event.pitches[0]?.brass)
-          direction(`<words halign="center" font-size="x-small">${event.pitches[0].brass}</words>`, 'below')
+          direction(`<words halign="center" font-size="x-small" default-y="-65">${event.pitches[0].brass}</words>`, 'below')
         if (event.wedgeEnd) direction('<wedge type="stop"/>', 'below')
         if (event.dynamic) direction(`<dynamics><${event.dynamic}/></dynamics>`, 'below')
         if (event.hairpin) direction(`<wedge type="${event.hairpin === 'rise' ? 'crescendo' : 'diminuendo'}"/>`, 'below')

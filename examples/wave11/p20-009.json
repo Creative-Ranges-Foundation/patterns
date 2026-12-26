@@ -30,7 +30,7 @@
           {"group": 1, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["4"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["1"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "neh"}, "breath": true, "tones": ["5"]},
-          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "whole", "rest": true},
           {"group": 2, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["b2"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["b3"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["b2"]},
@@ -39,7 +39,7 @@
           {"group": 2, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["b5"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["b2"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "neh"}, "breath": true, "tones": ["b6"]},
-          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "whole", "rest": true},
           {"group": 3, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["2"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["3"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["2"]},
@@ -48,7 +48,7 @@
           {"group": 3, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["5"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["2"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "neh"}, "tones": ["6"]},
-          {"group": 3, "value": "quarter", "rest": true}
+          {"group": 3, "value": "whole", "rest": true}
         ]
       }
     ]
@@ -58,7 +58,7 @@
     "title": "Expanding vocal intervals",
     "bpm": 60,
     "meter": [
-      5,
+      4,
       4
     ],
     "tonic": "C4"

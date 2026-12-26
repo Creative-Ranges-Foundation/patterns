@@ -147,7 +147,14 @@ export function PlayingGuide({ score, position }) {
             const shape = measure.shape ?? (voicing ? { strings: voicing } : null)
             const group = score.groups?.find(group => group.onset <= onset && onset < group.onset + group.duration)
             const label = measure.implicit ? 'Pickup' : group?.label ?? 'Measure ' + (i + 1)
-            return (
+            const actions = (advanced || study ? measureEvents(parts[0], measure) : []).map(event => ({
+            event, label: [...gestureLabels(event), event.lyric?.text, event.lyric?.extend && '—',
+                      event.breath && 'Breath', event.fermata && 'Fermata', event.glide && 'Glide',
+                      event.dynamic, event.pitches[0]?.brass && (score.instrument === 'trumpet'
+                        ? 'Valves ' + event.pitches[0].brass : 'Position ' + event.pitches[0].brass), event.hairpin && (event.hairpin === 'rise' ? 'Crescendo' : 'Diminuendo')]
+                      .filter(Boolean).join(' · '),
+          })).filter(({ label }) => label)
+          return (
             <section key={degree} className="playing-guide__bar"
               aria-label={label + (chord ? ', ' + pretty(chord) : '')}
               style={{ '--guide-ticks': duration / columnUnit, '--guide-min': minBar + 'px' }}>
@@ -206,16 +213,10 @@ export function PlayingGuide({ score, position }) {
                   })}
                 </div>
               </div>}
-              {(advanced || study) && <div className="playing-guide__row">
+              {actions.length > 0 && <div className="playing-guide__row">
                 <span>Action</span>
                 <div className="playing-guide__grid">
-                  {measureEvents(parts[0], measure).map(event => {
-                    const label = [...gestureLabels(event), event.lyric?.text, event.lyric?.extend && '—',
-                      event.breath && 'Breath', event.fermata && 'Fermata', event.glide && 'Glide',
-                      event.dynamic, event.pitches[0]?.brass && (score.instrument === 'trumpet'
-                        ? 'Valves ' + event.pitches[0].brass : 'Position ' + event.pitches[0].brass), event.hairpin && (event.hairpin === 'rise' ? 'Crescendo' : 'Diminuendo')]
-                      .filter(Boolean).join(' · ')
-                    if (!label) return null
+                  {actions.map(({event, label}) => {
                     return <span className="playing-guide__step playing-guide__step--action" key={event.onset}
                       title={label} aria-label={label}
                       aria-current={event.onset <= tick && tick < event.onset + event.duration ? 'step' : undefined}

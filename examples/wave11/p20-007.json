@@ -30,7 +30,7 @@
           {"group": 1, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["3"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["2"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "zoh"}, "breath": true, "tones": ["1"]},
-          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "whole", "rest": true},
           {"group": 2, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["b2'"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["1'"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["b7"]},
@@ -39,7 +39,7 @@
           {"group": 2, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["4"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["b3"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "zoh"}, "breath": true, "tones": ["b2"]},
-          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "whole", "rest": true},
           {"group": 3, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["2'"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["#1'"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["7"]},
@@ -48,7 +48,7 @@
           {"group": 3, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["#4"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["3"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "zoh"}, "tones": ["2"]},
-          {"group": 3, "value": "quarter", "rest": true}
+          {"group": 3, "value": "whole", "rest": true}
         ]
       }
     ]
@@ -58,7 +58,7 @@
     "title": "Octave descent on zoh",
     "bpm": 60,
     "meter": [
-      5,
+      4,
       4
     ],
     "tonic": "C4"

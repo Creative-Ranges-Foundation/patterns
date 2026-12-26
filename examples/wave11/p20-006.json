@@ -26,19 +26,19 @@
           {"group": 1, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["4"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["3"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["2"]},
-          {"group": 1, "value": "half", "lyric": {"text": "yah"}, "breath": true, "tones": ["1"]},
+          {"group": 1, "value": "quarter", "lyric": {"text": "yah"}, "breath": true, "tones": ["1"]},
           {"group": 1, "value": "quarter", "rest": true},
           {"group": 2, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["b6"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["b5"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["4"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["b3"]},
-          {"group": 2, "value": "half", "lyric": {"text": "yah"}, "breath": true, "tones": ["b2"]},
+          {"group": 2, "value": "quarter", "lyric": {"text": "yah"}, "breath": true, "tones": ["b2"]},
           {"group": 2, "value": "quarter", "rest": true},
           {"group": 3, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["6"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["5"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["#4"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "yah"}, "tones": ["3"]},
-          {"group": 3, "value": "half", "lyric": {"text": "yah"}, "tones": ["2"]},
+          {"group": 3, "value": "quarter", "lyric": {"text": "yah"}, "tones": ["2"]},
           {"group": 3, "value": "quarter", "rest": true}
         ]
       }
@@ -49,7 +49,7 @@
     "title": "Descending five on yah",
     "bpm": 60,
     "meter": [
-      5,
+      4,
       4
     ],
     "tonic": "C4"
