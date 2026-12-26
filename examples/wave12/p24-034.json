@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-034",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Soprano",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1'"]},
+          {"group": 2, "value": "whole", "tones": ["1'"]},
+          {"group": 3, "value": "whole", "tones": ["7"]},
+          {"group": 4, "value": "whole", "tones": ["1'"]}
+        ]
+      },
+      {
+        "name": "Alto",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["3"]},
+          {"group": 2, "value": "whole", "tones": ["4"]},
+          {"group": 3, "value": "whole", "tones": ["2"]},
+          {"group": 4, "value": "whole", "tones": ["1"]}
+        ]
+      },
+      {
+        "name": "Tenor",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["5,"]},
+          {"group": 2, "value": "whole", "tones": ["6,"]},
+          {"group": 3, "value": "whole", "tones": ["5,"]},
+          {"group": 4, "value": "whole", "tones": ["3,"]}
+        ]
+      },
+      {
+        "name": "Bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,"]},
+          {"group": 2, "value": "whole", "tones": ["4,,"]},
+          {"group": 3, "value": "whole", "tones": ["5,,"]},
+          {"group": 4, "value": "whole", "tones": ["6,,"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      },
+      {
+        "label": "Bar 4"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E791",
+    "title": "Follow the bass through the ending",
+    "bpm": 112,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Listen for the bass under the final two chords. Choose the cadence those chords make.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Interrupted. V moves to vi. The leading note reaches home in the soprano, while the bass moves to scale degree 6.",
+        "choice": "Interrupted"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5"]},
+                {"group": 2, "value": "whole", "tones": ["5"]},
+                {"group": 3, "value": "whole", "tones": ["#4"]},
+                {"group": 4, "value": "whole", "tones": ["5"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["7,"]},
+                {"group": 2, "value": "whole", "tones": ["1"]},
+                {"group": 3, "value": "whole", "tones": ["6,"]},
+                {"group": 4, "value": "whole", "tones": ["5,"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,"]},
+                {"group": 2, "value": "whole", "tones": ["3,"]},
+                {"group": 3, "value": "whole", "tones": ["2,"]},
+                {"group": 4, "value": "whole", "tones": ["7,,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,,"]},
+                {"group": 2, "value": "whole", "tones": ["1,,"]},
+                {"group": 3, "value": "whole", "tones": ["2,,"]},
+                {"group": 4, "value": "whole", "tones": ["3,,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Interrupted. V moves to vi. The leading note reaches home in the soprano, while the bass moves to scale degree 6.",
+            "choice": "Interrupted"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            },
+            {
+              "label": "Bar 4"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Perfect",
+        "Plagal",
+        "Imperfect",
+        "Interrupted"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

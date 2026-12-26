@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-029",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Soprano",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1'"]},
+          {"group": 2, "value": "whole", "tones": ["7"]},
+          {"group": 3, "value": "whole", "tones": ["1'"]}
+        ]
+      },
+      {
+        "name": "Alto",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["3"]},
+          {"group": 2, "value": "whole", "tones": ["2"]},
+          {"group": 3, "value": "whole", "tones": ["3"]}
+        ]
+      },
+      {
+        "name": "Tenor",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["5,"]},
+          {"group": 2, "value": "whole", "tones": ["5,"]},
+          {"group": 3, "value": "whole", "tones": ["5,"]}
+        ]
+      },
+      {
+        "name": "Bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,"]},
+          {"group": 2, "value": "whole", "tones": ["5,,"]},
+          {"group": 3, "value": "whole", "tones": ["1,"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E786",
+    "title": "Sing home after a dominant",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "complete",
+      "prompt": "Hear the home chord and then the dominant. Sing the home note during the response bar.",
+      "heard": {
+        "groups": [
+          1,
+          2
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": false
+      },
+      "answer": {
+        "text": "C returns as the tonic. In the upper voice B rises to C, closing the I–V–I pattern."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5"]},
+                {"group": 2, "value": "whole", "tones": ["#4"]},
+                {"group": 3, "value": "whole", "tones": ["5"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["7,"]},
+                {"group": 2, "value": "whole", "tones": ["6,"]},
+                {"group": 3, "value": "whole", "tones": ["7,"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,"]},
+                {"group": 2, "value": "whole", "tones": ["2,"]},
+                {"group": 3, "value": "whole", "tones": ["2,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,,"]},
+                {"group": 2, "value": "whole", "tones": ["2,,"]},
+                {"group": 3, "value": "whole", "tones": ["5,,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "G returns as tonic. The F-sharp leading note rises to G in the upper voice."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

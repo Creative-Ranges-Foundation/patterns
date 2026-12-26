@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-023",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["4"]},
+          {"group": 1, "value": "eighth", "tones": ["6"]},
+          {"group": 1, "value": "half", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "eighth", "tones": ["4"]},
+          {"group": 2, "value": "eighth", "tones": ["6"]},
+          {"group": 2, "value": "half", "tones": ["5"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E780",
+    "title": "Motif repetition",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "echo",
+      "prompt": "Sing the motif back with the same notes and lengths.",
+      "heard": {
+        "groups": [
+          1
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": true
+      },
+      "answer": {
+        "text": "The four pitches and the quarter, two eighths, half-note rhythm are unchanged."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

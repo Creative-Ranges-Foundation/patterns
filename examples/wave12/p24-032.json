@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-032",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Soprano",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1'"]},
+          {"group": 2, "value": "whole", "tones": ["1'"]},
+          {"group": 3, "value": "whole", "tones": ["1'"]}
+        ]
+      },
+      {
+        "name": "Alto",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["3"]},
+          {"group": 2, "value": "whole", "tones": ["4"]},
+          {"group": 3, "value": "whole", "tones": ["3"]}
+        ]
+      },
+      {
+        "name": "Tenor",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["5,"]},
+          {"group": 2, "value": "whole", "tones": ["6,"]},
+          {"group": 3, "value": "whole", "tones": ["5,"]}
+        ]
+      },
+      {
+        "name": "Bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,"]},
+          {"group": 2, "value": "whole", "tones": ["4,,"]},
+          {"group": 3, "value": "whole", "tones": ["1,"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E789",
+    "title": "Name the last two chords by ear",
+    "bpm": 112,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Listen through the chord changes, then choose the cadence you hear at the end.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Plagal. The last two chords are IV–I. The same upper note is common to both chords.",
+        "choice": "Plagal"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5"]},
+                {"group": 2, "value": "whole", "tones": ["5"]},
+                {"group": 3, "value": "whole", "tones": ["5"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["7,"]},
+                {"group": 2, "value": "whole", "tones": ["1"]},
+                {"group": 3, "value": "whole", "tones": ["7,"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,"]},
+                {"group": 2, "value": "whole", "tones": ["3,"]},
+                {"group": 3, "value": "whole", "tones": ["2,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,,"]},
+                {"group": 2, "value": "whole", "tones": ["1,,"]},
+                {"group": 3, "value": "whole", "tones": ["5,,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Plagal. The last two chords are IV–I. The same upper note is common to both chords.",
+            "choice": "Plagal"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Perfect",
+        "Plagal",
+        "Imperfect",
+        "Interrupted"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

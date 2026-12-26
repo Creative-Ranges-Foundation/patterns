@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-024",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["4"]},
+          {"group": 1, "value": "eighth", "tones": ["6"]},
+          {"group": 1, "value": "half", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "eighth", "tones": ["5"]},
+          {"group": 2, "value": "eighth", "tones": ["7"]},
+          {"group": 2, "value": "half", "tones": ["6"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E781",
+    "title": "Move a motif to a new starting pitch",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "complete",
+      "prompt": "Sing the motif starting one diatonic step higher in C major. Keep the rhythm and the number of scale steps between notes.",
+      "heard": {
+        "groups": [
+          1
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": true
+      },
+      "answer": {
+        "text": "E–F–A–G becomes F–G–B–A. The step sizes in the scale and the written rhythm stay the same."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

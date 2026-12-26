@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-030",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Soprano",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1'"]},
+          {"group": 2, "value": "whole", "tones": ["1'"]},
+          {"group": 3, "value": "whole", "tones": ["1'"]}
+        ]
+      },
+      {
+        "name": "Alto",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["3"]},
+          {"group": 2, "value": "whole", "tones": ["4"]},
+          {"group": 3, "value": "whole", "tones": ["3"]}
+        ]
+      },
+      {
+        "name": "Tenor",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["5,"]},
+          {"group": 2, "value": "whole", "tones": ["6,"]},
+          {"group": 3, "value": "whole", "tones": ["5,"]}
+        ]
+      },
+      {
+        "name": "Bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,"]},
+          {"group": 2, "value": "whole", "tones": ["4,,"]},
+          {"group": 3, "value": "whole", "tones": ["1,"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E787",
+    "title": "Hear the middle chord in a three-chord turn",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "The first and last chords are home. Compare the inner chord with them and choose its function.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Subdominant. The bass goes C–F–C, and the held C on top belongs to I and IV.",
+        "choice": "Subdominant"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1'"]},
+                {"group": 2, "value": "whole", "tones": ["7"]},
+                {"group": 3, "value": "whole", "tones": ["1'"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["3"]},
+                {"group": 2, "value": "whole", "tones": ["2"]},
+                {"group": 3, "value": "whole", "tones": ["3"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,"]},
+                {"group": 2, "value": "whole", "tones": ["5,"]},
+                {"group": 3, "value": "whole", "tones": ["5,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1,"]},
+                {"group": 2, "value": "whole", "tones": ["5,,"]},
+                {"group": 3, "value": "whole", "tones": ["1,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Dominant. The bass goes C–G–C and the leading note in the upper voice rises to C.",
+            "choice": "Dominant"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Subdominant",
+        "Dominant"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

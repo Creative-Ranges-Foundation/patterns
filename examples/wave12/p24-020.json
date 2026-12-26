@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-020",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 1, "value": "eighth", "tones": ["4"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "half", "tones": ["1"]},
+          {"group": 3, "value": "quarter", "tones": ["3"]},
+          {"group": 3, "value": "eighth", "tones": ["5"]},
+          {"group": 3, "value": "eighth", "tones": ["6"]},
+          {"group": 3, "value": "quarter", "tones": ["5"]},
+          {"group": 3, "value": "quarter", "tones": ["3"]},
+          {"group": 4, "value": "quarter", "tones": ["4"]},
+          {"group": 4, "value": "quarter", "tones": ["2"]},
+          {"group": 4, "value": "half", "tones": ["1"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      },
+      {
+        "label": "Bar 4"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E777",
+    "title": "Carry a phrase forward",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "create",
+      "prompt": "Listen to the opening two bars. Sing two more in the same pulse, borrowing a rhythm and changing some pitches.",
+      "heard": {
+        "groups": [
+          1,
+          2
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 2,
+        "countIn": true
+      },
+      "answer": {
+        "text": "The third bar borrows the quarter–eighth pair–quarter–quarter shape, with new pitches.",
+        "criteria": "Keep four beats in each new bar. Reuse a rhythm from the opening and change some of its pitches."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "eighth", "tones": ["3"]},
+                {"group": 1, "value": "eighth", "tones": ["5"]},
+                {"group": 1, "value": "quarter", "tones": ["6"]},
+                {"group": 1, "value": "quarter", "tones": ["5"]},
+                {"group": 1, "value": "quarter", "tones": ["3"]},
+                {"group": 2, "value": "quarter", "tones": ["4"]},
+                {"group": 2, "value": "eighth", "tones": ["2"]},
+                {"group": 2, "value": "eighth", "tones": ["3"]},
+                {"group": 2, "value": "half", "tones": ["1"]},
+                {"group": 3, "value": "eighth", "tones": ["5"]},
+                {"group": 3, "value": "eighth", "tones": ["3"]},
+                {"group": 3, "value": "quarter", "tones": ["4"]},
+                {"group": 3, "value": "quarter", "tones": ["6"]},
+                {"group": 3, "value": "quarter", "tones": ["4"]},
+                {"group": 4, "value": "quarter", "tones": ["3"]},
+                {"group": 4, "value": "quarter", "tones": ["2"]},
+                {"group": 4, "value": "half", "tones": ["1"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "The new phrase starts with the same pair of eighth notes and sends the melody down before turning up.",
+            "criteria": "Keep four beats in each new bar. Reuse a rhythm from the opening and change some of its pitches."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            },
+            {
+              "label": "Bar 4"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

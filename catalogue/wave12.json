@@ -1748,5 +1748,2385 @@
         }
       ]
     }
+  },
+  {
+    "id": "P24-016",
+    "slug": "p24-016",
+    "example": "wave12/p24-016",
+    "name": "Finish the scale",
+    "aliases": [
+      "P24-016"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing a major scale from a reference pitch.",
+    "objective": "Hold the sense of tonic through an interrupted scale.",
+    "instruction": "Listen until the scale stops. Sing the missing top note at the first response click.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:-"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "6:C4",
+                  "6:D4",
+                  "6:E4",
+                  "6:F4",
+                  "6:G4",
+                  "6:A4",
+                  "6:B4",
+                  "6:-"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "6:C4",
+                  "6:D4",
+                  "6:Eb4",
+                  "6:F4",
+                  "6:G4",
+                  "6:Ab4",
+                  "6:B4",
+                  "6:-"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-017",
+    "slug": "p24-017",
+    "example": "wave12/p24-017",
+    "name": "Name a silent scale or arpeggio note",
+    "aliases": [
+      "P24-017"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sing a scale and a tonic arpeggio in C.",
+    "objective": "Keep scale or triad order through silence.",
+    "instruction": "Hear C as the reference. Listen for an empty beat and name the C-major note that fits the gap.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:F4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "12:C4",
+                  "12:D4",
+                  "12:E4",
+                  "12:F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "12:C4",
+                  "12:E4",
+                  "12:G4",
+                  "12:C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-018",
+    "slug": "p24-018",
+    "example": "wave12/p24-018",
+    "name": "Echo a short tune",
+    "aliases": [
+      "P24-018"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Sing stepwise and small skips from a model.",
+    "objective": "Retain a phrase and its rhythm long enough to sing it back.",
+    "instruction": "Listen to both bars. Sing the tune back during the two bars of clicks, keeping its long and short notes.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:D4",
+              "6:F4",
+              "6:E4",
+              "12:G4",
+              "12:F4"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "24:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:D4",
+                  "6:F4",
+                  "6:E4",
+                  "12:G4",
+                  "12:F4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "6:E4",
+                  "6:G4",
+                  "12:A4",
+                  "12:G4",
+                  "12:E4"
+                ],
+                [
+                  "12:F4",
+                  "6:D4",
+                  "6:E4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-019",
+    "slug": "p24-019",
+    "example": "wave12/p24-019",
+    "name": "Write a four-bar tune",
+    "aliases": [
+      "P24-019"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Write quarters, eighths and half notes from listening.",
+    "objective": "Combine rhythmic and melodic memory across four measures.",
+    "instruction": "Hear the opening C, then write the four-bar tune in 4/4. Replay as needed and reveal one passage at a time.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "12:D4",
+              "6:F4",
+              "6:E4",
+              "12:G4",
+              "12:F4"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "24:C4"
+            ],
+            [
+              "6:C4",
+              "6:E4",
+              "12:G4",
+              "12:A4",
+              "12:G4"
+            ],
+            [
+              "12:F4",
+              "12:D4",
+              "24:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "12:D4",
+                  "6:F4",
+                  "6:E4",
+                  "12:G4",
+                  "12:F4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "24:C4"
+                ],
+                [
+                  "6:C4",
+                  "6:E4",
+                  "12:G4",
+                  "12:A4",
+                  "12:G4"
+                ],
+                [
+                  "12:F4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "6:E4",
+                  "6:G4",
+                  "12:A4",
+                  "12:G4",
+                  "12:E4"
+                ],
+                [
+                  "12:F4",
+                  "6:D4",
+                  "6:E4",
+                  "24:C4"
+                ],
+                [
+                  "12:D4",
+                  "6:F4",
+                  "6:G4",
+                  "12:A4",
+                  "12:F4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-020",
+    "slug": "p24-020",
+    "example": "wave12/p24-020",
+    "name": "Carry a phrase forward",
+    "aliases": [
+      "P24-020"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Echo a two-bar tune in steady time.",
+    "objective": "Develop a rhythmic idea across a new phrase.",
+    "instruction": "Listen to the opening two bars. Sing two more in the same pulse, borrowing a rhythm and changing some pitches.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:D4",
+              "6:F4",
+              "6:E4",
+              "12:G4",
+              "12:F4"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "24:C4"
+            ],
+            [
+              "12:E4",
+              "6:G4",
+              "6:A4",
+              "12:G4",
+              "12:E4"
+            ],
+            [
+              "12:F4",
+              "12:D4",
+              "24:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:D4",
+                  "6:F4",
+                  "6:E4",
+                  "12:G4",
+                  "12:F4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "24:C4"
+                ],
+                [
+                  "12:E4",
+                  "6:G4",
+                  "6:A4",
+                  "12:G4",
+                  "12:E4"
+                ],
+                [
+                  "12:F4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "6:E4",
+                  "6:G4",
+                  "12:A4",
+                  "12:G4",
+                  "12:E4"
+                ],
+                [
+                  "12:F4",
+                  "6:D4",
+                  "6:E4",
+                  "24:C4"
+                ],
+                [
+                  "6:G4",
+                  "6:E4",
+                  "12:F4",
+                  "12:A4",
+                  "12:F4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-021",
+    "slug": "p24-021",
+    "example": "wave12/p24-021",
+    "name": "Answer a musical call",
+    "aliases": [
+      "P24-021"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a four-beat bar while singing.",
+    "objective": "Make the contrast between call and response audible.",
+    "instruction": "Hear the one-bar call. Sing a one-bar reply with a different shape and leave a beat of silence at the end.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "24:G4"
+            ],
+            [
+              "6:G4",
+              "6:F4",
+              "12:E4",
+              "12:D4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:D4",
+                  "24:G4"
+                ],
+                [
+                  "6:G4",
+                  "6:F4",
+                  "12:E4",
+                  "12:D4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:A4",
+                  "6:G4",
+                  "6:F4",
+                  "24:E4"
+                ],
+                [
+                  "12:D4",
+                  "12:F4",
+                  "12:G4",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-022",
+    "slug": "p24-022",
+    "example": "wave12/p24-022",
+    "name": "Give a phrase a closing answer",
+    "aliases": [
+      "P24-022"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sing short phrases and locate C from a reference.",
+    "objective": "Shape a question and an answer through contrasting endings.",
+    "instruction": "Hear the opening C and a two-bar question that ends away from home. Sing a two-bar answer that lands on C.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "12:C4",
+              "12:E4",
+              "12:F4",
+              "12:A4"
+            ],
+            [
+              "12:G4",
+              "12:E4",
+              "24:D4"
+            ],
+            [
+              "12:F4",
+              "12:G4",
+              "12:E4",
+              "12:D4"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "24:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "12:C4",
+                  "12:E4",
+                  "12:F4",
+                  "12:A4"
+                ],
+                [
+                  "12:G4",
+                  "12:E4",
+                  "24:D4"
+                ],
+                [
+                  "12:F4",
+                  "12:G4",
+                  "12:E4",
+                  "12:D4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "12:E4",
+                  "12:F4",
+                  "12:D4",
+                  "12:E4"
+                ],
+                [
+                  "12:F4",
+                  "12:A4",
+                  "24:G4"
+                ],
+                [
+                  "12:A4",
+                  "12:G4",
+                  "12:F4",
+                  "12:E4"
+                ],
+                [
+                  "12:F4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-023",
+    "slug": "p24-023",
+    "example": "wave12/p24-023",
+    "name": "Motif repetition",
+    "aliases": [
+      "P24-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a bar and sing a four-note phrase.",
+    "objective": "Keep track of the motif through the named operation.",
+    "instruction": "Sing the motif back with the same notes and lengths.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:E4",
+              "6:F4",
+              "6:A4",
+              "24:G4"
+            ],
+            [
+              "12:E4",
+              "6:F4",
+              "6:A4",
+              "24:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:E4",
+                  "6:F4",
+                  "6:A4",
+                  "24:G4"
+                ],
+                [
+                  "12:E4",
+                  "6:F4",
+                  "6:A4",
+                  "24:G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-024",
+    "slug": "p24-024",
+    "example": "wave12/p24-024",
+    "name": "Move a motif to a new starting pitch",
+    "aliases": [
+      "P24-024"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a bar and sing a four-note phrase.",
+    "objective": "Keep track of the motif through the named operation.",
+    "instruction": "Sing the motif starting one diatonic step higher in C major. Keep the rhythm and the number of scale steps between notes.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:E4",
+              "6:F4",
+              "6:A4",
+              "24:G4"
+            ],
+            [
+              "12:F4",
+              "6:G4",
+              "6:B4",
+              "24:A4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:E4",
+                  "6:F4",
+                  "6:A4",
+                  "24:G4"
+                ],
+                [
+                  "12:F4",
+                  "6:G4",
+                  "6:B4",
+                  "24:A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-025",
+    "slug": "p24-025",
+    "example": "wave12/p24-025",
+    "name": "Reflect a motif in the scale",
+    "aliases": [
+      "P24-025"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a bar and sing a four-note phrase.",
+    "objective": "Keep track of the motif through the named operation.",
+    "instruction": "Play the mirror of the motif around E in C major. A step above E becomes a step below E.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:E4",
+              "6:F4",
+              "6:A4",
+              "24:G4"
+            ],
+            [
+              "12:E4",
+              "6:D4",
+              "6:B3",
+              "24:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:E4",
+                  "6:F4",
+                  "6:A4",
+                  "24:G4"
+                ],
+                [
+                  "12:E4",
+                  "6:D4",
+                  "6:B3",
+                  "24:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-026",
+    "slug": "p24-026",
+    "example": "wave12/p24-026",
+    "name": "Put a motif in reverse order",
+    "aliases": [
+      "P24-026"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a bar and sing a four-note phrase.",
+    "objective": "Keep track of the motif through the named operation.",
+    "instruction": "Sing the four notes from last to first. Turn the rhythm around with the pitches.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:E4",
+              "6:F4",
+              "6:A4",
+              "24:G4"
+            ],
+            [
+              "24:G4",
+              "6:A4",
+              "6:F4",
+              "12:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:E4",
+                  "6:F4",
+                  "6:A4",
+                  "24:G4"
+                ],
+                [
+                  "24:G4",
+                  "6:A4",
+                  "6:F4",
+                  "12:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-027",
+    "slug": "p24-027",
+    "example": "wave12/p24-027",
+    "name": "Stretch a motif in time",
+    "aliases": [
+      "P24-027"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a bar and sing a four-note phrase.",
+    "objective": "Keep track of the motif through the named operation.",
+    "instruction": "Sing the motif with every note twice as long. Keep the click at the same speed.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:E4",
+              "6:F4",
+              "6:A4",
+              "24:G4"
+            ],
+            [
+              "24:E4",
+              "12:F4",
+              "12:A4"
+            ],
+            [
+              "48:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:E4",
+                  "6:F4",
+                  "6:A4",
+                  "24:G4"
+                ],
+                [
+                  "24:E4",
+                  "12:F4",
+                  "12:A4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-028",
+    "slug": "p24-028",
+    "example": "wave12/p24-028",
+    "name": "Compress a motif in time",
+    "aliases": [
+      "P24-028"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a bar and sing a four-note phrase.",
+    "objective": "Keep track of the motif through the named operation.",
+    "instruction": "Sing the motif with each note half as long. Keep the click at the same speed.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:E4",
+              "6:F4",
+              "6:A4",
+              "24:G4"
+            ],
+            [
+              "6:E4",
+              "3:F4",
+              "3:A4",
+              "12:G4",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:E4",
+                  "6:F4",
+                  "6:A4",
+                  "24:G4"
+                ],
+                [
+                  "6:E4",
+                  "3:F4",
+                  "3:A4",
+                  "12:G4",
+                  "24:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-029",
+    "slug": "p24-029",
+    "example": "wave12/p24-029",
+    "name": "Sing home after a dominant",
+    "aliases": [
+      "P24-029"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the tonic of a major chord.",
+    "objective": "Predict the tonic that follows dominant tension.",
+    "instruction": "Hear the home chord and then the dominant. Sing the home note during the response bar.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Soprano",
+          "bars": [
+            [
+              "48:C5"
+            ],
+            [
+              "48:B4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        },
+        {
+          "name": "Alto",
+          "bars": [
+            [
+              "48:E4"
+            ],
+            [
+              "48:D4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        },
+        {
+          "name": "Tenor",
+          "bars": [
+            [
+              "48:G3"
+            ],
+            [
+              "48:G3"
+            ],
+            [
+              "48:G3"
+            ]
+          ]
+        },
+        {
+          "name": "Bass",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:B4"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:E4"
+                ],
+                [
+                  "48:D4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:G3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:C3"
+                ],
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:C3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:F#4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:B3"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:B3"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:D3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:D2"
+                ],
+                [
+                  "48:G2"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-030",
+    "slug": "p24-030",
+    "example": "wave12/p24-030",
+    "name": "Hear the middle chord in a three-chord turn",
+    "aliases": [
+      "P24-030"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Know the roles of tonic, subdominant and dominant.",
+    "objective": "Recognise the middle chord in a tonic departure and return.",
+    "instruction": "The first and last chords are home. Compare the inner chord with them and choose its function.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Soprano",
+          "bars": [
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        },
+        {
+          "name": "Alto",
+          "bars": [
+            [
+              "48:E4"
+            ],
+            [
+              "48:F4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        },
+        {
+          "name": "Tenor",
+          "bars": [
+            [
+              "48:G3"
+            ],
+            [
+              "48:A3"
+            ],
+            [
+              "48:G3"
+            ]
+          ]
+        },
+        {
+          "name": "Bass",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:E4"
+                ],
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:G3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:C3"
+                ],
+                [
+                  "48:F2"
+                ],
+                [
+                  "48:C3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:B4"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:E4"
+                ],
+                [
+                  "48:D4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:G3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:C3"
+                ],
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:C3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-031",
+    "slug": "p24-031",
+    "example": "wave12/p24-031",
+    "name": "Where does the harmony close?",
+    "aliases": [
+      "P24-031"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise tonic, subdominant, dominant and the chord on degree 6.",
+    "objective": "Classify a phrase ending by chord function.",
+    "instruction": "Hear the whole phrase. Classify its cadence from the last two chords.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Soprano",
+          "bars": [
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ],
+            [
+              "48:B4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        },
+        {
+          "name": "Alto",
+          "bars": [
+            [
+              "48:E4"
+            ],
+            [
+              "48:F4"
+            ],
+            [
+              "48:D4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        },
+        {
+          "name": "Tenor",
+          "bars": [
+            [
+              "48:G3"
+            ],
+            [
+              "48:A3"
+            ],
+            [
+              "48:G3"
+            ],
+            [
+              "48:G3"
+            ]
+          ]
+        },
+        {
+          "name": "Bass",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:B4"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:E4"
+                ],
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:D4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:G3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:C3"
+                ],
+                [
+                  "48:F2"
+                ],
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:C3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:F#4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:B3"
+                ],
+                [
+                  "48:C4"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:B3"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:E3"
+                ],
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:D3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:C2"
+                ],
+                [
+                  "48:D2"
+                ],
+                [
+                  "48:G2"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-032",
+    "slug": "p24-032",
+    "example": "wave12/p24-032",
+    "name": "Name the last two chords by ear",
+    "aliases": [
+      "P24-032"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise tonic, subdominant, dominant and the chord on degree 6.",
+    "objective": "Classify a phrase ending by chord function.",
+    "instruction": "Listen through the chord changes, then choose the cadence you hear at the end.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Soprano",
+          "bars": [
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        },
+        {
+          "name": "Alto",
+          "bars": [
+            [
+              "48:E4"
+            ],
+            [
+              "48:F4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        },
+        {
+          "name": "Tenor",
+          "bars": [
+            [
+              "48:G3"
+            ],
+            [
+              "48:A3"
+            ],
+            [
+              "48:G3"
+            ]
+          ]
+        },
+        {
+          "name": "Bass",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:E4"
+                ],
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:G3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:C3"
+                ],
+                [
+                  "48:F2"
+                ],
+                [
+                  "48:C3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:B3"
+                ],
+                [
+                  "48:C4"
+                ],
+                [
+                  "48:B3"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:E3"
+                ],
+                [
+                  "48:D3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:C2"
+                ],
+                [
+                  "48:G2"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-033",
+    "slug": "p24-033",
+    "example": "wave12/p24-033",
+    "name": "Hear an open harmonic ending",
+    "aliases": [
+      "P24-033"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise tonic, subdominant, dominant and the chord on degree 6.",
+    "objective": "Classify a phrase ending by chord function.",
+    "instruction": "Keep the first chord in your ear and decide which kind of ending the last two chords make.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Soprano",
+          "bars": [
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ],
+            [
+              "48:B4"
+            ]
+          ]
+        },
+        {
+          "name": "Alto",
+          "bars": [
+            [
+              "48:E4"
+            ],
+            [
+              "48:F4"
+            ],
+            [
+              "48:D4"
+            ]
+          ]
+        },
+        {
+          "name": "Tenor",
+          "bars": [
+            [
+              "48:G3"
+            ],
+            [
+              "48:A3"
+            ],
+            [
+              "48:G3"
+            ]
+          ]
+        },
+        {
+          "name": "Bass",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:B4"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:E4"
+                ],
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:D4"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:G3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:C3"
+                ],
+                [
+                  "48:F2"
+                ],
+                [
+                  "48:G2"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:F#4"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:B3"
+                ],
+                [
+                  "48:C4"
+                ],
+                [
+                  "48:A3"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:E3"
+                ],
+                [
+                  "48:D3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:C2"
+                ],
+                [
+                  "48:D2"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-034",
+    "slug": "p24-034",
+    "example": "wave12/p24-034",
+    "name": "Follow the bass through the ending",
+    "aliases": [
+      "P24-034"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise tonic, subdominant, dominant and the chord on degree 6.",
+    "objective": "Classify a phrase ending by chord function.",
+    "instruction": "Listen for the bass under the final two chords. Choose the cadence those chords make.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Soprano",
+          "bars": [
+            [
+              "48:C5"
+            ],
+            [
+              "48:C5"
+            ],
+            [
+              "48:B4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        },
+        {
+          "name": "Alto",
+          "bars": [
+            [
+              "48:E4"
+            ],
+            [
+              "48:F4"
+            ],
+            [
+              "48:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        },
+        {
+          "name": "Tenor",
+          "bars": [
+            [
+              "48:G3"
+            ],
+            [
+              "48:A3"
+            ],
+            [
+              "48:G3"
+            ],
+            [
+              "48:E3"
+            ]
+          ]
+        },
+        {
+          "name": "Bass",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:A2"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:B4"
+                ],
+                [
+                  "48:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:E4"
+                ],
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:D4"
+                ],
+                [
+                  "48:C4"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:G3"
+                ],
+                [
+                  "48:E3"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:C3"
+                ],
+                [
+                  "48:F2"
+                ],
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:A2"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "bars": [
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:G4"
+                ],
+                [
+                  "48:F#4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            },
+            {
+              "name": "Alto",
+              "bars": [
+                [
+                  "48:B3"
+                ],
+                [
+                  "48:C4"
+                ],
+                [
+                  "48:A3"
+                ],
+                [
+                  "48:G3"
+                ]
+              ]
+            },
+            {
+              "name": "Tenor",
+              "bars": [
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:E3"
+                ],
+                [
+                  "48:D3"
+                ],
+                [
+                  "48:B2"
+                ]
+              ]
+            },
+            {
+              "name": "Bass",
+              "bars": [
+                [
+                  "48:G2"
+                ],
+                [
+                  "48:C2"
+                ],
+                [
+                  "48:D2"
+                ],
+                [
+                  "48:E2"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
   }
 ]

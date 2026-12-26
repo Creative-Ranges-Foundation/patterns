@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-033",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Soprano",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1'"]},
+          {"group": 2, "value": "whole", "tones": ["1'"]},
+          {"group": 3, "value": "whole", "tones": ["7"]}
+        ]
+      },
+      {
+        "name": "Alto",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["3"]},
+          {"group": 2, "value": "whole", "tones": ["4"]},
+          {"group": 3, "value": "whole", "tones": ["2"]}
+        ]
+      },
+      {
+        "name": "Tenor",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["5,"]},
+          {"group": 2, "value": "whole", "tones": ["6,"]},
+          {"group": 3, "value": "whole", "tones": ["5,"]}
+        ]
+      },
+      {
+        "name": "Bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,"]},
+          {"group": 2, "value": "whole", "tones": ["4,,"]},
+          {"group": 3, "value": "whole", "tones": ["5,,"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E790",
+    "title": "Hear an open harmonic ending",
+    "bpm": 112,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Keep the first chord in your ear and decide which kind of ending the last two chords make.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Imperfect. The phrase stops on V, leaving the urge to continue to I.",
+        "choice": "Imperfect"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5"]},
+                {"group": 2, "value": "whole", "tones": ["5"]},
+                {"group": 3, "value": "whole", "tones": ["#4"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["7,"]},
+                {"group": 2, "value": "whole", "tones": ["1"]},
+                {"group": 3, "value": "whole", "tones": ["6,"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,"]},
+                {"group": 2, "value": "whole", "tones": ["3,"]},
+                {"group": 3, "value": "whole", "tones": ["2,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,,"]},
+                {"group": 2, "value": "whole", "tones": ["1,,"]},
+                {"group": 3, "value": "whole", "tones": ["2,,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Imperfect. The phrase stops on V, leaving the urge to continue to I.",
+            "choice": "Imperfect"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "Perfect",
+        "Plagal",
+        "Imperfect",
+        "Interrupted"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

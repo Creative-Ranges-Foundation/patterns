@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-025",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["4"]},
+          {"group": 1, "value": "eighth", "tones": ["6"]},
+          {"group": 1, "value": "half", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "eighth", "tones": ["2"]},
+          {"group": 2, "value": "eighth", "tones": ["7,"]},
+          {"group": 2, "value": "half", "tones": ["1"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E782",
+    "title": "Reflect a motif in the scale",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "complete",
+      "prompt": "Play the mirror of the motif around E in C major. A step above E becomes a step below E.",
+      "heard": {
+        "groups": [
+          1
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": true
+      },
+      "answer": {
+        "text": "E stays fixed. F, A and G reflect to D, B below middle C and C respectively."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

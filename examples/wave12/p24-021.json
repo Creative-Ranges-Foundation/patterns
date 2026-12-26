@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-021",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 1, "value": "half", "tones": ["5"]},
+          {"group": 2, "value": "eighth", "tones": ["5"]},
+          {"group": 2, "value": "eighth", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E778",
+    "title": "Answer a musical call",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "create",
+      "prompt": "Hear the one-bar call. Sing a one-bar reply with a different shape and leave a beat of silence at the end.",
+      "heard": {
+        "groups": [
+          1
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": true
+      },
+      "answer": {
+        "text": "The call climbs and holds. The reply descends with a shorter opening and gives the next entry room.",
+        "criteria": "Answer for exactly one bar, contrast with the call and leave beat four silent."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["6"]},
+                {"group": 1, "value": "eighth", "tones": ["5"]},
+                {"group": 1, "value": "eighth", "tones": ["4"]},
+                {"group": 1, "value": "half", "tones": ["3"]},
+                {"group": 2, "value": "quarter", "tones": ["2"]},
+                {"group": 2, "value": "quarter", "tones": ["4"]},
+                {"group": 2, "value": "quarter", "tones": ["5"]},
+                {"group": 2, "value": "quarter", "rest": true}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "The call falls and holds. The reply rises in even quarters, then leaves space.",
+            "criteria": "Answer for exactly one bar, contrast with the call and leave beat four silent."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-022",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 3, "value": "quarter", "tones": ["5"]},
+          {"group": 3, "value": "quarter", "tones": ["3"]},
+          {"group": 3, "value": "half", "tones": ["2"]},
+          {"group": 4, "value": "quarter", "tones": ["4"]},
+          {"group": 4, "value": "quarter", "tones": ["5"]},
+          {"group": 4, "value": "quarter", "tones": ["3"]},
+          {"group": 4, "value": "quarter", "tones": ["2"]},
+          {"group": 5, "value": "quarter", "tones": ["3"]},
+          {"group": 5, "value": "quarter", "tones": ["2"]},
+          {"group": 5, "value": "half", "tones": ["1"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      },
+      {
+        "label": "Bar 4"
+      },
+      {
+        "label": "Bar 5"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E779",
+    "title": "Give a phrase a closing answer",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "create",
+      "prompt": "Hear the opening C and a two-bar question that ends away from home. Sing a two-bar answer that lands on C.",
+      "heard": {
+        "groups": [
+          1,
+          2,
+          3
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 2,
+        "countIn": false
+      },
+      "answer": {
+        "text": "The question pauses on D, degree 2. The reply brings D down to a held C.",
+        "criteria": "Use two clear bars, keep the pulse and make C sound like the resting point."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "quarter", "tones": ["3"]},
+                {"group": 2, "value": "quarter", "tones": ["4"]},
+                {"group": 2, "value": "quarter", "tones": ["2"]},
+                {"group": 2, "value": "quarter", "tones": ["3"]},
+                {"group": 3, "value": "quarter", "tones": ["4"]},
+                {"group": 3, "value": "quarter", "tones": ["6"]},
+                {"group": 3, "value": "half", "tones": ["5"]},
+                {"group": 4, "value": "quarter", "tones": ["6"]},
+                {"group": 4, "value": "quarter", "tones": ["5"]},
+                {"group": 4, "value": "quarter", "tones": ["4"]},
+                {"group": 4, "value": "quarter", "tones": ["3"]},
+                {"group": 5, "value": "quarter", "tones": ["4"]},
+                {"group": 5, "value": "quarter", "tones": ["2"]},
+                {"group": 5, "value": "half", "tones": ["1"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "The question leaves the tune on G, degree 5. The reply descends and finishes on C.",
+            "criteria": "Use two clear bars, keep the pulse and make C sound like the resting point."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            },
+            {
+              "label": "Bar 4"
+            },
+            {
+              "label": "Bar 5"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

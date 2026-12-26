@@ -935,25 +935,25 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P24-013 | Seventh quality |  | [example](examples/wave12/p24-013.json) |
 | P24-014 | Inversion recognition |  | [example](examples/wave12/p24-014.json) |
 | P24-015 | Arpeggio identification |  | [example](examples/wave12/p24-015.json) |
-| P24-016 | Scale completion |  | proposed |
-| P24-017 | Missing note |  | proposed |
-| P24-018 | Melodic echo |  | proposed |
-| P24-019 | Melodic dictation |  | proposed |
-| P24-020 | Continuation |  | proposed |
-| P24-021 | Call and response |  | proposed |
-| P24-022 | Question and answer |  | proposed |
-| P24-023 | Motif repetition |  | proposed |
-| P24-024 | Transposition |  | proposed |
-| P24-025 | Inversion |  | proposed |
-| P24-026 | Retrograde |  | proposed |
-| P24-027 | Augmentation |  | proposed |
-| P24-028 | Diminution |  | proposed |
-| P24-029 | Tonic dominant tonic |  | proposed |
-| P24-030 | Tonic subdominant tonic |  | proposed |
-| P24-031 | Perfect cadence |  | proposed |
-| P24-032 | Plagal cadence |  | proposed |
-| P24-033 | Imperfect cadence |  | proposed |
-| P24-034 | Interrupted cadence |  | proposed |
+| P24-016 | Scale completion |  | [example](examples/wave12/p24-016.json) |
+| P24-017 | Missing note |  | [example](examples/wave12/p24-017.json) |
+| P24-018 | Melodic echo |  | [example](examples/wave12/p24-018.json) |
+| P24-019 | Melodic dictation |  | [example](examples/wave12/p24-019.json) |
+| P24-020 | Continuation |  | [example](examples/wave12/p24-020.json) |
+| P24-021 | Call and response |  | [example](examples/wave12/p24-021.json) |
+| P24-022 | Question and answer |  | [example](examples/wave12/p24-022.json) |
+| P24-023 | Motif repetition |  | [example](examples/wave12/p24-023.json) |
+| P24-024 | Transposition |  | [example](examples/wave12/p24-024.json) |
+| P24-025 | Inversion |  | [example](examples/wave12/p24-025.json) |
+| P24-026 | Retrograde |  | [example](examples/wave12/p24-026.json) |
+| P24-027 | Augmentation |  | [example](examples/wave12/p24-027.json) |
+| P24-028 | Diminution |  | [example](examples/wave12/p24-028.json) |
+| P24-029 | Tonic dominant tonic |  | [example](examples/wave12/p24-029.json) |
+| P24-030 | Tonic subdominant tonic |  | [example](examples/wave12/p24-030.json) |
+| P24-031 | Perfect cadence |  | [example](examples/wave12/p24-031.json) |
+| P24-032 | Plagal cadence |  | [example](examples/wave12/p24-032.json) |
+| P24-033 | Imperfect cadence |  | [example](examples/wave12/p24-033.json) |
+| P24-034 | Interrupted cadence |  | [example](examples/wave12/p24-034.json) |
 | P24-035 | Circle of fifths |  | proposed |
 | P24-036 | Circle of fourths |  | proposed |
 | P24-037 | Diatonic chord identification |  | proposed |
@@ -1805,4 +1805,23 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P24-013 · Recognise seventh-chord quality | [E770 · Recognise seventh-chord quality](examples/wave12/p24-013.json) | Intermediate | Awaiting teacher |
 | P24-014 · Hear the inversion | [E771 · Hear the inversion](examples/wave12/p24-014.json) | Intermediate | Awaiting teacher |
 | P24-015 · Recognise an arpeggiated chord | [E772 · Recognise an arpeggiated chord](examples/wave12/p24-015.json) | Intermediate | Awaiting teacher |
+| P24-016 · Finish the scale | [E773 · Finish the scale](examples/wave12/p24-016.json) | Beginner | Awaiting teacher |
+| P24-017 · Name a silent scale or arpeggio note | [E774 · Name a silent scale or arpeggio note](examples/wave12/p24-017.json) | Intermediate | Awaiting teacher |
+| P24-018 · Echo a short tune | [E775 · Echo a short tune](examples/wave12/p24-018.json) | Beginner | Awaiting teacher |
+| P24-019 · Write a four-bar tune | [E776 · Write a four-bar tune](examples/wave12/p24-019.json) | Intermediate | Awaiting teacher |
+| P24-020 · Carry a phrase forward | [E777 · Carry a phrase forward](examples/wave12/p24-020.json) | Intermediate | Awaiting teacher |
+| P24-021 · Answer a musical call | [E778 · Answer a musical call](examples/wave12/p24-021.json) | Intermediate | Awaiting teacher |
+| P24-022 · Give a phrase a closing answer | [E779 · Give a phrase a closing answer](examples/wave12/p24-022.json) | Intermediate | Awaiting teacher |
+| P24-023 · Motif repetition | [E780 · Motif repetition](examples/wave12/p24-023.json) | Intermediate | Awaiting teacher |
+| P24-024 · Move a motif to a new starting pitch | [E781 · Move a motif to a new starting pitch](examples/wave12/p24-024.json) | Intermediate | Awaiting teacher |
+| P24-025 · Reflect a motif in the scale | [E782 · Reflect a motif in the scale](examples/wave12/p24-025.json) | Intermediate | Awaiting teacher |
+| P24-026 · Put a motif in reverse order | [E783 · Put a motif in reverse order](examples/wave12/p24-026.json) | Intermediate | Awaiting teacher |
+| P24-027 · Stretch a motif in time | [E784 · Stretch a motif in time](examples/wave12/p24-027.json) | Intermediate | Awaiting teacher |
+| P24-028 · Compress a motif in time | [E785 · Compress a motif in time](examples/wave12/p24-028.json) | Intermediate | Awaiting teacher |
+| P24-029 · Sing home after a dominant | [E786 · Sing home after a dominant](examples/wave12/p24-029.json) | Intermediate | Awaiting teacher |
+| P24-030 · Hear the middle chord in a three-chord turn | [E787 · Hear the middle chord in a three-chord turn](examples/wave12/p24-030.json) | Intermediate | Awaiting teacher |
+| P24-031 · Where does the harmony close? | [E788 · Where does the harmony close?](examples/wave12/p24-031.json) | Intermediate | Awaiting teacher |
+| P24-032 · Name the last two chords by ear | [E789 · Name the last two chords by ear](examples/wave12/p24-032.json) | Intermediate | Awaiting teacher |
+| P24-033 · Hear an open harmonic ending | [E790 · Hear an open harmonic ending](examples/wave12/p24-033.json) | Intermediate | Awaiting teacher |
+| P24-034 · Follow the bass through the ending | [E791 · Follow the bass through the ending](examples/wave12/p24-034.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

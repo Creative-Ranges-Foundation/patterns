@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-016",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "tones": ["2"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["4"]},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "tones": ["6"]},
+          {"group": 1, "value": "eighth", "tones": ["7"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 2, "value": "whole", "tones": ["1'"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E773",
+    "title": "Finish the scale",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "complete",
+      "prompt": "Listen until the scale stops. Sing the missing top note at the first response click.",
+      "heard": {
+        "groups": [
+          1
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": false
+      },
+      "answer": {
+        "text": "C completes the octave. The last B is a semitone below it."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "eighth", "tones": ["1"]},
+                {"group": 1, "value": "eighth", "tones": ["2"]},
+                {"group": 1, "value": "eighth", "tones": ["b3"]},
+                {"group": 1, "value": "eighth", "tones": ["4"]},
+                {"group": 1, "value": "eighth", "tones": ["5"]},
+                {"group": 1, "value": "eighth", "tones": ["b6"]},
+                {"group": 1, "value": "eighth", "tones": ["7"]},
+                {"group": 1, "value": "eighth", "rest": true},
+                {"group": 2, "value": "whole", "tones": ["1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "C finishes this harmonic minor scale. Its raised seventh still leads up a semitone."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

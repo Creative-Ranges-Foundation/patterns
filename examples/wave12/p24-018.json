@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-018",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 1, "value": "eighth", "tones": ["4"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "half", "tones": ["1"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E775",
+    "title": "Echo a short tune",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "echo",
+      "prompt": "Listen to both bars. Sing the tune back during the two bars of clicks, keeping its long and short notes.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 2,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Begin on D. F and E share beat two, and C holds for the last two beats."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "eighth", "tones": ["3"]},
+                {"group": 1, "value": "eighth", "tones": ["5"]},
+                {"group": 1, "value": "quarter", "tones": ["6"]},
+                {"group": 1, "value": "quarter", "tones": ["5"]},
+                {"group": 1, "value": "quarter", "tones": ["3"]},
+                {"group": 2, "value": "quarter", "tones": ["4"]},
+                {"group": 2, "value": "eighth", "tones": ["2"]},
+                {"group": 2, "value": "eighth", "tones": ["3"]},
+                {"group": 2, "value": "half", "tones": ["1"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "E and G share beat one. Preserve the short D–E before the held C."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

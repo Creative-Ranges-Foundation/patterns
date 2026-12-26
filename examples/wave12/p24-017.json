@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-017",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E774",
+    "title": "Name a silent scale or arpeggio note",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear C as the reference. Listen for an empty beat and name the C-major note that fits the gap.",
+      "heard": {
+        "omit": [
+          {
+            "group": 2,
+            "event": 3
+          }
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "E fills the third beat, between D and F in the scale.",
+        "choice": "E"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "quarter", "tones": ["1"]},
+                {"group": 2, "value": "quarter", "tones": ["3"]},
+                {"group": 2, "value": "quarter", "tones": ["5"]},
+                {"group": 2, "value": "quarter", "tones": ["1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "G fills the third beat, between E and upper C in the arpeggio.",
+            "choice": "G"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "D",
+        "E",
+        "F",
+        "G"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}
