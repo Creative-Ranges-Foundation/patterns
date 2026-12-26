@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-019",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["b7,,"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["6,,"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["5,,"]},
+          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["4,,"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["5,,"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["6,,"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["b7,,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E697",
+    "title": "Mirror motion around D",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "D4"
+  }
+}

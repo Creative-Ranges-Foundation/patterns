@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-036",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "quarter", "keys": ["3"], "tones": ["3"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter-triplet", "keys": ["5"], "tones": ["1,"]},
+          {"group": 1, "value": "quarter-triplet", "keys": ["3"], "tones": ["3,"]},
+          {"group": 1, "value": "quarter-triplet", "keys": ["1"], "tones": ["5,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E714",
+    "title": "Piano two against three",
+    "bpm": 60,
+    "meter": [
+      2,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

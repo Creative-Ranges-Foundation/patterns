@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-031",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E709",
+    "title": "Rotation inside a triad",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

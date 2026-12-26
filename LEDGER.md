@@ -683,25 +683,25 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P19-016 | Chromatic sixths |  | [example](examples/wave11/p19-016.json) |
 | P19-017 | Parallel |  | [example](examples/wave11/p19-017.json) |
 | P19-018 | Contrary |  | [example](examples/wave11/p19-018.json) |
-| P19-019 | Mirror |  | proposed |
-| P19-020 | Octave apart |  | proposed |
-| P19-021 | Two octaves apart |  | proposed |
-| P19-022 | Third apart |  | proposed |
-| P19-023 | Sixth apart |  | proposed |
-| P19-024 | Tenth apart |  | proposed |
-| P19-025 | Legato against staccato |  | proposed |
-| P19-026 | Chords against scales |  | proposed |
-| P19-027 | Alternating hands |  | proposed |
-| P19-028 | Hand crossing |  | proposed |
-| P19-029 | Chord inversions |  | proposed |
-| P19-030 | Chord repetition |  | proposed |
-| P19-031 | Chord rotation |  | proposed |
-| P19-032 | Block to broken |  | proposed |
-| P19-033 | Black keys |  | proposed |
-| P19-034 | White keys |  | proposed |
-| P19-035 | Mixed keys |  | proposed |
-| P19-036 | Two against three |  | proposed |
-| P19-037 | Three against four |  | proposed |
+| P19-019 | Mirror |  | [example](examples/wave11/p19-019.json) |
+| P19-020 | Octave apart |  | [example](examples/wave11/p19-020.json) |
+| P19-021 | Two octaves apart |  | [example](examples/wave11/p19-021.json) |
+| P19-022 | Third apart |  | [example](examples/wave11/p19-022.json) |
+| P19-023 | Sixth apart |  | [example](examples/wave11/p19-023.json) |
+| P19-024 | Tenth apart |  | [example](examples/wave11/p19-024.json) |
+| P19-025 | Legato against staccato |  | [example](examples/wave11/p19-025.json) |
+| P19-026 | Chords against scales |  | [example](examples/wave11/p19-026.json) |
+| P19-027 | Alternating hands |  | [example](examples/wave11/p19-027.json) |
+| P19-028 | Hand crossing |  | [example](examples/wave11/p19-028.json) |
+| P19-029 | Chord inversions |  | [example](examples/wave11/p19-029.json) |
+| P19-030 | Chord repetition |  | [example](examples/wave11/p19-030.json) |
+| P19-031 | Chord rotation |  | [example](examples/wave11/p19-031.json) |
+| P19-032 | Block to broken |  | [example](examples/wave11/p19-032.json) |
+| P19-033 | Black keys |  | [example](examples/wave11/p19-033.json) |
+| P19-034 | White keys |  | [example](examples/wave11/p19-034.json) |
+| P19-035 | Mixed keys |  | [example](examples/wave11/p19-035.json) |
+| P19-036 | Two against three |  | [example](examples/wave11/p19-036.json) |
+| P19-037 | Three against four |  | [example](examples/wave11/p19-037.json) |
 
 ## 20 Voice wind and brass
 
@@ -1724,4 +1724,23 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P19-016 · Chromatic minor sixths | [E694 · Chromatic minor sixths](examples/wave11/p19-016.json) | Intermediate | Awaiting teacher |
 | P19-017 · Parallel five-finger motion | [E695 · Parallel five-finger motion](examples/wave11/p19-017.json) | Intermediate | Awaiting teacher |
 | P19-018 · Contrary five-finger motion | [E696 · Contrary five-finger motion](examples/wave11/p19-018.json) | Intermediate | Awaiting teacher |
+| P19-019 · Mirror motion around D | [E697 · Mirror motion around D](examples/wave11/p19-019.json) | Intermediate | Awaiting teacher |
+| P19-020 · One octave apart | [E698 · One octave apart](examples/wave11/p19-020.json) | Intermediate | Awaiting teacher |
+| P19-021 · Two octaves apart | [E699 · Two octaves apart](examples/wave11/p19-021.json) | Intermediate | Awaiting teacher |
+| P19-022 · A third apart | [E700 · A third apart](examples/wave11/p19-022.json) | Intermediate | Awaiting teacher |
+| P19-023 · A sixth apart | [E701 · A sixth apart](examples/wave11/p19-023.json) | Intermediate | Awaiting teacher |
+| P19-024 · A tenth apart | [E702 · A tenth apart](examples/wave11/p19-024.json) | Intermediate | Awaiting teacher |
+| P19-025 · Legato against staccato | [E703 · Legato against staccato](examples/wave11/p19-025.json) | Intermediate | Awaiting teacher |
+| P19-026 · Scales against chords | [E704 · Scales against chords](examples/wave11/p19-026.json) | Intermediate | Awaiting teacher |
+| P19-027 · Alternating hands through one line | [E705 · Alternating hands through one line](examples/wave11/p19-027.json) | Intermediate | Awaiting teacher |
+| P19-028 · Left hand crosses over | [E706 · Left hand crosses over](examples/wave11/p19-028.json) | Intermediate | Awaiting teacher |
+| P19-029 · Triads in three inversions | [E707 · Triads in three inversions](examples/wave11/p19-029.json) | Intermediate | Awaiting teacher |
+| P19-030 · Repeated blocked chords | [E708 · Repeated blocked chords](examples/wave11/p19-030.json) | Intermediate | Awaiting teacher |
+| P19-031 · Rotation inside a triad | [E709 · Rotation inside a triad](examples/wave11/p19-031.json) | Intermediate | Awaiting teacher |
+| P19-032 · Blocked then broken triad | [E710 · Blocked then broken triad](examples/wave11/p19-032.json) | Intermediate | Awaiting teacher |
+| P19-033 · Five black keys | [E711 · Five black keys](examples/wave11/p19-033.json) | Intermediate | Awaiting teacher |
+| P19-034 · White-key five-finger position | [E712 · White-key five-finger position](examples/wave11/p19-034.json) | Intermediate | Awaiting teacher |
+| P19-035 · Mixed keys in E | [E713 · Mixed keys in E](examples/wave11/p19-035.json) | Intermediate | Awaiting teacher |
+| P19-036 · Piano two against three | [E714 · Piano two against three](examples/wave11/p19-036.json) | Intermediate | Awaiting teacher |
+| P19-037 · Piano three against four | [E715 · Piano three against four](examples/wave11/p19-037.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

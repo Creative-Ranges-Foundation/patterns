@@ -758,5 +758,860 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P19-019",
+    "slug": "p19-019",
+    "example": "wave11/p19-019",
+    "name": "Mirror motion around D",
+    "aliases": [
+      "P19-019"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate the two D starting notes.",
+    "objective": "Mirror the same keyboard distances with matching fingers.",
+    "instruction": "Use the same D-based line for the interval studies that follow. Here the other hand reflects it around D so the finger numbers match.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:D3",
+              "6:C3",
+              "6:B2",
+              "6:A2",
+              "6:G2",
+              "6:A2",
+              "6:B2",
+              "6:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-020",
+    "slug": "p19-020",
+    "example": "wave11/p19-020",
+    "name": "One octave apart",
+    "aliases": [
+      "P19-020"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Move both hands in parallel.",
+    "objective": "Keep a constant octave between the two lines.",
+    "instruction": "Use the same step size and pivot on A. Listen for a single octave attack on each eighth.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:D3",
+              "6:E3",
+              "6:F3",
+              "6:G3",
+              "6:A3",
+              "6:G3",
+              "6:F3",
+              "6:E3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-021",
+    "slug": "p19-021",
+    "example": "wave11/p19-021",
+    "name": "Two octaves apart",
+    "aliases": [
+      "P19-021"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the line one octave apart.",
+    "objective": "Match attacks in a wider register.",
+    "instruction": "Set the left hand on low D before looking back to the right. Bring the hands to A together.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:D2",
+              "6:E2",
+              "6:F2",
+              "6:G2",
+              "6:A2",
+              "6:G2",
+              "6:F2",
+              "6:E2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-022",
+    "slug": "p19-022",
+    "example": "wave11/p19-022",
+    "name": "A third apart",
+    "aliases": [
+      "P19-022"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play two lines in parallel without pausing.",
+    "objective": "Follow the shifting major and minor thirds.",
+    "instruction": "Start on D over B. Keep the left fingers close to the right hand while both voices climb toward the turn.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:B3",
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "6:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-023",
+    "slug": "p19-023",
+    "example": "wave11/p19-023",
+    "name": "A sixth apart",
+    "aliases": [
+      "P19-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Match the attacks in the thirds study.",
+    "objective": "Hear the lower melody move in parallel sixths.",
+    "instruction": "Find F below D before starting. Sustain each pair evenly as the distance changes by a semitone.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:F3",
+              "6:G3",
+              "6:A3",
+              "6:B3",
+              "6:C4",
+              "6:B3",
+              "6:A3",
+              "6:G3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-024",
+    "slug": "p19-024",
+    "example": "wave11/p19-024",
+    "name": "A tenth apart",
+    "aliases": [
+      "P19-024"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the two voices of the thirds study.",
+    "objective": "Hear a compound third between registers.",
+    "instruction": "Put the lower B down the octave and keep its line audible underneath the right-hand D.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:B2",
+              "6:C3",
+              "6:D3",
+              "6:E3",
+              "6:F3",
+              "6:E3",
+              "6:D3",
+              "6:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-025",
+    "slug": "p19-025",
+    "example": "wave11/p19-025",
+    "name": "Legato against staccato",
+    "aliases": [
+      "P19-025"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play one hand at a time with connected and short notes.",
+    "objective": "Maintain opposite articulations in the two hands.",
+    "instruction": "Connect the right hand while the left releases each note early. In bar two exchange the articulations and keep the pulse even.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C3",
+              "6:D3",
+              "6:E3",
+              "6:F3",
+              "6:G3",
+              "6:F3",
+              "6:E3",
+              "6:D3"
+            ],
+            [
+              "6:C3",
+              "6:D3",
+              "6:E3",
+              "6:F3",
+              "6:G3",
+              "6:F3",
+              "6:E3",
+              "6:D3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-026",
+    "slug": "p19-026",
+    "example": "wave11/p19-026",
+    "name": "Scales against chords",
+    "aliases": [
+      "P19-026"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a one-octave C scale with the right hand.",
+    "objective": "Keep the scale moving through slower left-hand attacks.",
+    "instruction": "Land the left chord with the first eighth of each half bar. Maintain the other six scale notes at the same volume.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:C3+E3+G3",
+              "24:B2+D3+G3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-027",
+    "slug": "p19-027",
+    "example": "wave11/p19-027",
+    "name": "Alternating hands through one line",
+    "aliases": [
+      "P19-027"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count even eighths with each hand.",
+    "objective": "Leave an even pulse at each handover.",
+    "instruction": "Play C with the left and D with the right. Pass the phrase across the hands on each eighth.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:-",
+              "6:D4",
+              "6:-",
+              "6:F4",
+              "6:-",
+              "6:F4",
+              "6:-",
+              "6:D4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C4",
+              "6:-",
+              "6:E4",
+              "6:-",
+              "6:G4",
+              "6:-",
+              "6:E4",
+              "6:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-028",
+    "slug": "p19-028",
+    "example": "wave11/p19-028",
+    "name": "Left hand crosses over",
+    "aliases": [
+      "P19-028"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Reach a high note with the left during a rest.",
+    "objective": "Play above the right hand and return to the bass.",
+    "instruction": "Hold the right-hand chord. Bring the left over for high C and E, then return the left to low C.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "12:C5",
+              "12:E5",
+              "12:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-029",
+    "slug": "p19-029",
+    "example": "wave11/p19-029",
+    "name": "Triads in three inversions",
+    "aliases": [
+      "P19-029"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find C, E and G in more than one octave.",
+    "objective": "Place the thumb under the new lowest note as the voicing turns.",
+    "instruction": "Play root, first and second inversion, then return. Use 1–2–5 on the wider first inversion.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:E4+G4+C5",
+              "12:G4+C5+E5",
+              "12:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-030",
+    "slug": "p19-030",
+    "example": "wave11/p19-030",
+    "name": "Repeated blocked chords",
+    "aliases": [
+      "P19-030"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a triad as one attack.",
+    "objective": "Release and reattack all three keys together.",
+    "instruction": "Play the C-minor chord four times. Feel the keys come back before every repeat so all three notes speak.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+Eb4+G4",
+              "12:C4+Eb4+G4",
+              "12:C4+Eb4+G4",
+              "12:C4+Eb4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-031",
+    "slug": "p19-031",
+    "example": "wave11/p19-031",
+    "name": "Rotation inside a triad",
+    "aliases": [
+      "P19-031"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the 1–3–5 shape on C.",
+    "objective": "Distribute three notes with a small turning motion.",
+    "instruction": "Roll from the thumb toward 5 and back toward 1. Keep the turn small and release each key for the next.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:G4",
+              "6:E4",
+              "6:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-032",
+    "slug": "p19-032",
+    "example": "wave11/p19-032",
+    "name": "Blocked then broken triad",
+    "aliases": [
+      "P19-032"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find D, F and A without looking between notes.",
+    "objective": "Keep the same fingers when a voicing breaks into a line.",
+    "instruction": "Play D minor together for two beats, then uncover the same three notes one at a time and return to F.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "24:D4+F4+A4",
+              "6:D4",
+              "6:F4",
+              "6:A4",
+              "6:F4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-033",
+    "slug": "p19-033",
+    "example": "wave11/p19-033",
+    "name": "Five black keys",
+    "aliases": [
+      "P19-033"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the pair of black keys just below middle-staff E.",
+    "objective": "Place one finger on each of five adjacent black keys.",
+    "instruction": "Set the thumb on D-flat and end the ascent on B-flat. Let the hand move forward enough for the thumb to reach comfortably.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:Db4",
+              "6:Eb4",
+              "6:Gb4",
+              "6:Ab4",
+              "6:Bb4",
+              "6:Ab4",
+              "6:Gb4",
+              "6:Eb4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-034",
+    "slug": "p19-034",
+    "example": "wave11/p19-034",
+    "name": "White-key five-finger position",
+    "aliases": [
+      "P19-034"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find F without using a black key.",
+    "objective": "Keep the hand around a white-key cell with a semitone at the top.",
+    "instruction": "Start on F and listen for the whole step from A to B, then the close step to C. Keep the same fingers coming back.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C5",
+              "6:B4",
+              "6:A4",
+              "6:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-035",
+    "slug": "p19-035",
+    "example": "wave11/p19-035",
+    "name": "Mixed keys in E",
+    "aliases": [
+      "P19-035"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a white-key five-finger cell.",
+    "objective": "Balance finger reach on black and white keys.",
+    "instruction": "Place 2 and 3 farther in for F-sharp and G-sharp. Return through them without pulling the thumb away from E.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:E4",
+              "6:F#4",
+              "6:G#4",
+              "6:A4",
+              "6:B4",
+              "6:A4",
+              "6:G#4",
+              "6:F#4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-036",
+    "slug": "p19-036",
+    "example": "wave11/p19-036",
+    "name": "Piano two against three",
+    "aliases": [
+      "P19-036"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play halves of a pulse and triplets separately.",
+    "objective": "Fit two right-hand attacks against three left-hand attacks.",
+    "instruction": "Count six equal units. The right hand plays on 1 and 4. The left hand plays on 1, 3 and 5.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "8:C3",
+              "8:E3",
+              "8:G3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-037",
+    "slug": "p19-037",
+    "example": "wave11/p19-037",
+    "name": "Piano three against four",
+    "aliases": [
+      "P19-037"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Tap three against four on a table.",
+    "objective": "Keep both subdivisions steady through the common span.",
+    "instruction": "Count twelve equal units. The right plays on 1, 5 and 9. The left plays on 1, 4, 7 and 10.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "8:C4",
+              "8:E4",
+              "8:G4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C3",
+              "6:D3",
+              "6:E3",
+              "6:F3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

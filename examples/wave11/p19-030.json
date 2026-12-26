@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-030",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "keys": ["1", "3", "5"], "tones": ["1", "b3", "5"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "3", "5"], "tones": ["1", "b3", "5"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "3", "5"], "tones": ["1", "b3", "5"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "3", "5"], "tones": ["1", "b3", "5"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E708",
+    "title": "Repeated blocked chords",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

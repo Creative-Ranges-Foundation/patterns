@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-032",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "keys": ["1", "3", "5"], "tones": ["1", "b3", "5"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3"]},
+          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E710",
+    "title": "Blocked then broken triad",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "D4"
+  }
+}
