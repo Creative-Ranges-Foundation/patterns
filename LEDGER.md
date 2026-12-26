@@ -568,22 +568,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P17-003 | Ascending | `P i m a` | [example](examples/wave4/p17-003.json) |
 | P17-004 | Descending | `P a m i` | [example](examples/wave4/p17-004.json) |
 | P17-005 | Forward reverse | `P i m a m i` | [example](examples/wave4/p17-005.json) |
-| P17-006 | Alternating | `P m i a` | proposed |
+| P17-006 | Alternating | `P m i a` | [example](examples/wave9/p17-006.json) |
 | P17-007 | Inside out | `P m i a i m` | [example](examples/wave4/p17-007.json) |
-| P17-008 | Six-note | `P i m P i m` | proposed |
+| P17-008 | Six-note | `P i m P i m` | [example](examples/wave9/p17-008.json) |
 | P17-009 | Alternating thumb | `P i P m` | [example](examples/wave4/p17-009.json) |
-| P17-010 | Alternating thumb treble | `P i P m P a` | proposed |
+| P17-010 | Alternating thumb treble | `P i P m P a` | [example](examples/wave9/p17-010.json) |
 | P17-011 | Pinch | `P+i m i m` | [example](examples/wave4/p17-011.json) |
 | P17-012 | Repeated treble | `P i m i` | [example](examples/wave4/p17-012.json) |
-| P17-013 | Eight-note | `P i m a P i m a` | proposed |
+| P17-013 | Eight-note | `P i m a P i m a` | [example](examples/wave9/p17-013.json) |
 | P17-014 | Travis |  | [example](examples/wave4/p17-014.json) |
-| P17-015 | Alternating bass |  | proposed |
-| P17-016 | Independent thumb |  | proposed |
-| P17-017 | Monotonic bass |  | proposed |
-| P17-018 | Classical arpeggio |  | proposed |
+| P17-015 | Alternating bass |  | [example](examples/wave9/p17-015.json) |
+| P17-016 | Independent thumb |  | [example](examples/wave9/p17-016.json) |
+| P17-017 | Monotonic bass |  | [example](examples/wave9/p17-017.json) |
+| P17-018 | Classical arpeggio |  | [example](examples/wave9/p17-018.json) |
 | P17-019 | Classical tremolo |  | [example](examples/wave4/p17-019.json) |
-| P17-020 | Reverse tremolo |  | proposed |
-| P17-021 | Three-finger banjo |  | proposed |
+| P17-020 | Reverse tremolo |  | [example](examples/wave9/p17-020.json) |
+| P17-021 | Three-finger banjo |  | [example](examples/wave9/p17-021.json) |
 | P17-022 | Forward banjo |  | proposed |
 | P17-023 | Backward banjo |  | proposed |
 | P17-024 | Forward reverse banjo |  | proposed |
@@ -1584,4 +1584,14 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P16-028 · Gallop strums | [E564 · Gallop strums](examples/wave9/p16-028.json) | Intermediate | Awaiting teacher |
 | P16-029 · Reverse gallop strums | [E565 · Reverse gallop strums](examples/wave9/p16-029.json) | Intermediate | Awaiting teacher |
 | P16-030 · Chord anticipations across the barline | [E566 · Chord anticipations across the barline](examples/wave9/p16-030.json) | Advanced | Awaiting teacher |
+| P17-006 · Alternating finger order p–m–i–a | [E567 · Alternating finger order p–m–i–a](examples/wave9/p17-006.json) | Beginner | Awaiting teacher |
+| P17-008 · Six-note fingerpicking in 6/8 | [E568 · Six-note fingerpicking in 6/8](examples/wave9/p17-008.json) | Beginner | Awaiting teacher |
+| P17-010 · Alternating thumb and treble fingers | [E569 · Alternating thumb and treble fingers](examples/wave9/p17-010.json) | Intermediate | Awaiting teacher |
+| P17-013 · Eight-note fingerpicking with mobile thumb | [E570 · Eight-note fingerpicking with mobile thumb](examples/wave9/p17-013.json) | Intermediate | Awaiting teacher |
+| P17-015 · Alternating bass with pinches | [E571 · Alternating bass with pinches](examples/wave9/p17-015.json) | Intermediate | Awaiting teacher |
+| P17-016 · Independent thumb with syncopated treble | [E572 · Independent thumb with syncopated treble](examples/wave9/p17-016.json) | Advanced | Awaiting teacher |
+| P17-017 · Steady thumb with a changing melody | [E573 · Steady thumb with a changing melody](examples/wave9/p17-017.json) | Intermediate | Awaiting teacher |
+| P17-018 · A minor classical arpeggio study | [E574 · A minor classical arpeggio study](examples/wave9/p17-018.json) | Intermediate | Awaiting teacher |
+| P17-020 · Reverse classical tremolo | [E575 · Reverse classical tremolo](examples/wave9/p17-020.json) | Advanced | Awaiting teacher |
+| P17-021 · Three-finger banjo with pinches | [E576 · Three-finger banjo with pinches](examples/wave9/p17-021.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

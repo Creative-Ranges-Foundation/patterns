@@ -5070,5 +5070,653 @@
         "G"
       ]
     }
+  },
+  {
+    "id": "P17-006",
+    "slug": "p17-006",
+    "example": "wave9/p17-006",
+    "name": "Alternating finger order p–m–i–a",
+    "aliases": [
+      "P17-006"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Pick separate treble strings with i, m and a",
+    "objective": "Hear a treble dip between the middle and ring fingers.",
+    "instruction": "Pick middle on string two, index on three, then ring on one. Move the thumb to another bass string on the repeat.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:E4@1/0/a",
+              "6:G2@6/3/p",
+              "6:C4@2/1/m",
+              "6:G3@3/0/i",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:E4@1/0/a",
+              "6:E3@4/2/p",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:F3@4/3/p",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:F4@1/1/a",
+              "6:C3@5/3/p",
+              "6:C4@2/1/m",
+              "6:A3@3/2/i",
+              "6:F4@1/1/a"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i",
+              "6:G4@1/3/a",
+              "6:D3@4/0/p",
+              "6:B3@2/0/m",
+              "6:G3@3/0/i",
+              "6:G4@1/3/a"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-008",
+    "slug": "p17-008",
+    "example": "wave9/p17-008",
+    "name": "Six-note fingerpicking in 6/8",
+    "aliases": [
+      "P17-008"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Feel two groups of three",
+    "objective": "Make both thumb entries clear in compound time.",
+    "instruction": "Use thumb–index–middle twice. Move the thumb to the alternate bass string for the second group of three.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E3@4/2/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:F3@4/3/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:D3@4/0/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-010",
+    "slug": "p17-010",
+    "example": "wave9/p17-010",
+    "name": "Alternating thumb and treble fingers",
+    "aliases": [
+      "P17-010"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Pick with p, i, m and a",
+    "objective": "Make each thumb stroke answer a different treble finger.",
+    "instruction": "Move the treble fingers from strings three to two to one. Alternate the bass underneath without widening the rhythm.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p",
+              "6:C4@2/1/m",
+              "6:C3@5/3/p",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:E3@4/2/p",
+              "6:C4@2/1/m",
+              "6:A2@5/0/p",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:F3@4/3/p",
+              "6:A3@3/2/i",
+              "6:C3@5/3/p",
+              "6:C4@2/1/m",
+              "6:F3@4/3/p",
+              "6:F4@1/1/a"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:D3@4/0/p",
+              "6:B3@2/0/m",
+              "6:G2@6/3/p",
+              "6:G4@1/3/a"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-013",
+    "slug": "p17-013",
+    "example": "wave9/p17-013",
+    "name": "Eight-note fingerpicking with mobile thumb",
+    "aliases": [
+      "P17-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a free p–i–m–a arpeggio",
+    "objective": "Repeat four picking fingers while the bass changes.",
+    "instruction": "Keep index, middle and ring on the same treble strings. Change the bass on beat three and keep it as quiet as the first one.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:E3@4/2/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:F3@4/3/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:F4@1/1/a",
+              "6:C3@5/3/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:F4@1/1/a"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G4@1/3/a",
+              "6:D3@4/0/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G4@1/3/a"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-015",
+    "slug": "p17-015",
+    "example": "wave9/p17-015",
+    "name": "Alternating bass with pinches",
+    "aliases": [
+      "P17-015"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Pinch two guitar strings at once",
+    "objective": "Keep the thumb pulse while adding two treble accents.",
+    "instruction": "Pinch on one and three. Pick the alternate bass alone on two and four to hear the pulse continue through the grip.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:C3@5/3/p+C4@2/1/m",
+              "6:-",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:C3@5/3/p+E4@1/0/a",
+              "6:-",
+              "6:G2@6/3/p",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:A2@5/0/p+C4@2/1/m",
+              "6:-",
+              "6:E3@4/2/p",
+              "6:A3@3/2/i",
+              "6:A2@5/0/p+E4@1/0/a",
+              "6:-",
+              "6:E3@4/2/p",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:F3@4/3/p+C4@2/1/m",
+              "6:-",
+              "6:C3@5/3/p",
+              "6:A3@3/2/i",
+              "6:F3@4/3/p+F4@1/1/a",
+              "6:-",
+              "6:C3@5/3/p",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:G2@6/3/p+B3@2/0/m",
+              "6:-",
+              "6:D3@4/0/p",
+              "6:G3@3/0/i",
+              "6:G2@6/3/p+G4@1/3/a",
+              "6:-",
+              "6:D3@4/0/p",
+              "6:B3@2/0/m"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-016",
+    "slug": "p17-016",
+    "example": "wave9/p17-016",
+    "name": "Independent thumb with syncopated treble",
+    "aliases": [
+      "P17-016"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play continuous alternating bass alone",
+    "objective": "Maintain four thumb beats beneath offbeat treble entries.",
+    "instruction": "Keep the thumb right on the beats. Enter the treble on the and of one, then hold over the onset of beat three.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "treble",
+          "bars": [
+            [
+              "6:-",
+              "12:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:-",
+              "12:G3@3/0/i",
+              "6:C4@2/1/m"
+            ],
+            [
+              "6:-",
+              "12:E4@1/0/a",
+              "6:C4@2/1/m",
+              "6:-",
+              "12:A3@3/2/i",
+              "6:C4@2/1/m"
+            ]
+          ]
+        },
+        {
+          "name": "thumb",
+          "bars": [
+            [
+              "12:C3@5/3/p",
+              "12:G2@6/3/p",
+              "12:C3@5/3/p",
+              "12:G2@6/3/p"
+            ],
+            [
+              "12:A2@5/0/p",
+              "12:E3@4/2/p",
+              "12:A2@5/0/p",
+              "12:E3@4/2/p"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am"
+      ]
+    }
+  },
+  {
+    "id": "P17-017",
+    "slug": "p17-017",
+    "example": "wave9/p17-017",
+    "name": "Steady thumb with a changing melody",
+    "aliases": [
+      "P17-017"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Repeat a clear thumb stroke on one string",
+    "objective": "Keep one bass pitch steady below a changing melody.",
+    "instruction": "Hold the thumb on open A through both bars. Shape the treble from E to G and back to A without accenting the repeated bass.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "treble",
+          "bars": [
+            [
+              "12:E4@1/0/a",
+              "12:G4@1/3/a",
+              "24:E4@1/0/a"
+            ],
+            [
+              "12:C4@2/1/m",
+              "12:B3@2/0/m",
+              "24:A3@3/2/i"
+            ]
+          ]
+        },
+        {
+          "name": "thumb",
+          "bars": [
+            [
+              "12:A2@5/0/p",
+              "12:A2@5/0/p",
+              "12:A2@5/0/p",
+              "12:A2@5/0/p"
+            ],
+            [
+              "12:A2@5/0/p",
+              "12:A2@5/0/p",
+              "12:A2@5/0/p",
+              "12:A2@5/0/p"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Am"
+      ]
+    }
+  },
+  {
+    "id": "P17-018",
+    "slug": "p17-018",
+    "example": "wave9/p17-018",
+    "name": "A minor classical arpeggio study",
+    "aliases": [
+      "P17-018"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a relaxed p–i–m–a arpeggio",
+    "objective": "Carry a slow treble line over changing arpeggios.",
+    "instruction": "Listen for the top E, F, D and E, then let the last A-minor pinch ring. Move the fretting hand while an open bass is available.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:E3@4/2/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:F3@4/3/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:F4@1/1/a",
+              "6:C3@5/3/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:F4@1/1/a"
+            ],
+            [
+              "6:E2@6/0/p",
+              "6:G#3@3/1/i",
+              "6:B3@2/0/m",
+              "6:D4@2/3/a",
+              "6:B2@5/2/p",
+              "6:G#3@3/1/i",
+              "6:B3@2/0/m",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:E3@4/2/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "24:A2@5/0/p+A3@3/2/i+C4@2/1/m+E4@1/0/a~let-ring"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Am",
+        "F",
+        "E7",
+        "Am"
+      ]
+    }
+  },
+  {
+    "id": "P17-020",
+    "slug": "p17-020",
+    "example": "wave9/p17-020",
+    "name": "Reverse classical tremolo",
+    "aliases": [
+      "P17-020"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Repeat one treble pitch with three fingers",
+    "objective": "Keep a repeated treble sound even in p–i–m–a order.",
+    "instruction": "Play the three finger strokes on the same first string. Keep their attacks evenly spaced as the thumb changes bass strings.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "3:A2@5/0/p",
+              "3:E4@1/0/i",
+              "3:E4@1/0/m",
+              "3:E4@1/0/a",
+              "3:E3@4/2/p",
+              "3:E4@1/0/i",
+              "3:E4@1/0/m",
+              "3:E4@1/0/a",
+              "3:A2@5/0/p",
+              "3:E4@1/0/i",
+              "3:E4@1/0/m",
+              "3:E4@1/0/a",
+              "3:E3@4/2/p",
+              "3:E4@1/0/i",
+              "3:E4@1/0/m",
+              "3:E4@1/0/a"
+            ],
+            [
+              "3:G2@6/3/p",
+              "3:G4@1/3/i",
+              "3:G4@1/3/m",
+              "3:G4@1/3/a",
+              "3:D3@4/0/p",
+              "3:G4@1/3/i",
+              "3:G4@1/3/m",
+              "3:G4@1/3/a",
+              "3:G2@6/3/p",
+              "3:G4@1/3/i",
+              "3:G4@1/3/m",
+              "3:G4@1/3/a",
+              "3:D3@4/0/p",
+              "3:G4@1/3/i",
+              "3:G4@1/3/m",
+              "3:G4@1/3/a"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Am",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-021",
+    "slug": "p17-021",
+    "example": "wave9/p17-021",
+    "name": "Three-finger banjo with pinches",
+    "aliases": [
+      "P17-021"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the short fifth string and open G chord",
+    "objective": "Combine single-thumb notes and index–middle pinches.",
+    "instruction": "Play thumb, pinch, thumb, pinch. Keep the fifth string light in this short three-finger banjo reduction.",
+    "instruments": [
+      "banjo"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:D3@4/0/p",
+              "6:B3@2/0/i+D4@1/0/m",
+              "6:G3@3/0/p",
+              "6:B3@2/0/i+D4@1/0/m",
+              "6:G4@5/0/p",
+              "6:B3@2/0/i+D4@1/0/m",
+              "6:G3@3/0/p",
+              "6:B3@2/0/i+D4@1/0/m"
+            ],
+            [
+              "6:E3@4/2/p",
+              "6:C4@2/1/i+E4@1/2/m",
+              "6:G3@3/0/p",
+              "6:C4@2/1/i+E4@1/2/m",
+              "6:G4@5/0/p",
+              "6:C4@2/1/i+E4@1/2/m",
+              "6:E3@4/2/p",
+              "6:C4@2/1/i+E4@1/2/m"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "C"
+      ]
+    }
   }
 ]

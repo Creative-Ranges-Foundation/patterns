@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P17-018",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "b6,",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5,",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "minor"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "picking",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 1, "value": "eighth", "tones": ["b3"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 1, "value": "eighth", "tones": ["5"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"], "string": 4, "fret": 2, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 1, "value": "eighth", "tones": ["b3"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 1, "value": "eighth", "tones": ["5"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 2, "value": "eighth", "tones": ["b6,"], "string": 4, "fret": 3, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["1"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 2, "value": "eighth", "tones": ["b3"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 2, "value": "eighth", "tones": ["b6"], "string": 1, "fret": 1, "fingers": ["a"]},
+          {"group": 2, "value": "eighth", "tones": ["b3,"], "string": 5, "fret": 3, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["1"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 2, "value": "eighth", "tones": ["b3"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 2, "value": "eighth", "tones": ["b6"], "string": 1, "fret": 1, "fingers": ["a"]},
+          {"group": 3, "value": "eighth", "tones": ["5,,"], "string": 6, "fret": 0, "fingers": ["p"]},
+          {"group": 3, "value": "eighth", "tones": ["7,"], "string": 3, "fret": 1, "fingers": ["i"]},
+          {"group": 3, "value": "eighth", "tones": ["2"], "string": 2, "fret": 0, "fingers": ["m"]},
+          {"group": 3, "value": "eighth", "tones": ["4"], "string": 2, "fret": 3, "fingers": ["a"]},
+          {"group": 3, "value": "eighth", "tones": ["2,"], "string": 5, "fret": 2, "fingers": ["p"]},
+          {"group": 3, "value": "eighth", "tones": ["7,"], "string": 3, "fret": 1, "fingers": ["i"]},
+          {"group": 3, "value": "eighth", "tones": ["2"], "string": 2, "fret": 0, "fingers": ["m"]},
+          {"group": 3, "value": "eighth", "tones": ["5"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 4, "value": "eighth", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 4, "value": "eighth", "tones": ["5,"], "string": 4, "fret": 2, "fingers": ["p"]},
+          {"group": 4, "value": "eighth", "tones": ["1"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 4, "value": "eighth", "tones": ["b3"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 4, "value": "half", "tones": ["1,", "1", "b3", "5"], "string": [5, 3, 2, 1], "fret": [0, 2, 1, 0], "fingers": ["p", "i", "m", "a"], "technique": "let-ring"}
+        ]
+      }
+    ],
+    "fretTonic": "A3"
+  },
+  "exercise": {
+    "id": "E574",
+    "title": "A minor classical arpeggio study",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "A3"
+  }
+}

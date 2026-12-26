@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P17-013",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "picking",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1,"], "string": 5, "fret": 3, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"], "string": 3, "fret": 0, "fingers": ["i"]},
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 1, "value": "eighth", "tones": ["3"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 1, "value": "eighth", "tones": ["5,,"], "string": 6, "fret": 3, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"], "string": 3, "fret": 0, "fingers": ["i"]},
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 1, "value": "eighth", "tones": ["3"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 2, "value": "eighth", "tones": ["6,,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["6,"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 2, "value": "eighth", "tones": ["1"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 2, "value": "eighth", "tones": ["3"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 2, "value": "eighth", "tones": ["3,"], "string": 4, "fret": 2, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["6,"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 2, "value": "eighth", "tones": ["1"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 2, "value": "eighth", "tones": ["3"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 3, "value": "eighth", "tones": ["4,"], "string": 4, "fret": 3, "fingers": ["p"]},
+          {"group": 3, "value": "eighth", "tones": ["6,"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 3, "value": "eighth", "tones": ["1"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 3, "value": "eighth", "tones": ["4"], "string": 1, "fret": 1, "fingers": ["a"]},
+          {"group": 3, "value": "eighth", "tones": ["1,"], "string": 5, "fret": 3, "fingers": ["p"]},
+          {"group": 3, "value": "eighth", "tones": ["6,"], "string": 3, "fret": 2, "fingers": ["i"]},
+          {"group": 3, "value": "eighth", "tones": ["1"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 3, "value": "eighth", "tones": ["4"], "string": 1, "fret": 1, "fingers": ["a"]},
+          {"group": 4, "value": "eighth", "tones": ["5,,"], "string": 6, "fret": 3, "fingers": ["p"]},
+          {"group": 4, "value": "eighth", "tones": ["5,"], "string": 3, "fret": 0, "fingers": ["i"]},
+          {"group": 4, "value": "eighth", "tones": ["7,"], "string": 2, "fret": 0, "fingers": ["m"]},
+          {"group": 4, "value": "eighth", "tones": ["5"], "string": 1, "fret": 3, "fingers": ["a"]},
+          {"group": 4, "value": "eighth", "tones": ["2,"], "string": 4, "fret": 0, "fingers": ["p"]},
+          {"group": 4, "value": "eighth", "tones": ["5,"], "string": 3, "fret": 0, "fingers": ["i"]},
+          {"group": 4, "value": "eighth", "tones": ["7,"], "string": 2, "fret": 0, "fingers": ["m"]},
+          {"group": 4, "value": "eighth", "tones": ["5"], "string": 1, "fret": 3, "fingers": ["a"]}
+        ]
+      }
+    ],
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E570",
+    "title": "Eight-note fingerpicking with mobile thumb",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

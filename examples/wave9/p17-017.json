@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P17-017",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "minor"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "treble",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["5"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 1, "value": "quarter", "tones": ["b7"], "string": 1, "fret": 3, "fingers": ["a"]},
+          {"group": 1, "value": "half", "tones": ["5"], "string": 1, "fret": 0, "fingers": ["a"]},
+          {"group": 1, "value": "quarter", "tones": ["b3"], "string": 2, "fret": 1, "fingers": ["m"]},
+          {"group": 1, "value": "quarter", "tones": ["2"], "string": 2, "fret": 0, "fingers": ["m"]},
+          {"group": 1, "value": "half", "tones": ["1"], "string": 3, "fret": 2, "fingers": ["i"]}
+        ]
+      },
+      {
+        "name": "thumb",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 5, "fret": 0, "fingers": ["p"]}
+        ]
+      }
+    ],
+    "fretTonic": "A3"
+  },
+  "exercise": {
+    "id": "E573",
+    "title": "Steady thumb with a changing melody",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "A3"
+  }
+}
