@@ -1,4 +1,4 @@
-const letters = 'CDEFGAB'
+export const letters = 'CDEFGAB'
 const natural = [0, 2, 4, 5, 7, 9, 11]
 const major = natural
 const minor = [0, 2, 3, 5, 7, 8, 10]
@@ -16,7 +16,7 @@ const scales = {
 }
 
 // Chord suffix, semitones and optional diatonic steps for non-tertian spellings.
-const chords = {
+export const chords = {
   major: ['', [0, 4, 7]],
   'suspended-second': ['sus2', [0, 2, 7], [0, 1, 4]],
   'suspended-fourth': ['sus4', [0, 5, 7], [0, 3, 4]],
@@ -44,7 +44,7 @@ const chords = {
   'augmented-major-seventh': ['augMaj7', [0, 4, 8, 11]],
 }
 
-function note(index, octave, midi) {
+export function note(index, octave, midi) {
   const step = letters[index]
   const alter = midi - (12 * (octave + 1) + natural[index])
   if (octave < 0 || octave > 9 || midi < 0 || midi > 127 || Math.abs(alter) > 2)
@@ -53,10 +53,11 @@ function note(index, octave, midi) {
   return { step, alter, octave, midi, name, pitch: name + octave }
 }
 
-function parsePitch(text) {
+export function parsePitch(text) {
   const index = letters.indexOf(text[0])
   const octave = Number(text.at(-1))
-  const alter = text.includes('b') ? -1 : text.includes('#') ? 1 : 0
+  const accidental = text.slice(1, -1)
+  const alter = accidental.length * (accidental.startsWith('b') ? -1 : 1)
   return note(index, octave, 12 * (octave + 1) + natural[index] + alter)
 }
 
@@ -65,7 +66,7 @@ function transpose(root, steps, semitones) {
   return note(index % 7, root.octave + Math.floor(index / 7), root.midi + semitones)
 }
 
-function harmony(root, kind) {
+export function harmony(root, kind) {
   return { root, kind, symbol: root.name + chords[kind][0] }
 }
 

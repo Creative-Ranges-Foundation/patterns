@@ -6,6 +6,8 @@ const values = {
   eighth: 6,
   '16th': 3,
   'dotted-eighth': 9,
+  'dotted-quarter': 18,
+  'dotted-half': 36,
   'quarter-triplet': 8,
   '16th-triplet': 2,
   'swing-long': 8,

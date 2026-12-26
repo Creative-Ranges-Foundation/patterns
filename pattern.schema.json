@@ -78,9 +78,325 @@
           "$ref": "#/definitions/tonicExercise"
         }
       }
+    },
+    {
+      "properties": {
+        "pattern": {
+          "type": "object",
+          "properties": {
+            "input": {
+              "const": "progression"
+            }
+          }
+        },
+        "exercise": {
+          "$ref": "#/definitions/progressionExercise"
+        }
+      }
     }
   ],
   "definitions": {
+    "partsRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "input",
+        "operation",
+        "instrument",
+        "parts"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "progression"
+        },
+        "operation": {
+          "const": "parts"
+        },
+        "instrument": {
+          "enum": [
+            "bass",
+            "piano",
+            "guitar"
+          ]
+        },
+        "strokes": {
+          "enum": [
+            "pendulum",
+            "fixed"
+          ]
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 2,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "clef",
+              "bars"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40,
+                "pattern": "\\S"
+              },
+              "clef": {
+                "enum": [
+                  "F",
+                  "G"
+                ]
+              },
+              "bars": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 32,
+                "items": {
+                  "$ref": "#/definitions/partBar"
+                }
+              },
+              "ending": {
+                "$ref": "#/definitions/partBar"
+              }
+            }
+          }
+        }
+      }
+    },
+    "partBar": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 64,
+      "items": {
+        "$ref": "#/definitions/partStep"
+      }
+    },
+    "partStep": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value"
+      ],
+      "properties": {
+        "value": {
+          "enum": [
+            "whole",
+            "half",
+            "quarter",
+            "eighth",
+            "16th",
+            "dotted-eighth",
+            "quarter-triplet",
+            "16th-triplet",
+            "swing-long",
+            "swing-short",
+            "dotted-quarter",
+            "dotted-half"
+          ]
+        },
+        "rest": {
+          "const": true
+        },
+        "accent": {
+          "type": "boolean"
+        },
+        "tie": {
+          "type": "boolean"
+        },
+        "play": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "string",
+            "pattern": "^(?:[1-7]|b7|n[-+])(?:'+|,+)?$"
+          }
+        },
+        "strum": {
+          "enum": [
+            "D",
+            "U"
+          ]
+        },
+        "mute": {
+          "type": "boolean"
+        },
+        "bass": {
+          "enum": [
+            "root",
+            "alt"
+          ]
+        },
+        "pick": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "finger",
+              "string"
+            ],
+            "properties": {
+              "finger": {
+                "enum": [
+                  "p",
+                  "i",
+                  "m",
+                  "a"
+                ]
+              },
+              "string": {
+                "enum": [
+                  "bass",
+                  "alt",
+                  1,
+                  2,
+                  3,
+                  4,
+                  5,
+                  6
+                ]
+              }
+            }
+          }
+        }
+      },
+      "oneOf": [
+        {
+          "required": [
+            "rest"
+          ],
+          "properties": { "rest": true }
+        },
+        {
+          "required": [
+            "play"
+          ],
+          "properties": { "play": true }
+        },
+        {
+          "required": [
+            "strum"
+          ],
+          "properties": { "strum": true }
+        },
+        {
+          "required": [
+            "bass"
+          ],
+          "properties": { "bass": true }
+        },
+        {
+          "required": [
+            "pick"
+          ],
+          "properties": { "pick": true }
+        }
+      ],
+      "dependencies": {
+        "mute": [
+          "strum"
+        ]
+      }
+    },
+    "progressionExercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "bpm",
+        "meter",
+        "duration",
+        "texture",
+        "tonic",
+        "progression"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "title": {
+          "$ref": "#/definitions/title"
+        },
+        "bpm": {
+          "$ref": "#/definitions/bpm"
+        },
+        "meter": {
+          "$ref": "#/definitions/meter"
+        },
+        "duration": {
+          "const": "quarter"
+        },
+        "texture": {
+          "const": "broken"
+        },
+        "tonic": {
+          "type": "string",
+          "pattern": "^[A-G](?:bb?|##?)?[0-8]$"
+        },
+        "progression": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 32,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "root",
+              "quality"
+            ],
+            "properties": {
+              "root": {
+                "type": "string",
+                "pattern": "^[A-G](?:bb?|##?)?[0-8]$"
+              },
+              "quality": {
+                "enum": [
+                  "major",
+                  "minor",
+                  "diminished",
+                  "augmented",
+                  "major-seventh",
+                  "dominant",
+                  "minor-seventh",
+                  "half-diminished",
+                  "diminished-seventh",
+                  "major-minor",
+                  "augmented-major-seventh",
+                  "augmented-seventh",
+                  "suspended-second",
+                  "suspended-fourth",
+                  "major-flat-five",
+                  "power",
+                  "dominant-sus4",
+                  "dominant-flat-five",
+                  "major-sixth",
+                  "minor-sixth",
+                  "six-nine",
+                  "minor-six-nine",
+                  "add-nine",
+                  "minor-add-nine",
+                  "major-ninth"
+                ]
+              }
+            }
+          }
+        },
+        "reverse": {
+          "type": "boolean"
+        }
+      }
+    },
     "chordRule": {
       "type": "object",
       "additionalProperties": false,
@@ -458,6 +774,9 @@
         },
         {
           "$ref": "#/definitions/degreeRule"
+        },
+        {
+          "$ref": "#/definitions/partsRule"
         }
       ]
     },

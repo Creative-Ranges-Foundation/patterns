@@ -2,6 +2,7 @@ import { timedCell, timedEvents } from './rhythm.js'
 import Ajv from 'ajv'
 import schema from '../pattern.schema.json' with { type: 'json' }
 import { material } from './music.js'
+import { generateParts } from './parts.js'
 export { musicXML, tiles, UnsupportedTilesError } from './outputs.js'
 
 const validate = new Ajv({ strict: true }).compile(schema)
@@ -28,6 +29,7 @@ export function generate(document) {
   const { pattern, exercise } = document
   if (/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF\p{Cs}]/u.test(exercise.title))
     throw new Error('Invalid XML character in title')
+  if (pattern.operation === 'parts') return generateParts(pattern, exercise)
   const { root, fifths, groups } = material(pattern, exercise)
   const rhythm = pattern.input === 'rhythm' ? pattern : exercise.rhythm
   const cell = rhythm?.operation === 'timed' ? timedCell(rhythm.steps, exercise.reverse) : null

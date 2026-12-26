@@ -20,7 +20,7 @@ function harmonyXML({ root, kind }) {
   return `<harmony><root><root-step>${root.step}</root-step>${alter}</root>${content}</harmony>`
 }
 
-function noteXML(pitch, index, event, type, phase) {
+function noteXML(pitch, index, event, type, phase, layout) {
   const { duration, value, tie, accent, tuplet } = event
   const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
   const sound = pitch
@@ -29,13 +29,14 @@ function noteXML(pitch, index, event, type, phase) {
   if (value) {
     const triple = value.includes('triplet') || value.startsWith('swing')
     const name =
-      { 'swing-long': 'quarter', 'swing-short': 'eighth', 'dotted-eighth': 'eighth' }[value] ??
-      value.replace('-triplet', '')
+      { 'swing-long': 'quarter', 'swing-short': 'eighth' }[value] ??
+      value.replace('dotted-', '').replace('-triplet', '')
     const marks =
       (tie ? `<tied type="${tie}"/>` : '') +
       (!index && tuplet ? `<tuplet type="${tuplet}"/>` : '') +
-      (!index && accent ? '<articulations><accent/></articulations>' : '')
-    return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tie ? `<tie type="${tie}"/>` : ''}<type>${name}</type>${value === 'dotted-eighth' ? '<dot/>' : ''}${triple ? '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>' : ''}${marks ? `<notations>${marks}</notations>` : ''}</note>`
+      (!index && accent ? '<articulations><accent/></articulations>' : '') +
+      technicalXML(pitch, index, event)
+    return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tie ? `<tie type="${tie}"/>` : ''}${layout ? `<voice>${layout.voice}</voice>` : ''}<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}${triple ? '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>' : ''}${layout?.stem && pitch ? `<stem>${layout.stem}</stem>` : ''}${event.mute ? '<notehead>x</notehead>' : ''}${layout?.staff ? `<staff>${layout.staff}</staff>` : ''}${marks ? `<notations>${marks}</notations>` : ''}</note>`
   }
   let timing = ''
   if (type === 'eighth-triplet') {
@@ -48,7 +49,9 @@ function noteXML(pitch, index, event, type, phase) {
   return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration><type>${type}</type>${timing}</note>`
 }
 
-export function musicXML({ exercise, events, fifths, bar, ticksPerQuarter }) {
+export function musicXML(score) {
+  if (score.parts) return partsXML(score)
+  const { exercise, events, fifths, bar, ticksPerQuarter } = score
   const {
     title,
     bpm,
@@ -80,6 +83,51 @@ export function musicXML({ exercise, events, fifths, bar, ticksPerQuarter }) {
   return [...lines, '  </part>', '</score-partwise>', ''].join('\n')
 }
 
+
+function technicalXML(pitch, index, { stroke }) {
+  if (!pitch?.string) return ''
+  const bow = !index && stroke ? (stroke === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
+  const finger = pitch.finger ? `<fingering>${pitch.finger}</fingering>` : ''
+  return `<technical>${bow}${finger}<string>${pitch.string}</string><fret>${pitch.fret}</fret></technical>`
+}
+
+function partsXML({ exercise, parts, instrument, events, occurrences, bar, ticksPerQuarter }) {
+  const { title, bpm, meter: [beats, unit] } = exercise
+  const piano = instrument === 'piano'
+  const grandStaff = piano && parts.length === 2
+  const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name)) : parts
+  const clefs = (grandStaff ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
+    `<clef${grandStaff ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${clef === 'F' ? 4 : 2}</line>${piano ? '' : '<clef-octave-change>-1</clef-octave-change>'}</clef>`,
+  ).join('')
+  const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar' }[instrument]
+  const lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<score-partwise version="4.0">',
+    `  <work><work-title>${escape(title)}</work-title></work>`,
+    `  <part-list><score-part id="P1"><part-name>${partName}</part-name></score-part></part-list>`,
+    '  <part id="P1">',
+  ]
+  for (const [i, { onset, degree }] of occurrences.entries()) {
+    lines.push(`    <measure number="${i + 1}">`)
+    if (i === 0) lines.push(
+      `      <attributes><divisions>${ticksPerQuarter}</divisions><key><fifths>0</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${grandStaff ? '<staves>2</staves>' : ''}${clefs}</attributes>`,
+      `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
+    )
+    lines.push('      ' + harmonyXML(events.find((event) => event.onset === onset).harmony))
+    for (const [j, part] of voices.entries()) {
+      if (j) lines.push(`      <backup><duration>${bar}</duration></backup>`)
+      const layout = { voice: grandStaff ? 1 : j + 1, staff: grandStaff ? j + 1 : undefined,
+        stem: instrument === 'guitar' && voices.length === 2 ? (j ? 'up' : 'down') : undefined }
+      for (const event of part.events.filter((event) => event.group === degree)) {
+        const notes = event.pitches.length ? event.pitches : [null]
+        notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null, layout)))
+      }
+    }
+    lines.push('    </measure>')
+  }
+  return [...lines, '  </part>', '</score-partwise>', ''].join('\n')
+}
+
 const ids = ['C', 'Cs', 'D', 'Ds', 'E', 'F', 'Fs', 'G', 'Gs', 'A', 'Bb', 'B']
 
 // Before the first arrow Note·Tiles chooses the nearest pitch, breaking ties down.
@@ -96,7 +144,13 @@ export function staticTilePreview(score) {
   return tileDocument(score, true)
 }
 
-function tileDocument({ events, exercise, root, ticksPerQuarter }, visualOnly) {
+function tileDocument({ events, exercise, root, ticksPerQuarter, parts, instrument }, visualOnly) {
+  if (parts) {
+    if (instrument === 'guitar') throw new UnsupportedTilesError('Tiles cannot show guitar technique')
+    if (parts.length !== 1 || parts[0].events.some((event) => event.pitches.length > 1))
+      throw new UnsupportedTilesError('Tiles require a single line in one part')
+    events = parts[0].events
+  }
   if (!visualOnly && events.some((e) => e.duration !== events[0].duration || e.tie || e.accent))
     throw new UnsupportedTilesError('Native tiles cannot preserve mixed durations, ties or accents')
   const bpm = visualOnly ? exercise.bpm : (exercise.bpm * ticksPerQuarter) / events[0].duration
