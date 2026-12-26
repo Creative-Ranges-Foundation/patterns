@@ -2,139 +2,16 @@
   "version": 1,
   "pattern": {
     "id": "P06-019",
-    "input": "tonic",
-    "operation": "score",
-    "mode": "major",
-    "groups": [
-      {
-        "label": "Degree 1",
-        "chord": {
-          "root": "1",
-          "quality": "major"
-        }
-      },
-      {
-        "label": "Degree 2",
-        "chord": {
-          "root": "2",
-          "quality": "minor"
-        }
-      },
-      {
-        "label": "Degree 3",
-        "chord": {
-          "root": "3",
-          "quality": "minor"
-        }
-      },
-      {
-        "label": "Degree 4",
-        "chord": {
-          "root": "4",
-          "quality": "major"
-        }
-      },
-      {
-        "label": "Degree 5",
-        "chord": {
-          "root": "5",
-          "quality": "major"
-        }
-      },
-      {
-        "label": "Degree 6",
-        "chord": {
-          "root": "6",
-          "quality": "minor"
-        }
-      },
-      {
-        "label": "Degree 7",
-        "chord": {
-          "root": "7",
-          "quality": "diminished"
-        }
-      },
-      {
-        "label": "Release"
-      }
+    "input": "scale",
+    "operation": "stack",
+    "starts": "each-degree-once",
+    "offsets": [
+      0,
+      2,
+      4
     ],
-    "parts": [
-      {
-        "name": "line",
-        "clef": "G",
-        "steps": [
-          {
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "1",
-              "5",
-              "10"
-            ]
-          },
-          {
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "2",
-              "6",
-              "11"
-            ]
-          },
-          {
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "3",
-              "7",
-              "12"
-            ]
-          },
-          {
-            "group": 4,
-            "value": "quarter",
-            "tones": [
-              "4",
-              "8",
-              "13"
-            ]
-          },
-          {
-            "group": 5,
-            "value": "quarter",
-            "tones": [
-              "5",
-              "9",
-              "14"
-            ]
-          },
-          {
-            "group": 6,
-            "value": "quarter",
-            "tones": [
-              "6",
-              "10",
-              "15"
-            ]
-          },
-          {
-            "group": 7,
-            "value": "quarter",
-            "tones": [
-              "7",
-              "11",
-              "16"
-            ]
-          },
-          {
-            "group": 8,
-            "value": "quarter",
-            "rest": true
-          }
-        ]
-      }
-    ]
+    "overflow": "continue-up",
+    "voicing": "open"
   },
   "exercise": {
     "id": "E362",
@@ -144,6 +21,9 @@
       4,
       4
     ],
-    "tonic": "C4"
+    "tonic": "C4",
+    "scale": "major",
+    "duration": "quarter",
+    "texture": "block"
   }
 }

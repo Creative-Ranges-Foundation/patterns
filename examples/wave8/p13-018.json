@@ -17,6 +17,18 @@
       },
       {
         "label": "Phrase 4"
+      },
+      {
+        "label": "Phrase 5"
+      },
+      {
+        "label": "Phrase 6"
+      },
+      {
+        "label": "Phrase 7"
+      },
+      {
+        "label": "Phrase 8"
       }
     ],
     "parts": [
@@ -53,6 +65,42 @@
           },
           {
             "group": 4,
+            "value": "whole",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "whole",
+            "tones": [
+              "1",
+              "3",
+              "6"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "whole",
+            "tones": [
+              "2",
+              "4",
+              "6"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "whole",
+            "tones": [
+              "2",
+              "4",
+              "7"
+            ]
+          },
+          {
+            "group": 8,
             "value": "whole",
             "tones": [
               "1",
@@ -105,63 +153,35 @@
             "group": 2,
             "value": "quarter",
             "tones": [
-              "1,"
+              "4,"
             ]
           },
           {
             "group": 2,
             "value": "eighth",
             "tones": [
-              "5,"
+              "1"
             ]
           },
           {
             "group": 2,
             "value": "eighth",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "4,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
             "tones": [
               "3,"
-            ]
-          },
-          {
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "5,"
-            ]
-          },
-          {
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "2,"
-            ]
-          },
-          {
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "1,"
-            ]
-          },
-          {
-            "group": 3,
-            "value": "eighth",
-            "tones": [
-              "5,"
-            ]
-          },
-          {
-            "group": 3,
-            "value": "eighth",
-            "tones": [
-              "3,"
-            ]
-          },
-          {
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "5,"
             ]
           },
           {
@@ -172,6 +192,34 @@
             ]
           },
           {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "7,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
             "group": 4,
             "value": "quarter",
             "tones": [
@@ -196,14 +244,154 @@
             "group": 4,
             "value": "quarter",
             "tones": [
-              "5,"
+              "2,"
             ]
           },
           {
             "group": 4,
             "value": "quarter",
             "tones": [
+              "7,,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
               "2,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "4,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "4,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "7,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "eighth",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "quarter",
+            "tones": [
+              "7,,"
             ]
           }
         ]

@@ -83,7 +83,8 @@ function register(root, pattern) {
 function simplePitch(pitch) {
   if (Math.abs(pitch.alter) < 2) return pitch
   const candidate = parsePitch(pitchClasses[pitch.midi % 12] + pitch.octave)
-  return transpose(candidate, (pitch.midi - candidate.midi) / 12 * 7, pitch.midi - candidate.midi)
+  const shift = pitch.midi - candidate.midi
+  return { ...pitch, ...transpose(candidate, shift / 12 * 7, shift) }
 }
 
 function simpleStack(pitches) {
@@ -92,7 +93,7 @@ function simpleStack(pitches) {
   // Move a whole voicing to an enharmonic root when that keeps its intervals intact.
   for (const shift of [-1, 1]) {
     try {
-      const stack = pitches.map(pitch => transpose(pitch, shift, 0))
+      const stack = pitches.map(pitch => ({ ...pitch, ...transpose(pitch, shift, 0) }))
       if (stack.every(pitch => Math.abs(pitch.alter) < 2)) return stack
     } catch (error) {
       if (!(error instanceof RangeError)) throw error
@@ -209,10 +210,21 @@ export function generateScore(pattern, exercise) {
   }
   const spell = pattern.spelling === 'simple' ? simplePitch : pitch => pitch
   const degree = token => spell(transpose(root, ...degreeOffset(token)))
-  let groups = pattern.groups.map(({ label, chord }, i) => ({
-    group: i + 1, onset: starts[i], duration: starts[i + 1] - starts[i], label,
-    ...(chord && { harmony: harmony(degree(chord.root), chord.quality, chord.bass && degree(chord.bass)) }),
-  }))
+  let groups = pattern.groups.map(({ label, chord }, i) => {
+    const group = { group: i + 1, onset: starts[i], duration: starts[i + 1] - starts[i], label }
+    if (!chord) return group
+    let chordRoot = degree(chord.root)
+    if (pattern.spelling === 'simple') {
+      // Keep the label consistent with a root respelled along with its voicing.
+      const first = parts[0].events.find(event => event.onset === group.onset)
+      const spelled = first?.pitches.find(pitch => (chordRoot.midi - pitch.midi) % 12 === 0)
+      if (spelled) {
+        const shift = chordRoot.midi - spelled.midi
+        chordRoot = transpose(spelled, shift / 12 * 7, shift)
+      }
+    }
+    return { ...group, harmony: harmony(chordRoot, chord.quality, chord.bass && degree(chord.bass)) }
+  })
   if (exercise.reverse) {
     groups = groups.toReversed().map(group => ({ ...group, onset: total - end(group) }))
     measures.reverse()

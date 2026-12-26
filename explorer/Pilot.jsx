@@ -16,6 +16,8 @@ export const categories = {
   P09: 'Blues',
   P10: 'Chromatic',
   P11: 'Digital cells',
+  P12: 'Jazz and bebop',
+  P13: 'Pedals and ostinatos',
   P14: 'Bass',
   P15: 'Keyboard',
   P16: 'Strumming',

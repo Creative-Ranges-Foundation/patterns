@@ -56,3 +56,7 @@ Try E254 for five even taps to a beat, E282 for five right-hand taps over four l
 ## Wave 7
 
 [E301–E414](LEDGER.md#wave-7) cover 114 pitched examples in ten families. The [reference pitches, frets and durations](catalogue/wave7.json) use the written starting key. Eleven [aliases](catalogue/wave7-aliases.json) reuse existing exercises. The twelve-bar walk is a single forward and reverse exercise. Guitar boxes carry string and fret positions. Teacher review is pending.
+
+## Wave 8
+
+[E415–E489](LEDGER.md#wave-8) cover 24 extended harmony studies, 29 original jazz lines and 22 pedals and ostinatos. The [references](catalogue/wave8.json) record pitches, chord symbols and durations. The jazz lines use straight written eighths and name accented tensions in the instructions. The pedal studies name each hand or layer and use ties for sustained notes across measures. Teacher review is pending.

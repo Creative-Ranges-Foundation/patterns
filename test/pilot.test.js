@@ -44,7 +44,7 @@ for (const row of catalogue.filter((entry) => !entry.reference.parts))
         result.score.events.map((e) => e.onset),
         ticks.map((_, i) => ticks.slice(0, i).reduce((a, b) => a + b, 0)),
       )
-      if (row.document.exercise.texture === 'block' || expected.some(note => note.includes('+'))) {
+      if (row.document.exercise.texture === 'block') {
         assert.match(result.reason, /single line/)
         assert.equal(result.sheet, undefined)
         assert.equal(result.xml.match(/<note>/g).length, expected.flatMap(note => note.split('+')).length)

@@ -448,9 +448,9 @@
         }
       ],
       "chords": [
-        "Dm7",
-        "G7",
-        "Cmaj7"
+        "Dm13",
+        "G13",
+        "Cmaj13"
       ]
     }
   },
@@ -1596,10 +1596,10 @@
               "6:D5",
               "6:E5",
               "6:F5",
-              "6:Ab4"
+              "6:Ab5"
             ],
             [
-              "48:G4"
+              "48:G5"
             ]
           ]
         }
@@ -1710,7 +1710,7 @@
     "level": "Intermediate",
     "prerequisite": "Ascending and descending semitones",
     "objective": "Approach chord tones from two semitones away in either direction.",
-    "instruction": "Give the two ascending semitones equal weight before E. On bar two, A and D on the beats start descending approaches.",
+    "instruction": "The first and third beats of each bar start two semitones from the target. Hear the approach from below first, then from above.",
     "instruments": [
       "piano",
       "guitar"
@@ -1722,24 +1722,34 @@
           "name": "line",
           "bars": [
             [
-              "6:-",
               "6:Bb3",
               "6:B3",
               "6:C4",
-              "6:D4",
-              "6:D#4",
               "6:E4",
-              "6:F4"
-            ],
-            [
-              "6:A4",
-              "6:Ab4",
-              "6:G4",
-              "6:Gb4",
               "6:D4",
               "6:Db4",
               "6:C4",
               "6:G3"
+            ],
+            [
+              "6:D4",
+              "6:D#4",
+              "6:E4",
+              "6:G4",
+              "6:F#4",
+              "6:F4",
+              "6:E4",
+              "6:C4"
+            ],
+            [
+              "6:F4",
+              "6:F#4",
+              "6:G4",
+              "6:E4",
+              "6:A4",
+              "6:Ab4",
+              "6:G4",
+              "6:D4"
             ],
             [
               "48:C4"
@@ -1987,49 +1997,41 @@
           "name": "line",
           "bars": [
             [
-              "12:B4",
-              "12:G4",
-              "12:E4",
-              "12:C4"
+              "6:B4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:C5",
+              "6:A4",
+              "6:F4",
+              "6:D4"
             ],
             [
-              "12:C5",
-              "12:A4",
-              "12:F4",
-              "12:D4"
+              "6:D5",
+              "6:B4",
+              "6:G4",
+              "6:E4",
+              "6:E5",
+              "6:C5",
+              "6:A4",
+              "6:F4"
             ],
             [
-              "12:D5",
-              "12:B4",
-              "12:G4",
-              "12:E4"
+              "6:F5",
+              "6:D5",
+              "6:B4",
+              "6:G4",
+              "6:G5",
+              "6:E5",
+              "6:C5",
+              "6:A4"
             ],
             [
-              "12:E5",
-              "12:C5",
-              "12:A4",
-              "12:F4"
-            ],
-            [
-              "12:F5",
-              "12:D5",
-              "12:B4",
-              "12:G4"
-            ],
-            [
-              "12:G5",
-              "12:E5",
-              "12:C5",
-              "12:A4"
-            ],
-            [
-              "12:A5",
-              "12:F5",
-              "12:D5",
-              "12:B4"
-            ],
-            [
-              "48:C5"
+              "6:A5",
+              "6:F5",
+              "6:D5",
+              "6:B4",
+              "24:C5"
             ]
           ]
         }
@@ -2156,7 +2158,7 @@
     "level": "Advanced",
     "prerequisite": "Guide-tone shells in C",
     "objective": "Connect landmark guide tones with eighth-note motion across ii–V–I.",
-    "instruction": "Listen across the changes for C to B and F through G to E.",
+    "instruction": "Listen across the changes for C to B and F to E.",
     "instruments": [
       "piano",
       "guitar"
@@ -2174,8 +2176,8 @@
               "6:A4",
               "6:D5",
               "6:E5",
-              "6:C5",
-              "6:A4"
+              "6:A4",
+              "6:C5"
             ],
             [
               "6:B4",
@@ -2184,8 +2186,8 @@
               "6:Eb5",
               "6:D5",
               "6:C5",
-              "6:F4",
-              "6:G4"
+              "6:B4",
+              "6:F4"
             ],
             [
               "48:E4"
@@ -2291,7 +2293,7 @@
               "6:F4",
               "6:Ab4",
               "6:G4",
-              "6:A4",
+              "6:Bb4",
               "6:B4",
               "6:D5",
               "6:F5",
@@ -3798,6 +3800,18 @@
             ],
             [
               "48:C4+E4+G4"
+            ],
+            [
+              "48:C4+E4+A4"
+            ],
+            [
+              "48:D4+F4+A4"
+            ],
+            [
+              "48:D4+F4+B4"
+            ],
+            [
+              "48:C4+E4+G4"
             ]
           ]
         },
@@ -3812,11 +3826,25 @@
               "12:D3"
             ],
             [
+              "12:F3",
+              "6:C4",
+              "6:A3",
+              "12:F3",
+              "12:E3"
+            ],
+            [
+              "12:D3",
+              "6:G3",
+              "6:B3",
+              "12:G3",
+              "12:D3"
+            ],
+            [
               "12:C3",
               "6:G3",
               "6:E3",
-              "12:G3",
-              "12:D3"
+              "12:D3",
+              "12:B2"
             ],
             [
               "12:C3",
@@ -3826,11 +3854,25 @@
               "12:D3"
             ],
             [
+              "12:F3",
+              "6:C4",
+              "6:A3",
+              "12:F3",
+              "12:E3"
+            ],
+            [
+              "12:D3",
+              "6:G3",
+              "6:B3",
+              "12:G3",
+              "12:D3"
+            ],
+            [
               "12:C3",
               "6:G3",
               "6:E3",
-              "12:G3",
-              "12:D3"
+              "12:D3",
+              "12:B2"
             ]
           ]
         }

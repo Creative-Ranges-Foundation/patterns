@@ -82,7 +82,7 @@
   },
   "exercise": {
     "id": "E351",
-    "title": "Triads in closest inversion",
+    "title": "Closest triad inversions",
     "bpm": 66,
     "meter": [
       4,

@@ -82,6 +82,20 @@ try {
   assert.deepEqual(keyboard.notes.map((voice) => Math.round(voice.length * 12)), [12, 12, 24, 48, 48, 48])
   assert.deepEqual(keyboard.notes.map((voice) => Math.round(voice.time * 12)), [0, 12, 24, 0, 0, 0])
 
+  for (const reverse of [false, true]) {
+    for (const measure of [undefined, 0, 1]) {
+      await p.goto(url + '/?pattern=p13-010&tempo=60&reverse=' + reverse)
+      if (measure === undefined) await p.getByRole('button', { name: 'Play exercise', exact: true }).click()
+      else await p.locator('.groups button').nth(measure).click()
+      await p.waitForFunction(() => window.voices.some(voice => voice.midi === 48 && voice.end))
+      const bass = await p.evaluate(() => window.voices.filter(voice => voice.midi === 48))
+      assert.equal(bass.length, 1, 'one bass attack in a tied pedal')
+      assert.equal(Math.round(bass[0].end - bass[0].start), measure === undefined ? 16 : 4,
+        'the bass occupies the full selection')
+    }
+  }
+  console.log('Wave 8 tied pedal and isolated bar Web Audio durations passed')
+
   const strum = await playFirstBar('p16-007')
   assert.deepEqual(strum.notes.filter((voice) => voice.time < 0.1).map((voice) => voice.midi),
     [48, 52, 55, 60, 64], 'downstroke starts at the bass strings')

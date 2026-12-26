@@ -288,8 +288,9 @@ function partsXML(score) {
   const separate = grandStaff || Boolean(measures && parts.length > 1)
   const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name))
     : measures ? parts : [...parts].reverse() // The upper voice comes first so its rests sit above the thumb.
+  const octaveClef = !piano && (!measures || instrument === 'guitar')
   const clefs = (separate ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
-    `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${grandStaff || piano || (measures && instrument !== 'guitar') ? '' : '<clef-octave-change>-1</clef-octave-change>'}</clef>`,
+    `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${octaveClef ? '<clef-octave-change>-1</clef-octave-change>' : ''}</clef>`,
   ).join('')
   const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar' }[instrument] ?? 'Study'
   const lines = [

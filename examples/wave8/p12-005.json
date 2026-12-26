@@ -75,14 +75,14 @@
             "group": 1,
             "value": "eighth",
             "tones": [
-              "b6"
+              "b13"
             ]
           },
           {
             "group": 2,
             "value": "whole",
             "tones": [
-              "5"
+              "12"
             ]
           }
         ]

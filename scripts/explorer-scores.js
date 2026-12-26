@@ -1,16 +1,20 @@
 import assert from 'node:assert/strict'
 import { mkdir } from 'node:fs/promises'
 import { chromium } from 'playwright'
-import { catalogue, wave7, catalogueAliases } from '../catalogue/index.js'
+import { catalogue, wave7, wave8, catalogueAliases } from '../catalogue/index.js'
 import { build, preset } from '../explorer/model.js'
 import { captureScore } from './capture-score.js'
 
 const url = process.argv[2] ?? 'http://127.0.0.1:4173'
 const widths = process.env.EXPLORER_WIDTH ? [Number(process.env.EXPLORER_WIDTH)] : [390, 1366]
-const bounds = (process.env.EXPLORER_RANGE ?? '1-' + wave7.length).split('-').map(Number)
-const rows = wave7.slice(bounds[0] - 1, bounds[1])
-const shots = process.env.WAVE7_SCREENSHOTS
-const shotIds = new Set(['P01-032', 'P04-014', 'P08-013', 'P09-014'])
+const collection = process.env.EXPLORER_WAVE === '8' ? 'wave8' : 'wave7'
+const wave = collection === 'wave8' ? wave8 : wave7
+const bounds = (process.env.EXPLORER_RANGE ?? '1-' + wave.length).split('-').map(Number)
+const rows = wave.slice(bounds[0] - 1, bounds[1])
+const shots = process.env.EXPLORER_SCREENSHOTS ?? process.env.WAVE7_SCREENSHOTS
+const shotIds = new Set(collection === 'wave8'
+  ? ['P07-013', 'P07-024', 'P12-018', 'P12-027', 'P13-019']
+  : ['P01-032', 'P04-014', 'P08-013', 'P09-014'])
 assert.ok(rows.length)
 if (shots) await mkdir(shots, { recursive: true })
 
@@ -35,8 +39,8 @@ try {
       const switches = []
       if (bounds[0] === 1) {
         await page.locator('.browse').click()
-        await page.getByRole('combobox', { name: 'Collection' }).selectOption('wave7')
-        assert.equal(await page.locator('.results button').count(), wave7.length)
+        await page.getByRole('combobox', { name: 'Collection' }).selectOption(collection)
+        assert.equal(await page.locator('.results button').count(), wave.length)
         await page.getByRole('combobox', { name: 'Collection' }).selectOption('')
         for (const { id, target } of catalogueAliases) {
           const search = page.getByRole('searchbox')

@@ -490,7 +490,7 @@
     "id": "P01-039",
     "slug": "p01-039",
     "example": "wave7/p01-039",
-    "name": "Continuous inversions arpeggio",
+    "name": "Continuous arpeggio inversions",
     "aliases": [
       "Continuous inversions"
     ],
@@ -543,7 +543,7 @@
     "id": "P01-040",
     "slug": "p01-040",
     "example": "wave7/p01-040",
-    "name": "Open position arpeggio",
+    "name": "Open-position arpeggio",
     "aliases": [
       "Open position"
     ],
@@ -573,7 +573,7 @@
     "id": "P01-041",
     "slug": "p01-041",
     "example": "wave7/p01-041",
-    "name": "Spread triads arpeggio",
+    "name": "Spread triad arpeggios",
     "aliases": [
       "Spread triads"
     ],
@@ -889,7 +889,7 @@
     "id": "P03-023",
     "slug": "p03-023",
     "example": "wave7/p03-023",
-    "name": "Displaced triples scale cells",
+    "name": "Displaced three-note cells",
     "aliases": [
       "Displaced triples"
     ],
@@ -935,7 +935,7 @@
     "id": "P03-024",
     "slug": "p03-024",
     "example": "wave7/p03-024",
-    "name": "Displaced fours scale cells",
+    "name": "Displaced four-note cells",
     "aliases": [
       "Displaced fours"
     ],
@@ -981,7 +981,7 @@
     "id": "P04-011",
     "slug": "p04-011",
     "example": "wave7/p04-011",
-    "name": "Harmonic intervals",
+    "name": "Harmonic thirds",
     "aliases": [
       "Harmonic intervals"
     ],
@@ -1021,7 +1021,7 @@
     "id": "P04-012",
     "slug": "p04-012",
     "example": "wave7/p04-012",
-    "name": "Compound intervals",
+    "name": "Harmonic tenths",
     "aliases": [
       "Compound intervals"
     ],
@@ -2102,7 +2102,7 @@
     "id": "P06-006",
     "slug": "p06-006",
     "example": "wave7/p06-006",
-    "name": "Triads in inversion cycle",
+    "name": "Triad inversion cycle",
     "aliases": [
       "Inversion cycle"
     ],
@@ -2142,7 +2142,7 @@
     "id": "P06-007",
     "slug": "p06-007",
     "example": "wave7/p06-007",
-    "name": "Triads in closest inversion",
+    "name": "Closest triad inversions",
     "aliases": [
       "Closest inversion"
     ],
@@ -2257,7 +2257,7 @@
     "id": "P06-010",
     "slug": "p06-010",
     "example": "wave7/p06-010",
-    "name": "Triads in chromatic ascent",
+    "name": "Chromatic ascending triads",
     "aliases": [
       "Chromatic ascent"
     ],
@@ -2306,7 +2306,7 @@
     "id": "P06-011",
     "slug": "p06-011",
     "example": "wave7/p06-011",
-    "name": "Triads in chromatic descent",
+    "name": "Chromatic descending triads",
     "aliases": [
       "Chromatic descent"
     ],
@@ -2355,7 +2355,7 @@
     "id": "P06-012",
     "slug": "p06-012",
     "example": "wave7/p06-012",
-    "name": "Triads in circle of fourths",
+    "name": "Triads around the circle of fourths",
     "aliases": [
       "Circle of fourths"
     ],
@@ -2414,7 +2414,7 @@
     "id": "P06-013",
     "slug": "p06-013",
     "example": "wave7/p06-013",
-    "name": "Triads in circle of fifths",
+    "name": "Triads around the circle of fifths",
     "aliases": [
       "Circle of fifths"
     ],
@@ -2473,7 +2473,7 @@
     "id": "P06-014",
     "slug": "p06-014",
     "example": "wave7/p06-014",
-    "name": "Triads in relative pairs",
+    "name": "Relative major and minor triads",
     "aliases": [
       "Relative pairs"
     ],
@@ -2520,7 +2520,7 @@
     "id": "P06-015",
     "slug": "p06-015",
     "example": "wave7/p06-015",
-    "name": "Triads in parallel pairs",
+    "name": "Parallel major and minor pairs",
     "aliases": [
       "Parallel pairs"
     ],
@@ -2567,7 +2567,7 @@
     "id": "P06-016",
     "slug": "p06-016",
     "example": "wave7/p06-016",
-    "name": "Triads in alternating qualities",
+    "name": "Alternating triad qualities",
     "aliases": [
       "Alternating qualities"
     ],
@@ -2627,8 +2627,7 @@
         "F4+A4+C5",
         "G4+B4+D5",
         "A4+C5+E5",
-        "B4+D5+F5",
-        "-"
+        "B4+D5+F5"
       ],
       "ticks": 12,
       "chords": [
@@ -2667,8 +2666,7 @@
         "F4+C5+A5",
         "G4+D5+B5",
         "A4+E5+C6",
-        "B4+F5+D6",
-        "-"
+        "B4+F5+D6"
       ],
       "ticks": 12,
       "chords": [
@@ -2725,7 +2723,7 @@
     "id": "P06-021",
     "slug": "p06-021",
     "example": "wave7/p06-021",
-    "name": "Triads in upper structures",
+    "name": "Upper-structure triad",
     "aliases": [
       "Upper structures"
     ],
@@ -2769,7 +2767,7 @@
     "id": "P06-022",
     "slug": "p06-022",
     "example": "wave7/p06-022",
-    "name": "Triads in pedal note",
+    "name": "Triads over a pedal note",
     "aliases": [
       "Pedal note"
     ],
@@ -2811,7 +2809,7 @@
     "id": "P08-009",
     "slug": "p08-009",
     "example": "wave7/p08-009",
-    "name": "Descending pairs pentatonic study",
+    "name": "Descending pentatonic pairs",
     "aliases": [
       "Descending pairs"
     ],
@@ -2845,7 +2843,7 @@
     "id": "P08-010",
     "slug": "p08-010",
     "example": "wave7/p08-010",
-    "name": "Triplet sequences pentatonic study",
+    "name": "Pentatonic triplet sequences",
     "aliases": [
       "Triplet sequences"
     ],
@@ -2884,7 +2882,7 @@
     "id": "P08-011",
     "slug": "p08-011",
     "example": "wave7/p08-011",
-    "name": "Four-note cells pentatonic study",
+    "name": "Pentatonic four-note cells",
     "aliases": [
       "Four-note cells"
     ],
@@ -2928,7 +2926,7 @@
     "id": "P08-012",
     "slug": "p08-012",
     "example": "wave7/p08-012",
-    "name": "String pairs pentatonic study",
+    "name": "Pentatonic string pairs",
     "aliases": [
       "String pairs"
     ],
@@ -2985,7 +2983,7 @@
     "id": "P08-013",
     "slug": "p08-013",
     "example": "wave7/p08-013",
-    "name": "Box sequences pentatonic study",
+    "name": "Pentatonic box sequences",
     "aliases": [
       "Box sequences"
     ],
@@ -3050,7 +3048,7 @@
     "id": "P08-014",
     "slug": "p08-014",
     "example": "wave7/p08-014",
-    "name": "Position shifts pentatonic study",
+    "name": "Pentatonic position shift",
     "aliases": [
       "Position shifts"
     ],
@@ -3089,7 +3087,7 @@
     "id": "P08-015",
     "slug": "p08-015",
     "example": "wave7/p08-015",
-    "name": "Position connections pentatonic study",
+    "name": "Connecting pentatonic boxes",
     "aliases": [
       "Position connections"
     ],
@@ -3148,7 +3146,7 @@
     "id": "P08-016",
     "slug": "p08-016",
     "example": "wave7/p08-016",
-    "name": "Octave displacement pentatonic study",
+    "name": "Pentatonic octave displacement",
     "aliases": [
       "Octave displacement"
     ],
@@ -3186,7 +3184,7 @@
     "id": "P08-017",
     "slug": "p08-017",
     "example": "wave7/p08-017",
-    "name": "Major minor interchange pentatonic study",
+    "name": "Major and minor pentatonic interchange",
     "aliases": [
       "Major minor interchange"
     ],
@@ -3230,7 +3228,7 @@
     "id": "P08-018",
     "slug": "p08-018",
     "example": "wave7/p08-018",
-    "name": "Double stops pentatonic study",
+    "name": "Pentatonic double stops",
     "aliases": [
       "Double stops"
     ],
@@ -3269,7 +3267,7 @@
     "id": "P08-019",
     "slug": "p08-019",
     "example": "wave7/p08-019",
-    "name": "Fourths pentatonic study",
+    "name": "Pentatonic fourths",
     "aliases": [
       "Fourths"
     ],
@@ -3310,7 +3308,7 @@
     "id": "P08-020",
     "slug": "p08-020",
     "example": "wave7/p08-020",
-    "name": "Pedal pentatonic study",
+    "name": "Pentatonic pedal note",
     "aliases": [
       "Pedal"
     ],
@@ -3344,7 +3342,7 @@
     "id": "P08-021",
     "slug": "p08-021",
     "example": "wave7/p08-021",
-    "name": "Call and response pentatonic study",
+    "name": "Pentatonic call and response",
     "aliases": [
       "Call and response"
     ],
@@ -3399,7 +3397,7 @@
     "id": "P08-022",
     "slug": "p08-022",
     "example": "wave7/p08-022",
-    "name": "Target notes pentatonic study",
+    "name": "Pentatonic chord-tone targets",
     "aliases": [
       "Target notes"
     ],
@@ -3542,7 +3540,7 @@
     "id": "P09-009",
     "slug": "p09-009",
     "example": "wave7/p09-009",
-    "name": "Blues descending chromatic turnaround",
+    "name": "Descending chromatic blues turnaround",
     "aliases": [
       "Descending chromatic turnaround"
     ],
@@ -3586,7 +3584,7 @@
     "id": "P09-010",
     "slug": "p09-010",
     "example": "wave7/p09-010",
-    "name": "Blues ascending chromatic turnaround",
+    "name": "Ascending chromatic blues turnaround",
     "aliases": [
       "Ascending chromatic turnaround"
     ],
@@ -3630,7 +3628,7 @@
     "id": "P09-011",
     "slug": "p09-011",
     "example": "wave7/p09-011",
-    "name": "Blues contrary turnaround",
+    "name": "Blues turnaround in contrary motion",
     "aliases": [
       "Contrary turnaround"
     ],
@@ -4248,7 +4246,7 @@
     "id": "P10-012",
     "slug": "p10-012",
     "example": "wave7/p10-012",
-    "name": "Chromatic passing",
+    "name": "Chromatic passing tones",
     "aliases": [
       "Passing"
     ],
@@ -4852,7 +4850,7 @@
     "id": "P10-023",
     "slug": "p10-023",
     "example": "wave7/p10-023",
-    "name": "Chromatic approach chord tones",
+    "name": "Chromatic approaches to chord tones",
     "aliases": [
       "Approach chord tones"
     ],
@@ -4892,7 +4890,7 @@
     "id": "P10-024",
     "slug": "p10-024",
     "example": "wave7/p10-024",
-    "name": "Chromatic approach scale degrees",
+    "name": "Chromatic approaches to scale degrees",
     "aliases": [
       "Approach scale degrees"
     ],

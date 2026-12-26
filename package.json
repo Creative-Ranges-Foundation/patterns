@@ -28,7 +28,8 @@
     "wave5": "node scripts/catalogue.js && node scripts/pilot-pack.js wave5",
     "wave6": "node scripts/catalogue.js && node scripts/pilot-pack.js wave6",
     "wave7": "node scripts/catalogue.js && node scripts/pilot-pack.js wave7",
-    "wave8": "node scripts/catalogue.js && node scripts/pilot-pack.js wave8"
+    "wave8": "node scripts/catalogue.js && node scripts/pilot-pack.js wave8",
+    "test:explorer:wave8": "EXPLORER_WAVE=8 node scripts/explorer-scores.js"
   },
   "dependencies": {
     "ajv": "^8.20.0"

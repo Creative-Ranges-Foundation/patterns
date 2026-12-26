@@ -8,9 +8,17 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 8
+
+**Pattern library → Wave 8** contains 75 studies in extended harmony, jazz and bebop, and pedals and ostinatos. The library now has 482 examples and 17 aliases. All await teacher review.
+
+Try [drop 2 voicings](examples/wave8/p07-013.json), [a minor ii–V–i line](examples/wave8/p12-018.json) or [the three-layer ostinato](examples/wave8/p13-019.json). Chord symbols carry slash basses where the written bass differs from the root. Tied pedals sustain through chord changes.
+
+Run `npm run wave8` to write `out/wave8`. Run `node scripts/check-outputs.js --wave8 out/wave8` to check the 150 pack scores. Run `node scripts/check-engraving.js` to check drawn accidentals and collisions in the score library and sample transpositions. After building the Explorer, run `npm run test:explorer:wave8` against its preview to check both widths.
+
 ## Wave 7
 
-**Pattern library → Wave 7** contains 114 pitched studies. Eleven aliases lead to existing exercises. The full library has 407 examples. Filter by family or search by name, alias or ID. A pattern ID in a link works in any case.
+**Pattern library → Wave 7** contains 114 pitched studies. Eleven aliases lead to existing exercises. Wave 7 brought the library to 407 examples. Filter by family or search by name, alias or ID. A pattern ID in a link works in any case.
 
 Try [the contrary-motion duet](examples/wave7/p04-014.json), [minor pentatonic box sequences](examples/wave7/p08-013.json), [twelve-bar walking blues](examples/wave7/p09-014.json) or [the major thirteenth arpeggio](examples/wave7/p01-032.json). The playing guide shows simultaneous parts and guitar frets. Single-line exercises support native Note·Tiles where the sheet can preserve the notes and timing.
 

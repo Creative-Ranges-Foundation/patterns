@@ -10,21 +10,21 @@
         "label": "Chord 1",
         "chord": {
           "root": "2",
-          "quality": "minor-seventh"
+          "quality": "minor-13th"
         }
       },
       {
         "label": "Chord 2",
         "chord": {
           "root": "5",
-          "quality": "dominant"
+          "quality": "dominant-13th"
         }
       },
       {
         "label": "Chord 3",
         "chord": {
           "root": "1",
-          "quality": "major-seventh"
+          "quality": "major-13th"
         }
       }
     ],

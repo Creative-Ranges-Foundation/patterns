@@ -3,6 +3,24 @@ import { tickAtTime, timeAtTick, ticksPerQuarter } from '../src/timing.js'
 import { graceCues, playSnare, snareBuffer, snareCues } from './snare.js'
 import { useRef, useState, useEffect } from 'react'
 
+// Resolve ties before clipping a selection. Starting on a held bar should
+// sound the remainder of the note, and stopping there should not sound past it.
+function soundingPart(events, start, end) {
+  const attacks = []
+  for (const event of events) {
+    if (event.tie === 'continue' || event.tie === 'stop') {
+      attacks.at(-1).duration += event.duration
+    } else {
+      attacks.push({ ...event })
+    }
+  }
+  return attacks.flatMap(event => {
+    const onset = Math.max(start, event.onset)
+    const release = Math.min(end, event.onset + event.duration)
+    return release > onset ? [{ ...event, onset, duration: release - onset }] : []
+  })
+}
+
 // Schedule each pass on the audio clock. The UI cursor follows the same clock.
 export function usePlayback(score) {
   const [position, setPosition] = useState(null)
@@ -59,12 +77,12 @@ export function usePlayback(score) {
       await ctx.resume()
       if (active.current !== run) return
       const events = score.events.filter((e) => !group || e.group === group)
-      const parts = score.parts?.map((part) => part.events.filter((e) => !group || e.group === group))
       const seconds = 60 / (ticksPerQuarter(score) * score.exercise.bpm)
       const offset = events[0].onset
       const multiVoice = score.instrument === 'percussion'
       const offsetTime = timeAtTick(score, offset)
       const end = multiVoice ? score.bars[group ? group - 1 : score.bars.length - 1] : events.at(-1)
+      const parts = score.parts?.map(part => soundingPart(part.events, offset, end.onset + end.duration))
       const length = multiVoice ? timeAtTick(score, end.onset + end.duration) - offsetTime
         : (end.onset + end.duration - offset) * seconds
       const percussion = multiVoice || score.instrument === 'snare'
@@ -81,10 +99,14 @@ export function usePlayback(score) {
         return Math.min(length, Math.max(0, now - percussionStart))
       }
       run.seconds = () => offsetTime + elapsed(ctx.currentTime)
-      function sound(voice, peak, when, pulse, attack, pan) {
+      function sound(voice, peak, when, pulse, attack, pan, sustain = false) {
         const amp = ctx.createGain()
         amp.gain.setValueAtTime(0, when)
         amp.gain.linearRampToValueAtTime(peak, when + attack)
+        if (sustain && pulse > 0.25) {
+          amp.gain.exponentialRampToValueAtTime(peak * 0.24, when + 0.18)
+          amp.gain.setValueAtTime(peak * 0.24, when + pulse * 0.98 - 0.06)
+        }
         amp.gain.exponentialRampToValueAtTime(0.0001, when + pulse * 0.98)
         voice.connect(amp)
         if (pan) amp.connect(pan).connect(run.bus)
@@ -141,7 +163,7 @@ export function usePlayback(score) {
           for (const [i, event] of line.entries()) {
             if (event.tie === 'stop' || event.tie === 'continue') continue
             let duration = event.duration
-            if (event.tie === 'start')
+            if (!parts && event.tie === 'start')
               for (let j = i + 1; line[j]?.tie; j++) {
                 duration += line[j].duration
                 if (line[j].tie === 'stop') break
@@ -161,7 +183,7 @@ export function usePlayback(score) {
               voice.frequency.value = 440 * 2 ** ((pitch.midi - 69) / 12)
               const spread = event.stroke ? j * Math.min(0.006, pulse / (2 * pitches.length)) : 0
               sound(voice, (event.accent ? 0.34 : 0.19) / Math.sqrt(pitches.length), when + spread,
-                pulse - spread, Math.min(0.008, (pulse - spread) / 2))
+                pulse - spread, Math.min(0.008, (pulse - spread) / 2), undefined, Boolean(parts && event.tie))
             }
           }
         }

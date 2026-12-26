@@ -70,7 +70,7 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 
 ## Wave 7 progress
 
-[114 pitched examples](LEDGER.md#wave-7) and [11 aliases with reasons](catalogue/wave7-aliases.json) close every row in categories 01–06 and 08–11. The library has 407 unique examples awaiting teacher review and 17 aliases.
+[114 pitched examples](LEDGER.md#wave-7) and [11 aliases with reasons](catalogue/wave7-aliases.json) close every row in categories 01–06 and 08–11. Wave 7 brought the library to 407 unique examples awaiting teacher review and 17 aliases.
 
 - P01-031 uses the major seventh named in the ledger. P01-038 uses the dominant seventh. Major and dominant thirteenths contain the ninth and leave out the eleventh. The minor thirteenth retains both.
 - P04-026, P04-027, P06-012 and P06-013 cross an enharmonic pivot during their full cycles. These spellings keep the player in a practical register and avoid a chain of double accidentals.
@@ -113,3 +113,18 @@ Work in batches of 10–20 related ideas after the pilot. Prioritise shared rule
 6. Publish reviewed batches. Track how many ledger IDs are accounted for, how many distinct rules exist and how many exercises have passed review. Never count different keys, files or reverse versions as new teaching ideas.
 
 The corpus is accounted for when every ledger ID has a reviewed implementation, a documented link to one, or an explicit disposition. Open gaps remain visible. Directus integration and publication are separate work.
+
+
+## Wave 8 progress
+
+[75 examples](LEDGER.md#wave-8) close the remaining rows in extended harmony, jazz and bebop, and pedals and ostinatos. The library has 482 examples awaiting teacher review and 17 aliases. Each example in the [Wave 8 catalogue](catalogue/wave8.json) has a concert-pitch reference by part, broken into bars.
+
+| Study | Teaching decision |
+|---|---|
+| P07-002 | Diatonic ninth arpeggios use F over Em7 and C over Bm7b5. The seventh on B is half-diminished. |
+| P12-003 | Descending from the root with this Dorian bebop collection puts the natural sixth and eleventh on numbered beats. The instruction names the tensions. |
+| P12-026 | A major supplies two notes outside G altered. E-flat major returns to the collection, giving the pair a tension-and-release purpose. |
+| P13-008 | The 1–2–5 ostinato uses 3/4 so the cell starts on beat one each time. |
+| P13-019 | Three written staves show the sustained bass, repeating inner voice and melody separately. The right hand plays the upper two voices. |
+
+Wave 7 corrections cover bar length, accidental spacing and spelling, guitar clefs, the pentatonic fourths, gospel inversions, titles and individual arpeggio cues. In the fifth cycle, the spelling changes from F-sharp to D-flat at the enharmonic seam. Sounding fifths continue through that seam.

@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7 } from '../catalogue/index.js'
+import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8 } from '../catalogue/index.js'
 import { checkVoiceReference } from './voice-references.js'
 import { percussionVoices } from '../src/voices.js'
 import { checkStrokeReference } from './stroke-references.js'
@@ -17,9 +17,10 @@ const onlyWave4 = first === '--wave4'
 const onlyWave5 = first === '--wave5'
 const onlyWave6 = first === '--wave6'
 const onlyWave7 = first === '--wave7'
-const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 || onlyWave7 ? 'node_modules/pepperscore/dist/verovio' : second
+const onlyWave8 = first === '--wave8'
+const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 || onlyWave7 || onlyWave8 ? 'node_modules/pepperscore/dist/verovio' : second
 if (!verovioDist)
-  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5, --wave6 or --wave7 [pack directory]')
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5, --wave6 --wave7 or --wave8 [pack directory]')
 const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
 const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
 const toolkit = new VerovioToolkit(await create())
@@ -376,12 +377,12 @@ function checkWave6(pack) {
   console.log({ wave6Rendered: rendered, wave6Playable: 0, noteheads, tupletNumbers, ties })
 }
 
-function checkWave7(pack) {
+function checkScores(rows, expected, pack) {
   let rendered = 0
   let playable = 0
   let noteheads = 0
   const counts = (svg, name) => [...svg.matchAll(new RegExp('class="' + name + '(?: [^"]*)?"', 'g'))].length
-  for (const row of wave7) {
+  for (const row of rows) {
     for (const reverse of [false, true]) {
       const base = pack && resolve(pack, row.id + '-' + row.slug, row.document.exercise.id + (reverse ? '_rev' : ''))
       const read = suffix => readFileSync(base + suffix, 'utf8')
@@ -410,6 +411,9 @@ function checkWave7(pack) {
       const events = score.parts?.flatMap(part => part.events) ?? score.events
       const heads = events.reduce((sum, event) => sum + event.pitches.length, 0)
       assert.equal(counts(svg, 'notehead'), heads, row.id)
+      const ties = events.reduce((total, event) =>
+        total + (event.tie === 'start' || event.tie === 'continue' ? event.pitches.length : 0), 0)
+      assert.ok(counts(svg, 'tie') >= ties, row.id + ' visible ties')
       if (events.some(event => event.slur)) assert.ok(counts(svg, 'slur'), row.id)
       if (score.instrument === 'guitar') {
         assert.equal([...xml.matchAll(/<fret>/g)].length, heads, row.id)
@@ -429,11 +433,12 @@ function checkWave7(pack) {
       rendered++
     }
   }
-  assert.equal(rendered, 228)
-  console.log({ wave7Rendered: rendered, wave7Playable: playable, noteheads })
+  assert.equal(rendered, expected)
+  console.log({ rendered, playable, noteheads })
 }
 
-if (onlyWave7) checkWave7(second)
+if (onlyWave8) checkScores(wave8, 150, second)
+else if (onlyWave7) checkScores(wave7, 228, second)
 else if (onlyWave6) checkWave6(second)
 else if (onlyWave5) checkWave5(second)
 else {
