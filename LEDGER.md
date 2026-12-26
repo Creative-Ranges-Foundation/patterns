@@ -584,17 +584,17 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P17-019 | Classical tremolo |  | [example](examples/wave4/p17-019.json) |
 | P17-020 | Reverse tremolo |  | [example](examples/wave9/p17-020.json) |
 | P17-021 | Three-finger banjo |  | [example](examples/wave9/p17-021.json) |
-| P17-022 | Forward banjo |  | proposed |
-| P17-023 | Backward banjo |  | proposed |
-| P17-024 | Forward reverse banjo |  | proposed |
-| P17-025 | Alternating thumb banjo |  | proposed |
-| P17-026 | Clawhammer |  | proposed |
-| P17-027 | Percussive |  | proposed |
-| P17-028 | Bossa nova |  | proposed |
-| P17-029 | Folk |  | proposed |
+| P17-022 | Forward banjo |  | [example](examples/wave9/p17-022.json) |
+| P17-023 | Backward banjo |  | [example](examples/wave9/p17-023.json) |
+| P17-024 | Forward reverse banjo |  | [example](examples/wave9/p17-024.json) |
+| P17-025 | Alternating thumb banjo |  | [example](examples/wave9/p17-025.json) |
+| P17-026 | Clawhammer |  | [example](examples/wave9/p17-026.json) |
+| P17-027 | Percussive |  | [example](examples/wave9/p17-027.json) |
+| P17-028 | Bossa nova |  | [example](examples/wave9/p17-028.json) |
+| P17-029 | Folk |  | [example](examples/wave9/p17-029.json) |
 | P17-030 | Waltz |  | [example](examples/wave4/p17-030.json) |
-| P17-031 | Chord melody |  | proposed |
-| P17-032 | Harmonics and fretted notes |  | proposed |
+| P17-031 | Chord melody |  | [example](examples/wave9/p17-031.json) |
+| P17-032 | Harmonics and fretted notes |  | [example](examples/wave9/p17-032.json) |
 
 ## 18 Fretted technique
 
@@ -1594,4 +1594,14 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P17-018 · A minor classical arpeggio study | [E574 · A minor classical arpeggio study](examples/wave9/p17-018.json) | Intermediate | Awaiting teacher |
 | P17-020 · Reverse classical tremolo | [E575 · Reverse classical tremolo](examples/wave9/p17-020.json) | Advanced | Awaiting teacher |
 | P17-021 · Three-finger banjo with pinches | [E576 · Three-finger banjo with pinches](examples/wave9/p17-021.json) | Intermediate | Awaiting teacher |
+| P17-022 · Forward banjo roll | [E577 · Forward banjo roll](examples/wave9/p17-022.json) | Intermediate | Awaiting teacher |
+| P17-023 · Backward banjo roll | [E578 · Backward banjo roll](examples/wave9/p17-023.json) | Intermediate | Awaiting teacher |
+| P17-024 · Forward–reverse banjo roll | [E579 · Forward–reverse banjo roll](examples/wave9/p17-024.json) | Intermediate | Awaiting teacher |
+| P17-025 · Alternating-thumb banjo roll | [E580 · Alternating-thumb banjo roll](examples/wave9/p17-025.json) | Intermediate | Awaiting teacher |
+| P17-026 · Clawhammer bum-ditty | [E581 · Clawhammer bum-ditty](examples/wave9/p17-026.json) | Intermediate | Awaiting teacher |
+| P17-027 · Fingerpicking with backbeat hand slaps | [E582 · Fingerpicking with backbeat hand slaps](examples/wave9/p17-027.json) | Advanced | Awaiting teacher |
+| P17-028 · Bossa nova thumb and fingers | [E583 · Bossa nova thumb and fingers](examples/wave9/p17-028.json) | Advanced | Awaiting teacher |
+| P17-029 · Folk picking with a bass run | [E584 · Folk picking with a bass run](examples/wave9/p17-029.json) | Intermediate | Awaiting teacher |
+| P17-031 · Chord melody over C–Am–F–G | [E585 · Chord melody over C–Am–F–G](examples/wave9/p17-031.json) | Advanced | Awaiting teacher |
+| P17-032 · Fret-12 harmonics and fretted answers | [E586 · Fret-12 harmonics and fretted answers](examples/wave9/p17-032.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

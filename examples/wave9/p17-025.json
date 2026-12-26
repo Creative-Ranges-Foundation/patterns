@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P17-025",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "banjo",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4,",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "picking",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["3"], "string": 2, "fret": 0, "fingers": ["i"]},
+          {"group": 1, "value": "eighth", "tones": ["8"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["5"], "string": 1, "fret": 0, "fingers": ["m"]},
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["3"], "string": 2, "fret": 0, "fingers": ["i"]},
+          {"group": 1, "value": "eighth", "tones": ["8"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 1, "value": "eighth", "tones": ["5"], "string": 1, "fret": 0, "fingers": ["m"]},
+          {"group": 2, "value": "eighth", "tones": ["1"], "string": 3, "fret": 0, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["4"], "string": 2, "fret": 1, "fingers": ["i"]},
+          {"group": 2, "value": "eighth", "tones": ["8"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["6"], "string": 1, "fret": 2, "fingers": ["m"]},
+          {"group": 2, "value": "eighth", "tones": ["1"], "string": 3, "fret": 0, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["4"], "string": 2, "fret": 1, "fingers": ["i"]},
+          {"group": 2, "value": "eighth", "tones": ["8"], "string": 5, "fret": 0, "fingers": ["p"]},
+          {"group": 2, "value": "eighth", "tones": ["6"], "string": 1, "fret": 2, "fingers": ["m"]}
+        ]
+      }
+    ],
+    "fretTonic": "G3"
+  },
+  "exercise": {
+    "id": "E580",
+    "title": "Alternating-thumb banjo roll",
+    "bpm": 70,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "G3"
+  }
+}

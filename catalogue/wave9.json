@@ -5718,5 +5718,534 @@
         "C"
       ]
     }
+  },
+  {
+    "id": "P17-022",
+    "slug": "p17-022",
+    "example": "wave9/p17-022",
+    "name": "Forward banjo roll",
+    "aliases": [
+      "P17-022"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Use thumb, index and middle on separate strings",
+    "objective": "Keep a forward finger order across the bar.",
+    "instruction": "Cycle thumb–index–middle across 3–2–1, then 5–2–1. Close with thumb and middle. Keep the high fifth string in proportion.",
+    "instruments": [
+      "banjo"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:G3@3/0/p",
+              "6:B3@2/0/i",
+              "6:D4@1/0/m",
+              "6:G4@5/0/p",
+              "6:B3@2/0/i",
+              "6:D4@1/0/m",
+              "6:G4@5/0/p",
+              "6:D4@1/0/m"
+            ],
+            [
+              "6:G3@3/0/p",
+              "6:C4@2/1/i",
+              "6:E4@1/2/m",
+              "6:G4@5/0/p",
+              "6:C4@2/1/i",
+              "6:E4@1/2/m",
+              "6:G4@5/0/p",
+              "6:E4@1/2/m"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P17-023",
+    "slug": "p17-023",
+    "example": "wave9/p17-023",
+    "name": "Backward banjo roll",
+    "aliases": [
+      "P17-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Pick string one with middle and two with index",
+    "objective": "Keep a backward roll even as the thumb moves.",
+    "instruction": "Play middle–index–thumb twice with the thumb on five then three. Close with middle and index at the same speed.",
+    "instruments": [
+      "banjo"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:D4@1/0/m",
+              "6:B3@2/0/i",
+              "6:G4@5/0/p",
+              "6:D4@1/0/m",
+              "6:B3@2/0/i",
+              "6:G3@3/0/p",
+              "6:D4@1/0/m",
+              "6:B3@2/0/i"
+            ],
+            [
+              "6:E4@1/2/m",
+              "6:C4@2/1/i",
+              "6:G4@5/0/p",
+              "6:E4@1/2/m",
+              "6:C4@2/1/i",
+              "6:G3@3/0/p",
+              "6:E4@1/2/m",
+              "6:C4@2/1/i"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P17-024",
+    "slug": "p17-024",
+    "example": "wave9/p17-024",
+    "name": "Forward–reverse banjo roll",
+    "aliases": [
+      "P17-024"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play forward and backward rolls separately",
+    "objective": "Change roll direction without a gap in the eighth notes.",
+    "instruction": "Hear 3–2–1–5 going forward, then 1–2–3–1 turning back. Prepare the thumb for the low third string near the end.",
+    "instruments": [
+      "banjo"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:G3@3/0/p",
+              "6:B3@2/0/i",
+              "6:D4@1/0/m",
+              "6:G4@5/0/p",
+              "6:D4@1/0/m",
+              "6:B3@2/0/i",
+              "6:G3@3/0/p",
+              "6:D4@1/0/m"
+            ],
+            [
+              "6:G3@3/0/p",
+              "6:C4@2/1/i",
+              "6:E4@1/2/m",
+              "6:G4@5/0/p",
+              "6:E4@1/2/m",
+              "6:C4@2/1/i",
+              "6:G3@3/0/p",
+              "6:E4@1/2/m"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P17-025",
+    "slug": "p17-025",
+    "example": "wave9/p17-025",
+    "name": "Alternating-thumb banjo roll",
+    "aliases": [
+      "P17-025"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Reach the third and fifth strings with the thumb",
+    "objective": "Keep the thumb returning on alternate eighth notes.",
+    "instruction": "Alternate thumb on strings three and five. Let index answer on two and middle on one through both chord shapes.",
+    "instruments": [
+      "banjo"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:G3@3/0/p",
+              "6:B3@2/0/i",
+              "6:G4@5/0/p",
+              "6:D4@1/0/m",
+              "6:G3@3/0/p",
+              "6:B3@2/0/i",
+              "6:G4@5/0/p",
+              "6:D4@1/0/m"
+            ],
+            [
+              "6:G3@3/0/p",
+              "6:C4@2/1/i",
+              "6:G4@5/0/p",
+              "6:E4@1/2/m",
+              "6:G3@3/0/p",
+              "6:C4@2/1/i",
+              "6:G4@5/0/p",
+              "6:E4@1/2/m"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P17-026",
+    "slug": "p17-026",
+    "example": "wave9/p17-026",
+    "name": "Clawhammer bum-ditty",
+    "aliases": [
+      "P17-026"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the frailing stroke and the short fifth string",
+    "objective": "Fit the brush and thumb into the second beat.",
+    "instruction": "In this clawhammer reduction, strike one note with the nail for bum. Brush with the same finger, then catch and release the fifth string for ditty.",
+    "instruments": [
+      "banjo"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "12:G3@3/0/i",
+              "6:G3@3/0/i+B3@2/0/i+D4@1/0/i:D",
+              "6:G4@5/0/p",
+              "12:D3@4/0/i",
+              "6:G3@3/0/i+B3@2/0/i+D4@1/0/i:D",
+              "6:G4@5/0/p"
+            ],
+            [
+              "12:G3@3/0/i",
+              "6:G3@3/0/i+C4@2/1/i+E4@1/2/i:D",
+              "6:G4@5/0/p",
+              "12:E3@4/2/i",
+              "6:G3@3/0/i+C4@2/1/i+E4@1/2/i:D",
+              "6:G4@5/0/p"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P17-027",
+    "slug": "p17-027",
+    "example": "wave9/p17-027",
+    "name": "Fingerpicking with backbeat hand slaps",
+    "aliases": [
+      "P17-027"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Alternate a thumb note and a treble pick",
+    "objective": "Fit an unpitched hand slap into the backbeat.",
+    "instruction": "Use the picking hand to slap on two and four. Lift it promptly so the next picked note rings clearly.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:C4@2/1/m",
+              "12:->~percussion",
+              "6:G2@6/3/p",
+              "6:E4@1/0/a",
+              "12:->~percussion"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:C4@2/1/m",
+              "12:->~percussion",
+              "6:E3@4/2/p",
+              "6:E4@1/0/a",
+              "12:->~percussion"
+            ],
+            [
+              "6:F3@4/3/p",
+              "6:C4@2/1/m",
+              "12:->~percussion",
+              "6:C3@5/3/p",
+              "6:F4@1/1/a",
+              "12:->~percussion"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:B3@2/0/m",
+              "12:->~percussion",
+              "6:D3@4/0/p",
+              "6:G4@1/3/a",
+              "12:->~percussion"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-028",
+    "slug": "p17-028",
+    "example": "wave9/p17-028",
+    "name": "Bossa nova thumb and fingers",
+    "aliases": [
+      "P17-028"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Pinch three treble strings together",
+    "objective": "Keep a separate bass attack under syncopated chords.",
+    "instruction": "In this bossa reduction, use thumb on one and three and place the finger chord on the and of two and four. Let the attacks answer each other.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "12:C3@5/3/p",
+              "6:-",
+              "6:G3@3/0/i+C4@2/1/m+E4@1/0/a",
+              "12:G2@6/3/p",
+              "6:-",
+              "6:G3@3/0/i+C4@2/1/m+E4@1/0/a"
+            ],
+            [
+              "12:A2@5/0/p",
+              "6:-",
+              "6:A3@3/2/i+C4@2/1/m+E4@1/0/a",
+              "12:E3@4/2/p",
+              "6:-",
+              "6:A3@3/2/i+C4@2/1/m+E4@1/0/a"
+            ],
+            [
+              "12:F3@4/3/p",
+              "6:-",
+              "6:A3@3/2/i+C4@2/1/m+F4@1/1/a",
+              "12:C3@5/3/p",
+              "6:-",
+              "6:A3@3/2/i+C4@2/1/m+F4@1/1/a"
+            ],
+            [
+              "12:G2@6/3/p",
+              "6:-",
+              "6:G3@3/0/i+B3@2/0/m+G4@1/3/a",
+              "12:D3@4/0/p",
+              "6:-",
+              "6:G3@3/0/i+B3@2/0/m+G4@1/3/a"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-029",
+    "slug": "p17-029",
+    "example": "wave9/p17-029",
+    "name": "Folk picking with a bass run",
+    "aliases": [
+      "P17-029"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a picking figure steady while changing chords",
+    "objective": "Use a short bass run to lead into the next grip.",
+    "instruction": "Play the treble brushes lightly in this folk reduction. Give the last three eighths D–E–F direction toward G.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "6:C3@5/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a"
+            ],
+            [
+              "6:A2@5/0/p",
+              "6:A3@3/2/i",
+              "6:C4@2/1/m",
+              "6:E4@1/0/a",
+              "6:A2@5/0/p",
+              "6:D3@4/0/p",
+              "6:E3@4/2/p",
+              "6:F3@4/3/p"
+            ],
+            [
+              "6:G2@6/3/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G4@1/3/a",
+              "6:D3@4/0/p",
+              "6:G3@3/0/i",
+              "6:B3@2/0/m",
+              "6:G4@1/3/a"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-031",
+    "slug": "p17-031",
+    "example": "wave9/p17-031",
+    "name": "Chord melody over C–Am–F–G",
+    "aliases": [
+      "P17-031"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Bring the first-string note out of a pinch",
+    "objective": "Keep a melody above self-accompanied chord shapes.",
+    "instruction": "Sing E–G, E–A, F–E and D–G. Give the top note of each pinch the same weight as the single-note answers.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "12:C3@5/3/p+G3@3/0/i+C4@2/1/m+E4@1/0/a",
+              "12:G3@3/0/i",
+              "24:G4@1/3/a"
+            ],
+            [
+              "12:A2@5/0/p+A3@3/2/i+C4@2/1/m+E4@1/0/a",
+              "12:C4@2/1/m",
+              "24:A4@1/5/a"
+            ],
+            [
+              "12:F3@4/3/p+A3@3/2/i+C4@2/1/m+F4@1/1/a",
+              "12:C4@2/1/m",
+              "24:E4@1/0/a"
+            ],
+            [
+              "12:G2@6/3/p+G3@3/0/i+D4@2/3/m",
+              "12:G3@3/0/i",
+              "24:G4@1/3/a"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P17-032",
+    "slug": "p17-032",
+    "example": "wave9/p17-032",
+    "name": "Fret-12 harmonics and fretted answers",
+    "aliases": [
+      "P17-032"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sound a natural harmonic at the twelfth fret",
+    "objective": "Compare the same pitches as harmonics and fretted notes.",
+    "instruction": "Touch lightly above fret twelve on strings three and two, then answer with the same pitches on string one. Hear the change of colour at equal pitch.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "picking",
+          "bars": [
+            [
+              "12:G4@3/12/i~harmonic",
+              "12:B4@2/12/m~harmonic",
+              "12:G4@1/3/i",
+              "12:B4@1/7/m"
+            ],
+            [
+              "12:E5@1/12/i~harmonic",
+              "12:G4@3/12/m~harmonic",
+              "12:E5@1/12/i",
+              "12:G4@1/3/m"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "C"
+      ]
+    }
   }
 ]

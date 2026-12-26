@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P17-032",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "picking",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["5"], "string": 3, "fret": 12, "fingers": ["i"], "technique": "harmonic"},
+          {"group": 1, "value": "quarter", "tones": ["7"], "string": 2, "fret": 12, "fingers": ["m"], "technique": "harmonic"},
+          {"group": 1, "value": "quarter", "tones": ["5"], "string": 1, "fret": 3, "fingers": ["i"]},
+          {"group": 1, "value": "quarter", "tones": ["7"], "string": 1, "fret": 7, "fingers": ["m"]},
+          {"group": 2, "value": "quarter", "tones": ["10"], "string": 1, "fret": 12, "fingers": ["i"], "technique": "harmonic"},
+          {"group": 2, "value": "quarter", "tones": ["5"], "string": 3, "fret": 12, "fingers": ["m"], "technique": "harmonic"},
+          {"group": 2, "value": "quarter", "tones": ["10"], "string": 1, "fret": 12, "fingers": ["i"]},
+          {"group": 2, "value": "quarter", "tones": ["5"], "string": 1, "fret": 3, "fingers": ["m"]}
+        ]
+      }
+    ],
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E586",
+    "title": "Fret-12 harmonics and fretted answers",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
