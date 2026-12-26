@@ -17,8 +17,19 @@ export function groupSummary(score, group) {
   const [part] = score.parts
   const events = part.events.filter((event) => event.group === group)
   if (part.name === 'strum') return events.map(stroke).join(' ')
-  if (score.instrument === 'guitar') return score.parts.length === 2 ? 'Thumb + fingers' : 'Fingerpicking'
-  if (score.instrument === 'piano') return score.parts.length === 2 ? 'Left + right' : displayName(part.name) + ' hand'
+  if (score.instrument === 'guitar') {
+    return score.parts.map((line) => {
+      const picks = line.events.filter((event) => event.group === group && event.pitches.length)
+        .map((event) => event.pitches.map((pitch) => pitch.finger).join('+'))
+      return picks.slice(0, 8).join(' ') + (picks.length > 8 ? ' …' : '')
+    }).join(' · ')
+  }
+  if (score.instrument === 'piano') {
+    return score.parts.map((line) => {
+      const attack = line.events.find((event) => event.group === group && event.pitches.length)
+      return attack?.pitches.map((pitch) => pretty(pitch.name)).join('–')
+    }).filter(Boolean).join(' · ')
+  }
   return events.slice(0, 4).map((event) => event.pitches.map((n) => pretty(n.name)).join('+') || '–')
     .join(' ') + (events.length > 4 ? ' …' : '')
 }

@@ -15,7 +15,7 @@ const shotNames = {
 }
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM })
 try {
-  for (const width of [1366, 390]) {
+  await Promise.all([1366, 390].map(async (width) => {
     const p = await browser.newPage({ viewport: { width, height: 930 }, deviceScaleFactor: 2 })
     const errors = []
     p.on('pageerror', (e) => errors.push(e.message))
@@ -248,6 +248,7 @@ try {
         if (!reverse || row.id === 'P16-007') await screenshot(reverse ? 'reverse' : 'forward')
         if (shotNames[row.id] && (!reverse || row.id === 'P16-007')) {
           await p.locator('.groups button').first().click()
+          await p.waitForSelector('.panel .reader-note.is-playing')
           if (bass) await p.waitForSelector('.pulse-now')
           else {
             await p.waitForSelector('.playing-guide__step[aria-current=step]')
@@ -264,7 +265,7 @@ try {
     assert.deepEqual(errors, [])
     console.log(width, 'passed')
     await p.close()
-  }
+  }))
 } finally {
   await browser.close()
 }
