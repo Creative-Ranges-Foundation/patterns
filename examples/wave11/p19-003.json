@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-003",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1'"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["b7"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["6"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["b7"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E681",
+    "title": "Third and fourth finger crossings",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

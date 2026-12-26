@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-016",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["1", "b6"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["#1", "6"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["2", "b7"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["b3", "b1'"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E694",
+    "title": "Chromatic minor sixths",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

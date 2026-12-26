@@ -1,3 +1,4 @@
+import { winds } from './study.js'
 import { bowed, gestureLabels } from './technique.js'
 import { isUnpitched, techniqueMarks } from './fretted.js'
 import { writeAccidentals } from './accidentals.js'
@@ -45,11 +46,12 @@ function noteXML(pitch, index, event, type, phase, layout) {
   const articulation = ['staccato', 'spiccato'].includes(technique) ? 'staccato' : event.articulation === 'spiccato' ? 'staccato' : event.articulation
   const ties = tie === 'continue' ? ['stop', 'start'] : tie ? [tie] : []
   const tags = tag => ties.map(type => `<${tag} type="${type}"/>`).join('')
-  const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
+  const printed = pitch?.written ?? pitch
+  const alter = printed?.alter ? `<alter>${printed.alter}</alter>` : ''
   // Verovio reads unpitched locators relative to the E4 slot for every clef.
   const [displayStep, displayOctave] = (layout?.bass && { 1: ['E', 5], 2: ['C', 5], 3: ['A', 4], 4: ['F', 4] }[event.dampedString]) || ['B', 4]
   const sound = pitch
-    ? `<pitch><step>${pitch.step}</step>${alter}<octave>${pitch.octave}</octave></pitch>`
+    ? `<pitch><step>${printed.step}</step>${alter}<octave>${printed.octave}</octave></pitch>`
     : isUnpitched(technique) ? `<unpitched><display-step>${displayStep}</display-step><display-octave>${displayOctave}</display-octave></unpitched>` : '<rest/>'
   if (value) {
     const triple = value.includes('triplet') || value.startsWith('swing')
@@ -59,12 +61,16 @@ function noteXML(pitch, index, event, type, phase, layout) {
     const marks =
       tags('tied') +
       (!index && tuplet ? `<tuplet type="${tuplet}"/>` : '') +
-      (!index && (accent || articulation)
-        ? '<articulations>' + (accent ? '<accent/>' : '') + (articulation ? `<${articulation}/>` : '') + '</articulations>' : '') +
+      (!index && (accent || articulation || event.breath)
+        ? '<articulations>' + (accent ? '<accent/>' : '') + (articulation ? `<${articulation}/>` : '') + (event.breath ? '<breath-mark/>' : '') + '</articulations>' : '') +
+      (!index && event.fermata ? '<fermata/>' : '') +
       (!index && slur ? slur.split('-').map(type => `<slur type="${type}"${layout?.bowed ? ' placement="above"' : ''}/>`).join('') : '') +
       technicalXML(pitch, index, event, layout) +
       (!index ? layout?.gesture ?? '' : '')
-    return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tags('tie')}${layout ? `<voice>${layout.voice}</voice>` : ''}<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}${ratio || triple ? `<time-modification><actual-notes>${ratio?.[0] ?? 3}</actual-notes><normal-notes>${ratio?.[1] ?? 2}</normal-notes></time-modification>` : ''}${layout?.stem && pitch ? `<stem>${layout.stem}</stem>` : ''}${event.mute || isUnpitched(technique) ? '<notehead>x</notehead>' : technique === 'harmonic' ? '<notehead>diamond</notehead>' : ''}${layout?.staff ? `<staff>${layout.staff}</staff>` : ''}${index ? '' : beamXML(layout?.beams)}${marks ? `<notations>${marks}</notations>` : ''}</note>`
+    const { text, syllabic, extend } = event.lyric ?? {}
+    const lyric = !index && (text || extend)
+      ? `<lyric>${syllabic ? `<syllabic>${syllabic}</syllabic>` : ''}${text ? `<text>${escape(text)}</text>` : ''}${extend ? `<extend type="${extend}"/>` : ''}</lyric>` : ''
+    return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tags('tie')}${layout ? `<voice>${layout.voice}</voice>` : ''}<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}${ratio || triple ? `<time-modification><actual-notes>${ratio?.[0] ?? 3}</actual-notes><normal-notes>${ratio?.[1] ?? 2}</normal-notes></time-modification>` : ''}${layout?.stem && pitch ? `<stem>${layout.stem}</stem>` : ''}${event.mute || isUnpitched(technique) ? '<notehead>x</notehead>' : technique === 'harmonic' ? '<notehead>diamond</notehead>' : ''}${layout?.staff ? `<staff>${layout.staff}</staff>` : ''}${index ? '' : beamXML(layout?.beams)}${marks ? `<notations>${marks}</notations>` : ''}${lyric}</note>`
   }
   let timing = ''
   if (type === 'eighth-triplet') {
@@ -301,14 +307,17 @@ function partsXML(score) {
   const grandStaff = !measures && piano && parts.length === 2
   const guitarVoices = measures && instrument === 'guitar' && parts.length === 2 &&
     parts.some(part => part.name === 'thumb') && parts.some(part => part.name === 'treble')
-  const separate = grandStaff || Boolean(measures && parts.length > 1 && !guitarVoices)
+  const oneHand = parts.some(part => part.name === 'right-holds')
+  const separate = grandStaff || Boolean(measures && parts.length > 1 && !guitarVoices && !oneHand)
+  const wind = winds[instrument]
+  const interval = wind && wind.interval[1] ? `<transpose><diatonic>${-wind.interval[0]}</diatonic><chromatic>${-wind.interval[1]}</chromatic></transpose>` : ''
   const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name))
     : measures ? parts : [...parts].reverse() // The upper voice comes first so its rests sit above the thumb.
   const octaveClef = instrument === 'guitar' || instrument === 'bass' || score.patternId === 'P09-014'
   const clefs = (separate ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
     `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${octaveClef ? '<clef-octave-change>-1</clef-octave-change>' : ''}</clef>`,
   ).join('')
-  const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar', ukulele: 'Ukulele', banjo: 'Banjo', violin: 'Violin', viola: 'Viola', cello: 'Cello' }[instrument] ?? 'Study'
+  const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar', ukulele: 'Ukulele', banjo: 'Banjo', violin: 'Violin', viola: 'Viola', cello: 'Cello' }[instrument] ?? wind?.name ?? (instrument === 'voice' ? 'Voice' : 'Study')
   const lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<score-partwise version="4.0">',
@@ -319,7 +328,7 @@ function partsXML(score) {
   for (const [i, { onset, degree, duration = bar, implicit }] of (measures ?? occurrences).entries()) {
     lines.push(`    <measure number="${i + 1}"${implicit ? ' implicit="yes"' : ''}>`)
     if (i === 0) lines.push(
-      `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${separate ? `<staves>${voices.length}</staves>` : ''}${clefs}</attributes>`,
+      `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${separate ? `<staves>${voices.length}</staves>` : ''}${clefs}${interval}</attributes>`,
       `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
     )
     if (i === 0 && slapPop)
@@ -328,7 +337,7 @@ function partsXML(score) {
     for (const [j, part] of voices.entries()) {
       if (j) lines.push(`      <backup><duration>${duration}</duration></backup>`)
       const layout = { bowed: bowedPart, bass: instrument === 'bass', voice: grandStaff ? 1 : j + 1, staff: separate ? j + 1 : undefined,
-        stem: guitarVoices ? (part.name === 'thumb' ? 'down' : 'up')
+        stem: oneHand ? (j ? 'down' : 'up') : guitarVoices ? (part.name === 'thumb' ? 'down' : 'up')
           : !measures && instrument === 'guitar' && voices.length === 2 ? (j ? 'down' : 'up') : undefined }
       const measure = measures
         ? part.events.filter(event => event.onset >= onset && event.onset < onset + duration)
@@ -344,8 +353,8 @@ function partsXML(score) {
             ? ` default-y="36" halign="center">${mark[0]}` : '>' + mark}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
         const wide = bowedPart || score.patternId.startsWith('P18-')
         const following = part.events[part.events.indexOf(event) + 1]
-        const gesture = (event.link === 'slide' ? '<glissando type="stop"/>' : '') +
-          (following?.link === 'slide' ? '<glissando type="start"/>' : '') +
+        const gesture = (event.link === 'slide' || part.events[part.events.indexOf(event) - 1]?.glide ? '<glissando type="stop"/>' : '') +
+          (following?.link === 'slide' || event.glide ? '<glissando type="start"/>' : '') +
           (event.link && event.link !== 'slide' && (!following?.link || following.link === 'slide') ? '<slur type="stop"/>' : '') +
           ((!event.link || event.link === 'slide') && following?.link && following.link !== 'slide' ? '<slur type="start"/>' : '')
         if (wide) {
@@ -356,6 +365,16 @@ function partsXML(score) {
             .filter(label => label !== 'pizz.' && label !== 'arco' || part.events[part.events.indexOf(event) - 1]?.technique !== event.technique)
           if (labels.length) lines.push(`      <direction placement="above"><direction-type><words>${escape(labels.join(' · '))}</words></direction-type></direction>`)
         }
+        const staff = separate ? `<staff>${j + 1}</staff>` : ''
+        const direction = (type, placement) => lines.push(`      <direction placement="${placement}"><direction-type>${type}</direction-type>${staff}</direction>`)
+        const fingers = event.pitches.map(pitch => pitch.keyFinger).filter(Boolean)
+        if (fingers.length)
+          direction(`<words halign="center" font-size="x-small">${fingers.join(' ')}</words>`, part.name === 'left' || part.name === 'right-holds' ? 'below' : 'above')
+        if (event.pitches[0]?.brass)
+          direction(`<words halign="center" font-size="x-small">${event.pitches[0].brass}</words>`, 'below')
+        if (event.wedgeEnd) direction('<wedge type="stop"/>', 'below')
+        if (event.dynamic) direction(`<dynamics><${event.dynamic}/></dynamics>`, 'below')
+        if (event.hairpin) direction(`<wedge type="${event.hairpin === 'rise' ? 'crescendo' : 'diminuendo'}"/>`, 'below')
         const below = bowedPart ? event.pitches[0]?.left
           : layout.stem === 'down' && event.pitches.some(pitch => pitch.finger === 'p') ? 'p' : undefined
         if (below != null)
@@ -392,7 +411,7 @@ function tileDocument(score, visualOnly) {
   if (instrument === 'percussion') throw new UnsupportedTilesError('Tiles cannot show unpitched percussion voices')
   if (instrument === 'snare') throw new UnsupportedTilesError('Tiles cannot show unpitched percussion sticking')
   if (parts) {
-    if (Object.hasOwn(bowed, instrument) || score.patternId.startsWith('P18-')) throw new UnsupportedTilesError('Tiles cannot show these playing techniques')
+    if (Object.hasOwn(bowed, instrument) || /^P(?:18|19|20)-/.test(score.patternId)) throw new UnsupportedTilesError('Tiles cannot show these playing techniques')
     if (instrument === 'guitar') throw new UnsupportedTilesError('Tiles cannot show guitar technique')
     if (['ukulele', 'banjo'].includes(instrument) || parts.some(part => part.events.some(event => event.technique)))
       throw new UnsupportedTilesError('Tiles cannot show fretted technique')

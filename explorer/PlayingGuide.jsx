@@ -128,6 +128,7 @@ export function PlayingGuide({ score, position }) {
   const gcd = (a, b) => b ? gcd(b, a % b) : a
   const columnUnit = score.measures ? parts.flatMap(part => part.events)
     .reduce((unit, event) => gcd(unit, gcd(event.onset, event.duration)), beat) : 1
+  const study = /^P(?:19|20)-/.test(score.patternId)
   const minBar = Math.max(strummer || picker ? 164 : 208, 54 + density * (advanced ? 38 : strummer || picker ? 24 : 38))
   return (
     <div className={score.measures ? 'playing-guide playing-guide--written' : 'playing-guide'}>
@@ -171,7 +172,10 @@ export function PlayingGuide({ score, position }) {
                         const content = picker ? event.pitches.filter((n) => n.string === key)
                           .map(p => isBowed ? p.left : advanced ? p.fret + (p.left == null ? '' : ` (${p.left})`) + (p.finger ?? '')
                             : score.measures ? p.fret + (p.finger ?? '') : p.finger).join('')
-                          : strummer ? stroke(event) : event.pitches.map((p) => pretty(p.pitch)).join(' · ') || (isUnpitched(event.technique) ? 'X' : '–')
+                          : strummer ? stroke(event) : event.pitches.map((p) => (p.written && p.written.midi !== p.midi
+                            ? 'Written ' + pretty(p.written.pitch) + ', sounds ' + pretty(p.pitch)
+                            : pretty(p.pitch)) + (p.keyFinger ? ' (' + p.keyFinger + ')' : '') +
+                              (p.brass ? ' · ' + (score.instrument === 'trumpet' ? 'Valves ' : 'Position ') + p.brass : '')).join(' · ') || (isUnpitched(event.technique) ? 'X' : '–')
                         if (!content) return null
                         const active = event.onset <= tick && tick < event.onset + event.duration
                         const action = strummer && event.stroke
@@ -188,11 +192,14 @@ export function PlayingGuide({ score, position }) {
                   </div>
                 )
               })}
-              {advanced && <div className="playing-guide__row">
+              {(advanced || study) && <div className="playing-guide__row">
                 <span>Action</span>
                 <div className="playing-guide__grid">
                   {measureEvents(parts[0], measure).map(event => {
-                    const label = gestureLabels(event).join(' · ')
+                    const label = [...gestureLabels(event), event.lyric?.text, event.lyric?.extend && '—',
+                      event.breath && 'Breath', event.fermata && 'Fermata', event.glide && 'Glide',
+                      event.dynamic, event.hairpin && (event.hairpin === 'rise' ? 'Crescendo' : 'Diminuendo')]
+                      .filter(Boolean).join(' · ')
                     if (!label) return null
                     return <span className="playing-guide__step playing-guide__step--action" key={event.onset}
                       title={label} aria-label={label}
@@ -200,6 +207,16 @@ export function PlayingGuide({ score, position }) {
                       style={{ gridColumn: ((event.onset - onset) / columnUnit + 1) + ' / span ' + event.duration / columnUnit }}>
                       {label}
                     </span>
+                  })}
+                </div>
+              </div>}
+              {['P19-036', 'P19-037'].includes(score.patternId) && <div className="playing-guide__row">
+                <span>Together</span>
+                <div className="playing-guide__grid">
+                  {Array.from({ length: duration / columnUnit }, (_, slot) => {
+                    const hands = parts.filter(part => part.events.some(event =>
+                      event.onset === onset + slot * columnUnit && event.pitches.length))
+                    return <span key={slot} className="playing-guide__step">{hands.map(part => part.name === 'right' ? 'R' : 'L').join('') || '·'}</span>
                   })}
                 </div>
               </div>}

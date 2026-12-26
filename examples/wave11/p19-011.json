@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-011",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["1", "6"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["2", "7"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["3", "1'"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "5"], "tones": ["2", "7"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E689",
+    "title": "Double sixths",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

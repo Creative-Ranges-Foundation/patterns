@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-015",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "keys": ["1", "3"], "tones": ["1", "b3"]},
+          {"group": 1, "value": "quarter", "keys": ["2", "4"], "tones": ["#1", "3"]},
+          {"group": 1, "value": "quarter", "keys": ["1", "3"], "tones": ["2", "4"]},
+          {"group": 1, "value": "quarter", "keys": ["2", "4"], "tones": ["b3", "b5"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E693",
+    "title": "Chromatic minor thirds",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

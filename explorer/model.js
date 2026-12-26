@@ -1,3 +1,4 @@
+import { studyVariant, winds } from '../src/study.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 import { catalogue, catalogueAliases, wave6 } from '../catalogue/index.js'
@@ -95,10 +96,12 @@ export function choices(s) {
   if (rule?.operation === 'score') {
     const row = entries[s.pattern]
     const isBowed = Object.hasOwn(bowed, rule.instrument)
-    const instruments = isBowed ? { violin: 'Violin', viola: 'Viola', cello: 'Cello' } : rule.id.startsWith('P16-') && row.instruments.includes('ukulele')
+    const voice = rule.instrument === 'voice'
+    const instruments = voice ? { high: 'High', low: 'Low' } : winds[rule.instrument]
+      ? Object.fromEntries(row.instruments.map(id => [id, winds[id].name])) : isBowed ? { violin: 'Violin', viola: 'Viola', cello: 'Cello' } : rule.id.startsWith('P16-') && row.instruments.includes('ukulele')
       ? { guitar: 'Guitar', ukulele: 'Ukulele' } : null
-    const fixedKey = isBowed || row.example.startsWith('wave10/') || row.example.startsWith('wave9/') && Boolean(rule.fretTonic || instruments)
-    return { pitchedScore: true, instruments, fixedKey, reverseReason: rule.reverseReason, stack: false, scale: {}, quality: {}, rhythm: {} }
+    const fixedKey = isBowed || /^P(?:19|20)-/.test(rule.id) || row.example.startsWith('wave10/') || row.example.startsWith('wave9/') && Boolean(rule.fretTonic || instruments)
+    return { pitchedScore: true, instruments, voice, fixedKey, reverseReason: rule.reverseReason, stack: false, scale: {}, quality: {}, rhythm: {} }
   }
   if (rule?.operation === 'parts')
     return { progression: true, stack: false, scale: {}, quality: {}, rhythm: {} }
@@ -170,7 +173,7 @@ export function normalize(input) {
   if (allowed.reverseReason) s.reverse = false
   if (allowed.instruments)
     s.instrument = Object.hasOwn(allowed.instruments, input.instrument) ? input.instrument
-      : entries[s.pattern].document.pattern.instrument
+      : allowed.voice ? 'high' : entries[s.pattern].document.pattern.instrument
   if (allowed.tonic) s.scale = defaults.scale
   else if (!allowed.scale[s.scale]) s.scale = entries[s.pattern].document.exercise.scale ?? 'major'
   if (!allowed.quality[s.chord]) s.chord = 'major'
@@ -210,9 +213,11 @@ export function build(s) {
   const { chord, pulse, progression, sticking, pitchedScore } = choices(s)
   const document = entries[s.pattern].document
   const source = !s.instrument ? document : Object.hasOwn(bowed, s.instrument)
-    ? bowedVariant(document, s.instrument) : strumVariant(document, s.instrument)
+    ? bowedVariant(document, s.instrument)
+    : document.pattern.instrument === 'voice' || winds[document.pattern.instrument]
+      ? studyVariant(document, s.instrument) : strumVariant(document, s.instrument)
   if (pitchedScore) {
-    const tonic = Object.hasOwn(bowed, source.pattern.instrument) ? source.exercise.tonic
+    const tonic = Object.hasOwn(bowed, source.pattern.instrument) || source.pattern.instrument === 'voice' || winds[source.pattern.instrument] ? source.exercise.tonic
       : s.key + source.exercise.tonic.at(-1)
     const title = source.exercise.title + (tonic === source.exercise.tonic ? '' : ' · ' + pretty(s.key)) +
       (s.reverse ? ' · Reverse' : '')

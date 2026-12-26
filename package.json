@@ -30,6 +30,7 @@
     "wave7": "node scripts/catalogue.js && node scripts/pilot-pack.js wave7",
     "wave8": "node scripts/catalogue.js && node scripts/pilot-pack.js wave8",
     "test:explorer:wave8": "EXPLORER_WAVE=8 node scripts/explorer-scores.js",
+    "wave11": "node scripts/catalogue.js && node scripts/pilot-pack.js wave11",
     "wave10": "node scripts/catalogue.js && node scripts/pilot-pack.js wave10",
     "wave9": "node scripts/catalogue.js && node scripts/pilot-pack.js wave9",
     "test:explorer:wave9": "node scripts/explorer-wave9.js"

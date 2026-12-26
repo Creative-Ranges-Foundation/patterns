@@ -1,0 +1,762 @@
+[
+  {
+    "id": "P19-001",
+    "slug": "p19-001",
+    "example": "wave11/p19-001",
+    "name": "Five-finger independence",
+    "aliases": [
+      "P19-001"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the C five-finger position.",
+    "objective": "Move each finger while the other four keys stay down.",
+    "instruction": "Keep the four printed hold notes depressed for the bar. Play and release the remaining finger twice, then set up the next bar.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4",
+              "12:-",
+              "12:C4",
+              "12:-"
+            ],
+            [
+              "12:D4",
+              "12:-",
+              "12:D4",
+              "12:-"
+            ],
+            [
+              "12:E4",
+              "12:-",
+              "12:E4",
+              "12:-"
+            ],
+            [
+              "12:F4",
+              "12:-",
+              "12:F4",
+              "12:-"
+            ],
+            [
+              "12:G4",
+              "12:-",
+              "12:G4",
+              "12:-"
+            ]
+          ]
+        },
+        {
+          "name": "right-holds",
+          "bars": [
+            [
+              "48:D4+E4+F4+G4"
+            ],
+            [
+              "48:C4+E4+F4+G4"
+            ],
+            [
+              "48:C4+D4+F4+G4"
+            ],
+            [
+              "48:C4+D4+E4+G4"
+            ],
+            [
+              "48:C4+D4+E4+F4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-002",
+    "slug": "p19-002",
+    "example": "wave11/p19-002",
+    "name": "Finger substitutions",
+    "aliases": [
+      "P19-002"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hold a key while changing the balance of the hand.",
+    "objective": "Exchange fingers without a new attack.",
+    "instruction": "Play the first number on each held G. Slide the next finger onto the key before the first finger comes off.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:G4"
+            ],
+            [
+              "48:G4"
+            ],
+            [
+              "48:G4"
+            ],
+            [
+              "48:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-003",
+    "slug": "p19-003",
+    "example": "wave11/p19-003",
+    "name": "Third and fourth finger crossings",
+    "aliases": [
+      "P19-003"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Name fingers 1 through 5.",
+    "objective": "Feel the difference between 3 over 1 and 4 over 1.",
+    "instruction": "In the first half put 3 over the thumb on D. In the second half put 4 over the thumb on B-flat.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:E4",
+              "6:D4",
+              "6:C4",
+              "6:D4",
+              "6:C5",
+              "6:Bb4",
+              "6:A4",
+              "6:Bb4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-004",
+    "slug": "p19-004",
+    "example": "wave11/p19-004",
+    "name": "Thumb under",
+    "aliases": [
+      "P19-004"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play an ascending three-note scale fragment.",
+    "objective": "Move the thumb under 3 and under 4 in separate cells.",
+    "instruction": "Let the hand travel toward F after 3 on E. In the next cell, bring 1 to E after 4 on D-sharp.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:B4",
+              "6:C#5",
+              "6:D#5",
+              "6:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-005",
+    "slug": "p19-005",
+    "example": "wave11/p19-005",
+    "name": "Fingers over on the descent",
+    "aliases": [
+      "P19-005"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play the top four notes of C major.",
+    "objective": "Place a longer finger to the left of the thumb on the way down.",
+    "instruction": "As the thumb releases F, put 3 on E. After the thumb on E in the second cell, cross 4 onto D-sharp.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "6:F#5",
+              "6:E5",
+              "6:D#5",
+              "6:C#5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-006",
+    "slug": "p19-006",
+    "example": "wave11/p19-006",
+    "name": "Repeated notes with one finger",
+    "aliases": [
+      "P19-006"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Release a key all the way between attacks.",
+    "objective": "Repeat with even space using one finger.",
+    "instruction": "Play four E notes with finger 3. Move to G and repeat with 2 at the same dynamic.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:E4",
+              "6:G4",
+              "6:G4",
+              "6:G4",
+              "6:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-007",
+    "slug": "p19-007",
+    "example": "wave11/p19-007",
+    "name": "Finger changes on a repeated note",
+    "aliases": [
+      "P19-007"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Repeat a note evenly with one finger.",
+    "objective": "Trade fingers at one key without accenting the thumb.",
+    "instruction": "Play 3–2–1 in each triplet. Then use 4–3–2–1 for the even sixteenths.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "8:E4",
+              "8:E4",
+              "8:E4",
+              "8:E4",
+              "8:E4",
+              "8:E4"
+            ],
+            [
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4",
+              "3:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-008",
+    "slug": "p19-008",
+    "example": "wave11/p19-008",
+    "name": "Four pairs for two-finger trills",
+    "aliases": [
+      "P19-008"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play adjacent keys with matched volume.",
+    "objective": "Alternate each adjacent finger pair.",
+    "instruction": "Give each printed pair its own bar. Listen for the second note to match the first at the turn of every beat.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:C4",
+              "6:D4",
+              "6:C4",
+              "6:D4",
+              "6:C4",
+              "6:D4"
+            ],
+            [
+              "6:D4",
+              "6:E4",
+              "6:D4",
+              "6:E4",
+              "6:D4",
+              "6:E4",
+              "6:D4",
+              "6:E4"
+            ],
+            [
+              "6:E4",
+              "6:F4",
+              "6:E4",
+              "6:F4",
+              "6:E4",
+              "6:F4",
+              "6:E4",
+              "6:F4"
+            ],
+            [
+              "6:F4",
+              "6:G4",
+              "6:F4",
+              "6:G4",
+              "6:F4",
+              "6:G4",
+              "6:F4",
+              "6:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-009",
+    "slug": "p19-009",
+    "example": "wave11/p19-009",
+    "name": "Three-finger trill rotation",
+    "aliases": [
+      "P19-009"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Alternate two fingers on adjacent keys.",
+    "objective": "Share the upper pitch between two paths to the lower pitch.",
+    "instruction": "Play C with 1, D with 3, C with 2, then D with 3 again. Keep D in the same place as the two lower fingers take turns.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:C4",
+              "6:D4",
+              "6:C4",
+              "6:D4",
+              "6:C4",
+              "6:D4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-010",
+    "slug": "p19-010",
+    "example": "wave11/p19-010",
+    "name": "Double thirds",
+    "aliases": [
+      "P19-010"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a five-finger position slowly.",
+    "objective": "Land both pitches of each third together.",
+    "instruction": "Play C–E then D–F and E–G. Return to D–F without letting the top note arrive first.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+E4",
+              "12:D4+F4",
+              "12:E4+G4",
+              "12:D4+F4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-011",
+    "slug": "p19-011",
+    "example": "wave11/p19-011",
+    "name": "Double sixths",
+    "aliases": [
+      "P19-011"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find a sixth that fits your hand.",
+    "objective": "Move the hand as a unit between sixths.",
+    "instruction": "Use 1 and 5 for each sixth. Release and move the whole shape before the next pair.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+A4",
+              "12:D4+B4",
+              "12:E4+C5",
+              "12:D4+B4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-012",
+    "slug": "p19-012",
+    "example": "wave11/p19-012",
+    "name": "Double octaves",
+    "aliases": [
+      "P19-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Reach an octave with a comfortable hand span.",
+    "objective": "Carry the octave shape across a short phrase.",
+    "instruction": "Play the octave with 1 and 5. Release before shifting up to E, then move back through D to C.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+C5",
+              "12:E4+E5",
+              "12:D4+D5",
+              "12:C4+C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-013",
+    "slug": "p19-013",
+    "example": "wave11/p19-013",
+    "name": "Broken octaves",
+    "aliases": [
+      "P19-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Touch the two ends of an octave separately.",
+    "objective": "Move between 1 and 5 without holding the span.",
+    "instruction": "Rock from low to high on C, D, E and D. Let the thumb rise before the little finger takes the upper note.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:C5",
+              "6:D4",
+              "6:D5",
+              "6:E4",
+              "6:E5",
+              "6:D4",
+              "6:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-014",
+    "slug": "p19-014",
+    "example": "wave11/p19-014",
+    "name": "Repeated octaves",
+    "aliases": [
+      "P19-014"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a single octave comfortably.",
+    "objective": "Release the octave between repeated attacks.",
+    "instruction": "Repeat C with the same two fingers and make the final attack as quiet as the first.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+C5",
+              "12:C4+C5",
+              "12:C4+C5",
+              "12:C4+C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-015",
+    "slug": "p19-015",
+    "example": "wave11/p19-015",
+    "name": "Chromatic minor thirds",
+    "aliases": [
+      "P19-015"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a blocked minor third.",
+    "objective": "Shift a minor third by three semitone steps.",
+    "instruction": "Keep the distance at three semitones. Reposition both fingers for C-sharp–E and for D–F.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+Eb4",
+              "12:C#4+E4",
+              "12:D4+F4",
+              "12:Eb4+Gb4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-016",
+    "slug": "p19-016",
+    "example": "wave11/p19-016",
+    "name": "Chromatic minor sixths",
+    "aliases": [
+      "P19-016"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find a comfortable minor sixth.",
+    "objective": "Keep the sixth intact through the chromatic shifts.",
+    "instruction": "Release the pair and move both notes one semitone each time. Check that the D lands with B-flat.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:C4+Ab4",
+              "12:C#4+A4",
+              "12:D4+Bb4",
+              "12:Eb4+Cb5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-017",
+    "slug": "p19-017",
+    "example": "wave11/p19-017",
+    "name": "Parallel five-finger motion",
+    "aliases": [
+      "P19-017"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a five-finger figure with either hand.",
+    "objective": "Synchronise the same directional changes.",
+    "instruction": "Start on two Ds. Listen for the hands to arrive together when the phrase changes direction.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F#4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:F#4",
+              "6:E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:D3",
+              "6:E3",
+              "6:F#3",
+              "6:G3",
+              "6:A3",
+              "6:G3",
+              "6:F#3",
+              "6:E3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P19-018",
+    "slug": "p19-018",
+    "example": "wave11/p19-018",
+    "name": "Contrary five-finger motion",
+    "aliases": [
+      "P19-018"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play neighbouring notes with each hand.",
+    "objective": "Open and close the distance between the hands evenly.",
+    "instruction": "Start with two thumbs. Move away from the centre together, then bring the hands back at the same pace.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C3",
+              "6:B2",
+              "6:A2",
+              "6:G2",
+              "6:F2",
+              "6:G2",
+              "6:A2",
+              "6:B2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  }
+]

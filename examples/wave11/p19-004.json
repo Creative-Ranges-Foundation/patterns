@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-004",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["4"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["7"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["#1'"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["#2'"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["3'"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E682",
+    "title": "Thumb under",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

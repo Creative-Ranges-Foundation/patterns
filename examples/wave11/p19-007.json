@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-007",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Three fingers"
+      },
+      {
+        "label": "Four fingers"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter-triplet", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "quarter-triplet", "keys": ["2"], "tones": ["3"]},
+          {"group": 1, "value": "quarter-triplet", "keys": ["1"], "tones": ["3"]},
+          {"group": 1, "value": "quarter-triplet", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "quarter-triplet", "keys": ["2"], "tones": ["3"]},
+          {"group": 1, "value": "quarter-triplet", "keys": ["1"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["4"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["3"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["2"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["1"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["4"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["3"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["2"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["1"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["4"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["3"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["2"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["1"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["4"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["3"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["2"], "tones": ["3"]},
+          {"group": 2, "value": "16th", "keys": ["1"], "tones": ["3"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E685",
+    "title": "Finger changes on a repeated note",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

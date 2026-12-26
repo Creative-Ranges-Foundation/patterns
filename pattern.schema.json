@@ -159,6 +159,19 @@
             },
             "position": { "type": "integer", "minimum": 1, "maximum": 24 },
             "left": { "$ref": "#/definitions/leftHand" },
+            "keys": { "type": "array", "minItems": 1, "maxItems": 5, "items": { "type": "string", "pattern": "^[1-5](–[1-5])?$" } },
+            "lyric": { "type": "object", "additionalProperties": false, "properties": {
+              "text": { "type": "string", "minLength": 1 },
+              "syllabic": { "enum": ["single", "begin", "middle", "end"] },
+              "extend": { "enum": ["start", "continue", "stop"] }
+            }, "minProperties": 1 },
+            "breath": { "const": true },
+            "glide": { "const": true },
+            "fermata": { "const": true },
+            "dynamic": { "enum": ["p", "mp", "mf", "f"] },
+            "hairpin": { "enum": ["rise", "fall"] },
+            "wedgeEnd": { "const": true },
+            "partial": { "enum": [2, 3, 4, 5, 6, 8] },
             "celloLeft": { "$ref": "#/definitions/leftHand" },
             "link": { "enum": ["hammer", "pull", "tap", "slide"] },
             "bend": { "$ref": "#/definitions/bend" },
@@ -347,6 +360,19 @@
             },
             "position": { "type": "integer", "minimum": 1, "maximum": 24 },
             "left": { "$ref": "#/definitions/leftHand" },
+            "keys": { "type": "array", "minItems": 1, "maxItems": 5, "items": { "type": "string", "pattern": "^[1-5](–[1-5])?$" } },
+            "lyric": { "type": "object", "additionalProperties": false, "properties": {
+              "text": { "type": "string", "minLength": 1 },
+              "syllabic": { "enum": ["single", "begin", "middle", "end"] },
+              "extend": { "enum": ["start", "continue", "stop"] }
+            }, "minProperties": 1 },
+            "breath": { "const": true },
+            "glide": { "const": true },
+            "fermata": { "const": true },
+            "dynamic": { "enum": ["p", "mp", "mf", "f"] },
+            "hairpin": { "enum": ["rise", "fall"] },
+            "wedgeEnd": { "const": true },
+            "partial": { "enum": [2, 3, 4, 5, 6, 8] },
             "celloLeft": { "$ref": "#/definitions/leftHand" },
             "link": { "enum": ["hammer", "pull", "tap", "slide"] },
             "bend": { "$ref": "#/definitions/bend" },
@@ -620,7 +646,7 @@
             "piano",
             "bass",
             "ukulele",
-            "banjo", "violin", "viola", "cello"
+            "banjo", "violin", "viola", "cello", "voice", "trumpet", "horn", "trombone", "flute", "clarinet", "alto"
           ]
         },
         "picking": { "enum": ["alternate", "inside", "outside", "economy", "down", "hybrid", "bass-alternate", "bass-rake"] },

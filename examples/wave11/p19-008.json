@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-008",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "1–2"
+      },
+      {
+        "label": "2–3"
+      },
+      {
+        "label": "3–4"
+      },
+      {
+        "label": "4–5"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 2, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 2, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 2, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 2, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 2, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 2, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 2, "value": "eighth", "keys": ["2"], "tones": ["2"]},
+          {"group": 2, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 3, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 3, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 3, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 3, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 3, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 3, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 3, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 3, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 4, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 4, "value": "eighth", "keys": ["5"], "tones": ["5"]},
+          {"group": 4, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 4, "value": "eighth", "keys": ["5"], "tones": ["5"]},
+          {"group": 4, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 4, "value": "eighth", "keys": ["5"], "tones": ["5"]},
+          {"group": 4, "value": "eighth", "keys": ["4"], "tones": ["4"]},
+          {"group": 4, "value": "eighth", "keys": ["5"], "tones": ["5"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E686",
+    "title": "Four pairs for two-finger trills",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

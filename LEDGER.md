@@ -665,24 +665,24 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P19-001 | Five-finger independence |  | proposed |
-| P19-002 | Substitution |  | proposed |
-| P19-003 | Crossings |  | proposed |
-| P19-004 | Thumb under |  | proposed |
-| P19-005 | Fingers over |  | proposed |
-| P19-006 | Repeated fingers |  | proposed |
-| P19-007 | Alternating fingers on repeated notes |  | proposed |
-| P19-008 | Two-finger trills |  | proposed |
-| P19-009 | Three-finger rotation |  | proposed |
-| P19-010 | Double thirds |  | proposed |
-| P19-011 | Double sixths |  | proposed |
-| P19-012 | Double octaves |  | proposed |
-| P19-013 | Broken octaves |  | proposed |
-| P19-014 | Repeated octaves |  | proposed |
-| P19-015 | Chromatic thirds |  | proposed |
-| P19-016 | Chromatic sixths |  | proposed |
-| P19-017 | Parallel |  | proposed |
-| P19-018 | Contrary |  | proposed |
+| P19-001 | Five-finger independence |  | [example](examples/wave11/p19-001.json) |
+| P19-002 | Substitution |  | [example](examples/wave11/p19-002.json) |
+| P19-003 | Crossings |  | [example](examples/wave11/p19-003.json) |
+| P19-004 | Thumb under |  | [example](examples/wave11/p19-004.json) |
+| P19-005 | Fingers over |  | [example](examples/wave11/p19-005.json) |
+| P19-006 | Repeated fingers |  | [example](examples/wave11/p19-006.json) |
+| P19-007 | Alternating fingers on repeated notes |  | [example](examples/wave11/p19-007.json) |
+| P19-008 | Two-finger trills |  | [example](examples/wave11/p19-008.json) |
+| P19-009 | Three-finger rotation |  | [example](examples/wave11/p19-009.json) |
+| P19-010 | Double thirds |  | [example](examples/wave11/p19-010.json) |
+| P19-011 | Double sixths |  | [example](examples/wave11/p19-011.json) |
+| P19-012 | Double octaves |  | [example](examples/wave11/p19-012.json) |
+| P19-013 | Broken octaves |  | [example](examples/wave11/p19-013.json) |
+| P19-014 | Repeated octaves |  | [example](examples/wave11/p19-014.json) |
+| P19-015 | Chromatic thirds |  | [example](examples/wave11/p19-015.json) |
+| P19-016 | Chromatic sixths |  | [example](examples/wave11/p19-016.json) |
+| P19-017 | Parallel |  | [example](examples/wave11/p19-017.json) |
+| P19-018 | Contrary |  | [example](examples/wave11/p19-018.json) |
 | P19-019 | Mirror |  | proposed |
 | P19-020 | Octave apart |  | proposed |
 | P19-021 | Two octaves apart |  | proposed |
@@ -1701,4 +1701,27 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P21-030 · Counted bowed vibrato | [E676 · Counted bowed vibrato](examples/wave10/p21-030.json) | Intermediate | Awaiting teacher |
 | P21-031 · Pizzicato broken triads | [E677 · Pizzicato broken triads](examples/wave10/p21-031.json) | Intermediate | Awaiting teacher |
 | P21-032 · Alternating arco and pizzicato | [E678 · Alternating arco and pizzicato](examples/wave10/p21-032.json) | Intermediate | Awaiting teacher |
+
+## Wave 11
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P19-001 · Five-finger independence | [E679 · Five-finger independence](examples/wave11/p19-001.json) | Intermediate | Awaiting teacher |
+| P19-002 · Finger substitutions | [E680 · Finger substitutions](examples/wave11/p19-002.json) | Intermediate | Awaiting teacher |
+| P19-003 · Third and fourth finger crossings | [E681 · Third and fourth finger crossings](examples/wave11/p19-003.json) | Intermediate | Awaiting teacher |
+| P19-004 · Thumb under | [E682 · Thumb under](examples/wave11/p19-004.json) | Intermediate | Awaiting teacher |
+| P19-005 · Fingers over on the descent | [E683 · Fingers over on the descent](examples/wave11/p19-005.json) | Intermediate | Awaiting teacher |
+| P19-006 · Repeated notes with one finger | [E684 · Repeated notes with one finger](examples/wave11/p19-006.json) | Intermediate | Awaiting teacher |
+| P19-007 · Finger changes on a repeated note | [E685 · Finger changes on a repeated note](examples/wave11/p19-007.json) | Intermediate | Awaiting teacher |
+| P19-008 · Four pairs for two-finger trills | [E686 · Four pairs for two-finger trills](examples/wave11/p19-008.json) | Intermediate | Awaiting teacher |
+| P19-009 · Three-finger trill rotation | [E687 · Three-finger trill rotation](examples/wave11/p19-009.json) | Intermediate | Awaiting teacher |
+| P19-010 · Double thirds | [E688 · Double thirds](examples/wave11/p19-010.json) | Intermediate | Awaiting teacher |
+| P19-011 · Double sixths | [E689 · Double sixths](examples/wave11/p19-011.json) | Intermediate | Awaiting teacher |
+| P19-012 · Double octaves | [E690 · Double octaves](examples/wave11/p19-012.json) | Intermediate | Awaiting teacher |
+| P19-013 · Broken octaves | [E691 · Broken octaves](examples/wave11/p19-013.json) | Intermediate | Awaiting teacher |
+| P19-014 · Repeated octaves | [E692 · Repeated octaves](examples/wave11/p19-014.json) | Intermediate | Awaiting teacher |
+| P19-015 · Chromatic minor thirds | [E693 · Chromatic minor thirds](examples/wave11/p19-015.json) | Intermediate | Awaiting teacher |
+| P19-016 · Chromatic minor sixths | [E694 · Chromatic minor sixths](examples/wave11/p19-016.json) | Intermediate | Awaiting teacher |
+| P19-017 · Parallel five-finger motion | [E695 · Parallel five-finger motion](examples/wave11/p19-017.json) | Intermediate | Awaiting teacher |
+| P19-018 · Contrary five-finger motion | [E696 · Contrary five-finger motion](examples/wave11/p19-018.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

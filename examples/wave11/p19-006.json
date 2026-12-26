@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-006",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["5"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E684",
+    "title": "Repeated notes with one finger",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

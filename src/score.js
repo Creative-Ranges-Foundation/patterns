@@ -1,3 +1,4 @@
+import { brassFingering, concertRange, reverseStudy, winds } from './study.js'
 import { degreeOffset, harmony, keyFifths, letters, note, parsePitch, transpose } from './music.js'
 import { mergeParts, mirror } from './parts.js'
 import { barTicks, noteTicks, ticksPerQuarter } from './timing.js'
@@ -83,7 +84,7 @@ function register(root, pattern, tuning) {
       throw new Error('Each fretted tone needs a string and fret')
     return hit.tones.map((tone, i) => ({ offset: degreeOffset(tone)[1], open: openPitch(tuning, strings[i]), harmonic: hit.technique === 'harmonic' }))
   })
-  const [low, high] = pattern.range ?? ranges[pattern.instrument] ?? [21, 108]
+  const [low, high] = pattern.range ?? (winds[pattern.instrument] && concertRange(winds[pattern.instrument])) ?? ranges[pattern.instrument] ?? [21, 108]
   const differences = offsets.map(([, semitones]) => semitones)
   const min = Math.ceil((Math.max(low - Math.min(...differences), ...frets.map(fret => fret.open + (fret.harmonic ? 12 : 0) - fret.offset)) - root.midi) / 12)
   const max = Math.floor((Math.min(high - Math.max(...differences), ...frets.map(fret => fret.open + (fret.harmonic ? 12 : 24) - fret.offset)) - root.midi) / 12)
@@ -150,13 +151,25 @@ function pitchesFor(step, root, source, tuning) {
   return pitches
 }
 
-function lineEvents(line, timing, root, source, simple, tuning) {
+function lineEvents(line, timing, root, source, simple, tuning, instrument) {
   let onset = 0
   let continuation
   let slur = false
   const events = line.flatMap(({ steps, ratio }, id) => steps.map((step, i) => {
     const written = pitchesFor(step, root, source, tuning)
     const pitches = simple ? simpleStack(written) : written
+    if (step.keys) {
+      const fingers = step.keys.flatMap(key => key.split('–'))
+      if (instrument !== 'piano' || step.keys.length !== pitches.length ||
+          new Set(fingers).size !== fingers.length || Math.max(...pitches.map(note => note.midi)) - Math.min(...pitches.map(note => note.midi)) > 12)
+        throw new Error('Piano fingering must fit one hand with distinct fingers')
+      pitches.forEach((pitch, i) => { pitch.keyFinger = step.keys[i] })
+    }
+    const wind = winds[instrument]
+    if (wind) for (const pitch of pitches) {
+      pitch.written = simplePitch(transpose(pitch, ...wind.interval))
+      if (step.partial) pitch.brass = brassFingering(instrument, pitch.written.midi, step.partial)
+    }
     const { value, group, rest, accent, tie, articulation, text, technique, stroke, link, bend, vibrato, portion, position, dampedString } = step
     const duration = durationOf(step, timing, ratio)
     const identity = pitches.map(p => tuning && p.string ? p.pitch + '@' + p.string : p.pitch).join()
@@ -179,6 +192,8 @@ function lineEvents(line, timing, root, source, simple, tuning) {
       ...(steps.length > 1 && (i === 0 || i === steps.length - 1) &&
         { tuplet: i === 0 ? 'start' : 'stop' }),
     }
+    for (const mark of ['lyric', 'breath', 'glide', 'fermata', 'dynamic', 'hairpin', 'wedgeEnd', 'partial'])
+      if (step[mark] !== undefined) event[mark] = step[mark]
     onset += duration
     continuation = tie ? identity : undefined
     return event
@@ -221,7 +236,7 @@ export function generateScore(pattern, exercise) {
   const lines = pattern.parts.map(part => cells(part.steps))
   const timing = resolution(lines, pickup)
   const parts = pattern.parts.map(({ name, clef }, i) => ({
-    name, clef, events: lineEvents(lines[i], timing, root, source, pattern.spelling === 'simple', tuning),
+    name, clef, events: lineEvents(lines[i], timing, root, source, pattern.spelling === 'simple', tuning, pattern.instrument),
   }))
   if (new Set(parts.map(part => part.name)).size !== parts.length) throw new Error('Duplicate score part name')
   const starts = boundaries(parts[0].events, pattern.groups)
@@ -271,12 +286,16 @@ export function generateScore(pattern, exercise) {
     for (const part of parts) {
       const original = part.events
       part.events = reverseLine(original, total)
+      if (pattern.id.startsWith('P19-') || pattern.id.startsWith('P20-'))
+        reverseStudy(part.events, original)
       if (techniques) reverseGestures(part.events, original)
     }
   }
   if (techniques) for (const part of parts) performGestures(part.events, pattern)
+  const wind = winds[pattern.instrument]
+  const signature = wind ? tonicFor(transpose(tonic, ...wind.interval).pitch, pattern.mode) : tonic
   return { patternId: pattern.id, exercise: { ...exercise }, ...timing, ticksPerQuarter: ticksPerQuarter(timing),
-    bar, mode: pattern.mode, measures, groups, fifths: keyFifths(tonic, pattern.mode), root,
+    bar, mode: pattern.mode, measures, groups, fifths: keyFifths(signature, pattern.mode), root,
     instrument: pattern.instrument ?? 'pitched', parts, events: mergeParts(parts, groups, total),
     occurrences: groups.filter(group => group.harmony).map(({ group, harmony, onset, duration }) =>
       ({ degree: group, chord: harmony.symbol, onset, duration })),

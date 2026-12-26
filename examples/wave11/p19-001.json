@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P19-001",
+    "input": "tonic",
+    "operation": "score",
+    "instrument": "piano",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Free finger 1"
+      },
+      {
+        "label": "Free finger 2"
+      },
+      {
+        "label": "Free finger 3"
+      },
+      {
+        "label": "Free finger 4"
+      },
+      {
+        "label": "Free finger 5"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "quarter", "keys": ["1"], "tones": ["1"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "keys": ["2"], "tones": ["2"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "keys": ["2"], "tones": ["2"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "keys": ["3"], "tones": ["3"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "keys": ["3"], "tones": ["3"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 4, "value": "quarter", "keys": ["4"], "tones": ["4"]},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"group": 4, "value": "quarter", "keys": ["4"], "tones": ["4"]},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"group": 5, "value": "quarter", "keys": ["5"], "tones": ["5"]},
+          {"group": 5, "value": "quarter", "rest": true},
+          {"group": 5, "value": "quarter", "keys": ["5"], "tones": ["5"]},
+          {"group": 5, "value": "quarter", "rest": true}
+        ]
+      },
+      {
+        "name": "right-holds",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "keys": ["2", "3", "4", "5"], "tones": ["2", "3", "4", "5"]},
+          {"group": 2, "value": "whole", "keys": ["1", "3", "4", "5"], "tones": ["1", "3", "4", "5"]},
+          {"group": 3, "value": "whole", "keys": ["1", "2", "4", "5"], "tones": ["1", "2", "4", "5"]},
+          {"group": 4, "value": "whole", "keys": ["1", "2", "3", "5"], "tones": ["1", "2", "3", "5"]},
+          {"group": 5, "value": "whole", "keys": ["1", "2", "3", "4"], "tones": ["1", "2", "3", "4"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E679",
+    "title": "Five-finger independence",
+    "bpm": 48,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

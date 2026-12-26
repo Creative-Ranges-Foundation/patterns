@@ -346,7 +346,7 @@ function App() {
             'key',
             Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
           )}
-          {options.instruments && field('Instrument', 'instrument', options.instruments)}
+          {options.instruments && field(options.voice ? 'Voice' : 'Instrument', 'instrument', options.instruments)}
           {options.sticking || options.progression || options.pitchedScore || options.pulse || options.tonic
             ? null
             : options.chord

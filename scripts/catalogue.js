@@ -19,8 +19,9 @@ import eighth from '../catalogue/wave8.json' with { type: 'json' }
 import seventhAliases from '../catalogue/wave7-aliases.json' with { type: 'json' }
 import ninth from '../catalogue/wave9.json' with { type: 'json' }
 import tenth from '../catalogue/wave10.json' with { type: 'json' }
+import eleventh from '../catalogue/wave11.json' with { type: 'json' }
 const aliases = [...sixthAliases, ...seventhAliases]
-const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth, ...sixth, ...seventh, ...eighth, ...ninth, ...tenth]
+const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth, ...sixth, ...seventh, ...eighth, ...ninth, ...tenth, ...eleventh]
 assert.deepEqual(fifth.map(row => row.id),
   Array.from({ length: 40 }, (_, i) => 'P23-' + String(i + 1).padStart(3, '0')))
 assert.deepEqual(['P14', 'P15', 'P16', 'P17'].map((prefix) =>
@@ -34,7 +35,7 @@ const list = { type: 'array', minItems: 1, uniqueItems: true, items: text }
 const properties = {
   id: { type: 'string', pattern: '^P[0-9]{2}-[0-9]{3}$' },
   slug: { type: 'string', pattern: '^[a-z][a-z0-9-]*$' },
-  example: { type: 'string', pattern: '^((?:wave[1-9]|wave10)/)?[a-z][a-z0-9-]*$' },
+  example: { type: 'string', pattern: '^((?:wave[1-9]|wave1[01])/)?[a-z][a-z0-9-]*$' },
   name: text,
   aliases: list,
   level: { enum: ['Beginner', 'Intermediate', 'Advanced'] },
@@ -95,8 +96,8 @@ const properties = {
 }
 const validate = new Ajv().compile({
   type: 'array',
-  minItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length,
-  maxItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length,
+  minItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length + eleventh.length,
+  maxItems: 293 + seventh.length + eighth.length + ninth.length + tenth.length + eleventh.length,
   items: { type: 'object', required: Object.keys(properties), additionalProperties: false, properties },
 })
 assert.ok(validate(records), JSON.stringify(validate.errors))
@@ -128,13 +129,14 @@ const imports = [
   "import fifth from './wave5.json' with {type:'json'}",
   "import sixth from './wave6.json' with {type:'json'}",
   "import seventh from './wave7.json' with {type:'json'}",
+  "import eleventh from './wave11.json' with {type:'json'}",
   "import tenth from './wave10.json' with {type:'json'}",
   "import ninth from './wave9.json' with {type:'json'}",
   "import eighth from './wave8.json' with {type:'json'}",
   "import sixthAliases from './wave6-aliases.json' with {type:'json'}",
   "import seventhAliases from './wave7-aliases.json' with {type:'json'}",
   'export const catalogueAliases = [...sixthAliases,...seventhAliases]',
-  'const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth,...seventh,...eighth,...ninth,...tenth]',
+  'const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth,...seventh,...eighth,...ninth,...tenth,...eleventh]',
 ]
 const summary = [
   '## Twelve-pattern pilot',
@@ -144,7 +146,7 @@ const summary = [
 ]
 const ids = new Set()
 const relationships = []
-const previousCount = records.length - seventh.length - eighth.length - ninth.length - tenth.length
+const previousCount = records.length - seventh.length - eighth.length - ninth.length - tenth.length - eleventh.length
 let ledger = read('LEDGER.md')
 for (const [i, row] of records.entries()) {
   if (i === original.length) summary.push('', '## Wave 1 additions', '', ...summary.slice(2, 4))
@@ -159,6 +161,8 @@ for (const [i, row] of records.entries()) {
   if (i === previousCount + seventh.length) summary.push('', '## Wave 8', '', ...summary.slice(2, 4))
   if (i === previousCount + seventh.length + eighth.length) summary.push('', '## Wave 9', '', ...summary.slice(2, 4))
   if (i === previousCount + seventh.length + eighth.length + ninth.length) summary.push('', '## Wave 10', '', ...summary.slice(2, 4))
+  if (i === previousCount + seventh.length + eighth.length + ninth.length + tenth.length)
+    summary.push('', '## Wave 11', '', ...summary.slice(2, 4))
   const file = 'examples/' + row.example + '.json'
   const doc = JSON.parse(read(file))
   assert.equal(doc.pattern.id, row.id)
@@ -231,7 +235,8 @@ imports.push(
   `export const wave7 = catalogue.slice(${previousCount}, ${previousCount + seventh.length})`,
   `export const wave8 = catalogue.slice(${previousCount + seventh.length}, ${previousCount + seventh.length + eighth.length})`,
   `export const wave9 = catalogue.slice(${previousCount + seventh.length + eighth.length}, ${previousCount + seventh.length + eighth.length + ninth.length})`,
-  `export const wave10 = catalogue.slice(${previousCount + seventh.length + eighth.length + ninth.length})`,
+  `export const wave10 = catalogue.slice(${previousCount + seventh.length + eighth.length + ninth.length}, ${records.length - eleventh.length})`,
+  `export const wave11 = catalogue.slice(${records.length - eleventh.length})`,
 )
 const aliasIds = new Set()
 for (const { id, name, target } of aliases) {
