@@ -23,6 +23,8 @@ export const categories = {
   P16: 'Strumming',
   P17: 'Fingerpicking',
   P18: 'Fretted technique',
+  P19: 'Keyboard technique',
+  P20: 'Voice, wind and brass',
   fingers: 'Finger orders',
   P21: 'Bowed strings',
   P22: 'Rhythm',

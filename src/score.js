@@ -199,6 +199,28 @@ function lineEvents(line, timing, root, source, simple, tuning, instrument) {
     return event
   }))
   if (continuation || slur) throw new Error('Unfinished tie or slur')
+  let wedge = false
+  let melisma = false
+  for (const [i, event] of events.entries()) {
+    if (event.glide && (event.pitches.length !== 1 || events[i + 1]?.pitches.length !== 1))
+      throw new Error('A glide requires two adjacent single notes')
+    if (event.lyric && event.pitches.length !== 1) throw new Error('A syllable requires one pitched note')
+    const extend = event.lyric?.extend
+    if (extend) {
+      if (extend === 'start' ? melisma || !event.lyric.text : !melisma)
+        throw new Error('Unmatched lyric extender')
+      melisma = extend !== 'stop'
+    }
+    if (event.wedgeEnd) {
+      if (!wedge) throw new Error('Unmatched hairpin end')
+      wedge = false
+    }
+    if (event.hairpin) {
+      if (wedge) throw new Error('Close the previous hairpin before starting another')
+      wedge = true
+    }
+  }
+  if (wedge || melisma) throw new Error('Unfinished hairpin or lyric extender')
   return events
 }
 

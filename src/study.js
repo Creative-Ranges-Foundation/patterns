@@ -25,7 +25,7 @@ export const concertRange = ({ interval, range }) => range.map(pitch => pitch - 
 export function studyVariant(document, choice) {
   const { pattern, exercise } = document
   if (pattern.instrument === 'voice') {
-    return choice === 'low' ? { pattern, exercise: { ...exercise,
+    return choice === 'low' ? { ...document, exercise: { ...exercise,
       tonic: transpose(parsePitch(exercise.tonic), -4, -7).pitch } } : document
   }
   if (!choice || choice === pattern.instrument) return document
@@ -35,15 +35,13 @@ export function studyVariant(document, choice) {
   if (pattern.id === 'P20-034') {
     const parts = pattern.parts.map(part => ({ ...part, steps: part.steps.map(step =>
       step.tones?.[0] === '#1' ? { ...step, tones: ["1'"] } : step) }))
-    return { pattern: { ...pattern, instrument: choice, parts }, exercise: { ...exercise, tonic: 'E4' } }
+    return { ...document, pattern: { ...pattern, instrument: choice, parts }, exercise: { ...exercise, tonic: 'E4' } }
   }
   if (choice === 'trombone') tonic = 'Bb2'
   if (choice === 'flute' && parsePitch(tonic).midi < 60) tonic = 'C4'
-  return { exercise: { ...exercise, tonic }, pattern: { ...pattern, instrument: choice,
+  return { ...document, exercise: { ...exercise, tonic }, pattern: { ...pattern, instrument: choice,
     parts: pattern.parts.map(part => ({ ...part, clef: wind.clef ?? 'G' })) } }
 }
-
-const endpoints = { start: 'stop', stop: 'start', 'stop-start': 'stop-start' }
 
 export function reverseStudy(events, original) {
   for (const event of events) delete event.breath
@@ -63,7 +61,11 @@ export function reverseStudy(events, original) {
       const preceding = events.slice(0, i).findLast(note => note.pitches.length)
       if (preceding) preceding.breath = true
     }
-    if (event.lyric?.extend) event.lyric = { ...event.lyric, extend: endpoints[event.lyric.extend] }
+    if (hit.lyric?.extend === 'start') event.lyric = { extend: 'stop' }
+    if (hit.lyric?.extend === 'stop') {
+      const anchor = original.slice(0, source).findLast(note => note.lyric?.extend === 'start')
+      event.lyric = { ...anchor.lyric }
+    }
     if (event.pitches.some(note => note.keyFinger?.includes('–')))
       event.pitches = event.pitches.map(note => ({ ...note, keyFinger: note.keyFinger.split('–').reverse().join('–') }))
   }

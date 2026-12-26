@@ -55,11 +55,16 @@ async function inkCollisions(page, svg, candidates) {
     const canvas = document.createElement('canvas')
     const context = canvas.getContext('2d', { willReadFrequently: true })
     const collisions = []
+    function textFragment(group) {
+      const text = group.closest('text').cloneNode(false)
+      text.append(group.cloneNode(true))
+      return text.outerHTML
+    }
     async function mask(box, area) {
       const group = doc.getElementById(box.id)
       const selector = { note: '.notehead', accid: 'use', stem: 'path', harm: 'text', beam: 'polygon', slur: 'path' }[box.type]
       const content = box.type === 'text'
-        ? group.closest('text').cloneNode(false).outerHTML.replace('</text>', group.outerHTML + '</text>')
+        ? textFragment(group)
         : [...group.querySelectorAll(selector)].map(element => element.outerHTML).join('')
       if (!content) throw new Error('Missing geometry for ' + box.type + ' ' + box.id)
       const img = new Image()
@@ -71,6 +76,8 @@ async function inkCollisions(page, svg, candidates) {
       return context.getImageData(0, 0, canvas.width, canvas.height).data
     }
     for (const { a, b, area } of candidates) {
+      if (a.type === 'text' && b.type === 'text' &&
+          doc.getElementById(a.id).closest('text') === doc.getElementById(b.id).closest('text')) continue
       canvas.width = area[2]
       canvas.height = area[3]
       const first = await mask(a, area)
@@ -89,16 +96,20 @@ let rendered = 0
 let accidentals = 0
 let candidates = 0
 try {
-  for (const row of catalogue) {
+  const [start, end] = (process.env.ENGRAVING_RANGE ?? '1-' + catalogue.length).split('-').map(Number)
+  for (const row of catalogue.slice(start - 1, end)) {
     const { pattern, exercise } = row.document
     if (process.env.ENGRAVING_FAMILY && !row.id.startsWith(process.env.ENGRAVING_FAMILY)) continue
     const state = preset(row)
     const extraKeys = pattern.operation === 'score' ? keysFor(state).filter(key => key !== state.key) : []
     const keys = [null, ...['D', 'Bb', ...extraKeys].filter(key => extraKeys.includes(key)).filter((key, i, list) =>
       list.indexOf(key) === i).slice(0, 2)]
-    for (const key of keys) for (const reverse of pattern.reverseReason ? [false] : [false, true]) {
-      const label = [row.id, key ?? state.key, reverse ? 'reverse' : 'forward'].join(' ')
-      const score = key ? build({ ...state, key, reverse }).score :
+    const instruments = process.env.ENGRAVING_VARIANTS && state.instrument
+      ? pattern.instrument === 'voice' ? ['high', 'low'] : row.instruments
+      : [undefined]
+    for (const key of keys) for (const instrument of instruments) for (const reverse of pattern.reverseReason ? [false] : [false, true]) {
+      const label = [row.id, key ?? state.key, instrument, reverse ? 'reverse' : 'forward'].filter(Boolean).join(' ')
+      const score = key || instrument ? build({ ...state, key: key ?? state.key, ...(instrument && { instrument }), reverse }).score :
         generate({ ...row.document, exercise: { ...exercise, reverse } })
       const xml = musicXML(score)
       assert.ok(toolkit.loadData(xml), label)

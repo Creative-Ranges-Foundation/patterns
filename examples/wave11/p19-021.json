@@ -16,28 +16,28 @@
         "name": "right",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["1"]},
-          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]},
-          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3"]},
-          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["4"]},
-          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["5"]},
-          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["4"]},
-          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3"]},
-          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["2"]}
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["2"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["3"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["4"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["6"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["5"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["4"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["3"]}
         ]
       },
       {
         "name": "left",
         "clef": "F",
         "steps": [
-          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["1,,"]},
-          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["2,,"]},
-          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3,,"]},
-          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["4,,"]},
-          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["5,,"]},
-          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["4,,"]},
-          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["b3,,"]},
-          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["2,,"]}
+          {"group": 1, "value": "eighth", "keys": ["5"], "tones": ["2,,"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["3,,"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["4,,"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["5,,"]},
+          {"group": 1, "value": "eighth", "keys": ["1"], "tones": ["6,,"]},
+          {"group": 1, "value": "eighth", "keys": ["2"], "tones": ["5,,"]},
+          {"group": 1, "value": "eighth", "keys": ["3"], "tones": ["4,,"]},
+          {"group": 1, "value": "eighth", "keys": ["4"], "tones": ["3,,"]}
         ]
       }
     ]
@@ -50,6 +50,6 @@
       4,
       4
     ],
-    "tonic": "D4"
+    "tonic": "C4"
   }
 }

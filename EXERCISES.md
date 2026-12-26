@@ -70,3 +70,7 @@ Try E254 for five even taps to a beat, E282 for five right-hand taps over four l
 ## Wave 10
 
 [E587–E678](LEDGER.md#wave-10) cover guitar finger orders, position studies, pick paths, slurs, bends, chord grips and bass plucking, then bowed strings through double stops and arco–pizzicato changes. Compare the D-major phrase in [P21-007 through P21-012](catalogue/wave10.json) to hear the bowing change. During teacher review, check the shape and pressure of the supported bends, the full G-shape CAGED grip and the cello thumb-position octaves.
+
+## Wave 11
+
+[E679–E757](LEDGER.md#wave-11) cover piano finger substitutions, intervals, hand coordination and polyrhythm, then singing, tonguing, register crossings, valve combinations and slide positions. Review the mirrored D exercise, the sustained ah melisma, and the trumpet and trombone charts in the [Wave 11 catalogue](catalogue/wave11.json).

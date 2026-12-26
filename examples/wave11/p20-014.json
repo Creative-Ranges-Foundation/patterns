@@ -29,8 +29,7 @@
           {"group": 2, "value": "quarter", "rest": true}
         ]
       }
-    ],
-    "reverseReason": "Keep the vowel at the start of each siren."
+    ]
   },
   "exercise": {
     "id": "E729",

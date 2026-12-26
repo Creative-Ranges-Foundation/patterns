@@ -111,3 +111,9 @@
   overflow-wrap: anywhere;
   line-height: 1.1;
 }
+
+.playing-guide--study .playing-guide__grid > .playing-guide__step {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.25;
+}

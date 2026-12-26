@@ -138,3 +138,7 @@ Wave 7 corrections cover bar length, accidental spacing and spelling, guitar cle
 ## Wave 10
 
 [92 examples](LEDGER.md#wave-10) cover the fretted technique and bowed string families. The [reference catalogue](catalogue/wave10.json) records starting pitches, durations, string assignments and left-hand fingers. Bowed parts default to violin, and the Explorer keeps the same string numbers on viola and cello. All 92 examples await teacher review.
+
+## Wave 11
+
+[79 examples](LEDGER.md#wave-11) cover keyboard fingering and coordination, vocal warmups and part singing, and wind and brass technique. Vocal patterns with new syllables, breathing or voice ranges remain distinct from earlier pitch studies. The D-based keyboard line connects the mirror and distance exercises. The full set awaits teacher review.

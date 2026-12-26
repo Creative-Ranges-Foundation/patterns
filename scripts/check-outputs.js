@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave10 } from '../catalogue/index.js'
+import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave10, wave11 } from '../catalogue/index.js'
 import { checkVoiceReference } from './voice-references.js'
 import { percussionVoices } from '../src/voices.js'
 import { checkStrokeReference } from './stroke-references.js'
@@ -19,11 +19,12 @@ const onlyWave5 = first === '--wave5'
 const onlyWave6 = first === '--wave6'
 const onlyWave7 = first === '--wave7'
 const onlyWave8 = first === '--wave8'
+const onlyWave11 = first === '--wave11'
 const onlyWave10 = first === '--wave10'
 const onlyWave9 = first === '--wave9'
-const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 || onlyWave7 || onlyWave8 || onlyWave9 || onlyWave10 ? 'node_modules/pepperscore/dist/verovio' : second
+const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 || onlyWave7 || onlyWave8 || onlyWave9 || onlyWave10 || onlyWave11 ? 'node_modules/pepperscore/dist/verovio' : second
 if (!verovioDist)
-  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5, --wave6 --wave7, --wave8 or --wave9 [pack directory]')
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5, --wave6 --wave7, --wave8 or --wave9, --wave10 or --wave11 [pack directory]')
 const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
 const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
 const toolkit = new VerovioToolkit(await create())
@@ -161,7 +162,8 @@ function checkWave4(pack) {
         strokes += count
       }
       // Inspect the encoded notes and rests after checking the parts against the hand-written fixtures.
-      const noteXMLs = Array.from(xml.matchAll(/<note>(.*?)<\/note>/g), ([_, note]) => note)
+      const noteXMLs = Array.from(xml.matchAll(/(<direction placement="below"><direction-type><words halign="center" font-size="x-small">p<\/words><\/direction-type><\/direction>\s*)?<note>(.*?)<\/note>/g),
+        ([, thumb, note]) => ({ thumb, note }))
       const tag = (fragment, name) => fragment.match(new RegExp('<' + name + '(?: [^>]*)?>([^<]+)</' + name + '>'))?.[1]
       const parts = score.instrument === 'piano' && score.parts.length === 2
         ? ['right', 'left'].map((name) => score.parts.find((part) => part.name === name)) : [...score.parts].reverse()
@@ -175,7 +177,7 @@ function checkWave4(pack) {
           })),
         ),
       ))
-      assert.deepEqual(noteXMLs.map((note) => {
+      assert.deepEqual(noteXMLs.map(({ note, thumb }) => {
         const step = tag(note, 'step')
         const alter = Number(tag(note, 'alter') ?? 0)
         const string = tag(note, 'string')
@@ -183,7 +185,7 @@ function checkWave4(pack) {
           duration: Number(tag(note, 'duration')),
           pitch: step && step + (alter < 0 ? 'b' : '#').repeat(Math.abs(alter)) + tag(note, 'octave'),
           ...(string && { string: Number(string), fret: Number(tag(note, 'fret')) }),
-          finger: tag(note, 'fingering'),
+          finger: thumb ? 'p' : tag(note, 'fingering'),
         }
       }), expectedNotes, row.id)
       const xmlCounts = (selector) => xml.split(selector).length - 1
@@ -415,6 +417,16 @@ function checkScores(rows, expected, pack) {
       const heads = events.reduce((sum, event) => sum + event.pitches.length, 0)
       const unpitched = events.filter(event => isUnpitched(event.technique)).length
       assert.equal(counts(svg, 'notehead'), heads + unpitched, row.id)
+      if (onlyWave11) {
+        const marked = (type, predicate) => assert.ok(counts(svg, type) >= events.filter(predicate).length, row.id + ' ' + type)
+        marked('syl', event => event.lyric?.text)
+        marked('breath', event => event.breath)
+        marked('fermata', event => event.fermata)
+        marked('gliss', event => event.glide)
+        marked('dynam', event => event.dynamic)
+        marked('hairpin', event => event.hairpin)
+        if (events.some(event => event.lyric?.extend === 'start')) assert.ok(svg.includes('syl'), row.id)
+      }
       if (onlyWave9) {
         const harmonics = events.filter(event => event.technique === 'harmonic').length
         assert.equal([...xml.matchAll(/<unpitched>/g)].length, unpitched, row.id)
@@ -451,7 +463,8 @@ function checkScores(rows, expected, pack) {
   console.log({ rendered, playable, noteheads })
 }
 
-if (onlyWave10) checkScores(wave10, wave10.reduce((count, row) => count + (row.document.pattern.reverseReason ? 1 : 2), 0), second)
+if (onlyWave11) checkScores(wave11, wave11.reduce((count, row) => count + (row.document.pattern.reverseReason ? 1 : 2), 0), second)
+else if (onlyWave10) checkScores(wave10, wave10.reduce((count, row) => count + (row.document.pattern.reverseReason ? 1 : 2), 0), second)
 else if (onlyWave9) checkScores(wave9, 194, second)
 else if (onlyWave8) checkScores(wave8, 150, second)
 else if (onlyWave7) checkScores(wave7, 228, second)

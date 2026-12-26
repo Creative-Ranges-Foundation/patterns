@@ -126,9 +126,8 @@ function lineXML(score) {
 function technicalXML(pitch, index, { stroke, pick, bow: direction, technique }, layout) {
   if (!stroke && !pick && !direction && (!pitch || (!pitch.string && pitch.finger == null))) return ''
   const bow = !index && (direction || stroke) ? ((direction ?? stroke) === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
-  const leftSide = layout?.dyad ? (index ? 'above' : 'below') : layout?.bowed ? 'below' : undefined
-  const left = pitch?.left != null && (!layout?.bowed || leftSide === 'above')
-    ? `<fingering${leftSide ? ` placement="${leftSide}"` : ''}>${pitch.left}</fingering>` : ''
+  const left = pitch?.left != null && !layout?.omitLeft && !layout?.dyad && !layout?.bowed
+    ? `<fingering>${pitch.left}</fingering>` : ''
   const picking = pick && !index ? (pick === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
   const finger = pitch?.finger != null && !(layout?.brush && index) && !(layout?.stem === 'down' && pitch.finger === 'p')
     ? `<fingering${(layout?.stem === 'down' && pitch.finger === 'p' || pitch.left != null) ? ' placement="below"' : ''}>${pitch.finger}</fingering>` : ''
@@ -255,8 +254,9 @@ function voicesXML(score) {
       lines.push(`      <attributes>${setup}<time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${staff}</attributes>`)
     }
     if (!i || tempoRatio) {
-      const modulation = tempoRatio ? `<direction-type><words>${tempoRatio.join(':')} tempo</words></direction-type>` : ''
-      lines.push(`      <direction placement="above">${modulation}<direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${Number(bpm.toFixed(5))}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`)
+      if (tempoRatio)
+        lines.push(`      <direction placement="below"><direction-type><words>${tempoRatio.join(':')} tempo</words></direction-type></direction>`)
+      lines.push(`      <direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${Number(bpm.toFixed(5))}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`)
     }
     const measure = score.events.filter(event => event.group === i + 1)
     for (const [j, name] of score.voices.entries()) {
@@ -336,7 +336,8 @@ function partsXML(score) {
     if (!measures) lines.push('      ' + harmonyXML(events.find((event) => event.onset === onset).harmony))
     for (const [j, part] of voices.entries()) {
       if (j) lines.push(`      <backup><duration>${duration}</duration></backup>`)
-      const layout = { bowed: bowedPart, bass: instrument === 'bass', voice: grandStaff ? 1 : j + 1, staff: separate ? j + 1 : undefined,
+      const compactTrill = score.patternId === 'P18-047'
+      const layout = { bowed: bowedPart, omitLeft: compactTrill, bass: instrument === 'bass', voice: grandStaff ? 1 : j + 1, staff: separate ? j + 1 : undefined,
         stem: oneHand ? (j ? 'down' : 'up') : guitarVoices ? (part.name === 'thumb' ? 'down' : 'up')
           : !measures && instrument === 'guitar' && voices.length === 2 ? (j ? 'down' : 'up') : undefined }
       const measure = measures
@@ -359,29 +360,35 @@ function partsXML(score) {
           ((!event.link || event.link === 'slide') && following?.link && following.link !== 'slide' ? '<slur type="start"/>' : '')
         if (wide) {
           const legato = event.link && event.link !== 'slide'
-          if (legato) lines.push(`      <direction placement="below"><direction-type><words halign="center">${{ hammer: 'H', pull: 'P', tap: 'T' }[event.link]}</words></direction-type></direction>`)
+          const technique = legato ? { hammer: 'H', pull: 'P', tap: 'T' }[event.link] : ''
+          const fingering = compactTrill ? event.pitches[0]?.left ?? '' : ''
+          if (technique || fingering !== '')
+            lines.push(`      <direction placement="below"><direction-type><words halign="center"${compactTrill ? ' font-size="x-small"' : ''}>${technique}${fingering}</words></direction-type></direction>`)
           const labels = gestureLabels({ ...event, link: legato ? undefined : event.link, pick: undefined, bow: undefined, sameBow: false, articulation: event.articulation === 'spiccato' && !k ? 'spiccato' : undefined, text: undefined })
             .filter(label => !['portato', 'sautillé'].includes(label) || (!k || measure[k - 1].technique !== event.technique))
             .filter(label => label !== 'pizz.' && label !== 'arco' || part.events[part.events.indexOf(event) - 1]?.technique !== event.technique)
           if (labels.length) lines.push(`      <direction placement="above"><direction-type><words>${escape(labels.join(' · '))}</words></direction-type></direction>`)
         }
-        const staff = separate ? `<staff>${j + 1}</staff>` : ''
+        const staffNumber = score.patternId === 'P19-028' && part.name === 'left' && event.pitches[0]?.midi >= 72
+          ? 1 : layout.staff
+        const staff = staffNumber ? `<staff>${staffNumber}</staff>` : ''
         const direction = (type, placement) => lines.push(`      <direction placement="${placement}"><direction-type>${type}</direction-type>${staff}</direction>`)
         const fingers = event.pitches.map(pitch => pitch.keyFinger).filter(Boolean)
         if (fingers.length)
-          direction(`<words halign="center" font-size="x-small">${fingers.join(' ')}</words>`, part.name === 'left' || part.name === 'right-holds' ? 'below' : 'above')
+          direction(`<words halign="center" font-size="x-small">${fingers.join(' ')}</words>`, part.name === 'left' ? 'below' : 'above')
         if (event.pitches[0]?.brass)
           direction(`<words halign="center" font-size="x-small">${event.pitches[0].brass}</words>`, 'below')
         if (event.wedgeEnd) direction('<wedge type="stop"/>', 'below')
         if (event.dynamic) direction(`<dynamics><${event.dynamic}/></dynamics>`, 'below')
         if (event.hairpin) direction(`<wedge type="${event.hairpin === 'rise' ? 'crescendo' : 'diminuendo'}"/>`, 'below')
-        const below = bowedPart ? event.pitches[0]?.left
+        const dyad = event.pitches.length === 2 && event.pitches.every(tone => tone.left != null)
+        const below = bowedPart || dyad ? event.pitches[0]?.left
           : layout.stem === 'down' && event.pitches.some(pitch => pitch.finger === 'p') ? 'p' : undefined
-        if (below != null)
-          lines.push(`      <direction placement="below"><direction-type><words halign="center" font-size="x-small">${below}</words></direction-type></direction>`)
+        if (below != null) direction(`<words halign="center" font-size="x-small">${below}</words>`, 'below')
+        if (dyad) direction(`<words halign="center" font-size="x-small">${event.pitches[1].left}</words>`, 'above')
         const notes = event.pitches.length ? event.pitches : [null]
         notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null,
-          { ...layout, gesture, dyad: event.pitches.length === 2 && event.pitches.every(tone => tone.left != null), beams: beams[k], brush: instrument === 'banjo' && event.stroke === 'D' })))
+          { ...layout, staff: staffNumber, gesture, dyad, beams: beams[k], brush: instrument === 'banjo' && event.stroke === 'D' })))
       }
     }
     lines.push('    </measure>')

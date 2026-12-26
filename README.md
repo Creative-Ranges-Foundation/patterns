@@ -165,3 +165,9 @@ Download the raw MusicXML for a score reader or import the raw tiles JSON into N
 **Pattern library → Wave 10** contains 60 fretted technique and 32 bowed string examples. The library has 671 examples and 17 aliases. Wave 10 awaits teacher review. The **Finger orders** collection groups all 24 permutations. Bowed studies offer Violin, Viola and Cello with instrument-specific clefs and fingerings.
 
 Run `npm run wave10` to write the teacher pack in `out/wave10`. The review archive is `out/wave-10.zip`. Run `node scripts/check-outputs.js --wave10 out/wave10` to check the pack against the reference and render each score. Use `node scripts/explorer-wave10.js` against the built Explorer, optionally with `EXPLORER_RANGE=25-48`. `node scripts/check-string-playback.js` checks the Web Audio pitch curves and attacks.
+
+## Wave 11
+
+**Pattern library → Wave 11** has 37 keyboard studies and 42 voice, wind and brass studies. The library has 750 examples and 17 existing aliases. All 79 new studies await teacher review.
+
+Run `npm run wave11` to write the pack to `out/wave11`. Run `node scripts/check-outputs.js --wave11 out/wave11` to check its reference performances and render the scores. Run `node scripts/explorer-wave11.js` against the built Explorer and `node scripts/check-study-playback.js` to check its playback. The [Wave 11 report](out/wave-11-report.md) links the local review archive and screenshots.
