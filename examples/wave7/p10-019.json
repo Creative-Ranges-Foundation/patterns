@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-019",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "#4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "3",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 5",
+        "chord": {
+          "root": "b3",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 6",
+        "chord": {
+          "root": "2",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 7",
+        "chord": {
+          "root": "b2",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 8",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "#4"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "#6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "#8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "#5"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "#4"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "b2"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "b6"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E403",
+    "title": "Chromatic · Triads down",
+    "bpm": 66,
+    "meter": [
+      3,
+      8
+    ],
+    "tonic": "C4"
+  }
+}

@@ -324,18 +324,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P10-008 | Double below | `Bb B C` | [example](examples/wave2/p10-008.json) |
 | P10-009 | Double above | `D Db C` | [example](examples/wave2/p10-009.json) |
 | P10-010 | Enclosure | `Db B C` | [example](examples/wave2/p10-010.json) |
-| P10-011 | Reverse enclosure | `B Db C` | proposed |
-| P10-012 | Passing | `C C# D` | proposed |
-| P10-013 | Side-slip | `C E G / Db F Ab / C E G` | proposed |
-| P10-014 | Thirds |  | proposed |
-| P10-015 | Fourths |  | proposed |
-| P10-016 | Sixths |  | proposed |
-| P10-017 | Octaves |  | proposed |
-| P10-018 | Triads up |  | proposed |
-| P10-019 | Triads down |  | proposed |
-| P10-020 | Four-note groups |  | proposed |
-| P10-021 | Wedge |  | proposed |
-| P10-022 | Expansion and contraction |  | proposed |
+| P10-011 | Reverse enclosure | `B Db C` | [example](examples/wave7/p10-011.json) |
+| P10-012 | Passing | `C C# D` | [example](examples/wave7/p10-012.json) |
+| P10-013 | Side-slip | `C E G / Db F Ab / C E G` | [example](examples/wave7/p10-013.json) |
+| P10-014 | Thirds |  | [example](examples/wave7/p10-014.json) |
+| P10-015 | Fourths |  | [example](examples/wave7/p10-015.json) |
+| P10-016 | Sixths |  | [example](examples/wave7/p10-016.json) |
+| P10-017 | Octaves |  | [example](examples/wave7/p10-017.json) |
+| P10-018 | Triads up |  | [example](examples/wave7/p10-018.json) |
+| P10-019 | Triads down |  | [example](examples/wave7/p10-019.json) |
+| P10-020 | Four-note groups |  | [example](examples/wave7/p10-020.json) |
+| P10-021 | Wedge |  | [example](examples/wave7/p10-021.json) |
+| P10-022 | Expansion and contraction |  | [example](examples/wave7/p10-022.json) |
 | P10-023 | Approach chord tones |  | proposed |
 | P10-024 | Approach scale degrees |  | proposed |
 | P10-025 | Alternating approaches |  | proposed |
@@ -1402,4 +1402,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P09-023 · Blues · Sequences over changes | [E392 · Blues · Sequences over changes](examples/wave7/p09-023.json) | Intermediate | Awaiting teacher |
 | P09-024 · Blues · Minor resolutions | [E393 · Blues · Minor resolutions](examples/wave7/p09-024.json) | Intermediate | Awaiting teacher |
 | P09-025 · Blues · Gospel movement | [E394 · Blues · Gospel movement](examples/wave7/p09-025.json) | Intermediate | Awaiting teacher |
+| P10-011 · Chromatic · Reverse enclosure | [E395 · Chromatic · Reverse enclosure](examples/wave7/p10-011.json) | Intermediate | Awaiting teacher |
+| P10-012 · Chromatic · Passing | [E396 · Chromatic · Passing](examples/wave7/p10-012.json) | Beginner | Awaiting teacher |
+| P10-013 · Chromatic · Side-slip | [E397 · Chromatic · Side-slip](examples/wave7/p10-013.json) | Intermediate | Awaiting teacher |
+| P10-014 · Chromatic · Thirds | [E398 · Chromatic · Thirds](examples/wave7/p10-014.json) | Intermediate | Awaiting teacher |
+| P10-015 · Chromatic · Fourths | [E399 · Chromatic · Fourths](examples/wave7/p10-015.json) | Intermediate | Awaiting teacher |
+| P10-016 · Chromatic · Sixths | [E400 · Chromatic · Sixths](examples/wave7/p10-016.json) | Intermediate | Awaiting teacher |
+| P10-017 · Chromatic · Octaves | [E401 · Chromatic · Octaves](examples/wave7/p10-017.json) | Intermediate | Awaiting teacher |
+| P10-018 · Chromatic · Triads up | [E402 · Chromatic · Triads up](examples/wave7/p10-018.json) | Intermediate | Awaiting teacher |
+| P10-019 · Chromatic · Triads down | [E403 · Chromatic · Triads down](examples/wave7/p10-019.json) | Intermediate | Awaiting teacher |
+| P10-020 · Chromatic · Four-note groups | [E404 · Chromatic · Four-note groups](examples/wave7/p10-020.json) | Intermediate | Awaiting teacher |
+| P10-021 · Chromatic · Wedge | [E405 · Chromatic · Wedge](examples/wave7/p10-021.json) | Intermediate | Awaiting teacher |
+| P10-022 · Chromatic · Expansion and contraction | [E406 · Chromatic · Expansion and contraction](examples/wave7/p10-022.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-011",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "7",
+      "b2",
+      "1"
+    ],
+    "octaveOffsets": [
+      -1,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E395",
+    "title": "Chromatic · Reverse enclosure",
+    "bpm": 66,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "C4",
+    "duration": "quarter",
+    "texture": "broken"
+  }
+}

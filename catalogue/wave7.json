@@ -4191,5 +4191,636 @@
         "C"
       ]
     }
+  },
+  {
+    "id": "P10-011",
+    "slug": "p10-011",
+    "example": "wave7/p10-011",
+    "name": "Chromatic · Reverse enclosure",
+    "aliases": [
+      "Reverse enclosure"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Hear a target enclosed below then above.",
+    "instruction": "Keep the two neighbours light and give the arrival its full beat.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "B3",
+        "Db4",
+        "C4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-012",
+    "slug": "p10-012",
+    "example": "wave7/p10-012",
+    "name": "Chromatic · Passing",
+    "aliases": [
+      "Passing"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Use a chromatic passing tone to fill a whole step.",
+    "instruction": "Keep C sharp light and travel directly to D.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C#4",
+        "D4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-013",
+    "slug": "p10-013",
+    "example": "wave7/p10-013",
+    "name": "Chromatic · Side-slip",
+    "aliases": [
+      "Side-slip"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Shift a whole triad up by one semitone and back.",
+    "instruction": "Move the three voices together and listen to the return home.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:Db4+F4+Ab4",
+              "12:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Db",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P10-014",
+    "slug": "p10-014",
+    "example": "wave7/p10-014",
+    "name": "Chromatic · Thirds",
+    "aliases": [
+      "Thirds"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Keep major thirds at the same size across a chromatic rise.",
+    "instruction": "Play each interval in turn while the starting pitch rises by one semitone.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:C#4",
+              "6:E#4"
+            ],
+            [
+              "6:D4",
+              "6:F#4",
+              "6:Eb4",
+              "6:G4"
+            ],
+            [
+              "6:E4",
+              "6:G#4",
+              "6:F4",
+              "6:A4"
+            ],
+            [
+              "6:F#4",
+              "6:A#4",
+              "6:G4",
+              "6:B4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-015",
+    "slug": "p10-015",
+    "example": "wave7/p10-015",
+    "name": "Chromatic · Fourths",
+    "aliases": [
+      "Fourths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Keep perfect fourths at the same size across a chromatic rise.",
+    "instruction": "Play each interval in turn while the starting pitch rises by one semitone.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:F4",
+              "6:C#4",
+              "6:F#4"
+            ],
+            [
+              "6:D4",
+              "6:G4",
+              "6:Eb4",
+              "6:Ab4"
+            ],
+            [
+              "6:E4",
+              "6:A4",
+              "6:F4",
+              "6:Bb4"
+            ],
+            [
+              "6:F#4",
+              "6:B4",
+              "6:G4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-016",
+    "slug": "p10-016",
+    "example": "wave7/p10-016",
+    "name": "Chromatic · Sixths",
+    "aliases": [
+      "Sixths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Keep major sixths at the same size across a chromatic rise.",
+    "instruction": "Play each interval in turn while the starting pitch rises by one semitone.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:A4",
+              "6:C#4",
+              "6:A#4"
+            ],
+            [
+              "6:D4",
+              "6:B4",
+              "6:Eb4",
+              "6:C5"
+            ],
+            [
+              "6:E4",
+              "6:C#5",
+              "6:F4",
+              "6:D5"
+            ],
+            [
+              "6:F#4",
+              "6:D#5",
+              "6:G4",
+              "6:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-017",
+    "slug": "p10-017",
+    "example": "wave7/p10-017",
+    "name": "Chromatic · Octaves",
+    "aliases": [
+      "Octaves"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Keep octaves at the same size across a chromatic rise.",
+    "instruction": "Play each interval in turn while the starting pitch rises by one semitone.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:C5",
+              "6:C#4",
+              "6:C#5"
+            ],
+            [
+              "6:D4",
+              "6:D5",
+              "6:Eb4",
+              "6:Eb5"
+            ],
+            [
+              "6:E4",
+              "6:E5",
+              "6:F4",
+              "6:F5"
+            ],
+            [
+              "6:F#4",
+              "6:F#5",
+              "6:G4",
+              "6:G5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-018",
+    "slug": "p10-018",
+    "example": "wave7/p10-018",
+    "name": "Chromatic · Triads up",
+    "aliases": [
+      "Triads up"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Play each major triad as a broken shape moving up by semitones.",
+    "instruction": "Keep the three attacks even as the root changes.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4"
+            ],
+            [
+              "6:Db4",
+              "6:F4",
+              "6:Ab4"
+            ],
+            [
+              "6:D4",
+              "6:F#4",
+              "6:A4"
+            ],
+            [
+              "6:Eb4",
+              "6:G4",
+              "6:Bb4"
+            ],
+            [
+              "6:E4",
+              "6:G#4",
+              "6:B4"
+            ],
+            [
+              "6:F4",
+              "6:A4",
+              "6:C5"
+            ],
+            [
+              "6:F#4",
+              "6:A#4",
+              "6:C#5"
+            ],
+            [
+              "6:G4",
+              "6:B4",
+              "6:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Db",
+        "D",
+        "Eb",
+        "E",
+        "F",
+        "F#",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P10-019",
+    "slug": "p10-019",
+    "example": "wave7/p10-019",
+    "name": "Chromatic · Triads down",
+    "aliases": [
+      "Triads down"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Play each major triad as a broken shape moving down by semitones.",
+    "instruction": "Keep the three attacks even as the root changes.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:G4",
+              "6:B4",
+              "6:D5"
+            ],
+            [
+              "6:F#4",
+              "6:A#4",
+              "6:C#5"
+            ],
+            [
+              "6:F4",
+              "6:A4",
+              "6:C5"
+            ],
+            [
+              "6:E4",
+              "6:G#4",
+              "6:B4"
+            ],
+            [
+              "6:Eb4",
+              "6:G4",
+              "6:Bb4"
+            ],
+            [
+              "6:D4",
+              "6:F#4",
+              "6:A4"
+            ],
+            [
+              "6:Db4",
+              "6:F4",
+              "6:Ab4"
+            ],
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "F#",
+        "F",
+        "E",
+        "Eb",
+        "D",
+        "Db",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P10-020",
+    "slug": "p10-020",
+    "example": "wave7/p10-020",
+    "name": "Chromatic · Four-note groups",
+    "aliases": [
+      "Four-note groups"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Restart a four-note chromatic cell a semitone higher.",
+    "instruction": "Compare the first note of each bar and keep each unit even.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:C#4",
+              "6:D4",
+              "6:D#4"
+            ],
+            [
+              "6:C#4",
+              "6:D4",
+              "6:D#4",
+              "6:E4"
+            ],
+            [
+              "6:D4",
+              "6:D#4",
+              "6:E4",
+              "6:F4"
+            ],
+            [
+              "6:D#4",
+              "6:E4",
+              "6:F4",
+              "6:F#4"
+            ],
+            [
+              "6:E4",
+              "6:F4",
+              "6:F#4",
+              "6:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-021",
+    "slug": "p10-021",
+    "example": "wave7/p10-021",
+    "name": "Chromatic · Wedge",
+    "aliases": [
+      "Wedge"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Expand two chromatic voices outward from unison.",
+    "instruction": "Listen for their shared pulse while the space between them grows.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:C4",
+              "12:C#4",
+              "12:D4",
+              "12:D#4"
+            ],
+            [
+              "12:E4",
+              "12:F4",
+              "12:F#4",
+              "12:G4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "12:C4",
+              "12:B3",
+              "12:Bb3",
+              "12:A3"
+            ],
+            [
+              "12:Ab3",
+              "12:G3",
+              "12:Gb3",
+              "12:F3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-022",
+    "slug": "p10-022",
+    "example": "wave7/p10-022",
+    "name": "Chromatic · Expansion and contraction",
+    "aliases": [
+      "Expansion and contraction"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Expand a chromatic wedge then return to the original unison.",
+    "instruction": "Reverse the direction at the widest point in both parts together.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:C4",
+              "12:C#4",
+              "12:D4",
+              "12:D#4"
+            ],
+            [
+              "12:E4",
+              "12:D#4",
+              "12:D4",
+              "12:C#4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "12:C4",
+              "12:B3",
+              "12:Bb3",
+              "12:A3"
+            ],
+            [
+              "12:Ab3",
+              "12:A3",
+              "12:Bb3",
+              "12:B3"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

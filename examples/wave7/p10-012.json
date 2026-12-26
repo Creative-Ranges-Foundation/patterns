@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P10-012",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "1",
+      "#1",
+      "2"
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E396",
+    "title": "Chromatic · Passing",
+    "bpm": 66,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "C4",
+    "duration": "quarter",
+    "texture": "broken"
+  }
+}
