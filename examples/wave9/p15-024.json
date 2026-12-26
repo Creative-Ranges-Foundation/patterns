@@ -35,7 +35,7 @@
           {"group": 1, "value": "eighth", "rest": true},
           {"group": 1, "value": "eighth", "rest": true},
           {"group": 1, "value": "eighth", "rest": true},
-          {"group": 1, "value": "eighth", "tones": ["1"]}
+          {"group": 1, "value": "eighth", "rest": true}
         ]
       },
       {
@@ -54,10 +54,10 @@
           {"group": 1, "value": "eighth", "rest": true},
           {"group": 1, "value": "eighth", "rest": true},
           {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1"]},
           {"group": 1, "value": "eighth", "tones": ["5,"]},
           {"group": 1, "value": "eighth", "tones": ["3,"]},
-          {"group": 1, "value": "eighth", "tones": ["1,"]},
-          {"group": 1, "value": "eighth", "rest": true}
+          {"group": 1, "value": "eighth", "tones": ["1,"]}
         ]
       }
     ]

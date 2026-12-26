@@ -12,6 +12,7 @@ const fingerNames = { p: 'Thumb', i: 'Index', m: 'Middle', a: 'Ring' }
 const displayName = (name) => name[0].toUpperCase() + name.slice(1)
 
 function stroke(event) {
+  if (event.tie === 'stop' || event.tie === 'continue') return 'Held'
   const action = event.stroke ? strokeText[event.stroke] + (event.mute || isUnpitched(event.technique) ? 'X' : '') : event.rest ? '–' : isUnpitched(event.technique) ? 'X' : '●'
   return (event.accent ? '>' : '') + action
 }
@@ -114,7 +115,7 @@ export function PlayingGuide({ score, position }) {
   const minBar = Math.max(strummer || picker ? 164 : 208, 54 + density * (strummer || picker ? 24 : 38))
   return (
     <div className={score.measures ? 'playing-guide playing-guide--written' : 'playing-guide'}>
-      {strummer && <p>↓ Down · ↑ Up · &gt; Accent · X Muted · ● Bass</p>}
+      {strummer && <p>↓ Down · ↑ Up · &gt; Accent · X Muted · ● Bass · Held continues the previous chord</p>}
       {picker && <p>{score.measures ? 'Fret and picking finger on each string. ' : ''}p Thumb · i Index · m Middle{score.instrument !== 'banjo' && ' · a Ring'}</p>}
       {techniques.length > 0 && <p>{techniques.map(technique => techniqueLabels[technique]).join(' · ')}</p>}
       <div className="playing-guide__scroll" ref={guide} tabIndex={0} aria-label="Playing guide, scroll across measures">
@@ -123,7 +124,7 @@ export function PlayingGuide({ score, position }) {
             const { degree, chord, onset, duration = bar } = measure
             const voicing = strummer && score.measures && strumShape(score.instrument, chord)
             const shape = measure.shape ?? (voicing ? { strings: voicing } : null)
-            const label = 'Measure ' + (i + 1)
+            const label = measure.implicit ? 'Pickup' : 'Measure ' + (i + 1)
             return (
             <section key={degree} className="playing-guide__bar"
               aria-label={label + (chord ? ', ' + pretty(chord) : '')}

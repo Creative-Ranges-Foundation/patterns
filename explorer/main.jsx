@@ -447,6 +447,7 @@ function App() {
                     .flatMap((e) => (e.pitches.length ? e.pitches.map((n) => pretty(n.name)) : ['–']))
                     .join(' ')
                   const groupName = result.score.groups?.find(group => group.group === g)?.label
+                  const pickup = result.score.measures?.some(measure => measure.implicit && measure.onset === events[0].onset)
                   const label = options.percussion ? 'Bar ' : options.sticking ? 'Figure ' : 'Group '
                   return (
                     <button
@@ -455,7 +456,7 @@ function App() {
                       onClick={() => player.play(g)}
                       title={'Play ' + label.toLowerCase() + g}
                     >
-                      <strong>{harmony ? pretty(harmony.symbol) : groupName ?? label + g}</strong>
+                      <strong>{pickup ? 'Pickup' : harmony ? pretty(harmony.symbol) : groupName ?? label + g}</strong>
                       <span>{notes}</span>
                     </button>
                   )

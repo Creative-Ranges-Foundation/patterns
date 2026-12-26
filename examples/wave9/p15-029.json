@@ -40,15 +40,6 @@
           {"group": 3, "value": "half", "tones": ["3,", "5,", "7,", "2"]},
           {"group": 3, "value": "half", "tones": ["3,", "5,", "7,", "1"]}
         ]
-      },
-      {
-        "name": "left",
-        "clef": "F",
-        "steps": [
-          {"group": 1, "value": "whole", "rest": true},
-          {"group": 2, "value": "whole", "rest": true},
-          {"group": 3, "value": "whole", "rest": true}
-        ]
       }
     ]
   },

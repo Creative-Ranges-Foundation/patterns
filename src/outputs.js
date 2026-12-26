@@ -47,7 +47,7 @@ function noteXML(pitch, index, event, type, phase, layout) {
   const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
   const sound = pitch
     ? `<pitch><step>${pitch.step}</step>${alter}<octave>${pitch.octave}</octave></pitch>`
-    : isUnpitched(technique) ? `<unpitched><display-step>${layout.clef === 'F' ? 'D' : 'B'}</display-step><display-octave>${layout.clef === 'F' ? 3 : 4}</display-octave></unpitched>` : '<rest/>'
+    : isUnpitched(technique) ? `<unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched>` : '<rest/>'
   if (value) {
     const triple = value.includes('triplet') || value.startsWith('swing')
     const name =
@@ -59,7 +59,7 @@ function noteXML(pitch, index, event, type, phase, layout) {
       (!index && (accent || articulation)
         ? '<articulations>' + (accent ? '<accent/>' : '') + (articulation ? `<${articulation}/>` : '') + '</articulations>' : '') +
       (!index && slur ? slur.split('-').map(type => `<slur type="${type}"/>`).join('') : '') +
-      technicalXML(pitch, index, event)
+      technicalXML(pitch, index, event, layout)
     return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tags('tie')}${layout ? `<voice>${layout.voice}</voice>` : ''}<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}${ratio || triple ? `<time-modification><actual-notes>${ratio?.[0] ?? 3}</actual-notes><normal-notes>${ratio?.[1] ?? 2}</normal-notes></time-modification>` : ''}${layout?.stem && pitch ? `<stem>${layout.stem}</stem>` : ''}${event.mute || isUnpitched(technique) ? '<notehead>x</notehead>' : technique === 'harmonic' ? '<notehead>diamond</notehead>' : ''}${layout?.staff ? `<staff>${layout.staff}</staff>` : ''}${index ? '' : beamXML(layout?.beams)}${marks ? `<notations>${marks}</notations>` : ''}</note>`
   }
   let timing = ''
@@ -113,10 +113,11 @@ function lineXML(score) {
 }
 
 
-function technicalXML(pitch, index, { stroke, technique }) {
+function technicalXML(pitch, index, { stroke, technique }, layout) {
   if (!stroke && (!pitch || (!pitch.string && pitch.finger == null))) return ''
   const bow = !index && stroke ? (stroke === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
-  const finger = pitch?.finger != null ? `<fingering>${pitch.finger}</fingering>` : ''
+  const finger = pitch?.finger != null && !(layout.brush && index)
+    ? `<fingering${layout.stem === 'down' && pitch.finger === 'p' ? ' placement="below"' : ''}>${pitch.finger}</fingering>` : ''
   const harmonic = technique === 'harmonic' ? '<harmonic><natural/><sounding-pitch/></harmonic>' : ''
   return `<technical>${bow}${harmonic}${finger}${pitch?.string ? `<string>${pitch.string}</string><fret>${pitch.fret}</fret>` : ''}</technical>`
 }
@@ -135,7 +136,7 @@ export function beamGroups(events, [beats, unit], score = {}, measure) {
       return { '32nd': 3, '16th': 2, eighth: 1,
         'dotted-eighth': 1 }[e.value] ?? 0
     }
-    if (!e?.pitches.length && !e?.hand) return 0
+    if (!e?.pitches.length && !e?.hand && !isUnpitched(e?.technique)) return 0
     if (score.measures)
       return { '32nd': 3, '16th': 2, eighth: 1 }[e.value.replace(/^dotted-/, '').replace(/-triplet$/, '')] ?? 0
     if (!e.hand)
@@ -293,7 +294,7 @@ function partsXML(score) {
   const separate = grandStaff || Boolean(measures && parts.length > 1 && !guitarVoices)
   const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name))
     : measures ? parts : [...parts].reverse() // The upper voice comes first so its rests sit above the thumb.
-  const octaveClef = !piano && (!measures || instrument === 'guitar')
+  const octaveClef = instrument === 'guitar' || instrument === 'bass' || score.patternId === 'P09-014'
   const clefs = (separate ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
     `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${octaveClef ? '<clef-octave-change>-1</clef-octave-change>' : ''}</clef>`,
   ).join('')
@@ -327,9 +328,9 @@ function partsXML(score) {
         if (event.text) lines.push(`      <direction placement="above"><direction-type><words>${escape(event.text)}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
         const mark = techniqueMarks[event.technique]
         if (mark && (k === 0 || measure[k - 1].technique !== event.technique))
-          lines.push(`      <direction placement="above"><direction-type><words>${mark}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
+          lines.push(`      <direction placement="above"><direction-type><words${/^(slap|pop)$/.test(event.technique) ? ' default-y="36"' : ''}>${mark}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
         const notes = event.pitches.length ? event.pitches : [null]
-        notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null, { ...layout, beams: beams[k] })))
+        notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null, { ...layout, beams: beams[k], brush: instrument === 'banjo' && event.stroke === 'D' })))
       }
     }
     lines.push('    </measure>')

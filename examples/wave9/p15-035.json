@@ -62,18 +62,6 @@
           {"group": 5, "value": "whole", "tones": ["7,", "3", "4", "6"]},
           {"group": 6, "value": "whole", "tones": ["7,", "2", "3", "5"]}
         ]
-      },
-      {
-        "name": "left",
-        "clef": "F",
-        "steps": [
-          {"group": 1, "value": "whole", "rest": true},
-          {"group": 2, "value": "whole", "rest": true},
-          {"group": 3, "value": "whole", "rest": true},
-          {"group": 4, "value": "whole", "rest": true},
-          {"group": 5, "value": "whole", "rest": true},
-          {"group": 6, "value": "whole", "rest": true}
-        ]
       }
     ]
   },

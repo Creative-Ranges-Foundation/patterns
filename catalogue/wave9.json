@@ -2774,7 +2774,7 @@
     "level": "Advanced",
     "prerequisite": "Release the hand after each broken triad",
     "objective": "Move three octaves in an even arpeggio.",
-    "instruction": "Play three notes per hand going up, then turn after high C. Move the free hand over the playing hand early enough to stay in time.",
+    "instruction": "Play three notes per hand on the way up. In bar two, play G with the left hand, descend from high C with the right, then take C–G–E–C with the left.",
     "instruments": [
       "piano"
     ],
@@ -2802,7 +2802,7 @@
               "6:-",
               "6:-",
               "6:-",
-              "6:C4"
+              "6:-"
             ]
           ]
         },
@@ -2824,10 +2824,10 @@
               "6:-",
               "6:-",
               "6:-",
+              "6:C4",
               "6:G3",
               "6:E3",
-              "6:C3",
-              "6:-"
+              "6:C3"
             ]
           ]
         }
@@ -3100,20 +3100,6 @@
             [
               "24:E3+G3+B3+D4",
               "24:E3+G3+B3+C4"
-            ]
-          ]
-        },
-        {
-          "name": "left",
-          "bars": [
-            [
-              "48:-"
-            ],
-            [
-              "48:-"
-            ],
-            [
-              "48:-"
             ]
           ]
         }
@@ -3419,29 +3405,6 @@
               "48:B3+D4+E4+G4"
             ]
           ]
-        },
-        {
-          "name": "left",
-          "bars": [
-            [
-              "48:-"
-            ],
-            [
-              "48:-"
-            ],
-            [
-              "48:-"
-            ],
-            [
-              "48:-"
-            ],
-            [
-              "48:-"
-            ],
-            [
-              "48:-"
-            ]
-          ]
         }
       ],
       "chords": [
@@ -3614,7 +3577,7 @@
     "level": "Intermediate",
     "prerequisite": "Read half-beat rests",
     "objective": "Place short chords on subdivisions against a steady bass.",
-    "instruction": "Count two twice before playing. The upper chords answer on the and of one and the and of three. Release them immediately.",
+    "instruction": "Count a full bar first. Play the upper chords on the and of one and the and of three. Release them immediately.",
     "instruments": [
       "piano"
     ],
