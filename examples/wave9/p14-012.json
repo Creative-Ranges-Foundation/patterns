@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-012",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["9"]},
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["11"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["13"]},
+          {"group": 1, "value": "quarter", "tones": ["7"]},
+          {"group": 1, "value": "quarter", "tones": ["8"]},
+          {"group": 1, "value": "half", "tones": ["1"]},
+          {"group": 1, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E496",
+    "title": "Octave-displaced scale",
+    "bpm": 68,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}

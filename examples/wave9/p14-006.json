@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-006",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["8"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "tones": ["4,"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "tones": ["4,"]},
+          {"group": 3, "value": "quarter", "tones": ["5,"]},
+          {"group": 3, "value": "quarter", "tones": ["5"]},
+          {"group": 3, "value": "quarter", "tones": ["2"]},
+          {"group": 3, "value": "quarter", "tones": ["5,"]},
+          {"group": 4, "value": "quarter", "tones": ["1"]},
+          {"group": 4, "value": "quarter", "tones": ["8"]},
+          {"group": 4, "value": "quarter", "tones": ["5"]},
+          {"group": 4, "value": "quarter", "tones": ["1"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E491",
+    "title": "Root, octave and fifth",
+    "bpm": 68,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}

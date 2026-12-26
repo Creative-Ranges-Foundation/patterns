@@ -1,0 +1,907 @@
+[
+  {
+    "id": "P14-002",
+    "slug": "p14-002",
+    "example": "wave9/p14-002",
+    "name": "Repeated root quarters",
+    "aliases": [
+      "P14-002"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find C, F and G in bass register",
+    "objective": "Hold a steady pulse through three root changes.",
+    "instruction": "Give all four notes in each bar the same length and volume. Move on beat one.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:C2",
+              "12:C2",
+              "12:C2"
+            ],
+            [
+              "12:F2",
+              "12:F2",
+              "12:F2",
+              "12:F2"
+            ],
+            [
+              "12:G2",
+              "12:G2",
+              "12:G2",
+              "12:G2"
+            ],
+            [
+              "12:C2",
+              "12:C2",
+              "12:C2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-006",
+    "slug": "p14-006",
+    "example": "wave9/p14-006",
+    "name": "Root, octave and fifth",
+    "aliases": [
+      "P14-006"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Octave and fifth shapes",
+    "objective": "Hear two instances of the root around the fifth.",
+    "instruction": "Play low C, high C, G and low C. Keep that order when you move to F and G.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:C3",
+              "12:G2",
+              "12:C2"
+            ],
+            [
+              "12:F1",
+              "12:F2",
+              "12:C2",
+              "12:F1"
+            ],
+            [
+              "12:G1",
+              "12:G2",
+              "12:D2",
+              "12:G1"
+            ],
+            [
+              "12:C2",
+              "12:C3",
+              "12:G2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-008",
+    "slug": "p14-008",
+    "example": "wave9/p14-008",
+    "name": "Root, fifth, third, fifth",
+    "aliases": [
+      "P14-008"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Major triads",
+    "objective": "Put the chord quality into a four-note bass figure.",
+    "instruction": "Let the third on beat three be as clear as the root. Compare E over C with A over F.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "12:E2",
+              "12:G2"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "12:A2",
+              "12:C3"
+            ],
+            [
+              "12:G2",
+              "12:D3",
+              "12:B2",
+              "12:D3"
+            ],
+            [
+              "12:C2",
+              "12:G2",
+              "12:E2",
+              "12:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-009",
+    "slug": "p14-009",
+    "example": "wave9/p14-009",
+    "name": "Root and fifth in half notes",
+    "aliases": [
+      "P14-009"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count four quarter-note beats",
+    "objective": "Feel two bass attacks within each bar.",
+    "instruction": "Hold the root through beats one and two and the higher fifth through three and four.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "24:C2",
+              "24:G2"
+            ],
+            [
+              "24:F2",
+              "24:C3"
+            ],
+            [
+              "24:G2",
+              "24:D3"
+            ],
+            [
+              "24:C2",
+              "24:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-010",
+    "slug": "p14-010",
+    "example": "wave9/p14-010",
+    "name": "Alternating bass with lower fifth",
+    "aliases": [
+      "P14-010"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Locate the fifth beneath a root",
+    "objective": "Keep a four-beat pulse while alternating registers.",
+    "instruction": "Place the lower fifth on two and four. Make those notes a shade lighter than the roots.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G1",
+              "12:C2",
+              "12:G1"
+            ],
+            [
+              "12:F2",
+              "12:C2",
+              "12:F2",
+              "12:C2"
+            ],
+            [
+              "12:G2",
+              "12:D2",
+              "12:G2",
+              "12:D2"
+            ],
+            [
+              "12:C2",
+              "12:G1",
+              "12:C2",
+              "12:G1"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-011",
+    "slug": "p14-011",
+    "example": "wave9/p14-011",
+    "name": "Root and octave jumps",
+    "aliases": [
+      "P14-011"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the same pitch class an octave higher",
+    "objective": "Land octave leaps cleanly without changing the pulse.",
+    "instruction": "Release the low note as you jump to the high one. Compare the two octaves before changing roots.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:C3",
+              "12:C2",
+              "12:C3"
+            ],
+            [
+              "12:F1",
+              "12:F2",
+              "12:F1",
+              "12:F2"
+            ],
+            [
+              "12:G1",
+              "12:G2",
+              "12:G1",
+              "12:G2"
+            ],
+            [
+              "12:C2",
+              "12:C3",
+              "12:C2",
+              "12:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-012",
+    "slug": "p14-012",
+    "example": "wave9/p14-012",
+    "name": "Octave-displaced scale",
+    "aliases": [
+      "P14-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "C major in bass register",
+    "objective": "Follow a scale contour across two registers.",
+    "instruction": "Sing an even C-major scale first. Play D, F, A and B an octave above their neighbours.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:D3",
+              "12:E2",
+              "12:F3"
+            ],
+            [
+              "12:G2",
+              "12:A3",
+              "12:B2",
+              "12:C3"
+            ],
+            [
+              "24:C2",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-013",
+    "slug": "p14-013",
+    "example": "wave9/p14-013",
+    "name": "Walking quarters through ii–V–I",
+    "aliases": [
+      "P14-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play quarter notes through three chord changes",
+    "objective": "Join root downbeats with a continuous line.",
+    "instruction": "Walk through three notes on Dm7, then place A-flat right before G. Echo that pull with D-flat into C.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:D2",
+              "12:F2",
+              "12:G2",
+              "12:Ab2"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "12:C3",
+              "12:Db3"
+            ],
+            [
+              "12:C3",
+              "12:G2",
+              "12:E2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P14-017",
+    "slug": "p14-017",
+    "example": "wave9/p14-017",
+    "name": "Arpeggios in walking time",
+    "aliases": [
+      "P14-017"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Seventh-chord arpeggios",
+    "objective": "Keep straight quarter notes while spelling every chord from the root.",
+    "instruction": "Use root, third, fifth and seventh in that order. Listen for F at the end of G7 to release into C.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:D2",
+              "12:F2",
+              "12:A2",
+              "12:C3"
+            ],
+            [
+              "12:G1",
+              "12:B1",
+              "12:D2",
+              "12:F2"
+            ],
+            [
+              "12:C2",
+              "12:E2",
+              "12:G2",
+              "12:B2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P14-018",
+    "slug": "p14-018",
+    "example": "wave9/p14-018",
+    "name": "Scalar walking through ii–V–I",
+    "aliases": [
+      "P14-018"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "C major scale in two positions",
+    "objective": "Connect roots with scale steps inside each bar.",
+    "instruction": "Walk down from D until you reach A, then climb from G to C. Keep the turn at the next C in time.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:D2",
+              "12:C2",
+              "12:B1",
+              "12:A1"
+            ],
+            [
+              "12:G1",
+              "12:A1",
+              "12:B1",
+              "12:C2"
+            ],
+            [
+              "12:C2",
+              "12:D2",
+              "12:E2",
+              "12:F2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P14-020",
+    "slug": "p14-020",
+    "example": "wave9/p14-020",
+    "name": "Root, second, third and approach",
+    "aliases": [
+      "P14-020"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a major scale from C, F and G",
+    "objective": "Hear scale motion turn into a chromatic pickup.",
+    "instruction": "Play the first three scale degrees evenly. Let the fourth note become the lower neighbour of the next root.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:D2",
+              "12:E2",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:G2",
+              "12:A2",
+              "12:F#2"
+            ],
+            [
+              "12:G2",
+              "12:A2",
+              "12:B2",
+              "12:B2"
+            ],
+            [
+              "12:C3",
+              "12:D3",
+              "12:E3",
+              "12:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-021",
+    "slug": "p14-021",
+    "example": "wave9/p14-021",
+    "name": "Chord-tone walking with changing order",
+    "aliases": [
+      "P14-021"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the tones of Dm7, G7 and Cmaj7",
+    "objective": "Make each change clear with a different chord-tone path.",
+    "instruction": "Begin each bar on its root. Change the order after beat one and keep C into B and D into C audible.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:D2",
+              "12:A2",
+              "12:F2",
+              "12:C3"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "12:F2",
+              "12:D2"
+            ],
+            [
+              "12:C2",
+              "12:G2",
+              "12:B2",
+              "12:E2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P14-022",
+    "slug": "p14-022",
+    "example": "wave9/p14-022",
+    "name": "Semitone approach from below",
+    "aliases": [
+      "P14-022"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find semitones on the bass",
+    "objective": "Lead to the next root from one fret below.",
+    "instruction": "Play the chromatic pickup only on beat four. Aim E into F, F-sharp into G and B into C.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "12:C3",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "12:F2",
+              "12:F#2"
+            ],
+            [
+              "12:G2",
+              "12:D3",
+              "12:G2",
+              "12:B2"
+            ],
+            [
+              "12:C3",
+              "12:G2",
+              "12:E2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-023",
+    "slug": "p14-023",
+    "example": "wave9/p14-023",
+    "name": "Semitone approach from above",
+    "aliases": [
+      "P14-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find a lower neighbour and an upper neighbour",
+    "objective": "Hear a downward semitone resolve on the barline.",
+    "instruction": "Make the pickups G-flat, A-flat and D-flat lean down to the following root. Leave enough space to hear each arrival.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:E2",
+              "12:C2",
+              "12:Gb2"
+            ],
+            [
+              "12:F2",
+              "12:A2",
+              "12:F2",
+              "12:Ab2"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "12:G2",
+              "12:Db3"
+            ],
+            [
+              "12:C3",
+              "12:G2",
+              "12:E2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-024",
+    "slug": "p14-024",
+    "example": "wave9/p14-024",
+    "name": "Two chromatic steps into the root",
+    "aliases": [
+      "P14-024"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play consecutive semitones",
+    "objective": "Hear a two-note approach aimed at beat one.",
+    "instruction": "Use the last two beats to climb into F and G. Descend into C in the third bar.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "12:Eb2",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "12:F2",
+              "12:F#2"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "12:D3",
+              "12:Db3"
+            ],
+            [
+              "12:C3",
+              "12:G2",
+              "12:E2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-025",
+    "slug": "p14-025",
+    "example": "wave9/p14-025",
+    "name": "Diatonic approaches to roots",
+    "aliases": [
+      "P14-025"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Know the notes in C major",
+    "objective": "Use the key to link changes without leaving the scale.",
+    "instruction": "Step down from G to F, up from F to G and down from D to C on the next beat one.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:E2",
+              "12:G2",
+              "12:G2"
+            ],
+            [
+              "12:F2",
+              "12:A2",
+              "12:C3",
+              "12:F2"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "12:G2",
+              "12:D3"
+            ],
+            [
+              "12:C3",
+              "12:G2",
+              "12:E2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-026",
+    "slug": "p14-026",
+    "example": "wave9/p14-026",
+    "name": "Passing notes between bass roots",
+    "aliases": [
+      "P14-026"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play C, A, F and G in one position",
+    "objective": "Connect the roots of I–vi–IV–V with passing notes.",
+    "instruction": "Let B carry you from C to A and G carry you from A to F. Keep the walking notes below the roots in volume.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C3",
+              "12:G2",
+              "12:C3",
+              "12:B2"
+            ],
+            [
+              "12:A2",
+              "12:E2",
+              "12:A2",
+              "12:G2"
+            ],
+            [
+              "12:F2",
+              "12:A2",
+              "12:C3",
+              "12:F2"
+            ],
+            [
+              "12:G2",
+              "12:B2",
+              "12:D3",
+              "12:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  }
+]

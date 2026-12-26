@@ -430,31 +430,31 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | ID | Idea | Sketch | State |
 |---|---|---|---|
 | P14-001 | Roots |  | [example](examples/wave4/p14-001.json) |
-| P14-002 | Repeated roots |  | proposed |
+| P14-002 | Repeated roots |  | [example](examples/wave9/p14-002.json) |
 | P14-003 | Root fifth |  | [example](examples/wave4/p14-003.json) |
 | P14-004 | Root octave |  | [example](examples/wave4/p14-004.json) |
 | P14-005 | Root fifth octave |  | [example](examples/wave4/p14-005.json) |
-| P14-006 | Root octave fifth |  | proposed |
+| P14-006 | Root octave fifth |  | [example](examples/wave9/p14-006.json) |
 | P14-007 | Root third fifth |  | [example](examples/wave4/p14-007.json) |
-| P14-008 | Root fifth third fifth |  | proposed |
-| P14-009 | Alternating root fifth |  | proposed |
-| P14-010 | Alternating bass |  | proposed |
-| P14-011 | Octave jumps |  | proposed |
-| P14-012 | Octave displacement |  | proposed |
-| P14-013 | Walking quarters |  | proposed |
+| P14-008 | Root fifth third fifth |  | [example](examples/wave9/p14-008.json) |
+| P14-009 | Alternating root fifth |  | [example](examples/wave9/p14-009.json) |
+| P14-010 | Alternating bass |  | [example](examples/wave9/p14-010.json) |
+| P14-011 | Octave jumps |  | [example](examples/wave9/p14-011.json) |
+| P14-012 | Octave displacement |  | [example](examples/wave9/p14-012.json) |
+| P14-013 | Walking quarters |  | [example](examples/wave9/p14-013.json) |
 | P14-014 | Two feel |  | [example](examples/wave4/p14-014.json) |
 | P14-015 | Diatonic walking |  | [example](examples/wave4/p14-015.json) |
 | P14-016 | Chromatic walking |  | [example](examples/wave4/p14-016.json) |
-| P14-017 | Arpeggiated walking |  | proposed |
-| P14-018 | Scalar walking |  | proposed |
+| P14-017 | Arpeggiated walking |  | [example](examples/wave9/p14-017.json) |
+| P14-018 | Scalar walking |  | [example](examples/wave9/p14-018.json) |
 | P14-019 | Root third fifth approach |  | [example](examples/wave4/p14-019.json) |
-| P14-020 | Root second third approach |  | proposed |
-| P14-021 | Chord-tone walking |  | proposed |
-| P14-022 | Approach below |  | proposed |
-| P14-023 | Approach above |  | proposed |
-| P14-024 | Double chromatic approach |  | proposed |
-| P14-025 | Diatonic approach |  | proposed |
-| P14-026 | Passing bass |  | proposed |
+| P14-020 | Root second third approach |  | [example](examples/wave9/p14-020.json) |
+| P14-021 | Chord-tone walking |  | [example](examples/wave9/p14-021.json) |
+| P14-022 | Approach below |  | [example](examples/wave9/p14-022.json) |
+| P14-023 | Approach above |  | [example](examples/wave9/p14-023.json) |
+| P14-024 | Double chromatic approach |  | [example](examples/wave9/p14-024.json) |
+| P14-025 | Diatonic approach |  | [example](examples/wave9/p14-025.json) |
+| P14-026 | Passing bass |  | [example](examples/wave9/p14-026.json) |
 | P14-027 | Leading-tone connections |  | proposed |
 | P14-028 | Common tones |  | proposed |
 | P14-029 | Boogie |  | [example](examples/wave4/p14-029.json) |
@@ -1502,4 +1502,26 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P13-020 · Offbeat ostinato | [E487 · Offbeat ostinato](examples/wave8/p13-020.json) | Intermediate | Awaiting teacher |
 | P13-021 · Additive ostinato | [E488 · Additive ostinato](examples/wave8/p13-021.json) | Beginner | Awaiting teacher |
 | P13-022 · Evolving ostinato | [E489 · Evolving ostinato](examples/wave8/p13-022.json) | Beginner | Awaiting teacher |
+
+## Wave 9
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P14-002 · Repeated root quarters | [E490 · Repeated root quarters](examples/wave9/p14-002.json) | Beginner | Awaiting teacher |
+| P14-006 · Root, octave and fifth | [E491 · Root, octave and fifth](examples/wave9/p14-006.json) | Beginner | Awaiting teacher |
+| P14-008 · Root, fifth, third, fifth | [E492 · Root, fifth, third, fifth](examples/wave9/p14-008.json) | Beginner | Awaiting teacher |
+| P14-009 · Root and fifth in half notes | [E493 · Root and fifth in half notes](examples/wave9/p14-009.json) | Beginner | Awaiting teacher |
+| P14-010 · Alternating bass with lower fifth | [E494 · Alternating bass with lower fifth](examples/wave9/p14-010.json) | Beginner | Awaiting teacher |
+| P14-011 · Root and octave jumps | [E495 · Root and octave jumps](examples/wave9/p14-011.json) | Beginner | Awaiting teacher |
+| P14-012 · Octave-displaced scale | [E496 · Octave-displaced scale](examples/wave9/p14-012.json) | Intermediate | Awaiting teacher |
+| P14-013 · Walking quarters through ii–V–I | [E497 · Walking quarters through ii–V–I](examples/wave9/p14-013.json) | Intermediate | Awaiting teacher |
+| P14-017 · Arpeggios in walking time | [E498 · Arpeggios in walking time](examples/wave9/p14-017.json) | Intermediate | Awaiting teacher |
+| P14-018 · Scalar walking through ii–V–I | [E499 · Scalar walking through ii–V–I](examples/wave9/p14-018.json) | Intermediate | Awaiting teacher |
+| P14-020 · Root, second, third and approach | [E500 · Root, second, third and approach](examples/wave9/p14-020.json) | Intermediate | Awaiting teacher |
+| P14-021 · Chord-tone walking with changing order | [E501 · Chord-tone walking with changing order](examples/wave9/p14-021.json) | Intermediate | Awaiting teacher |
+| P14-022 · Semitone approach from below | [E502 · Semitone approach from below](examples/wave9/p14-022.json) | Intermediate | Awaiting teacher |
+| P14-023 · Semitone approach from above | [E503 · Semitone approach from above](examples/wave9/p14-023.json) | Intermediate | Awaiting teacher |
+| P14-024 · Two chromatic steps into the root | [E504 · Two chromatic steps into the root](examples/wave9/p14-024.json) | Intermediate | Awaiting teacher |
+| P14-025 · Diatonic approaches to roots | [E505 · Diatonic approaches to roots](examples/wave9/p14-025.json) | Intermediate | Awaiting teacher |
+| P14-026 · Passing notes between bass roots | [E506 · Passing notes between bass roots](examples/wave9/p14-026.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->
