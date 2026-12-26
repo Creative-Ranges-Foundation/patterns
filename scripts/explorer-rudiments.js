@@ -77,9 +77,11 @@ export async function checkRudiments(browser, url, width, range) {
         assert.ok(await p.locator('.sticking-guide__scroll').evaluate(el =>
           el.scrollWidth > el.clientWidth && getComputedStyle(el).overflowX === 'auto'))
 
-        if (screenshots && (reverse ? row.id === 'P23-036' : forwardShots.includes(row.id)))
+        if (screenshots && (reverse ? row.id === 'P23-036' : forwardShots.includes(row.id))) {
+          await p.locator('.score-loading-spinner').waitFor({ state: 'hidden' })
           await p.screenshot({ path: screenshots + '/' + row.id + (reverse ? '-reverse-' : '-forward-') + width + '.png',
             fullPage: true, scale: 'device' })
+        }
         if (reverse ? row.id === 'P23-036' : row.id === 'P23-007') {
           await button('Loop').click()
           await p.locator('.groups button').first().click()

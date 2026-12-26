@@ -234,8 +234,8 @@ function checkWave5(pack) {
       assert.deepEqual(notes.map(note => ({
         hand: note.match(/<fingering placement="below">([RL])<\/fingering>/)?.[1],
         duration: Number(note.match(/<duration>(\d+)<\/duration>/)?.[1] ?? 0),
-        grace: note.includes('<grace slash="yes"/>'),
-        accent: note.includes('<accent/>'),
+        grace: note.includes('<grace '),
+        accent: note.includes('<accent placement="above"/>'),
         rest: note.includes('<rest/>'),
       })), score.events.flatMap(event => [
         ...(event.graces ?? []).map(g => ({ hand: g.hand, duration: 0, grace: true, accent: false, rest: false })),
@@ -255,6 +255,20 @@ function checkWave5(pack) {
       assert.equal(count(svg, /class="note"/g), hands.length, row.id)
       assert.equal(count(svg, /class="notehead">\s*<use [^>]*scale\(0\.54, 0\.54\)"/g), graces, row.id)
       assert.equal(count(svg, /class="artic"/g), accents, row.id)
+      const drags = score.events.filter(e => e.graces?.length === 2).length
+      const smallBeam = /class="beam">\s*<polygon [^>]+\/>\s*<polygon [^>]+\/>\s*<g [^>]+class="note">\s*<g class="notehead">\s*<use [^>]*scale\(0\.54, 0\.54\)"/g
+      assert.equal(count(svg, smallBeam), drags, row.id + ' beamed drags')
+      assert.equal(count(svg, /class="flag">\s*<use [^>]*scale\(0\.54, 0\.54\)"/g),
+        graces - 2 * drags, row.id + ' separate flam flags')
+      for (const measure of svg.split('class="measure"').slice(1)) {
+        const headY = Number(measure.match(/class="notehead">\s*<use [^>]*translate\(\d+, (\d+)\)/)?.[1])
+        const accentYs = Array.from(measure.matchAll(/class="artic">\s*<use [^>]*translate\(\d+, (\d+)\)/g),
+          ([, y]) => Number(y))
+        assert.ok(accentYs.every(y => y < headY), row.id + ' accents above the staff')
+        const handYs = Array.from(measure.matchAll(/class="fing">\s*<text [^>]*y="(\d+)"/g), ([, y]) => Number(y))
+        assert.ok(!handYs.length || Math.max(...handYs) - Math.min(...handYs) <= 24, row.id + ' aligned hand letters')
+      }
+
       assert.equal(count(svg, /class="tupletBracket"/g), tuplets, row.id)
       assert.equal(count(svg, /<use xlink:href="#E22A-/g), buzzes, row.id)
       assert.doesNotMatch(svg, /-214748\d+|class="ledgerLines/, row.id)

@@ -134,7 +134,7 @@ function percussionNote(event, beams) {
   const { hand, duration, value, accent, buzz, tuplet } = event
   const name = value.replace('dotted-', '').replace('-triplet', '')
   const marks = (tuplet ? `<tuplet type="${tuplet}"${tuplet === 'start' ? ' bracket="yes"' : ''}/>` : '') +
-    (accent ? '<articulations><accent/></articulations>' : '') +
+    (accent ? '<articulations><accent placement="above"/></articulations>' : '') +
     (buzz ? '<ornaments><tremolo type="unmeasured">0</tremolo></ornaments>' : '') +
     (hand ? sticking(hand) : '')
   const type = `<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}`
@@ -166,8 +166,11 @@ function percussionXML(score) {
         `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
       )
     }
-    for (const grace of event.graces ?? [])
-      lines.push(`      <note><grace slash="yes"/>${snare}<type size="cue">eighth</type><stem>up</stem><notations>${sticking(grace.hand)}</notations></note>`)
+    for (const [i, grace] of (event.graces ?? []).entries()) {
+      const drag = event.graces.length === 2
+      const beams = drag ? beamXML(Array(2).fill(i ? 'end' : 'begin')) : ''
+      lines.push(`      <note><grace slash="${drag ? 'no' : 'yes'}"/>${snare}<type size="cue">${drag ? '16th' : 'eighth'}</type><stem>up</stem>${beams}<notations>${sticking(grace.hand)}</notations></note>`)
+    }
     lines.push('      ' + percussionNote(event, beams[i - first]))
     if ((event.onset + event.duration) % bar === 0) lines.push('    </measure>')
   }
