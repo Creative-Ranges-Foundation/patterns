@@ -1,10 +1,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { pilot, wave1, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9 } from '../catalogue/index.js'
+import { pilot, wave1, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave10 } from '../catalogue/index.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 const [group = 'pilot', destination] = process.argv.slice(2)
-const packs = { pilot, wave1, added: wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9 }
+const packs = { pilot, wave1, added: wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave10 }
 if (!Object.hasOwn(packs, group)) throw new Error('Unknown collection ' + group)
 const rows = packs[group]
 const dest = destination ?? join('out', group)
@@ -45,7 +45,8 @@ for (const row of rows) {
       : ['Expected pulses · ' + row.reference.notes.join(' ')]),
     '',
   )
-  for (const reverse of [false, true]) {
+  if (pattern.reverseReason) summary.push('Forward only · ' + pattern.reverseReason, '')
+  for (const reverse of pattern.reverseReason ? [false] : [false, true]) {
     const input = {
       version: 1,
       pattern,

@@ -154,9 +154,15 @@
             "articulation": {
               "enum": [
                 "staccato",
-                "tenuto"
+                "tenuto", "spiccato", "strong-accent"
               ]
             },
+            "left": { "$ref": "#/definitions/leftHand" },
+            "celloLeft": { "$ref": "#/definitions/leftHand" },
+            "link": { "enum": ["hammer", "pull", "tap", "slide"] },
+            "bend": { "$ref": "#/definitions/bend" },
+            "vibrato": { "type": "integer", "minimum": 1, "maximum": 32 },
+            "portion": { "enum": ["Whole bow", "Upper half", "Lower half", "Tip", "Frog", "Middle"] },
             "finger": {
               "type": "integer",
               "minimum": 0,
@@ -207,7 +213,7 @@
                 "pop",
                 "harmonic",
                 "staccato",
-                "let-ring"
+                "let-ring", "pizzicato", "arco", "portato", "sautille"
               ]
             },
             "stroke": {
@@ -334,9 +340,15 @@
             "articulation": {
               "enum": [
                 "staccato",
-                "tenuto"
+                "tenuto", "spiccato", "strong-accent"
               ]
             },
+            "left": { "$ref": "#/definitions/leftHand" },
+            "celloLeft": { "$ref": "#/definitions/leftHand" },
+            "link": { "enum": ["hammer", "pull", "tap", "slide"] },
+            "bend": { "$ref": "#/definitions/bend" },
+            "vibrato": { "type": "integer", "minimum": 1, "maximum": 32 },
+            "portion": { "enum": ["Whole bow", "Upper half", "Lower half", "Tip", "Frog", "Middle"] },
             "finger": {
               "type": "integer",
               "minimum": 0,
@@ -387,7 +399,7 @@
                 "pop",
                 "harmonic",
                 "staccato",
-                "let-ring"
+                "let-ring", "pizzicato", "arco", "portato", "sautille"
               ]
             },
             "stroke": {
@@ -557,6 +569,20 @@
         }
       ]
     },
+    "leftHand": {
+      "definitions": { "digit": { "enum": [0, 1, 2, 3, 4, "T"] } },
+      "oneOf": [
+        { "$ref": "#/definitions/leftHand/definitions/digit" },
+        { "type": "array", "minItems": 1, "maxItems": 8, "items": { "$ref": "#/definitions/leftHand/definitions/digit" } }
+      ]
+    },
+    "bend": {
+      "type": "object", "additionalProperties": false, "required": ["shape", "semitones"],
+      "properties": {
+        "shape": { "enum": ["cycle", "bend", "release", "pre-bend"] },
+        "semitones": { "enum": [1, 2] }
+      }
+    },
     "scoreRule": {
       "type": "object",
       "additionalProperties": false,
@@ -590,9 +616,12 @@
             "piano",
             "bass",
             "ukulele",
-            "banjo"
+            "banjo", "violin", "viola", "cello"
           ]
         },
+        "picking": { "enum": ["alternate", "inside", "outside", "economy", "hybrid", "bass-alternate", "bass-rake"] },
+        "reverseReason": { "type": "string", "minLength": 1 },
+        "celloOctave": { "const": true },
         "spelling": { "const": "simple" },
         "fretTonic": { "$ref": "#/definitions/scoreExercise/properties/tonic" },
         "range": {

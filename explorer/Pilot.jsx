@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react'
 import { BookOpen, ChevronRight, X } from 'lucide-react'
-import { pilot, catalogue, catalogueAliases, kit, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave1 } from '../catalogue/index.js'
+import { pilot, catalogue, catalogueAliases, kit, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave10, wave1 } from '../catalogue/index.js'
 import { preset, pretty } from './model.js'
 import './pilot.css'
 
@@ -22,6 +22,9 @@ export const categories = {
   P15: 'Keyboard',
   P16: 'Strumming',
   P17: 'Fingerpicking',
+  P18: 'Fretted technique',
+  fingers: 'Finger orders',
+  P21: 'Bowed strings',
   P22: 'Rhythm',
   P23: 'Rudiments',
 }
@@ -29,7 +32,9 @@ const examples = catalogue.map((row) => {
   const aliasNames = catalogueAliases.filter(alias => alias.target === row.id).flatMap(alias => [alias.id, alias.name])
   return { ...row, aliasNames }
 })
+const fingerOrders = wave10.filter(row => row.id.startsWith('P18-') && Number(row.id.slice(-3)) <= 24)
 const counts = Object.fromEntries(Object.keys(categories).map(id => [id, examples.filter(row => row.id.startsWith(id)).length]))
+counts.fingers = fingerOrders.length
 const chords = [...new Set(examples.flatMap((row) => row.contains))].sort()
 export function Pilot({ select }) {
   const dialog = useRef(null)
@@ -37,7 +42,7 @@ export function Pilot({ select }) {
   const [query, setQuery] = useState('')
   const [chord, setChord] = useState('')
   const [scope, setScope] = useState('contains')
-  const collection = { pilot, wave1, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, kit }[family]
+  const collection = { pilot, wave1, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave10, fingers: fingerOrders, kit }[family]
   const filtered = examples.filter(
     (row) =>
       (!family || (collection ? collection.some((p) => p.id === row.id)
@@ -73,6 +78,7 @@ export function Pilot({ select }) {
               <option value="wave7">Wave 7 · {wave7.length}</option>
               <option value="wave8">Wave 8 · {wave8.length}</option>
               <option value="wave9">Wave 9 · {wave9.length}</option>
+              <option value="wave10">Wave 10 · {wave10.length}</option>
               <option value="kit">Kit</option>
               <option value="pilot">Original pilot</option>
               {Object.entries(categories).map(([id, name]) => (

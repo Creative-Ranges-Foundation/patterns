@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 
 const cell = ({ duration, pitches, stroke, mute, accent, technique }) => {
   const names = pitches.map((n) =>
-    n.pitch + (n.string ? '@' + n.string + '/' + n.fret + (n.finger ? '/' + n.finger : '') : ''),
+    n.pitch + (n.string ? '@' + n.string + '/' + n.fret + (n.left != null ? '/' + n.left : n.finger ? '/' + n.finger : '') : ''),
   )
   return duration + ':' + (names.join('+') || '-') + (stroke ? ':' + stroke + (mute ? 'x' : '') : '') +
     (accent ? '>' : '') + (technique ? '~' + technique : '')

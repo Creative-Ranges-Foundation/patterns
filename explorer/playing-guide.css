@@ -105,3 +105,9 @@
 .chord-shape figcaption {
   margin-top: 0.25rem;
 }
+
+.playing-guide__step--action {
+  white-space: normal;
+  overflow-wrap: anywhere;
+  line-height: 1.1;
+}

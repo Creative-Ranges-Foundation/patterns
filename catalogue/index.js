@@ -7,12 +7,13 @@ import fourth from './wave4.json' with {type:'json'}
 import fifth from './wave5.json' with {type:'json'}
 import sixth from './wave6.json' with {type:'json'}
 import seventh from './wave7.json' with {type:'json'}
+import tenth from './wave10.json' with {type:'json'}
 import ninth from './wave9.json' with {type:'json'}
 import eighth from './wave8.json' with {type:'json'}
 import sixthAliases from './wave6-aliases.json' with {type:'json'}
 import seventhAliases from './wave7-aliases.json' with {type:'json'}
 export const catalogueAliases = [...sixthAliases,...seventhAliases]
-const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth,...seventh,...eighth,...ninth]
+const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth,...seventh,...eighth,...ninth,...tenth]
 import example0 from '../examples/triads.json' with {type:'json'}
 import example1 from '../examples/arpeggio.json' with {type:'json'}
 import example2 from '../examples/minor-arpeggio.json' with {type:'json'}
@@ -606,4 +607,5 @@ export const wave3 = catalogue.slice(0, 293 - sixth.length).filter(row=>row.id.s
 export const wave1 = catalogue.slice(0,293).filter(row=>/^P0[1-6]-/.test(row.id))
 export const wave7 = catalogue.slice(293, 407)
 export const wave8 = catalogue.slice(407, 482)
-export const wave9 = catalogue.slice(482)
+export const wave9 = catalogue.slice(482, 579)
+export const wave10 = catalogue.slice(579)

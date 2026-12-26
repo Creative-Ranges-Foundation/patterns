@@ -427,7 +427,8 @@ function App() {
                   className="loop flip"
                   aria-label="Reverse passage"
                   aria-pressed={s.reverse}
-                  title={s.reverse ? 'Restore forward order' : 'Reverse passage'}
+                  disabled={Boolean(options.reverseReason)}
+                  title={options.reverseReason ?? (s.reverse ? 'Restore forward order' : 'Reverse passage')}
                   onClick={() => change({ reverse: !s.reverse })}
                 >
                   <FlipHorizontal2 size={19} /> <span>Reverse</span>
@@ -436,6 +437,7 @@ function App() {
                   <Repeat2 size={19} /> Loop
                 </button>
               </div>
+              {options.reverseReason && <p className="reverse-reason">{options.reverseReason}</p>}
               <div className="groups">
                 {groups.map((g) => {
                   const events = result.score.events.filter((e) => e.group === g)

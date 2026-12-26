@@ -1,3 +1,5 @@
+import { bowed } from '../src/technique.js'
+import { stringPart } from './string-audio.js'
 import { isUnpitched } from '../src/fretted.js'
 import { percussionBuffer, playPercussion } from './percussion.js'
 import { tickAtTime, timeAtTick, ticksPerQuarter } from '../src/timing.js'
@@ -100,11 +102,13 @@ export function usePlayback(score) {
         return Math.min(length, Math.max(0, now - percussionStart))
       }
       run.seconds = () => offsetTime + elapsed(ctx.currentTime)
-      function sound(voice, peak, when, pulse, attack, pan, sustain = false) {
+      function sound(voice, peak, when, pulse, attack, pan, sustain = false, arco = false) {
         const amp = ctx.createGain()
         amp.gain.setValueAtTime(0, when)
         amp.gain.linearRampToValueAtTime(peak, when + attack)
-        if (sustain && pulse > 0.25) {
+        if (arco) {
+          amp.gain.setValueAtTime(peak, when + pulse * 0.84)
+        } else if (sustain && pulse > 0.25) {
           amp.gain.exponentialRampToValueAtTime(peak * 0.24, when + 0.18)
           amp.gain.setValueAtTime(peak * 0.24, when + pulse * 0.98 - 0.06)
         }
@@ -157,6 +161,12 @@ export function usePlayback(score) {
             if (cue.hand) playSnare(ctx, snare.current, cue, sound)
           previousStroke = batch.findLast(cue => cue.hand)?.when ?? previousStroke
           cues.push(...batch)
+          next += length
+          return
+        }
+        if (score.patternId.startsWith('P18-') || Object.hasOwn(bowed, score.instrument)) {
+          for (const line of parts) stringPart(ctx, line, score.instrument, sound,
+            event => next + (event.onset - offset) * seconds, seconds)
           next += length
           return
         }

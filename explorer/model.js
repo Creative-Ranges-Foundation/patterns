@@ -1,6 +1,7 @@
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 import { catalogue, catalogueAliases, wave6 } from '../catalogue/index.js'
+import { bowed, bowedVariant } from '../src/technique.js'
 import { strumVariant } from '../src/strum-shapes.js'
 import { transposeProgression } from '../src/parts.js'
 import { staticTilePreview } from '../src/outputs.js'
@@ -93,10 +94,11 @@ export function choices(s) {
     return { sticking: true, percussion: rule.operation === 'voices', stack: false, scale: {}, quality: {}, rhythm: {} }
   if (rule?.operation === 'score') {
     const row = entries[s.pattern]
-    const instruments = rule.id.startsWith('P16-') && row.instruments.includes('ukulele')
+    const isBowed = Object.hasOwn(bowed, rule.instrument)
+    const instruments = isBowed ? { violin: 'Violin', viola: 'Viola', cello: 'Cello' } : rule.id.startsWith('P16-') && row.instruments.includes('ukulele')
       ? { guitar: 'Guitar', ukulele: 'Ukulele' } : null
-    const fixedKey = row.example.startsWith('wave9/') && Boolean(rule.fretTonic || instruments)
-    return { pitchedScore: true, instruments, fixedKey, stack: false, scale: {}, quality: {}, rhythm: {} }
+    const fixedKey = isBowed || row.example.startsWith('wave10/') || row.example.startsWith('wave9/') && Boolean(rule.fretTonic || instruments)
+    return { pitchedScore: true, instruments, fixedKey, reverseReason: rule.reverseReason, stack: false, scale: {}, quality: {}, rhythm: {} }
   }
   if (rule?.operation === 'parts')
     return { progression: true, stack: false, scale: {}, quality: {}, rhythm: {} }
@@ -165,6 +167,7 @@ export function normalize(input) {
   const quality = entries[s.pattern].document.pattern.quality
   if (quality && quality !== 'any') s.chord = quality
   const allowed = choices(s)
+  if (allowed.reverseReason) s.reverse = false
   if (allowed.instruments)
     s.instrument = Object.hasOwn(allowed.instruments, input.instrument) ? input.instrument
       : entries[s.pattern].document.pattern.instrument
@@ -206,9 +209,11 @@ export function keysFor(s) {
 export function build(s) {
   const { chord, pulse, progression, sticking, pitchedScore } = choices(s)
   const document = entries[s.pattern].document
-  const source = s.instrument ? strumVariant(document, s.instrument) : document
+  const source = !s.instrument ? document : Object.hasOwn(bowed, s.instrument)
+    ? bowedVariant(document, s.instrument) : strumVariant(document, s.instrument)
   if (pitchedScore) {
-    const tonic = s.key + source.exercise.tonic.at(-1)
+    const tonic = Object.hasOwn(bowed, source.pattern.instrument) ? source.exercise.tonic
+      : s.key + source.exercise.tonic.at(-1)
     const title = source.exercise.title + (tonic === source.exercise.tonic ? '' : ' · ' + pretty(s.key)) +
       (s.reverse ? ' · Reverse' : '')
     return prepare({ ...source, exercise: { ...source.exercise, tonic, title, bpm: s.tempo,

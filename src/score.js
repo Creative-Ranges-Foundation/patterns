@@ -2,9 +2,10 @@ import { degreeOffset, harmony, keyFifths, letters, note, parsePitch, transpose 
 import { mergeParts, mirror } from './parts.js'
 import { barTicks, noteTicks, ticksPerQuarter } from './timing.js'
 
+import { bowed, performGestures, reverseGestures } from './technique.js'
 import { isUnpitched, tunings } from './fretted.js'
 
-const ranges = { bass: [28, 67], piano: [21, 108], guitar: [40, 88], ukulele: [60, 88], banjo: [50, 86] }
+const ranges = { bass: [28, 67], piano: [21, 108], guitar: [40, 88], ukulele: [60, 88], banjo: [50, 86], violin: [55, 100], viola: [48, 93], cello: [36, 81] }
 const openPitch = (tuning, string) => {
   if (!tuning?.[string - 1]) throw new Error('String is outside the instrument tuning')
   return tuning[string - 1]
@@ -126,17 +127,20 @@ function pitchesFor(step, root, source, tuning) {
     const string = at(step.string, i)
     const fret = at(step.fret, i)
     const finger = step.fingers?.[i] ?? step.finger
+    const left = at(step.left, i)
+    if (left != null && (string == null || (left === 0) !== (fret === 0) || left === 'T' && tuning !== bowed.cello))
+      throw new Error('Left-hand fingering must match a stopped or open string')
     if (string == null) return { ...pitch, ...(finger != null && { finger }) }
     const open = openPitch(tuning, string)
     if (step.technique === 'harmonic' && fret !== 12) throw new Error('Natural harmonic requires fret 12')
     if (source.midi + distance !== open + fret) throw new Error('Fret does not sound the written reference tone')
-    return { ...pitch, string, fret: pitch.midi - open, ...(finger != null && { finger }) }
+    return { ...pitch, string, fret: pitch.midi - open, ...(left != null && { left }), ...(finger != null && { finger }) }
   })
   if (!step.stroke && new Set(pitches.map(pitch => pitch.midi)).size !== pitches.length) throw new Error('Duplicate pitches in score step')
   if (pitches.some(pitch => pitch.fret < 0 || pitch.fret > 24)) throw new RangeError('Score is outside the fretted position')
   const strings = pitches.filter(pitch => pitch.string).map(pitch => pitch.string)
   if (new Set(strings).size !== strings.length) throw new Error('A step cannot play the same string twice')
-  if (step.technique && step.technique !== 'staccato' || step.stroke || step.fingers) {
+  if (step.technique && step.technique !== 'staccato' || step.stroke || step.fingers || step.left != null && !Object.values(bowed).includes(tuning)) {
     const frets = pitches.map(pitch => pitch.fret).filter(fret => fret > 0)
     if (frets.length) {
       const lowest = Math.min(...frets)
@@ -153,7 +157,7 @@ function lineEvents(line, timing, root, source, simple, tuning) {
   const events = line.flatMap(({ steps, ratio }, id) => steps.map((step, i) => {
     const written = pitchesFor(step, root, source, tuning)
     const pitches = simple ? simpleStack(written) : written
-    const { value, group, rest, accent, tie, articulation, text, technique, stroke } = step
+    const { value, group, rest, accent, tie, articulation, text, technique, stroke, link, bend, vibrato, portion } = step
     const duration = durationOf(step, timing, ratio)
     const identity = pitches.map(p => tuning && p.string ? p.pitch + '@' + p.string : p.pitch).join()
     if (tie && !identity) throw new Error('Only pitched events may be tied')
@@ -167,6 +171,8 @@ function lineEvents(line, timing, root, source, simple, tuning) {
       ...(rest && { rest }), ...(accent && { accent }), ...(step.slur && { slur: step.slur }),
       ...(articulation && { articulation }), ...(text && { text }),
       ...(technique && { technique }), ...(stroke && { stroke }),
+      ...(link && { link }), ...(bend && { bend: { ...bend, targetMidi: pitches[0].midi + bend.semitones } }),
+      ...(vibrato && { vibrato }), ...(portion && { portion }),
       ...(continuation || tie ? { tie: continuation ? tie ? 'continue' : 'stop' : 'start' } : {}),
       ...(ratio && { ratio, tupletId: id }),
       ...(steps.length > 1 && (i === 0 || i === steps.length - 1) &&
@@ -206,7 +212,9 @@ function boundaries(events, groups) {
 export function generateScore(pattern, exercise) {
   const source = parsePitch(pattern.fretTonic ?? exercise.tonic)
   const tonic = tonicFor(exercise.tonic, pattern.mode)
-  const tuning = tunings[pattern.instrument]
+  const tuning = tunings[pattern.instrument] ?? bowed[pattern.instrument]
+  const techniques = pattern.picking || pattern.fretTonic && (Object.hasOwn(bowed, pattern.instrument) || pattern.id.startsWith('P18-'))
+  if (exercise.reverse && pattern.reverseReason) throw new Error(pattern.reverseReason)
   const root = register(tonic, pattern, tuning)
   const pickup = exercise.pickup ?? []
   const lines = pattern.parts.map(part => cells(part.steps))
@@ -259,8 +267,13 @@ export function generateScore(pattern, exercise) {
     groups = groups.toReversed().map(group => ({ ...group, onset: total - end(group) }))
     measures.reverse()
     for (const measure of measures) measure.onset = total - end(measure)
-    for (const part of parts) part.events = reverseLine(part.events, total)
+    for (const part of parts) {
+      const original = part.events
+      part.events = reverseLine(original, total)
+      if (techniques) reverseGestures(part.events, original)
+    }
   }
+  if (techniques) for (const part of parts) performGestures(part.events, pattern)
   return { patternId: pattern.id, exercise: { ...exercise }, ...timing, ticksPerQuarter: ticksPerQuarter(timing),
     bar, mode: pattern.mode, measures, groups, fifths: keyFifths(tonic, pattern.mode), root,
     instrument: pattern.instrument ?? 'pitched', parts, events: mergeParts(parts, groups, total),

@@ -1,3 +1,4 @@
+import { bowed, gestureLabels } from './technique.js'
 import { isUnpitched, techniqueMarks } from './fretted.js'
 import { writeAccidentals } from './accidentals.js'
 import { percussionVoices } from './voices.js'
@@ -41,7 +42,7 @@ function harmonyXML({ root, kind, bass }) {
 
 function noteXML(pitch, index, event, type, phase, layout) {
   const { duration, value, tie, accent, tuplet, ratio, slur, technique } = event
-  const articulation = technique === 'staccato' ? technique : event.articulation
+  const articulation = ['staccato', 'spiccato'].includes(technique) ? 'staccato' : event.articulation === 'spiccato' ? 'staccato' : event.articulation
   const ties = tie === 'continue' ? ['stop', 'start'] : tie ? [tie] : []
   const tags = tag => ties.map(type => `<${tag} type="${type}"/>`).join('')
   const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
@@ -59,7 +60,8 @@ function noteXML(pitch, index, event, type, phase, layout) {
       (!index && (accent || articulation)
         ? '<articulations>' + (accent ? '<accent/>' : '') + (articulation ? `<${articulation}/>` : '') + '</articulations>' : '') +
       (!index && slur ? slur.split('-').map(type => `<slur type="${type}"/>`).join('') : '') +
-      technicalXML(pitch, index, event, layout)
+      technicalXML(pitch, index, event, layout) +
+      (!index ? layout.gesture ?? '' : '')
     return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tags('tie')}${layout ? `<voice>${layout.voice}</voice>` : ''}<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}${ratio || triple ? `<time-modification><actual-notes>${ratio?.[0] ?? 3}</actual-notes><normal-notes>${ratio?.[1] ?? 2}</normal-notes></time-modification>` : ''}${layout?.stem && pitch ? `<stem>${layout.stem}</stem>` : ''}${event.mute || isUnpitched(technique) ? '<notehead>x</notehead>' : technique === 'harmonic' ? '<notehead>diamond</notehead>' : ''}${layout?.staff ? `<staff>${layout.staff}</staff>` : ''}${index ? '' : beamXML(layout?.beams)}${marks ? `<notations>${marks}</notations>` : ''}</note>`
   }
   let timing = ''
@@ -113,13 +115,15 @@ function lineXML(score) {
 }
 
 
-function technicalXML(pitch, index, { stroke, technique }, layout) {
-  if (!stroke && (!pitch || (!pitch.string && pitch.finger == null))) return ''
-  const bow = !index && stroke ? (stroke === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
+function technicalXML(pitch, index, { stroke, pick, bow: direction, technique }, layout) {
+  if (!stroke && !pick && !direction && (!pitch || (!pitch.string && pitch.finger == null))) return ''
+  const bow = !index && (direction || stroke) ? ((direction ?? stroke) === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
+  const left = pitch?.left != null ? `<fingering${layout.bowed ? ' placement="below"' : ''}>${pitch.left}</fingering>` : ''
+  const picking = pick && !index ? (pick === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
   const finger = pitch?.finger != null && !(layout.brush && index)
     ? `<fingering${layout.stem === 'down' && pitch.finger === 'p' ? ' placement="below"' : ''}>${pitch.finger}</fingering>` : ''
   const harmonic = technique === 'harmonic' ? '<harmonic><natural/><sounding-pitch/></harmonic>' : ''
-  return `<technical>${bow}${harmonic}${finger}${pitch?.string ? `<string>${pitch.string}</string><fret>${pitch.fret}</fret>` : ''}</technical>`
+  return `<technical>${bow}${picking}${harmonic}${left}${finger}${pitch?.string && !layout.bowed ? `<string>${pitch.string}</string><fret>${pitch.fret}</fret>` : ''}</technical>`
 }
 
 const beamXML = (beams = []) =>
@@ -288,6 +292,7 @@ function partsXML(score) {
   const { exercise, parts, instrument, events, occurrences, bar, fifths, measures, groups } = score
   const { title, bpm, meter: [beats, unit] } = exercise
   const piano = instrument === 'piano'
+  const bowedPart = Object.hasOwn(bowed, instrument)
   const grandStaff = !measures && piano && parts.length === 2
   const guitarVoices = measures && instrument === 'guitar' && parts.length === 2 &&
     parts.some(part => part.name === 'thumb') && parts.some(part => part.name === 'treble')
@@ -298,7 +303,7 @@ function partsXML(score) {
   const clefs = (separate ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
     `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${octaveClef ? '<clef-octave-change>-1</clef-octave-change>' : ''}</clef>`,
   ).join('')
-  const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar', ukulele: 'Ukulele', banjo: 'Banjo' }[instrument] ?? 'Study'
+  const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar', ukulele: 'Ukulele', banjo: 'Banjo', violin: 'Violin', viola: 'Viola', cello: 'Cello' }[instrument] ?? 'Study'
   const lines = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<score-partwise version="4.0">',
@@ -315,7 +320,7 @@ function partsXML(score) {
     if (!measures) lines.push('      ' + harmonyXML(events.find((event) => event.onset === onset).harmony))
     for (const [j, part] of voices.entries()) {
       if (j) lines.push(`      <backup><duration>${duration}</duration></backup>`)
-      const layout = { clef: part.clef, voice: grandStaff ? 1 : j + 1, staff: separate ? j + 1 : undefined,
+      const layout = { bowed: bowedPart, voice: grandStaff ? 1 : j + 1, staff: separate ? j + 1 : undefined,
         stem: guitarVoices ? (part.name === 'thumb' ? 'down' : 'up')
           : !measures && instrument === 'guitar' && voices.length === 2 ? (j ? 'down' : 'up') : undefined }
       const measure = measures
@@ -329,8 +334,21 @@ function partsXML(score) {
         const mark = techniqueMarks[event.technique]
         if (mark && (k === 0 || measure[k - 1].technique !== event.technique))
           lines.push(`      <direction placement="above"><direction-type><words${/^(slap|pop)$/.test(event.technique) ? ' default-y="36"' : ''}>${mark}</words></direction-type>${separate ? `<staff>${j + 1}</staff>` : ''}</direction>`)
+        const wide = bowedPart || score.patternId.startsWith('P18-')
+        const following = part.events[part.events.indexOf(event) + 1]
+        const gesture = (event.link === 'slide' ? '<glissando type="stop"/>' : '') +
+          (following?.link === 'slide' ? '<glissando type="start"/>' : '') +
+          (event.link && event.link !== 'slide' && (!following?.link || following.link === 'slide') ? '<slur type="stop"/>' : '') +
+          ((!event.link || event.link === 'slide') && following?.link && following.link !== 'slide' ? '<slur type="start"/>' : '')
+        if (wide) {
+          const labels = gestureLabels({ ...event, pick: undefined, bow: undefined, sameBow: false, articulation: undefined, text: undefined })
+            .filter(label => !['portato', 'sautillé'].includes(label) || (!k || measure[k - 1].technique !== event.technique))
+            .filter(label => label !== 'pizz.' && label !== 'arco' || part.events[part.events.indexOf(event) - 1]?.technique !== event.technique)
+          if (labels.length) lines.push(`      <direction placement="above"><direction-type><words>${escape(labels.join(' · '))}</words></direction-type></direction>`)
+        }
         const notes = event.pitches.length ? event.pitches : [null]
-        notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null, { ...layout, beams: beams[k], brush: instrument === 'banjo' && event.stroke === 'D' })))
+        notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null,
+          { ...layout, gesture, beams: beams[k], brush: instrument === 'banjo' && event.stroke === 'D' })))
       }
     }
     lines.push('    </measure>')
@@ -360,6 +378,7 @@ function tileDocument(score, visualOnly) {
   if (instrument === 'percussion') throw new UnsupportedTilesError('Tiles cannot show unpitched percussion voices')
   if (instrument === 'snare') throw new UnsupportedTilesError('Tiles cannot show unpitched percussion sticking')
   if (parts) {
+    if (Object.hasOwn(bowed, instrument) || score.patternId.startsWith('P18-')) throw new UnsupportedTilesError('Tiles cannot show these playing techniques')
     if (instrument === 'guitar') throw new UnsupportedTilesError('Tiles cannot show guitar technique')
     if (['ukulele', 'banjo'].includes(instrument) || parts.some(part => part.events.some(event => event.technique)))
       throw new UnsupportedTilesError('Tiles cannot show fretted technique')
