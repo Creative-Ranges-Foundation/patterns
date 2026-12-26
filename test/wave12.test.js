@@ -85,6 +85,8 @@ test('recognition answers follow from pitches, bass, accents, gaps and beat divi
     const read = lookup[number(row)](attempt)
     assert.equal(read?.toLowerCase(), attempt.answer.choice.toLowerCase(), row.id)
   }
+  for (const { answer } of attempts(wave12[18]))
+    assert.deepEqual(answer.stages.map(score => score.measures.length), [2, 3, 4])
   for (const n of [2, 3, 4]) assert.equal(new Set(attempts(wave12[n - 1]).map(task => task.answer.choice)).size, 12)
   for (const n of [35, 36]) {
     const steps = attempts(wave12[n - 1])

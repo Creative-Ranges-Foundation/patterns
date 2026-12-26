@@ -33,6 +33,16 @@ function project(score, select) {
     eventsFor(score.events.filter(event => event.voice === name), name)).sort((a, b) => a.onset - b.onset) }
 }
 
+function throughGroup(score, last) {
+  const groups = score.groups ?? score.bars
+  const cutoff = end(groups[last - 1])
+  const before = entries => entries.filter(entry => entry.onset < cutoff)
+  return { ...score, events: before(score.events),
+    ...(score.parts && { parts: score.parts.map(part => ({ ...part, events: before(part.events) })),
+      groups: before(score.groups), measures: before(score.measures) }),
+    ...(score.bars && { bars: before(score.bars) }) }
+}
+
 function blank(score) {
   const meter = [4, 4]
   const duration = barTicks(meter, score)
@@ -58,19 +68,13 @@ export function taskAttempt(document, index, render) {
   const score = render({ version: document.version, pattern: { ...pattern,
     ...(parts && { parts }), ...(voices && { voices }), ...(groups && { groups }) },
   exercise: { ...exercise, ...(meter && { meter }), ...(tonic && { tonic }) } })
-  const audio = project(score, heard)
-  const last = heard.groups && Math.max(...heard.groups)
-  const cutoff = last && end((audio.groups ?? audio.bars)[last - 1])
-  if (cutoff) {
-    audio.events = audio.events.filter(event => event.onset < cutoff)
-    if (audio.parts) audio.parts = audio.parts.map(part => ({ ...part, events: part.events.filter(event => event.onset < cutoff) }))
-    if (audio.bars) audio.bars = audio.bars.filter(bar => bar.onset < cutoff)
-  }
+  const sounded = project(score, heard)
+  const audio = heard.groups ? throughGroup(sounded, Math.max(...heard.groups)) : sounded
   const learner = hidden === 'notes' ? blank(score) : project(score, hidden === 'unheard' ? heard : {})
   learner.exercise = { ...learner.exercise, prompt }
   const beatTicks = beatStarts(score.exercise, score)
   const timing = { beatTicks, bar: barTicks(score.exercise.meter, score), countIn: response.countIn, bars: response.bars }
   return { kind, prompt, set, choices, audio, learner, notation: hidden !== 'notes', timing,
     reverseReason: task.reverseReason,
-    answer: { ...answer, score, stages: stages?.map(groups => project(score, { groups })) ?? [] } }
+    answer: { ...answer, score, stages: stages?.map(groups => throughGroup(project(score, { groups }), Math.max(...groups))) ?? [] } }
 }

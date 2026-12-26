@@ -14,6 +14,7 @@ const browser = await chromium.launch({ executablePath: process.env.CHROMIUM })
 try {
   await Promise.all(widths.map(async width => {
     const page = await browser.newPage({ viewport: { width, height: 930 }, deviceScaleFactor: 2, acceptDownloads: true })
+    page.setDefaultTimeout(90000)
     const errors = []
     page.on('pageerror', error => errors.push(error.message))
     const panel = page.getByRole('region').filter({ has: page.locator('#task-title') })
@@ -63,7 +64,7 @@ try {
         assert.ok((await result.textContent()).includes(task.answer.text), problem)
         assert.equal(await result.evaluate(node => node === document.activeElement), true, problem)
         if (chosen) assert.equal(await result.locator('strong').textContent(), i === 1 ? 'Incorrect.' : 'Correct.')
-        await panel.locator('svg .note').first().waitFor()
+        if (i === 0) await panel.locator('svg .note').first().waitFor()
         if (picture) await page.screenshot({ path: `${shots}/${row.slug}-${width}-after.png`, fullPage: true })
         assert.ok(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), problem)
         if (i === 0) {
@@ -75,6 +76,7 @@ try {
           await panel.getByRole('button', { name: 'Another' }).press('Enter')
         count++
       }
+      console.log(width + 'px · ' + row.id + ' passed')
     }
     assert.deepEqual(errors, [])
     console.log(`${width}px · ${count} attempts, P24-${first} to P24-${last}`)

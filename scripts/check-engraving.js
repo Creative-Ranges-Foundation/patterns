@@ -4,7 +4,7 @@ import create from '../node_modules/pepperscore/dist/verovio/verovio-module.mjs'
 import { VerovioToolkit } from '../node_modules/pepperscore/dist/verovio/verovio.mjs'
 import { catalogue } from '../catalogue/index.js'
 import { build, keysFor, preset } from '../explorer/model.js'
-import { generate, musicXML } from '../src/index.js'
+import { generate, generateTask, musicXML } from '../src/index.js'
 
 const toolkit = new VerovioToolkit(await create())
 toolkit.setOptions({
@@ -101,16 +101,20 @@ try {
     const { pattern, exercise } = row.document
     if (process.env.ENGRAVING_FAMILY && !row.id.startsWith(process.env.ENGRAVING_FAMILY)) continue
     const state = preset(row)
-    const extraKeys = pattern.operation === 'score' ? keysFor(state).filter(key => key !== state.key) : []
+    const task = exercise.task
+    const extraKeys = !task && pattern.operation === 'score' ? keysFor(state).filter(key => key !== state.key) : []
     const keys = [null, ...['D', 'Bb', ...extraKeys].filter(key => extraKeys.includes(key)).filter((key, i, list) =>
       list.indexOf(key) === i).slice(0, 2)]
     const instruments = process.env.ENGRAVING_VARIANTS && state.instrument
       ? pattern.instrument === 'voice' ? ['high', 'low'] : row.instruments
       : [undefined]
-    for (const key of keys) for (const instrument of instruments) for (const reverse of pattern.reverseReason ? [false] : [false, true]) {
-      const label = [row.id, key ?? state.key, instrument, reverse ? 'reverse' : 'forward'].filter(Boolean).join(' ')
-      const score = key || instrument ? build({ ...state, key: key ?? state.key, ...(instrument && { instrument }), reverse }).score :
-        generate({ ...row.document, exercise: { ...exercise, reverse } })
+    const directions = pattern.reverseReason || task?.reverseReason ? [false] : [false, true]
+    const variants = Array.from({ length: (task?.variants.length ?? 0) + 1 }, (_, i) => i)
+    for (const key of keys) for (const instrument of instruments) for (const reverse of directions) for (const variant of variants) {
+      const label = [row.id, task ? 'attempt ' + (variant + 1) : key ?? state.key, instrument, reverse ? 'reverse' : 'forward'].filter(Boolean).join(' ')
+      const input = { ...row.document, exercise: { ...exercise, reverse } }
+      const score = task ? generateTask(input, variant).answer.score : key || instrument ? build({ ...state, key: key ?? state.key, ...(instrument && { instrument }), reverse }).score :
+        generate(input)
       const xml = musicXML(score)
       assert.ok(toolkit.loadData(xml), label)
       let drawn = 0

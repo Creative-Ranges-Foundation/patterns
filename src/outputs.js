@@ -396,8 +396,10 @@ function partsXML(score) {
         const fingers = event.pitches.map(pitch => pitch.keyFinger).filter(Boolean)
         if (fingers.length)
           direction(`<words halign="center" font-size="x-small">${fingers.join(' ')}</words>`, part.name === 'left' ? 'below' : 'above')
-        if (event.pitches[0]?.brass)
-          direction(`<words halign="center" font-size="x-small" default-y="-65">${event.pitches[0].brass}</words>`, 'below')
+        if (event.pitches[0]?.brass) {
+          const aligned = ['P20-039', 'P20-040'].includes(score.patternId) ? ' default-y="-65"' : ''
+          direction(`<words halign="center" font-size="x-small"${aligned}>${event.pitches[0].brass}</words>`, 'below')
+        }
         if (event.wedgeEnd) direction('<wedge type="stop"/>', 'below')
         if (event.dynamic) direction(`<dynamics><${event.dynamic}/></dynamics>`, 'below')
         if (event.hairpin) direction(`<wedge type="${event.hairpin === 'rise' ? 'crescendo' : 'diminuendo'}"/>`, 'below')

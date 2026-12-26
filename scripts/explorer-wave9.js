@@ -8,7 +8,7 @@ import { captureScore } from './capture-score.js'
 
 const base = process.argv[2] ?? 'http://127.0.0.1:5318'
 const staffAudit = process.argv.includes('--staff')
-const all = staffAudit ? catalogue.filter(row => !['rudiment', 'voices'].includes(row.document.pattern.operation)) : wave9
+const all = staffAudit ? catalogue.filter(row => !row.document.exercise.task && !['rudiment', 'voices'].includes(row.document.pattern.operation)) : wave9
 const [start, end] = (process.env.EXPLORER_RANGE ?? '1-' + all.length).split('-').map(Number)
 const rows = all.slice(start - 1, end)
 const widths = process.env.EXPLORER_WIDTH ? [Number(process.env.EXPLORER_WIDTH)] : [390, 1366]
