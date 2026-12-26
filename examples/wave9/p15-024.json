@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-024",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "tones": ["3,"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["8"]},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1,,"]},
+          {"group": 1, "value": "eighth", "tones": ["3,,"]},
+          {"group": 1, "value": "eighth", "tones": ["5,,"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["5,"]},
+          {"group": 1, "value": "eighth", "tones": ["3,"]},
+          {"group": 1, "value": "eighth", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E535",
+    "title": "Hand over hand through three octaves",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

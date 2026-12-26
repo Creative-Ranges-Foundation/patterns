@@ -1,0 +1,104 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-023",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "tones": ["8"]},
+          {"group": 2, "value": "half", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["1"]},
+          {"group": 2, "value": "eighth", "tones": ["3"]},
+          {"group": 2, "value": "eighth", "tones": ["6"]},
+          {"group": 2, "value": "eighth", "tones": ["8"]},
+          {"group": 3, "value": "half", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["1"]},
+          {"group": 3, "value": "eighth", "tones": ["4"]},
+          {"group": 3, "value": "eighth", "tones": ["6"]},
+          {"group": 3, "value": "eighth", "tones": ["8"]},
+          {"group": 4, "value": "half", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["2"]},
+          {"group": 4, "value": "eighth", "tones": ["5"]},
+          {"group": 4, "value": "eighth", "tones": ["7"]},
+          {"group": 4, "value": "eighth", "tones": ["9"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1,,"]},
+          {"group": 1, "value": "eighth", "tones": ["5,,"]},
+          {"group": 1, "value": "eighth", "tones": ["3,"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"]},
+          {"group": 1, "value": "half", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["6,,"]},
+          {"group": 2, "value": "eighth", "tones": ["3,"]},
+          {"group": 2, "value": "eighth", "tones": ["6,"]},
+          {"group": 2, "value": "eighth", "tones": ["3,"]},
+          {"group": 2, "value": "half", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["4,,"]},
+          {"group": 3, "value": "eighth", "tones": ["1,"]},
+          {"group": 3, "value": "eighth", "tones": ["6,"]},
+          {"group": 3, "value": "eighth", "tones": ["4,"]},
+          {"group": 3, "value": "half", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["5,,"]},
+          {"group": 4, "value": "eighth", "tones": ["2,"]},
+          {"group": 4, "value": "eighth", "tones": ["7,"]},
+          {"group": 4, "value": "eighth", "tones": ["5,"]},
+          {"group": 4, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E534",
+    "title": "Arpeggio divided between hands",
+    "bpm": 68,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

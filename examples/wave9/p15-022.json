@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-022",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "quarter", "tones": ["3", "5", "8"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "quarter", "tones": ["3", "5", "8"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "tones": ["3", "6", "8"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "tones": ["3", "6", "8"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["4", "6", "8"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["4", "6", "8"]},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"group": 4, "value": "quarter", "tones": ["2", "5", "7"]},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"group": 4, "value": "quarter", "tones": ["2", "5", "7"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1,"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "quarter", "tones": ["3,"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "tones": ["6,,"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "tones": ["1,"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["4,,"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["6,,"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 4, "value": "quarter", "tones": ["5,,"]},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"group": 4, "value": "quarter", "tones": ["7,,"]},
+          {"group": 4, "value": "quarter", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E533",
+    "title": "Four-beat hand alternation",
+    "bpm": 70,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

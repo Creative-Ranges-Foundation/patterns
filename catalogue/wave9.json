@@ -1913,5 +1913,981 @@
         "C"
       ]
     }
+  },
+  {
+    "id": "P15-002",
+    "slug": "p15-002",
+    "example": "wave9/p15-002",
+    "name": "One bass note under each chord",
+    "aliases": [
+      "P15-002"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find C, F and G triads",
+    "objective": "Balance a single bass note with a right-hand chord.",
+    "instruction": "Land both hands together on one. Let the left hand hold while the upper chord releases and returns on three.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "24:C4+E4+G4",
+              "24:C4+E4+G4"
+            ],
+            [
+              "24:C4+F4+A4",
+              "24:C4+F4+A4"
+            ],
+            [
+              "24:B3+D4+G4",
+              "24:B3+D4+G4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-004",
+    "slug": "p15-004",
+    "example": "wave9/p15-004",
+    "name": "Alternating keyboard bass and chords",
+    "aliases": [
+      "P15-004"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play a left-hand root and lower fifth",
+    "objective": "Keep bass and chords on separate beats.",
+    "instruction": "Put the root on one and the lower fifth on three. Drop each right-hand chord into the space between them.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:-",
+              "12:C4+E4+G4",
+              "12:-",
+              "12:C4+E4+G4"
+            ],
+            [
+              "12:-",
+              "12:C4+F4+A4",
+              "12:-",
+              "12:C4+F4+A4"
+            ],
+            [
+              "12:-",
+              "12:B3+D4+G4",
+              "12:-",
+              "12:B3+D4+G4"
+            ],
+            [
+              "12:-",
+              "12:C4+E4+G4",
+              "12:-",
+              "12:C4+E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "12:-",
+              "12:G2",
+              "12:-"
+            ],
+            [
+              "12:F3",
+              "12:-",
+              "12:C3",
+              "12:-"
+            ],
+            [
+              "12:G3",
+              "12:-",
+              "12:D3",
+              "12:-"
+            ],
+            [
+              "12:C3",
+              "12:-",
+              "12:G2",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-005",
+    "slug": "p15-005",
+    "example": "wave9/p15-005",
+    "name": "Root and fifth beneath keyboard chords",
+    "aliases": [
+      "P15-005"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Read a whole note and half notes on two staves",
+    "objective": "Move the left hand beneath a steady chord.",
+    "instruction": "Hold the right hand for four beats. Change from the root to its upper fifth on beat three without releasing the chord.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:F4+A4+C5"
+            ],
+            [
+              "48:D4+G4+B4"
+            ],
+            [
+              "48:E4+G4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:C3",
+              "24:G3"
+            ],
+            [
+              "24:F2",
+              "24:C3"
+            ],
+            [
+              "24:G2",
+              "24:D3"
+            ],
+            [
+              "24:C3",
+              "24:G3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-008",
+    "slug": "p15-008",
+    "example": "wave9/p15-008",
+    "name": "Alberti bass with a melody",
+    "aliases": [
+      "P15-008"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play low–high–middle–high in one hand",
+    "objective": "Keep the left-hand figure even under longer right-hand notes.",
+    "instruction": "Play the tune first. Set the Alberti eighths underneath it and keep their last G light before the change to F.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:E5",
+              "12:G5",
+              "24:E5"
+            ],
+            [
+              "12:F5",
+              "6:E5",
+              "6:D5",
+              "24:C5"
+            ],
+            [
+              "12:D5",
+              "12:B4",
+              "24:D5"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C3",
+              "6:G3",
+              "6:E3",
+              "6:G3",
+              "6:C3",
+              "6:G3",
+              "6:E3",
+              "6:G3"
+            ],
+            [
+              "6:F2",
+              "6:C3",
+              "6:A2",
+              "6:C3",
+              "6:F2",
+              "6:C3",
+              "6:A2",
+              "6:C3"
+            ],
+            [
+              "6:G2",
+              "6:D3",
+              "6:B2",
+              "6:D3",
+              "6:G2",
+              "6:D3",
+              "6:B2",
+              "6:D3"
+            ],
+            [
+              "6:C3",
+              "6:G3",
+              "6:E3",
+              "6:G3",
+              "6:C3",
+              "6:G3",
+              "6:E3",
+              "6:G3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-009",
+    "slug": "p15-009",
+    "example": "wave9/p15-009",
+    "name": "Broken tenths in the left hand",
+    "aliases": [
+      "P15-009"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Recognise a tenth above a root",
+    "objective": "Move through a wide interval with a released hand.",
+    "instruction": "Release the low note before you travel to the upper third. Use the fifth as a midpoint on the longer reach.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:G4+C5"
+            ],
+            [
+              "48:A4+C5"
+            ],
+            [
+              "48:G4+D5"
+            ],
+            [
+              "48:G4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "12:E3",
+              "12:G2"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "12:A3",
+              "12:C3"
+            ],
+            [
+              "12:G2",
+              "12:D3",
+              "12:B3",
+              "12:D3"
+            ],
+            [
+              "12:C2",
+              "12:G2",
+              "12:E3",
+              "12:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-010",
+    "slug": "p15-010",
+    "example": "wave9/p15-010",
+    "name": "Walking left hand with jazz shells",
+    "aliases": [
+      "P15-010"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Know the third and seventh of each chord",
+    "objective": "Keep shells out of the way of a walking bass.",
+    "instruction": "Walk all four beats in the left hand. Listen for C falling to B in the right while F stays through the first change.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "24:F4+C5",
+              "24:F4+C5"
+            ],
+            [
+              "24:F4+B4",
+              "24:F4+B4"
+            ],
+            [
+              "48:E4+B4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:D3",
+              "12:F3",
+              "12:A3",
+              "12:Ab3"
+            ],
+            [
+              "12:G3",
+              "12:F3",
+              "12:D3",
+              "12:B2"
+            ],
+            [
+              "12:C3",
+              "12:E3",
+              "12:G3",
+              "12:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P15-016",
+    "slug": "p15-016",
+    "example": "wave9/p15-016",
+    "name": "Open left-hand arpeggios",
+    "aliases": [
+      "P15-016"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find root, fifth and octave in the bass",
+    "objective": "Keep an open arpeggio light under sustained harmony.",
+    "instruction": "Roll from the root to the fifth and octave, then reach to the tenth. Float back down without pressing the stretch.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:E4+G4"
+            ],
+            [
+              "48:F4+A4"
+            ],
+            [
+              "48:F4+B4"
+            ],
+            [
+              "48:E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C2",
+              "6:G2",
+              "6:C3",
+              "6:E3",
+              "6:C3",
+              "6:G2",
+              "6:E3",
+              "6:G2"
+            ],
+            [
+              "6:F2",
+              "6:C3",
+              "6:F3",
+              "6:A3",
+              "6:F3",
+              "6:C3",
+              "6:A3",
+              "6:C3"
+            ],
+            [
+              "6:G2",
+              "6:D3",
+              "6:G3",
+              "6:B3",
+              "6:G3",
+              "6:D3",
+              "6:B3",
+              "6:D3"
+            ],
+            [
+              "6:C2",
+              "6:G2",
+              "6:C3",
+              "6:E3",
+              "6:C3",
+              "6:G2",
+              "6:E3",
+              "6:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-018",
+    "slug": "p15-018",
+    "example": "wave9/p15-018",
+    "name": "Syncopated keyboard bass",
+    "aliases": [
+      "P15-018"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count eighth notes under held chords",
+    "objective": "Place the left hand between right-hand pulses.",
+    "instruction": "Hold the upper chord while the bass enters on the and of two. Keep hearing one through the empty space.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:F4+A4+C5"
+            ],
+            [
+              "48:D4+G4+B4"
+            ],
+            [
+              "48:E4+G4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "6:-",
+              "6:G2",
+              "24:-"
+            ],
+            [
+              "12:F2",
+              "6:-",
+              "6:C3",
+              "24:-"
+            ],
+            [
+              "12:G2",
+              "6:-",
+              "6:D3",
+              "24:-"
+            ],
+            [
+              "12:C3",
+              "6:-",
+              "6:G2",
+              "24:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-019",
+    "slug": "p15-019",
+    "example": "wave9/p15-019",
+    "name": "Keyboard tonic pedal",
+    "aliases": [
+      "P15-019"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play F and G chords over a held bass",
+    "objective": "Hear upper chords shift while the tonic stays in place.",
+    "instruction": "Tie the low C through all four bars. Change the upper voicing at each barline and hear the dissonance over G.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:E4+G4+C5"
+            ],
+            [
+              "48:F4+A4+C5"
+            ],
+            [
+              "48:D4+G4+B4"
+            ],
+            [
+              "48:E4+G4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-022",
+    "slug": "p15-022",
+    "example": "wave9/p15-022",
+    "name": "Four-beat hand alternation",
+    "aliases": [
+      "P15-022"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play triads and single notes in each register",
+    "objective": "Pass an even pulse from hand to hand.",
+    "instruction": "Play the bass on one and three and catch the pulse in the right hand on two and four. Keep the sound consistent at the exchange.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:-",
+              "12:E4+G4+C5",
+              "12:-",
+              "12:E4+G4+C5"
+            ],
+            [
+              "12:-",
+              "12:E4+A4+C5",
+              "12:-",
+              "12:E4+A4+C5"
+            ],
+            [
+              "12:-",
+              "12:F4+A4+C5",
+              "12:-",
+              "12:F4+A4+C5"
+            ],
+            [
+              "12:-",
+              "12:D4+G4+B4",
+              "12:-",
+              "12:D4+G4+B4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "12:-",
+              "12:E3",
+              "12:-"
+            ],
+            [
+              "12:A2",
+              "12:-",
+              "12:C3",
+              "12:-"
+            ],
+            [
+              "12:F2",
+              "12:-",
+              "12:A2",
+              "12:-"
+            ],
+            [
+              "12:G2",
+              "12:-",
+              "12:B2",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P15-023",
+    "slug": "p15-023",
+    "example": "wave9/p15-023",
+    "name": "Arpeggio divided between hands",
+    "aliases": [
+      "P15-023"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a continuous stream of eighth notes",
+    "objective": "Hide the seam as the arpeggio crosses middle C.",
+    "instruction": "Give the left hand the first four eighths. Pick up the next four with the right and match the tone across the break.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "24:-",
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:C5"
+            ],
+            [
+              "24:-",
+              "6:C4",
+              "6:E4",
+              "6:A4",
+              "6:C5"
+            ],
+            [
+              "24:-",
+              "6:C4",
+              "6:F4",
+              "6:A4",
+              "6:C5"
+            ],
+            [
+              "24:-",
+              "6:D4",
+              "6:G4",
+              "6:B4",
+              "6:D5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C2",
+              "6:G2",
+              "6:E3",
+              "6:G3",
+              "24:-"
+            ],
+            [
+              "6:A2",
+              "6:E3",
+              "6:A3",
+              "6:E3",
+              "24:-"
+            ],
+            [
+              "6:F2",
+              "6:C3",
+              "6:A3",
+              "6:F3",
+              "24:-"
+            ],
+            [
+              "6:G2",
+              "6:D3",
+              "6:B3",
+              "6:G3",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P15-024",
+    "slug": "p15-024",
+    "example": "wave9/p15-024",
+    "name": "Hand over hand through three octaves",
+    "aliases": [
+      "P15-024"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Release the hand after each broken triad",
+    "objective": "Move three octaves in an even arpeggio.",
+    "instruction": "Play three notes per hand going up, then turn after high C. Move the free hand over the playing hand early enough to stay in time.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:-",
+              "6:-",
+              "6:-",
+              "6:C3",
+              "6:E3",
+              "6:G3",
+              "6:-",
+              "6:-"
+            ],
+            [
+              "6:-",
+              "6:C5",
+              "6:G4",
+              "6:E4",
+              "6:-",
+              "6:-",
+              "6:-",
+              "6:C4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C2",
+              "6:E2",
+              "6:G2",
+              "6:-",
+              "6:-",
+              "6:-",
+              "6:C4",
+              "6:E4"
+            ],
+            [
+              "6:G4",
+              "6:-",
+              "6:-",
+              "6:-",
+              "6:G3",
+              "6:E3",
+              "6:C3",
+              "6:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-025",
+    "slug": "p15-025",
+    "example": "wave9/p15-025",
+    "name": "Eight-beat tune with held chords",
+    "aliases": [
+      "P15-025"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play a simple melody above held harmony",
+    "objective": "Phrase a two-bar melody over a quiet left hand.",
+    "instruction": "Make the two Gs sound like the beginning of a sentence. Let the left-hand chord stay quiet through all four beats.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:G4",
+              "12:G4",
+              "12:E4",
+              "12:D4"
+            ],
+            [
+              "12:F4",
+              "12:A4",
+              "12:G4",
+              "12:F4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:C3+E3+G3"
+            ],
+            [
+              "48:F2+A2+C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F"
+      ]
+    }
   }
 ]

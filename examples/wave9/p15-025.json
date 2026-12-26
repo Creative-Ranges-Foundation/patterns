@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-025",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 2, "value": "quarter", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,", "3,", "5,"]},
+          {"group": 2, "value": "whole", "tones": ["4,,", "6,,", "1,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E536",
+    "title": "Eight-beat tune with held chords",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

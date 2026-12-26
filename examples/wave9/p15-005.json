@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-005",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["3", "5", "8"]},
+          {"group": 2, "value": "whole", "tones": ["4", "6", "8"]},
+          {"group": 3, "value": "whole", "tones": ["2", "5", "7"]},
+          {"group": 4, "value": "whole", "tones": ["3", "5", "8"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "half", "tones": ["1,"]},
+          {"group": 1, "value": "half", "tones": ["5,"]},
+          {"group": 2, "value": "half", "tones": ["4,,"]},
+          {"group": 2, "value": "half", "tones": ["1,"]},
+          {"group": 3, "value": "half", "tones": ["5,,"]},
+          {"group": 3, "value": "half", "tones": ["2,"]},
+          {"group": 4, "value": "half", "tones": ["1,"]},
+          {"group": 4, "value": "half", "tones": ["5,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E526",
+    "title": "Root and fifth beneath keyboard chords",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

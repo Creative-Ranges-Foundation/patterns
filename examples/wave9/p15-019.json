@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-019",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["3", "5", "8"]},
+          {"group": 2, "value": "whole", "tones": ["4", "6", "8"]},
+          {"group": 3, "value": "whole", "tones": ["2", "5", "7"]},
+          {"group": 4, "value": "whole", "tones": ["3", "5", "8"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,"], "tie": true},
+          {"group": 2, "value": "whole", "tones": ["1,"], "tie": true},
+          {"group": 3, "value": "whole", "tones": ["1,"], "tie": true},
+          {"group": 4, "value": "whole", "tones": ["1,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E532",
+    "title": "Keyboard tonic pedal",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

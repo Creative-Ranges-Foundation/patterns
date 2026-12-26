@@ -484,30 +484,30 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | ID | Idea | Sketch | State |
 |---|---|---|---|
 | P15-001 | Block chords |  | [example](examples/wave4/p15-001.json) |
-| P15-002 | Single bass |  | proposed |
+| P15-002 | Single bass |  | [example](examples/wave9/p15-002.json) |
 | P15-003 | Bass octaves |  | [example](examples/wave4/p15-003.json) |
-| P15-004 | Alternating bass |  | proposed |
-| P15-005 | Root fifth |  | proposed |
+| P15-004 | Alternating bass |  | [example](examples/wave9/p15-004.json) |
+| P15-005 | Root fifth |  | [example](examples/wave9/p15-005.json) |
 | P15-006 | Root fifth octave |  | [example](examples/wave4/p15-006.json) |
 | P15-007 | Root fifth tenth |  | [example](examples/wave4/p15-007.json) |
-| P15-008 | Alberti |  | proposed |
-| P15-009 | Broken tenths |  | proposed |
-| P15-010 | Walking |  | proposed |
+| P15-008 | Alberti |  | [example](examples/wave9/p15-008.json) |
+| P15-009 | Broken tenths |  | [example](examples/wave9/p15-009.json) |
+| P15-010 | Walking |  | [example](examples/wave9/p15-010.json) |
 | P15-011 | Boogie |  | [example](examples/wave4/p15-011.json) |
 | P15-012 | Stride |  | [example](examples/wave4/p15-012.json) |
 | P15-013 | Waltz |  | [example](examples/wave4/p15-013.json) |
 | P15-014 | March |  | [example](examples/wave4/p15-014.json) |
 | P15-015 | Rolling arpeggios |  | [example](examples/wave4/p15-015.json) |
-| P15-016 | Open arpeggios |  | proposed |
+| P15-016 | Open arpeggios |  | [example](examples/wave9/p15-016.json) |
 | P15-017 | Repeated pulses |  | [example](examples/wave4/p15-017.json) |
-| P15-018 | Syncopated bass |  | proposed |
-| P15-019 | Pedal bass |  | proposed |
+| P15-018 | Syncopated bass |  | [example](examples/wave9/p15-018.json) |
+| P15-019 | Pedal bass |  | [example](examples/wave9/p15-019.json) |
 | P15-020 | Bass and blocks |  | [example](examples/wave4/p15-020.json) |
 | P15-021 | Bass and broken chords |  | [example](examples/wave4/p15-021.json) |
-| P15-022 | Alternating hands |  | proposed |
-| P15-023 | Split arpeggios |  | proposed |
-| P15-024 | Hand over hand |  | proposed |
-| P15-025 | Melody and chord |  | proposed |
+| P15-022 | Alternating hands |  | [example](examples/wave9/p15-022.json) |
+| P15-023 | Split arpeggios |  | [example](examples/wave9/p15-023.json) |
+| P15-024 | Hand over hand |  | [example](examples/wave9/p15-024.json) |
+| P15-025 | Melody and chord |  | [example](examples/wave9/p15-025.json) |
 | P15-026 | Melody and broken chord |  | proposed |
 | P15-027 | Melody and independent bass |  | proposed |
 | P15-028 | Chordal melody |  | proposed |
@@ -1541,4 +1541,17 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P14-047 · Bass ostinato over three chords | [E521 · Bass ostinato over three chords](examples/wave9/p14-047.json) | Intermediate | Awaiting teacher |
 | P14-048 · Slap and pop octaves | [E522 · Slap and pop octaves](examples/wave9/p14-048.json) | Advanced | Awaiting teacher |
 | P14-049 · Dead-note bass groove | [E523 · Dead-note bass groove](examples/wave9/p14-049.json) | Intermediate | Awaiting teacher |
+| P15-002 · One bass note under each chord | [E524 · One bass note under each chord](examples/wave9/p15-002.json) | Beginner | Awaiting teacher |
+| P15-004 · Alternating keyboard bass and chords | [E525 · Alternating keyboard bass and chords](examples/wave9/p15-004.json) | Beginner | Awaiting teacher |
+| P15-005 · Root and fifth beneath keyboard chords | [E526 · Root and fifth beneath keyboard chords](examples/wave9/p15-005.json) | Beginner | Awaiting teacher |
+| P15-008 · Alberti bass with a melody | [E527 · Alberti bass with a melody](examples/wave9/p15-008.json) | Intermediate | Awaiting teacher |
+| P15-009 · Broken tenths in the left hand | [E528 · Broken tenths in the left hand](examples/wave9/p15-009.json) | Intermediate | Awaiting teacher |
+| P15-010 · Walking left hand with jazz shells | [E529 · Walking left hand with jazz shells](examples/wave9/p15-010.json) | Intermediate | Awaiting teacher |
+| P15-016 · Open left-hand arpeggios | [E530 · Open left-hand arpeggios](examples/wave9/p15-016.json) | Intermediate | Awaiting teacher |
+| P15-018 · Syncopated keyboard bass | [E531 · Syncopated keyboard bass](examples/wave9/p15-018.json) | Intermediate | Awaiting teacher |
+| P15-019 · Keyboard tonic pedal | [E532 · Keyboard tonic pedal](examples/wave9/p15-019.json) | Beginner | Awaiting teacher |
+| P15-022 · Four-beat hand alternation | [E533 · Four-beat hand alternation](examples/wave9/p15-022.json) | Beginner | Awaiting teacher |
+| P15-023 · Arpeggio divided between hands | [E534 · Arpeggio divided between hands](examples/wave9/p15-023.json) | Intermediate | Awaiting teacher |
+| P15-024 · Hand over hand through three octaves | [E535 · Hand over hand through three octaves](examples/wave9/p15-024.json) | Advanced | Awaiting teacher |
+| P15-025 · Eight-beat tune with held chords | [E536 · Eight-beat tune with held chords](examples/wave9/p15-025.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->

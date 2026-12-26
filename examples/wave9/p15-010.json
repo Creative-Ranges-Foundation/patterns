@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-010",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "2",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "tones": ["4", "8"]},
+          {"group": 1, "value": "half", "tones": ["4", "8"]},
+          {"group": 2, "value": "half", "tones": ["4", "7"]},
+          {"group": 2, "value": "half", "tones": ["4", "7"]},
+          {"group": 3, "value": "whole", "tones": ["3", "7"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["2,"]},
+          {"group": 1, "value": "quarter", "tones": ["4,"]},
+          {"group": 1, "value": "quarter", "tones": ["6,"]},
+          {"group": 1, "value": "quarter", "tones": ["b6,"]},
+          {"group": 2, "value": "quarter", "tones": ["5,"]},
+          {"group": 2, "value": "quarter", "tones": ["4,"]},
+          {"group": 2, "value": "quarter", "tones": ["2,"]},
+          {"group": 2, "value": "quarter", "tones": ["7,,"]},
+          {"group": 3, "value": "quarter", "tones": ["1,"]},
+          {"group": 3, "value": "quarter", "tones": ["3,"]},
+          {"group": 3, "value": "quarter", "tones": ["5,"]},
+          {"group": 3, "value": "quarter", "tones": ["1"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E529",
+    "title": "Walking left hand with jazz shells",
+    "bpm": 76,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
