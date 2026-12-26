@@ -1,0 +1,98 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-011",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "upper",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "b6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "lower",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "#4"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E384",
+    "title": "Blues · Contrary turnaround",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

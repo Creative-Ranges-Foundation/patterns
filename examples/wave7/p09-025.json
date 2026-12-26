@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-025",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "#4",
+          "quality": "diminished"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "upper",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "half",
+            "tones": [
+              "4",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "half",
+            "tones": [
+              "#4",
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "half",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "lower",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "half",
+            "tones": [
+              "4,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "half",
+            "tones": [
+              "#4,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "half",
+            "tones": [
+              "5,"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E394",
+    "title": "Blues · Gospel movement",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

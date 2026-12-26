@@ -28,5 +28,17 @@
     "name": "Permutation F",
     "target": "P06-002",
     "reason": "The existing descending diatonic triads already practise 5–3–1 on each scale degree."
+  },
+  {
+    "id": "P09-012",
+    "name": "Boogie bass",
+    "target": "P14-029",
+    "reason": "The existing boogie bass already teaches the same repeating dominant-chord bass figure."
+  },
+  {
+    "id": "P09-013",
+    "name": "Shuffle bass",
+    "target": "P14-030",
+    "reason": "The existing blues-shuffle bass teaches the same swung repeating dominant-chord bass figure."
   }
 ]

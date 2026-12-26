@@ -1,0 +1,164 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-016",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "1",
+              "3",
+              "5",
+              "b7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "half",
+            "tones": [
+              "4",
+              "6",
+              "8",
+              "b10"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "b6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "half",
+            "tones": [
+              "5",
+              "7",
+              "9",
+              "11"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E386",
+    "title": "Blues · Dominant seventh fills",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

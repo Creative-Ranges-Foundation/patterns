@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-019",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "dominant"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1",
+              "b3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "b3",
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5",
+              "b7"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "4",
+              "b6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "b6",
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "6",
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "8",
+              "b10"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E389",
+    "title": "Blues · Thirds",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

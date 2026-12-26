@@ -290,25 +290,25 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P09-004 | Flat fifth passing |  | [example](examples/wave2/p09-004.json) |
 | P09-005 | Minor third to major third |  | [example](examples/wave2/p09-005.json) |
 | P09-006 | Major third to minor third |  | [example](examples/wave2/p09-006.json) |
-| P09-007 | Blues curl |  | proposed |
-| P09-008 | Turnaround |  | proposed |
-| P09-009 | Descending chromatic turnaround |  | proposed |
-| P09-010 | Ascending chromatic turnaround |  | proposed |
-| P09-011 | Contrary turnaround |  | proposed |
-| P09-012 | Boogie bass |  | proposed |
-| P09-013 | Shuffle bass |  | proposed |
-| P09-014 | Walking blues |  | proposed |
+| P09-007 | Blues curl |  | [example](examples/wave7/p09-007.json) |
+| P09-008 | Turnaround |  | [example](examples/wave7/p09-008.json) |
+| P09-009 | Descending chromatic turnaround |  | [example](examples/wave7/p09-009.json) |
+| P09-010 | Ascending chromatic turnaround |  | [example](examples/wave7/p09-010.json) |
+| P09-011 | Contrary turnaround |  | [example](examples/wave7/p09-011.json) |
+| P09-012 | Boogie bass |  | alias of P14-029 |
+| P09-013 | Shuffle bass |  | alias of P14-030 |
+| P09-014 | Walking blues |  | [example](examples/wave7/p09-014.json) |
 | P09-015 | Root fifth sixth flat seventh |  | [example](examples/wave2/p09-015.json) |
-| P09-016 | Dominant seventh fills |  | proposed |
-| P09-017 | Double stops |  | proposed |
-| P09-018 | Sixths |  | proposed |
-| P09-019 | Thirds |  | proposed |
+| P09-016 | Dominant seventh fills |  | [example](examples/wave7/p09-016.json) |
+| P09-017 | Double stops |  | [example](examples/wave7/p09-017.json) |
+| P09-018 | Sixths |  | [example](examples/wave7/p09-018.json) |
+| P09-019 | Thirds |  | [example](examples/wave7/p09-019.json) |
 | P09-020 | Repeated triplets |  | [example](examples/wave2/p09-020.json) |
-| P09-021 | Question and answer |  | proposed |
-| P09-022 | Chord-tone targeting |  | proposed |
-| P09-023 | Sequences over changes |  | proposed |
-| P09-024 | Minor resolutions |  | proposed |
-| P09-025 | Gospel movement |  | proposed |
+| P09-021 | Question and answer |  | [example](examples/wave7/p09-021.json) |
+| P09-022 | Chord-tone targeting |  | [example](examples/wave7/p09-022.json) |
+| P09-023 | Sequences over changes |  | [example](examples/wave7/p09-023.json) |
+| P09-024 | Minor resolutions |  | [example](examples/wave7/p09-024.json) |
+| P09-025 | Gospel movement |  | [example](examples/wave7/p09-025.json) |
 
 ## 10 Chromatic
 
@@ -1387,4 +1387,19 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P08-020 · Pentatonic · Pedal | [E377 · Pentatonic · Pedal](examples/wave7/p08-020.json) | Intermediate | Awaiting teacher |
 | P08-021 · Pentatonic · Call and response | [E378 · Pentatonic · Call and response](examples/wave7/p08-021.json) | Intermediate | Awaiting teacher |
 | P08-022 · Pentatonic · Target notes | [E379 · Pentatonic · Target notes](examples/wave7/p08-022.json) | Intermediate | Awaiting teacher |
+| P09-007 · Blues · Blues curl | [E380 · Blues · Blues curl](examples/wave7/p09-007.json) | Intermediate | Awaiting teacher |
+| P09-008 · Blues · Turnaround | [E381 · Blues · Turnaround](examples/wave7/p09-008.json) | Intermediate | Awaiting teacher |
+| P09-009 · Blues · Descending chromatic turnaround | [E382 · Blues · Descending chromatic turnaround](examples/wave7/p09-009.json) | Intermediate | Awaiting teacher |
+| P09-010 · Blues · Ascending chromatic turnaround | [E383 · Blues · Ascending chromatic turnaround](examples/wave7/p09-010.json) | Intermediate | Awaiting teacher |
+| P09-011 · Blues · Contrary turnaround | [E384 · Blues · Contrary turnaround](examples/wave7/p09-011.json) | Intermediate | Awaiting teacher |
+| P09-014 · Blues · Walking blues | [E385 · Blues · Walking blues](examples/wave7/p09-014.json) | Intermediate | Awaiting teacher |
+| P09-016 · Blues · Dominant seventh fills | [E386 · Blues · Dominant seventh fills](examples/wave7/p09-016.json) | Intermediate | Awaiting teacher |
+| P09-017 · Blues · Double stops | [E387 · Blues · Double stops](examples/wave7/p09-017.json) | Intermediate | Awaiting teacher |
+| P09-018 · Blues · Sixths | [E388 · Blues · Sixths](examples/wave7/p09-018.json) | Intermediate | Awaiting teacher |
+| P09-019 · Blues · Thirds | [E389 · Blues · Thirds](examples/wave7/p09-019.json) | Intermediate | Awaiting teacher |
+| P09-021 · Blues · Question and answer | [E390 · Blues · Question and answer](examples/wave7/p09-021.json) | Intermediate | Awaiting teacher |
+| P09-022 · Blues · Chord-tone targeting | [E391 · Blues · Chord-tone targeting](examples/wave7/p09-022.json) | Intermediate | Awaiting teacher |
+| P09-023 · Blues · Sequences over changes | [E392 · Blues · Sequences over changes](examples/wave7/p09-023.json) | Intermediate | Awaiting teacher |
+| P09-024 · Blues · Minor resolutions | [E393 · Blues · Minor resolutions](examples/wave7/p09-024.json) | Intermediate | Awaiting teacher |
+| P09-025 · Blues · Gospel movement | [E394 · Blues · Gospel movement](examples/wave7/p09-025.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

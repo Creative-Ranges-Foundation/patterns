@@ -1,0 +1,449 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P09-014",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 5",
+        "chord": {
+          "root": "4",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 6",
+        "chord": {
+          "root": "4",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 7",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 8",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 9",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 10",
+        "chord": {
+          "root": "4",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 11",
+        "chord": {
+          "root": "1",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 12",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "b7,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "b2,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "b3,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "4,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "8,"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "b10,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "8,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "b7,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "b2,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "quarter",
+            "tones": [
+              "b7,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "quarter",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 8,
+            "value": "quarter",
+            "tones": [
+              "b5,"
+            ]
+          },
+          {
+            "group": 9,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 9,
+            "value": "quarter",
+            "tones": [
+              "7,"
+            ]
+          },
+          {
+            "group": 9,
+            "value": "quarter",
+            "tones": [
+              "9,"
+            ]
+          },
+          {
+            "group": 9,
+            "value": "quarter",
+            "tones": [
+              "11,"
+            ]
+          },
+          {
+            "group": 10,
+            "value": "quarter",
+            "tones": [
+              "4,"
+            ]
+          },
+          {
+            "group": 10,
+            "value": "quarter",
+            "tones": [
+              "6,"
+            ]
+          },
+          {
+            "group": 10,
+            "value": "quarter",
+            "tones": [
+              "8,"
+            ]
+          },
+          {
+            "group": 10,
+            "value": "quarter",
+            "tones": [
+              "b2,"
+            ]
+          },
+          {
+            "group": 11,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 11,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 11,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 11,
+            "value": "quarter",
+            "tones": [
+              "#4,"
+            ]
+          },
+          {
+            "group": 12,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 12,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 12,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 12,
+            "value": "quarter",
+            "tones": [
+              "b2,"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E385",
+    "title": "Blues · Walking blues",
+    "bpm": 78,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

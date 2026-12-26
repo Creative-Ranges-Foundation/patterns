@@ -3431,5 +3431,765 @@
         "G"
       ]
     }
+  },
+  {
+    "id": "P09-007",
+    "slug": "p09-007",
+    "example": "wave7/p09-007",
+    "name": "Blues · Blues curl",
+    "aliases": [
+      "Blues curl"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Inflect the third quickly before returning to the tonic.",
+    "instruction": "Let the flat third lead directly into E and keep the closing C steady.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "3:Eb4",
+              "9:E4",
+              "12:C4",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P09-008",
+    "slug": "p09-008",
+    "example": "wave7/p09-008",
+    "name": "Blues · Turnaround",
+    "aliases": [
+      "Turnaround"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Outline the I–VI–ii–V turnaround in two bars.",
+    "instruction": "Hear how the thirds and sevenths pull toward the next chord.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:E4",
+              "12:Bb4",
+              "12:C#4",
+              "12:G4"
+            ],
+            [
+              "12:F4",
+              "12:C5",
+              "12:B4",
+              "12:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "A7",
+        "Dm7",
+        "G7"
+      ]
+    }
+  },
+  {
+    "id": "P09-009",
+    "slug": "p09-009",
+    "example": "wave7/p09-009",
+    "name": "Blues · Descending chromatic turnaround",
+    "aliases": [
+      "Descending chromatic turnaround"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Hear the descending chromatic line against a stationary tonic.",
+    "instruction": "Hold the low C through all four upper notes and name the arrival.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:Bb4",
+              "12:A4",
+              "12:Ab4",
+              "12:G4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P09-010",
+    "slug": "p09-010",
+    "example": "wave7/p09-010",
+    "name": "Blues · Ascending chromatic turnaround",
+    "aliases": [
+      "Ascending chromatic turnaround"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Hear the chromatic approach to the fifth from below.",
+    "instruction": "Keep the low C steady and give each upper note equal time.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:E4",
+              "12:F4",
+              "12:F#4",
+              "12:G4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P09-011",
+    "slug": "p09-011",
+    "example": "wave7/p09-011",
+    "name": "Blues · Contrary turnaround",
+    "aliases": [
+      "Contrary turnaround"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Bring two chromatic voices into the same pitch by contrary motion.",
+    "instruction": "Listen for the interval shrinking to a unison on G.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:Bb4",
+              "12:A4",
+              "12:Ab4",
+              "12:G4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "12:E4",
+              "12:F4",
+              "12:F#4",
+              "12:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P09-014",
+    "slug": "p09-014",
+    "example": "wave7/p09-014",
+    "name": "Blues · Walking blues",
+    "aliases": [
+      "Walking blues"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Walk through twelve bars and arrive on the new roots securely.",
+    "instruction": "Count every bar and lean on the last chromatic approach into the loop.",
+    "instruments": [
+      "bass",
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C3",
+              "12:E3",
+              "12:G3",
+              "12:A3"
+            ],
+            [
+              "12:Bb3",
+              "12:A3",
+              "12:G3",
+              "12:Db3"
+            ],
+            [
+              "12:C3",
+              "12:D3",
+              "12:Eb3",
+              "12:E3"
+            ],
+            [
+              "12:G3",
+              "12:E3",
+              "12:D3",
+              "12:E3"
+            ],
+            [
+              "12:F3",
+              "12:A3",
+              "12:C4",
+              "12:Eb4"
+            ],
+            [
+              "12:C4",
+              "12:Bb3",
+              "12:A3",
+              "12:Db3"
+            ],
+            [
+              "12:C3",
+              "12:E3",
+              "12:G3",
+              "12:A3"
+            ],
+            [
+              "12:Bb3",
+              "12:A3",
+              "12:G3",
+              "12:Gb3"
+            ],
+            [
+              "12:G3",
+              "12:B3",
+              "12:D4",
+              "12:F4"
+            ],
+            [
+              "12:F3",
+              "12:A3",
+              "12:C4",
+              "12:Db3"
+            ],
+            [
+              "12:C3",
+              "12:E3",
+              "12:G3",
+              "12:F#3"
+            ],
+            [
+              "12:G3",
+              "12:E3",
+              "12:D3",
+              "12:Db3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "C7",
+        "C7",
+        "C7",
+        "F7",
+        "F7",
+        "C7",
+        "C7",
+        "G7",
+        "F7",
+        "C7",
+        "G7"
+      ]
+    }
+  },
+  {
+    "id": "P09-016",
+    "slug": "p09-016",
+    "example": "wave7/p09-016",
+    "name": "Blues · Dominant seventh fills",
+    "aliases": [
+      "Dominant seventh fills"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Answer each held dominant chord with a short fill.",
+    "instruction": "Keep the chord for two beats, then make the fill fit the remaining two.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "24:C4+E4+G4+Bb4",
+              "6:Eb4",
+              "6:E4",
+              "6:G4",
+              "6:C4"
+            ],
+            [
+              "24:F4+A4+C5+Eb5",
+              "6:Ab4",
+              "6:A4",
+              "6:C5",
+              "6:F4"
+            ],
+            [
+              "24:G4+B4+D5+F5",
+              "6:Bb4",
+              "6:B4",
+              "6:D5",
+              "6:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "F7",
+        "G7"
+      ]
+    }
+  },
+  {
+    "id": "P09-017",
+    "slug": "p09-017",
+    "example": "wave7/p09-017",
+    "name": "Blues · Double stops",
+    "aliases": [
+      "Double stops"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Slide the lower note of a third from flat to natural while retaining the upper pitch.",
+    "instruction": "Play the double stops slowly and keep G steady through each slide.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:Eb4+G4",
+              "12:E4+G4",
+              "12:F4+A4",
+              "12:Eb4+G4"
+            ],
+            [
+              "12:E4+G4",
+              "12:G4+Bb4",
+              "12:F4+A4",
+              "12:E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P09-018",
+    "slug": "p09-018",
+    "example": "wave7/p09-018",
+    "name": "Blues · Sixths",
+    "aliases": [
+      "Sixths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Hear sixths track the change from I7 to IV7.",
+    "instruction": "Keep the notes simultaneous and listen for the lower voice pivot to F.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+A4",
+              "12:D4+Bb4",
+              "12:E4+C5",
+              "12:G4+E5"
+            ],
+            [
+              "12:F4+D5",
+              "12:G4+Eb5",
+              "12:A4+F5",
+              "12:C5+A5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "F7"
+      ]
+    }
+  },
+  {
+    "id": "P09-019",
+    "slug": "p09-019",
+    "example": "wave7/p09-019",
+    "name": "Blues · Thirds",
+    "aliases": [
+      "Thirds"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Carry mixed major and minor thirds across I7 and IV7.",
+    "instruction": "Keep the blue and natural thirds distinct before moving to the next dyad.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+Eb4",
+              "12:Eb4+G4",
+              "12:E4+G4",
+              "12:G4+Bb4"
+            ],
+            [
+              "12:F4+Ab4",
+              "12:Ab4+C5",
+              "12:A4+C5",
+              "12:C5+Eb5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "F7"
+      ]
+    }
+  },
+  {
+    "id": "P09-021",
+    "slug": "p09-021",
+    "example": "wave7/p09-021",
+    "name": "Blues · Question and answer",
+    "aliases": [
+      "Question and answer"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Use the fifth for an open question and the tonic for the answer.",
+    "instruction": "Breathe during the rests and give each ending its own weight.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:F4",
+              "24:G4",
+              "6:-"
+            ],
+            [
+              "6:G4",
+              "6:Bb4",
+              "6:A4",
+              "24:C4",
+              "6:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P09-022",
+    "slug": "p09-022",
+    "example": "wave7/p09-022",
+    "name": "Blues · Chord-tone targeting",
+    "aliases": [
+      "Chord-tone targeting"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Land directly on the third of each dominant chord.",
+    "instruction": "Sing E, A and B alone first, then add the rest of each line.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:E4",
+              "12:G4",
+              "12:Bb4",
+              "12:G4"
+            ],
+            [
+              "12:A4",
+              "12:C5",
+              "12:Eb5",
+              "12:C5"
+            ],
+            [
+              "12:B4",
+              "12:D5",
+              "12:F5",
+              "12:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "F7",
+        "G7"
+      ]
+    }
+  },
+  {
+    "id": "P09-023",
+    "slug": "p09-023",
+    "example": "wave7/p09-023",
+    "name": "Blues · Sequences over changes",
+    "aliases": [
+      "Sequences over changes"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Move the same blues motif across three dominant chords.",
+    "instruction": "Hear the raised fourth resolving to the fifth each time.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:F4",
+              "6:F#4",
+              "24:G4"
+            ],
+            [
+              "6:F4",
+              "6:Ab4",
+              "6:Bb4",
+              "6:B4",
+              "24:C5"
+            ],
+            [
+              "6:G4",
+              "6:Bb4",
+              "6:C5",
+              "6:C#5",
+              "24:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7",
+        "F7",
+        "G7"
+      ]
+    }
+  },
+  {
+    "id": "P09-024",
+    "slug": "p09-024",
+    "example": "wave7/p09-024",
+    "name": "Blues · Minor resolutions",
+    "aliases": [
+      "Minor resolutions"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Resolve a minor blues line through 4–flat 3–1.",
+    "instruction": "Delay the tonic until the last bar and let it settle.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:F4",
+              "6:F#4",
+              "6:G4",
+              "6:Bb4",
+              "6:G4",
+              "6:F4"
+            ],
+            [
+              "6:F4",
+              "6:Eb4",
+              "24:C4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cm",
+        "Cm"
+      ]
+    }
+  },
+  {
+    "id": "P09-025",
+    "slug": "p09-025",
+    "example": "wave7/p09-025",
+    "name": "Blues · Gospel movement",
+    "aliases": [
+      "Gospel movement"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Keep a steady four-beat pulse through dominant chords.",
+    "objective": "Connect IV to I with a chromatic passing chord.",
+    "instruction": "Hear E–F–F sharp–G in the bass while the upper notes carry the harmony.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "24:C4+E4+G4",
+              "24:F4+A4+C5"
+            ],
+            [
+              "24:F#4+A4+C5",
+              "24:C4+E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "24:E3",
+              "24:F3"
+            ],
+            [
+              "24:F#3",
+              "24:G3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "F#dim",
+        "C"
+      ]
+    }
   }
 ]
