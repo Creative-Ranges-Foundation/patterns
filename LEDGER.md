@@ -612,18 +612,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-010 | Finger order 2341 |  | [example](examples/wave10/p18-010.json) |
 | P18-011 | Finger order 2413 |  | [example](examples/wave10/p18-011.json) |
 | P18-012 | Finger order 2431 |  | [example](examples/wave10/p18-012.json) |
-| P18-013 | Finger order 3124 |  | proposed |
-| P18-014 | Finger order 3142 |  | proposed |
-| P18-015 | Finger order 3214 |  | proposed |
-| P18-016 | Finger order 3241 |  | proposed |
-| P18-017 | Finger order 3412 |  | proposed |
-| P18-018 | Finger order 3421 |  | proposed |
-| P18-019 | Finger order 4123 |  | proposed |
-| P18-020 | Finger order 4132 |  | proposed |
-| P18-021 | Finger order 4213 |  | proposed |
-| P18-022 | Finger order 4231 |  | proposed |
-| P18-023 | Finger order 4312 |  | proposed |
-| P18-024 | Finger order 4321 |  | proposed |
+| P18-013 | Finger order 3124 |  | [example](examples/wave10/p18-013.json) |
+| P18-014 | Finger order 3142 |  | [example](examples/wave10/p18-014.json) |
+| P18-015 | Finger order 3214 |  | [example](examples/wave10/p18-015.json) |
+| P18-016 | Finger order 3241 |  | [example](examples/wave10/p18-016.json) |
+| P18-017 | Finger order 3412 |  | [example](examples/wave10/p18-017.json) |
+| P18-018 | Finger order 3421 |  | [example](examples/wave10/p18-018.json) |
+| P18-019 | Finger order 4123 |  | [example](examples/wave10/p18-019.json) |
+| P18-020 | Finger order 4132 |  | [example](examples/wave10/p18-020.json) |
+| P18-021 | Finger order 4213 |  | [example](examples/wave10/p18-021.json) |
+| P18-022 | Finger order 4231 |  | [example](examples/wave10/p18-022.json) |
+| P18-023 | Finger order 4312 |  | [example](examples/wave10/p18-023.json) |
+| P18-024 | Finger order 4321 |  | [example](examples/wave10/p18-024.json) |
 | P18-025 | Spider |  | proposed |
 | P18-026 | Reverse spider |  | proposed |
 | P18-027 | Diagonal spider |  | proposed |
@@ -1621,4 +1621,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-010 · Finger order 2341 | [E596 · Finger order 2341](examples/wave10/p18-010.json) | Beginner | Awaiting teacher |
 | P18-011 · Finger order 2413 | [E597 · Finger order 2413](examples/wave10/p18-011.json) | Beginner | Awaiting teacher |
 | P18-012 · Finger order 2431 | [E598 · Finger order 2431](examples/wave10/p18-012.json) | Beginner | Awaiting teacher |
+| P18-013 · Finger order 3124 | [E599 · Finger order 3124](examples/wave10/p18-013.json) | Beginner | Awaiting teacher |
+| P18-014 · Finger order 3142 | [E600 · Finger order 3142](examples/wave10/p18-014.json) | Beginner | Awaiting teacher |
+| P18-015 · Finger order 3214 | [E601 · Finger order 3214](examples/wave10/p18-015.json) | Beginner | Awaiting teacher |
+| P18-016 · Finger order 3241 | [E602 · Finger order 3241](examples/wave10/p18-016.json) | Beginner | Awaiting teacher |
+| P18-017 · Finger order 3412 | [E603 · Finger order 3412](examples/wave10/p18-017.json) | Beginner | Awaiting teacher |
+| P18-018 · Finger order 3421 | [E604 · Finger order 3421](examples/wave10/p18-018.json) | Beginner | Awaiting teacher |
+| P18-019 · Finger order 4123 | [E605 · Finger order 4123](examples/wave10/p18-019.json) | Beginner | Awaiting teacher |
+| P18-020 · Finger order 4132 | [E606 · Finger order 4132](examples/wave10/p18-020.json) | Beginner | Awaiting teacher |
+| P18-021 · Finger order 4213 | [E607 · Finger order 4213](examples/wave10/p18-021.json) | Beginner | Awaiting teacher |
+| P18-022 · Finger order 4231 | [E608 · Finger order 4231](examples/wave10/p18-022.json) | Beginner | Awaiting teacher |
+| P18-023 · Finger order 4312 | [E609 · Finger order 4312](examples/wave10/p18-023.json) | Beginner | Awaiting teacher |
+| P18-024 · Finger order 4321 | [E610 · Finger order 4321](examples/wave10/p18-024.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->

@@ -682,5 +682,689 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P18-013",
+    "slug": "p18-013",
+    "example": "wave10/p18-013",
+    "name": "Finger order 3124",
+    "aliases": [
+      "P18-013"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 3124 even through all five string changes.",
+    "instruction": "Bring 1 and 2 together after starting on 3. Use 4 as the last note before 3 crosses.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:B2@6/7/3",
+              "6:A2@6/5/1",
+              "6:Bb2@6/6/2",
+              "6:C3@6/8/4",
+              "6:E3@5/7/3",
+              "6:D3@5/5/1",
+              "6:Eb3@5/6/2",
+              "6:F3@5/8/4"
+            ],
+            [
+              "6:A3@4/7/3",
+              "6:G3@4/5/1",
+              "6:G#3@4/6/2",
+              "6:Bb3@4/8/4",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1",
+              "6:C#4@3/6/2",
+              "6:Eb4@3/8/4"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:E4@2/5/1",
+              "6:F4@2/6/2",
+              "6:G4@2/8/4",
+              "6:B4@1/7/3",
+              "6:A4@1/5/1",
+              "6:Bb4@1/6/2",
+              "6:C5@1/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-014",
+    "slug": "p18-014",
+    "example": "wave10/p18-014",
+    "name": "Finger order 3142",
+    "aliases": [
+      "P18-014"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 3142 even through all five string changes.",
+    "instruction": "Set 1 and 4 without opening the wrist. Cross from 2 to 3 with the same pulse.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:B2@6/7/3",
+              "6:A2@6/5/1",
+              "6:C3@6/8/4",
+              "6:Bb2@6/6/2",
+              "6:E3@5/7/3",
+              "6:D3@5/5/1",
+              "6:F3@5/8/4",
+              "6:Eb3@5/6/2"
+            ],
+            [
+              "6:A3@4/7/3",
+              "6:G3@4/5/1",
+              "6:Bb3@4/8/4",
+              "6:G#3@4/6/2",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1",
+              "6:Eb4@3/8/4",
+              "6:C#4@3/6/2"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:E4@2/5/1",
+              "6:G4@2/8/4",
+              "6:F4@2/6/2",
+              "6:B4@1/7/3",
+              "6:A4@1/5/1",
+              "6:C5@1/8/4",
+              "6:Bb4@1/6/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-015",
+    "slug": "p18-015",
+    "example": "wave10/p18-015",
+    "name": "Finger order 3214",
+    "aliases": [
+      "P18-015"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 3214 even through all five string changes.",
+    "instruction": "Let 3–2–1 descend evenly. Keep 4 low while 1 sounds, then move 3 across.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:B2@6/7/3",
+              "6:Bb2@6/6/2",
+              "6:A2@6/5/1",
+              "6:C3@6/8/4",
+              "6:E3@5/7/3",
+              "6:Eb3@5/6/2",
+              "6:D3@5/5/1",
+              "6:F3@5/8/4"
+            ],
+            [
+              "6:A3@4/7/3",
+              "6:G#3@4/6/2",
+              "6:G3@4/5/1",
+              "6:Bb3@4/8/4",
+              "6:D4@3/7/3",
+              "6:C#4@3/6/2",
+              "6:C4@3/5/1",
+              "6:Eb4@3/8/4"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:F4@2/6/2",
+              "6:E4@2/5/1",
+              "6:G4@2/8/4",
+              "6:B4@1/7/3",
+              "6:Bb4@1/6/2",
+              "6:A4@1/5/1",
+              "6:C5@1/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-016",
+    "slug": "p18-016",
+    "example": "wave10/p18-016",
+    "name": "Finger order 3241",
+    "aliases": [
+      "P18-016"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 3241 even through all five string changes.",
+    "instruction": "Keep 4 balanced between 2 and the return to 1. Prepare 3 on the next string.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:B2@6/7/3",
+              "6:Bb2@6/6/2",
+              "6:C3@6/8/4",
+              "6:A2@6/5/1",
+              "6:E3@5/7/3",
+              "6:Eb3@5/6/2",
+              "6:F3@5/8/4",
+              "6:D3@5/5/1"
+            ],
+            [
+              "6:A3@4/7/3",
+              "6:G#3@4/6/2",
+              "6:Bb3@4/8/4",
+              "6:G3@4/5/1",
+              "6:D4@3/7/3",
+              "6:C#4@3/6/2",
+              "6:Eb4@3/8/4",
+              "6:C4@3/5/1"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:F4@2/6/2",
+              "6:G4@2/8/4",
+              "6:E4@2/5/1",
+              "6:B4@1/7/3",
+              "6:Bb4@1/6/2",
+              "6:C5@1/8/4",
+              "6:A4@1/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-017",
+    "slug": "p18-017",
+    "example": "wave10/p18-017",
+    "name": "Finger order 3412",
+    "aliases": [
+      "P18-017"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 3412 even through all five string changes.",
+    "instruction": "Start with 3 and 4 close to the frets. Hear 1 and 2 as a second pair before 3 returns.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:B2@6/7/3",
+              "6:C3@6/8/4",
+              "6:A2@6/5/1",
+              "6:Bb2@6/6/2",
+              "6:E3@5/7/3",
+              "6:F3@5/8/4",
+              "6:D3@5/5/1",
+              "6:Eb3@5/6/2"
+            ],
+            [
+              "6:A3@4/7/3",
+              "6:Bb3@4/8/4",
+              "6:G3@4/5/1",
+              "6:G#3@4/6/2",
+              "6:D4@3/7/3",
+              "6:Eb4@3/8/4",
+              "6:C4@3/5/1",
+              "6:C#4@3/6/2"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:G4@2/8/4",
+              "6:E4@2/5/1",
+              "6:F4@2/6/2",
+              "6:B4@1/7/3",
+              "6:C5@1/8/4",
+              "6:A4@1/5/1",
+              "6:Bb4@1/6/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-018",
+    "slug": "p18-018",
+    "example": "wave10/p18-018",
+    "name": "Finger order 3421",
+    "aliases": [
+      "P18-018"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 3421 even through all five string changes.",
+    "instruction": "Release 4 straight up after the opening 3–4. Cross from the last 1 to 3 without a gap.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:B2@6/7/3",
+              "6:C3@6/8/4",
+              "6:Bb2@6/6/2",
+              "6:A2@6/5/1",
+              "6:E3@5/7/3",
+              "6:F3@5/8/4",
+              "6:Eb3@5/6/2",
+              "6:D3@5/5/1"
+            ],
+            [
+              "6:A3@4/7/3",
+              "6:Bb3@4/8/4",
+              "6:G#3@4/6/2",
+              "6:G3@4/5/1",
+              "6:D4@3/7/3",
+              "6:Eb4@3/8/4",
+              "6:C#4@3/6/2",
+              "6:C4@3/5/1"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:G4@2/8/4",
+              "6:F4@2/6/2",
+              "6:E4@2/5/1",
+              "6:B4@1/7/3",
+              "6:C5@1/8/4",
+              "6:Bb4@1/6/2",
+              "6:A4@1/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-019",
+    "slug": "p18-019",
+    "example": "wave10/p18-019",
+    "name": "Finger order 4123",
+    "aliases": [
+      "P18-019"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 4123 even through all five string changes.",
+    "instruction": "Place 4 lightly first, then let 1–2–3 climb. Cross 3 to 4 without accenting the move.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C3@6/8/4",
+              "6:A2@6/5/1",
+              "6:Bb2@6/6/2",
+              "6:B2@6/7/3",
+              "6:F3@5/8/4",
+              "6:D3@5/5/1",
+              "6:Eb3@5/6/2",
+              "6:E3@5/7/3"
+            ],
+            [
+              "6:Bb3@4/8/4",
+              "6:G3@4/5/1",
+              "6:G#3@4/6/2",
+              "6:A3@4/7/3",
+              "6:Eb4@3/8/4",
+              "6:C4@3/5/1",
+              "6:C#4@3/6/2",
+              "6:D4@3/7/3"
+            ],
+            [
+              "6:G4@2/8/4",
+              "6:E4@2/5/1",
+              "6:F4@2/6/2",
+              "6:F#4@2/7/3",
+              "6:C5@1/8/4",
+              "6:A4@1/5/1",
+              "6:Bb4@1/6/2",
+              "6:B4@1/7/3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-020",
+    "slug": "p18-020",
+    "example": "wave10/p18-020",
+    "name": "Finger order 4132",
+    "aliases": [
+      "P18-020"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 4132 even through all five string changes.",
+    "instruction": "Plant 1 after 4, then let 3 fall back to 2. Have 4 ready before leaving 2.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C3@6/8/4",
+              "6:A2@6/5/1",
+              "6:B2@6/7/3",
+              "6:Bb2@6/6/2",
+              "6:F3@5/8/4",
+              "6:D3@5/5/1",
+              "6:E3@5/7/3",
+              "6:Eb3@5/6/2"
+            ],
+            [
+              "6:Bb3@4/8/4",
+              "6:G3@4/5/1",
+              "6:A3@4/7/3",
+              "6:G#3@4/6/2",
+              "6:Eb4@3/8/4",
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:C#4@3/6/2"
+            ],
+            [
+              "6:G4@2/8/4",
+              "6:E4@2/5/1",
+              "6:F#4@2/7/3",
+              "6:F4@2/6/2",
+              "6:C5@1/8/4",
+              "6:A4@1/5/1",
+              "6:B4@1/7/3",
+              "6:Bb4@1/6/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-021",
+    "slug": "p18-021",
+    "example": "wave10/p18-021",
+    "name": "Finger order 4213",
+    "aliases": [
+      "P18-021"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 4213 even through all five string changes.",
+    "instruction": "Play 4–2 with loose knuckles and keep 1 near the string. Finish on 3 before 4 crosses.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C3@6/8/4",
+              "6:Bb2@6/6/2",
+              "6:A2@6/5/1",
+              "6:B2@6/7/3",
+              "6:F3@5/8/4",
+              "6:Eb3@5/6/2",
+              "6:D3@5/5/1",
+              "6:E3@5/7/3"
+            ],
+            [
+              "6:Bb3@4/8/4",
+              "6:G#3@4/6/2",
+              "6:G3@4/5/1",
+              "6:A3@4/7/3",
+              "6:Eb4@3/8/4",
+              "6:C#4@3/6/2",
+              "6:C4@3/5/1",
+              "6:D4@3/7/3"
+            ],
+            [
+              "6:G4@2/8/4",
+              "6:F4@2/6/2",
+              "6:E4@2/5/1",
+              "6:F#4@2/7/3",
+              "6:C5@1/8/4",
+              "6:Bb4@1/6/2",
+              "6:A4@1/5/1",
+              "6:B4@1/7/3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-022",
+    "slug": "p18-022",
+    "example": "wave10/p18-022",
+    "name": "Finger order 4231",
+    "aliases": [
+      "P18-022"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 4231 even through all five string changes.",
+    "instruction": "Land 3 after 2 and release toward 1. Travel 1 to 4 across the strings in one pulse.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C3@6/8/4",
+              "6:Bb2@6/6/2",
+              "6:B2@6/7/3",
+              "6:A2@6/5/1",
+              "6:F3@5/8/4",
+              "6:Eb3@5/6/2",
+              "6:E3@5/7/3",
+              "6:D3@5/5/1"
+            ],
+            [
+              "6:Bb3@4/8/4",
+              "6:G#3@4/6/2",
+              "6:A3@4/7/3",
+              "6:G3@4/5/1",
+              "6:Eb4@3/8/4",
+              "6:C#4@3/6/2",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1"
+            ],
+            [
+              "6:G4@2/8/4",
+              "6:F4@2/6/2",
+              "6:F#4@2/7/3",
+              "6:E4@2/5/1",
+              "6:C5@1/8/4",
+              "6:Bb4@1/6/2",
+              "6:B4@1/7/3",
+              "6:A4@1/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-023",
+    "slug": "p18-023",
+    "example": "wave10/p18-023",
+    "name": "Finger order 4312",
+    "aliases": [
+      "P18-023"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 4312 even through all five string changes.",
+    "instruction": "Keep 4 and 3 close. Make the last 1–2 as even as the opening 4–3 before crossing.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C3@6/8/4",
+              "6:B2@6/7/3",
+              "6:A2@6/5/1",
+              "6:Bb2@6/6/2",
+              "6:F3@5/8/4",
+              "6:E3@5/7/3",
+              "6:D3@5/5/1",
+              "6:Eb3@5/6/2"
+            ],
+            [
+              "6:Bb3@4/8/4",
+              "6:A3@4/7/3",
+              "6:G3@4/5/1",
+              "6:G#3@4/6/2",
+              "6:Eb4@3/8/4",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1",
+              "6:C#4@3/6/2"
+            ],
+            [
+              "6:G4@2/8/4",
+              "6:F#4@2/7/3",
+              "6:E4@2/5/1",
+              "6:F4@2/6/2",
+              "6:C5@1/8/4",
+              "6:B4@1/7/3",
+              "6:A4@1/5/1",
+              "6:Bb4@1/6/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-024",
+    "slug": "p18-024",
+    "example": "wave10/p18-024",
+    "name": "Finger order 4321",
+    "aliases": [
+      "P18-024"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep 4321 even through all five string changes.",
+    "instruction": "Lift each finger just clear in 4–3–2–1. Lead the next string with 4 without turning the wrist.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C3@6/8/4",
+              "6:B2@6/7/3",
+              "6:Bb2@6/6/2",
+              "6:A2@6/5/1",
+              "6:F3@5/8/4",
+              "6:E3@5/7/3",
+              "6:Eb3@5/6/2",
+              "6:D3@5/5/1"
+            ],
+            [
+              "6:Bb3@4/8/4",
+              "6:A3@4/7/3",
+              "6:G#3@4/6/2",
+              "6:G3@4/5/1",
+              "6:Eb4@3/8/4",
+              "6:D4@3/7/3",
+              "6:C#4@3/6/2",
+              "6:C4@3/5/1"
+            ],
+            [
+              "6:G4@2/8/4",
+              "6:F#4@2/7/3",
+              "6:F4@2/6/2",
+              "6:E4@2/5/1",
+              "6:C5@1/8/4",
+              "6:B4@1/7/3",
+              "6:Bb4@1/6/2",
+              "6:A4@1/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]
