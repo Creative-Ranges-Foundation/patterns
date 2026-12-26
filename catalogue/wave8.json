@@ -2045,5 +2045,852 @@
         "Cmaj7"
       ]
     }
+  },
+  {
+    "id": "P12-014",
+    "slug": "p12-014",
+    "example": "wave8/p12-014",
+    "name": "Ninth resolving to the root",
+    "aliases": [
+      "P12-014"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find each chord’s ninth and root",
+    "objective": "Resolve the ninth directly to the root over both ii and V.",
+    "instruction": "Hear E and A as ninths on each downbeat and resolve them immediately to D and G. A-flat on beat four approaches G by semitone.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:E4",
+              "6:D4",
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:C5",
+              "6:A4",
+              "6:F4"
+            ],
+            [
+              "6:A4",
+              "6:G4",
+              "6:B4",
+              "6:C5",
+              "6:D5",
+              "6:B4",
+              "6:Ab4",
+              "6:G4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-015",
+    "slug": "p12-015",
+    "example": "wave8/p12-015",
+    "name": "Flat ninth falling to the fifth",
+    "aliases": [
+      "P12-015"
+    ],
+    "level": "Advanced",
+    "prerequisite": "G7 with a flat ninth",
+    "objective": "Make a tense flat ninth lead through the dominant fifth into a tonic chord tone.",
+    "instruction": "Place the A-flat on beat four with intention. Drop to D on the offbeat and step up to E when C arrives.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:G4",
+              "6:F4",
+              "6:G4",
+              "6:Ab4",
+              "6:D4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G7b9",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-016",
+    "slug": "p12-016",
+    "example": "wave8/p12-016",
+    "name": "Guide tones across the barline",
+    "aliases": [
+      "P12-016"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Guide-tone shells in C",
+    "objective": "Connect landmark guide tones with eighth-note motion across ii–V–I.",
+    "instruction": "Listen across the changes for C to B and F through G to E.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:A4",
+              "6:D5",
+              "6:E5",
+              "6:C5",
+              "6:A4"
+            ],
+            [
+              "6:B4",
+              "6:C5",
+              "6:D5",
+              "6:Eb5",
+              "6:D5",
+              "6:C5",
+              "6:F4",
+              "6:G4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-017",
+    "slug": "p12-017",
+    "example": "wave8/p12-017",
+    "name": "Major ii–V–I bebop line",
+    "aliases": [
+      "P12-017"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Dm7 and G7 arpeggios",
+    "objective": "Shape a two-bar major turnaround into a held tonic.",
+    "instruction": "Make the low B at the start of G7 sound like a new phrase, then let D lead down to C.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:D4",
+              "6:F4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:E4",
+              "6:D4",
+              "6:A3"
+            ],
+            [
+              "6:B3",
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:C4",
+              "6:B3",
+              "6:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-018",
+    "slug": "p12-018",
+    "example": "wave8/p12-018",
+    "name": "Minor ii–V–i bebop line",
+    "aliases": [
+      "P12-018"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Half-diminished arpeggios",
+    "objective": "Resolve a two-bar half-diminished and dominant line into a minor tonic third.",
+    "instruction": "Give the Dm7b5 line a dark colour and let D rise a semitone to E-flat over Cm6.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "6:Ab4",
+              "6:C5",
+              "6:Ab4",
+              "6:F4"
+            ],
+            [
+              "6:F4",
+              "6:Ab4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:D5",
+              "6:F5",
+              "6:D5"
+            ],
+            [
+              "48:Eb5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7b5",
+        "G7b9",
+        "Cm6"
+      ]
+    }
+  },
+  {
+    "id": "P12-019",
+    "slug": "p12-019",
+    "example": "wave8/p12-019",
+    "name": "Descending ii–V cells",
+    "aliases": [
+      "P12-019"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Major ii–V guide tones",
+    "objective": "Transpose one ii–V cell to three descending tonal centres.",
+    "instruction": "Keep the same third–step–fifth–seventh shape as each pair of chords moves down a whole step.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:F4",
+              "6:E4",
+              "6:A4",
+              "6:C5",
+              "6:B4",
+              "6:A4",
+              "6:G4",
+              "6:D4"
+            ],
+            [
+              "6:Eb4",
+              "6:D4",
+              "6:G4",
+              "6:Bb4",
+              "6:A4",
+              "6:G4",
+              "6:F4",
+              "6:C4"
+            ],
+            [
+              "6:Db4",
+              "6:C4",
+              "6:F4",
+              "6:Ab4",
+              "6:G4",
+              "6:F4",
+              "6:Eb4",
+              "6:Bb3"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cm7",
+        "F7",
+        "Bbm7",
+        "Eb7",
+        "Abmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-020",
+    "slug": "p12-020",
+    "example": "wave8/p12-020",
+    "name": "Bebop turnaround through VI7",
+    "aliases": [
+      "P12-020"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Secondary dominants",
+    "objective": "Connect I–VI7–ii–V with a moving eighth-note line.",
+    "instruction": "Hear C-sharp announce A7 and make the last A-flat a quick half-step into the tonic chord’s fifth.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:E4",
+              "6:G4",
+              "6:B4",
+              "6:C5",
+              "6:C#5",
+              "6:E5",
+              "6:G5",
+              "6:E5"
+            ],
+            [
+              "6:F5",
+              "6:E5",
+              "6:D5",
+              "6:C5",
+              "6:B4",
+              "6:A4",
+              "6:G4",
+              "6:Ab4"
+            ],
+            [
+              "48:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7",
+        "A7",
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-021",
+    "slug": "p12-021",
+    "example": "wave8/p12-021",
+    "name": "Tritone-substitute line",
+    "aliases": [
+      "P12-021"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Dominant tritone and its enharmonic spelling",
+    "objective": "Resolve a D-flat dominant line in place of G7.",
+    "instruction": "Hear F and C-flat as the substitute’s guide tones and resolve the last A-flat down to G.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:Db4",
+              "6:Eb4",
+              "6:F4",
+              "6:G4",
+              "6:Ab4",
+              "6:Bb4",
+              "6:Cb5",
+              "6:Ab4"
+            ],
+            [
+              "48:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Db7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-022",
+    "slug": "p12-022",
+    "example": "wave8/p12-022",
+    "name": "Altered dominant line",
+    "aliases": [
+      "P12-022"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Ascending melodic minor",
+    "objective": "Hear altered seventh-mode colour before the last semitone into C.",
+    "instruction": "Use the notes of A-flat melodic minor from G. B-flat on beat two and D-flat on beat three are altered tensions.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:G4",
+              "6:Ab4",
+              "6:Bb4",
+              "6:Cb5",
+              "6:Db5",
+              "6:Eb5",
+              "6:F5",
+              "6:Db5"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G7alt",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-023",
+    "slug": "p12-023",
+    "example": "wave8/p12-023",
+    "name": "Half–whole diminished dominant",
+    "aliases": [
+      "P12-023"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Alternate semitones and whole tones",
+    "objective": "Apply a half–whole scale to a dominant flat ninth.",
+    "instruction": "Hear B-flat, C-sharp and E on beats two through four as sharp ninth, sharp eleventh and thirteenth. F then releases to E.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:G4",
+              "6:Ab4",
+              "6:Bb4",
+              "6:B4",
+              "6:C#5",
+              "6:D5",
+              "6:E5",
+              "6:F5"
+            ],
+            [
+              "48:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G7b9",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-024",
+    "slug": "p12-024",
+    "example": "wave8/p12-024",
+    "name": "Whole-tone dominant line",
+    "aliases": [
+      "P12-024"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Whole-tone scale",
+    "objective": "Use a whole-tone collection with an augmented dominant.",
+    "instruction": "Hear A and C-sharp on beats two and three as ninth and sharp eleventh, then let F fall to E.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:F4",
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:C#5",
+              "6:D#5",
+              "6:G5",
+              "6:F5"
+            ],
+            [
+              "48:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G7#5",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-025",
+    "slug": "p12-025",
+    "example": "wave8/p12-025",
+    "name": "C and D triad pairs",
+    "aliases": [
+      "P12-025"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Major triad inversions and triplet counting",
+    "objective": "Alternate adjacent triads over C Lydian in eighth-note triplets.",
+    "instruction": "Hear D major supply the Lydian ninth, sharp eleventh and thirteenth. F-sharp and A start triplets on beats two and four.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "4:C4",
+              "4:E4",
+              "4:G4",
+              "4:F#4",
+              "4:A4",
+              "4:D5",
+              "4:E5",
+              "4:C5",
+              "4:G4",
+              "4:A4",
+              "4:F#4",
+              "4:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7#11",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-026",
+    "slug": "p12-026",
+    "example": "wave8/p12-026",
+    "name": "A and E-flat upper triads",
+    "aliases": [
+      "P12-026"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Upper structures and altered-dominant notes",
+    "objective": "Hear a chromatic upper structure contrast with a triad inside G altered.",
+    "instruction": "A and E on beats one and two supply natural ninth and thirteenth outside G altered. E-flat major returns to the altered collection with flat thirteenth, root and sharp ninth.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:A4",
+              "6:C#5",
+              "6:E5",
+              "6:C#5",
+              "6:Eb5",
+              "6:Bb4",
+              "6:G4",
+              "6:Bb4"
+            ],
+            [
+              "48:G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G7alt",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-027",
+    "slug": "p12-027",
+    "example": "wave8/p12-027",
+    "name": "Major-third cycle through three tonics",
+    "aliases": [
+      "P12-027"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Major and dominant 1–2–3–5 patterns",
+    "objective": "Play the same digital cell through a major-third harmonic cycle.",
+    "instruction": "Keep 1–2–3–5 intact as the major centres move C, A-flat, E and back to C. The ninth passes on the offbeat.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:G4",
+              "6:Eb4",
+              "6:F4",
+              "6:G4",
+              "6:Bb4"
+            ],
+            [
+              "6:Ab4",
+              "6:Bb4",
+              "6:C5",
+              "6:Eb5",
+              "6:B4",
+              "6:C#5",
+              "6:D#5",
+              "6:F#5"
+            ],
+            [
+              "6:E5",
+              "6:F#5",
+              "6:G#5",
+              "6:B5",
+              "6:G5",
+              "6:A5",
+              "6:B5",
+              "6:D6"
+            ],
+            [
+              "6:C6",
+              "6:D6",
+              "6:E6",
+              "6:G6",
+              "24:C6"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7",
+        "Eb7",
+        "Abmaj7",
+        "B7",
+        "Emaj7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P12-028",
+    "slug": "p12-028",
+    "example": "wave8/p12-028",
+    "name": "Four approaches to E",
+    "aliases": [
+      "P12-028"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Chromatic approach tones",
+    "objective": "Compare above–below, below–above, rising chromatic and double descending approaches.",
+    "instruction": "Treat F, D-sharp, D and G-flat as accents of tension on the beats, then compare the order of notes before each E.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:F4",
+              "6:Eb4",
+              "6:E4",
+              "6:G4",
+              "6:D#4",
+              "6:F4",
+              "6:E4",
+              "6:C4"
+            ],
+            [
+              "6:D4",
+              "6:D#4",
+              "6:E4",
+              "6:G4",
+              "6:Gb4",
+              "6:F4",
+              "6:E4",
+              "6:C4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P12-029",
+    "slug": "p12-029",
+    "example": "wave8/p12-029",
+    "name": "Three-beat motif across four",
+    "aliases": [
+      "P12-029"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Count three- and four-beat groupings",
+    "objective": "Keep an eighth-note motif independent of the bar accent.",
+    "instruction": "Count four through the barlines while the C of the three-beat motif starts on beats one, four, three and two, then returns to one.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:E4"
+            ],
+            [
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:A4"
+            ],
+            [
+              "6:G4",
+              "6:E4",
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:E4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C6"
+      ]
+    }
   }
 ]

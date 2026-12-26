@@ -1,0 +1,253 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P12-019",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "2",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "1",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "4",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 5",
+        "chord": {
+          "root": "b7",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Chord 6",
+        "chord": {
+          "root": "b3",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 7",
+        "chord": {
+          "root": "b6",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "b2"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "b6"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "b7,"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "whole",
+            "tones": [
+              "1"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E457",
+    "title": "Descending ii–V cells",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

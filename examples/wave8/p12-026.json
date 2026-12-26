@@ -1,0 +1,106 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P12-026",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "5",
+          "quality": "altered-dominant"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "#8"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "#8"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b10"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "5"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E464",
+    "title": "A and E-flat upper triads",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

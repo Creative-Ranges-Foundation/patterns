@@ -381,22 +381,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P12-011 | Arpeggio up scale down |  | [example](examples/wave8/p12-011.json) |
 | P12-012 | Scale up arpeggio down |  | [example](examples/wave8/p12-012.json) |
 | P12-013 | Descending sevenths |  | [example](examples/wave8/p12-013.json) |
-| P12-014 | Ninth to root |  | proposed |
-| P12-015 | Flat ninth to fifth |  | proposed |
-| P12-016 | Guide-tone connections |  | proposed |
-| P12-017 | Major ii V I |  | proposed |
-| P12-018 | Minor ii V i |  | proposed |
-| P12-019 | ii V sequences |  | proposed |
-| P12-020 | Turnaround lines |  | proposed |
-| P12-021 | Tritone substitution |  | proposed |
-| P12-022 | Altered dominant |  | proposed |
-| P12-023 | Diminished dominant |  | proposed |
-| P12-024 | Whole-tone dominant |  | proposed |
-| P12-025 | Triad pairs |  | proposed |
-| P12-026 | Upper structure triads |  | proposed |
-| P12-027 | Major third cycles |  | proposed |
-| P12-028 | Approach permutations |  | proposed |
-| P12-029 | Rhythmic displacement |  | proposed |
+| P12-014 | Ninth to root |  | [example](examples/wave8/p12-014.json) |
+| P12-015 | Flat ninth to fifth |  | [example](examples/wave8/p12-015.json) |
+| P12-016 | Guide-tone connections |  | [example](examples/wave8/p12-016.json) |
+| P12-017 | Major ii V I |  | [example](examples/wave8/p12-017.json) |
+| P12-018 | Minor ii V i |  | [example](examples/wave8/p12-018.json) |
+| P12-019 | ii V sequences |  | [example](examples/wave8/p12-019.json) |
+| P12-020 | Turnaround lines |  | [example](examples/wave8/p12-020.json) |
+| P12-021 | Tritone substitution |  | [example](examples/wave8/p12-021.json) |
+| P12-022 | Altered dominant |  | [example](examples/wave8/p12-022.json) |
+| P12-023 | Diminished dominant |  | [example](examples/wave8/p12-023.json) |
+| P12-024 | Whole-tone dominant |  | [example](examples/wave8/p12-024.json) |
+| P12-025 | Triad pairs |  | [example](examples/wave8/p12-025.json) |
+| P12-026 | Upper structure triads |  | [example](examples/wave8/p12-026.json) |
+| P12-027 | Major third cycles |  | [example](examples/wave8/p12-027.json) |
+| P12-028 | Approach permutations |  | [example](examples/wave8/p12-028.json) |
+| P12-029 | Rhythmic displacement |  | [example](examples/wave8/p12-029.json) |
 
 ## 13 Pedals and ostinatos
 
@@ -1464,4 +1464,20 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P12-011 · Arpeggio up, scale down | [E449 · Arpeggio up, scale down](examples/wave8/p12-011.json) | Intermediate | Awaiting teacher |
 | P12-012 · Scale up, arpeggio down | [E450 · Scale up, arpeggio down](examples/wave8/p12-012.json) | Intermediate | Awaiting teacher |
 | P12-013 · Descending diatonic seventh arpeggios | [E451 · Descending diatonic seventh arpeggios](examples/wave8/p12-013.json) | Intermediate | Awaiting teacher |
+| P12-014 · Ninth resolving to the root | [E452 · Ninth resolving to the root](examples/wave8/p12-014.json) | Advanced | Awaiting teacher |
+| P12-015 · Flat ninth falling to the fifth | [E453 · Flat ninth falling to the fifth](examples/wave8/p12-015.json) | Advanced | Awaiting teacher |
+| P12-016 · Guide tones across the barline | [E454 · Guide tones across the barline](examples/wave8/p12-016.json) | Advanced | Awaiting teacher |
+| P12-017 · Major ii–V–I bebop line | [E455 · Major ii–V–I bebop line](examples/wave8/p12-017.json) | Advanced | Awaiting teacher |
+| P12-018 · Minor ii–V–i bebop line | [E456 · Minor ii–V–i bebop line](examples/wave8/p12-018.json) | Advanced | Awaiting teacher |
+| P12-019 · Descending ii–V cells | [E457 · Descending ii–V cells](examples/wave8/p12-019.json) | Advanced | Awaiting teacher |
+| P12-020 · Bebop turnaround through VI7 | [E458 · Bebop turnaround through VI7](examples/wave8/p12-020.json) | Advanced | Awaiting teacher |
+| P12-021 · Tritone-substitute line | [E459 · Tritone-substitute line](examples/wave8/p12-021.json) | Advanced | Awaiting teacher |
+| P12-022 · Altered dominant line | [E460 · Altered dominant line](examples/wave8/p12-022.json) | Advanced | Awaiting teacher |
+| P12-023 · Half–whole diminished dominant | [E461 · Half–whole diminished dominant](examples/wave8/p12-023.json) | Advanced | Awaiting teacher |
+| P12-024 · Whole-tone dominant line | [E462 · Whole-tone dominant line](examples/wave8/p12-024.json) | Advanced | Awaiting teacher |
+| P12-025 · C and D triad pairs | [E463 · C and D triad pairs](examples/wave8/p12-025.json) | Advanced | Awaiting teacher |
+| P12-026 · A and E-flat upper triads | [E464 · A and E-flat upper triads](examples/wave8/p12-026.json) | Advanced | Awaiting teacher |
+| P12-027 · Major-third cycle through three tonics | [E465 · Major-third cycle through three tonics](examples/wave8/p12-027.json) | Advanced | Awaiting teacher |
+| P12-028 · Four approaches to E | [E466 · Four approaches to E](examples/wave8/p12-028.json) | Advanced | Awaiting teacher |
+| P12-029 · Three-beat motif across four | [E467 · Three-beat motif across four](examples/wave8/p12-029.json) | Advanced | Awaiting teacher |
 <!-- /pilot -->

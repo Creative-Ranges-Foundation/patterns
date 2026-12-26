@@ -1,0 +1,281 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P12-027",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Chord 1",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 2",
+        "chord": {
+          "root": "b3",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 3",
+        "chord": {
+          "root": "b6",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 4",
+        "chord": {
+          "root": "7",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 5",
+        "chord": {
+          "root": "3",
+          "quality": "major-seventh"
+        }
+      },
+      {
+        "label": "Chord 6",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Chord 7",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b6"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "#8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "#9"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "#11"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "#11"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "#12"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "14"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "12"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "13"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "14"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "eighth",
+            "tones": [
+              "16"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "15"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "16"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "17"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "eighth",
+            "tones": [
+              "19"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "half",
+            "tones": [
+              "15"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E465",
+    "title": "Major-third cycle through three tonics",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
