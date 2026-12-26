@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-031",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Positions V, IX and XIV"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 1, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 1, "fret": 7, "left": 3},
+          {
+            "text": "Position IX",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ],
+            "string": 1,
+            "fret": 9,
+            "left": 1
+          },
+          {"group": 1, "value": "eighth", "tones": [ "4" ], "string": 1, "fret": 10, "left": 2},
+          {"group": 1, "value": "eighth", "tones": [ "5" ], "string": 1, "fret": 12, "left": 4},
+          {
+            "text": "Position XIV",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ],
+            "string": 1,
+            "fret": 14,
+            "left": 1
+          },
+          {"group": 1, "value": "eighth", "tones": [ "7" ], "string": 1, "fret": 16, "left": 3},
+          {"group": 1, "value": "eighth", "tones": [ "1'" ], "string": 1, "fret": 17, "left": 4}
+        ]
+      }
+    ],
+    "fretTonic": "A4",
+    "reverseReason": "The position labels and index landings teach the ascending shifts."
+  },
+  "exercise": {
+    "id": "E617",
+    "title": "One-string A major with shifts",
+    "bpm": 52,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "A4"
+  }
+}

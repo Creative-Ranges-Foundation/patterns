@@ -1366,5 +1366,535 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P18-025",
+    "slug": "p18-025",
+    "example": "wave10/p18-025",
+    "name": "Spider finger exchanges",
+    "aliases": [
+      "P18-025"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep two pairs of fingers moving independently across adjacent strings.",
+    "instruction": "Pluck both strings together. Exchange the 1–2 pair with 3–4 midway through each bar. Keep both fingertips close to the board.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "12:G3@4/5/1+D4@3/7/3",
+              "12:G#3@4/6/2+Eb4@3/8/4",
+              "12:A3@4/7/3+C4@3/5/1",
+              "12:Bb3@4/8/4+C#4@3/6/2"
+            ],
+            [
+              "12:C4@3/5/1+F#4@2/7/3",
+              "12:C#4@3/6/2+G4@2/8/4",
+              "12:D4@3/7/3+E4@2/5/1",
+              "12:Eb4@3/8/4+F4@2/6/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-026",
+    "slug": "p18-026",
+    "example": "wave10/p18-026",
+    "name": "Descending spider",
+    "aliases": [
+      "P18-026"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Release the higher fret of each pair without displacing its neighbour.",
+    "instruction": "Start with 4 and 2. Put the next pair down before lifting the old pair, then move the whole grip toward the bass strings.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "12:Eb4@3/8/4+F4@2/6/2",
+              "12:D4@3/7/3+E4@2/5/1",
+              "12:C#4@3/6/2+G4@2/8/4",
+              "12:C4@3/5/1+F#4@2/7/3"
+            ],
+            [
+              "12:Bb3@4/8/4+C#4@3/6/2",
+              "12:A3@4/7/3+C4@3/5/1",
+              "12:G#3@4/6/2+Eb4@3/8/4",
+              "12:G3@4/5/1+D4@3/7/3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-027",
+    "slug": "p18-027",
+    "example": "wave10/p18-027",
+    "name": "Diagonal spider",
+    "aliases": [
+      "P18-027"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Carry a diagonal finger shape across four adjacent strings.",
+    "instruction": "Place the four fingertips over a diagonal before picking. Move the whole frame one string higher on beat three.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:D3@5/5/1",
+              "6:G#3@4/6/2",
+              "6:D4@3/7/3",
+              "6:G4@2/8/4",
+              "6:G3@4/5/1",
+              "6:C#4@3/6/2",
+              "6:F#4@2/7/3",
+              "6:C5@1/8/4"
+            ],
+            [
+              "6:C5@1/8/4",
+              "6:F#4@2/7/3",
+              "6:C#4@3/6/2",
+              "6:G3@4/5/1",
+              "6:G4@2/8/4",
+              "6:D4@3/7/3",
+              "6:G#3@4/6/2",
+              "6:D3@5/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-028",
+    "slug": "p18-028",
+    "example": "wave10/p18-028",
+    "name": "Lift one finger at a time",
+    "aliases": [
+      "P18-028"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Lift and replace any finger while the other three keep light contact.",
+    "instruction": "Set 1–4 on frets five through eight of strings four through one. On each beat lift only the named finger, then replace and sound it. Keep the other three lightly in place.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:-",
+              "6:G3@4/5/1",
+              "6:-",
+              "6:C#4@3/6/2",
+              "6:-",
+              "6:F#4@2/7/3",
+              "6:-",
+              "6:C5@1/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-029",
+    "slug": "p18-029",
+    "example": "wave10/p18-029",
+    "name": "Finger replacement on one fret",
+    "aliases": [
+      "P18-029"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Change the fretting finger while maintaining the same pitch.",
+    "instruction": "Use the fifth fret of the G string for all four quarters. Shift the hand slightly with each new finger so the wrist stays straight.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "12:C4@3/5/1",
+              "12:C4@3/5/2",
+              "12:C4@3/5/3",
+              "12:C4@3/5/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-030",
+    "slug": "p18-030",
+    "example": "wave10/p18-030",
+    "name": "C major in fifth position",
+    "aliases": [
+      "P18-030"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Play C major with one finger assigned to each fret.",
+    "instruction": "Keep 1 at fret five even when it changes strings. Use 2 on F and save 4 for G and the high C.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:E4@2/5/1",
+              "6:F4@2/6/2",
+              "6:G4@2/8/4",
+              "6:A4@1/5/1",
+              "6:B4@1/7/3",
+              "6:C5@1/8/4"
+            ],
+            [
+              "6:C5@1/8/4",
+              "6:B4@1/7/3",
+              "6:A4@1/5/1",
+              "6:G4@2/8/4",
+              "6:F4@2/6/2",
+              "6:E4@2/5/1",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-031",
+    "slug": "p18-031",
+    "example": "wave10/p18-031",
+    "name": "One-string A major with shifts",
+    "aliases": [
+      "P18-031"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Shift up the first string twice while keeping even eighths.",
+    "instruction": "Release pressure after B and E. Land the index at fret nine and then fourteen without dragging the fingertip on the string.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:A4@1/5/1",
+              "6:B4@1/7/3",
+              "6:C#5@1/9/1",
+              "6:D5@1/10/2",
+              "6:E5@1/12/4",
+              "6:F#5@1/14/1",
+              "6:G#5@1/16/3",
+              "6:A5@1/17/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-032",
+    "slug": "p18-032",
+    "example": "wave10/p18-032",
+    "name": "A minor pentatonic two per string",
+    "aliases": [
+      "P18-032"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Cross strings after an even two-note cell.",
+    "instruction": "Keep one pair per beat. Let the index find each new string while the last note on the previous string rings.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:A2@6/5/1",
+              "6:C3@6/8/4",
+              "6:D3@5/5/1",
+              "6:E3@5/7/3",
+              "6:G3@4/5/1",
+              "6:A3@4/7/3"
+            ],
+            [
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:E4@2/5/1",
+              "6:G4@2/8/4",
+              "6:A4@1/5/1",
+              "6:C5@1/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-033",
+    "slug": "p18-033",
+    "example": "wave10/p18-033",
+    "name": "G major three per string",
+    "aliases": [
+      "P18-033"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Fit three consecutive scale notes under each hand shape.",
+    "instruction": "Use 1–2–4 on the lowest four strings and 1–3–4 on the top two. Release the index just enough to reset the hand at the marked string changes.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G2@6/3/1",
+              "6:A2@6/5/2",
+              "6:B2@6/7/4",
+              "6:C3@5/3/1",
+              "6:D3@5/5/2",
+              "6:E3@5/7/4"
+            ],
+            [
+              "6:F#3@4/4/1",
+              "6:G3@4/5/2",
+              "6:A3@4/7/4",
+              "6:B3@3/4/1",
+              "6:C4@3/5/2",
+              "6:D4@3/7/4"
+            ],
+            [
+              "6:E4@2/5/1",
+              "6:F#4@2/7/3",
+              "6:G4@2/8/4",
+              "6:A4@1/5/1",
+              "6:B4@1/7/3",
+              "6:C5@1/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-034",
+    "slug": "p18-034",
+    "example": "wave10/p18-034",
+    "name": "Chromatic sixteenths four per string",
+    "aliases": [
+      "P18-034"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Play a four-fret cell on one beat while the string changes direction.",
+    "instruction": "Count four notes on each beat. Start on the first string, then turn at the sixth without adding a pause.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "3:A4@1/5/1",
+              "3:Bb4@1/6/2",
+              "3:B4@1/7/3",
+              "3:C5@1/8/4",
+              "3:E4@2/5/1",
+              "3:F4@2/6/2",
+              "3:F#4@2/7/3",
+              "3:G4@2/8/4",
+              "3:C4@3/5/1",
+              "3:C#4@3/6/2",
+              "3:D4@3/7/3",
+              "3:Eb4@3/8/4",
+              "3:G3@4/5/1",
+              "3:G#3@4/6/2",
+              "3:A3@4/7/3",
+              "3:Bb3@4/8/4"
+            ],
+            [
+              "3:D3@5/5/1",
+              "3:Eb3@5/6/2",
+              "3:E3@5/7/3",
+              "3:F3@5/8/4",
+              "3:A2@6/5/1",
+              "3:Bb2@6/6/2",
+              "3:B2@6/7/3",
+              "3:C3@6/8/4",
+              "3:D3@5/5/1",
+              "3:Eb3@5/6/2",
+              "3:E3@5/7/3",
+              "3:F3@5/8/4",
+              "3:G3@4/5/1",
+              "3:G#3@4/6/2",
+              "3:A3@4/7/3",
+              "3:Bb3@4/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-035",
+    "slug": "p18-035",
+    "example": "wave10/p18-035",
+    "name": "Adjacent string crossings",
+    "aliases": [
+      "P18-035"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Change strings every eighth note without overreaching with the pick.",
+    "instruction": "Roll the index at the two fifth-fret notes so only the string you play is held down. Move the pick just far enough for the next string.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:C4@3/5/1",
+              "6:A3@4/7/3",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1",
+              "6:E4@2/5/1",
+              "6:D4@3/7/3",
+              "6:F#4@2/7/3"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:D4@3/7/3",
+              "6:E4@2/5/1",
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:A3@4/7/3",
+              "6:C4@3/5/1",
+              "6:G3@4/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-036",
+    "slug": "p18-036",
+    "example": "wave10/p18-036",
+    "name": "Skipping a string",
+    "aliases": [
+      "P18-036"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Clear a silent string on every crossing.",
+    "instruction": "Keep the leap low and let the unused string stay quiet. Check that the return jump is as accurate as the outward jump.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:D3@5/5/1",
+              "6:C4@3/5/1",
+              "6:E3@5/7/3",
+              "6:D4@3/7/3",
+              "6:G3@4/5/1",
+              "6:E4@2/5/1",
+              "6:A3@4/7/3",
+              "6:F#4@2/7/3"
+            ],
+            [
+              "6:F#4@2/7/3",
+              "6:A3@4/7/3",
+              "6:E4@2/5/1",
+              "6:G3@4/5/1",
+              "6:D4@3/7/3",
+              "6:E3@5/7/3",
+              "6:C4@3/5/1",
+              "6:D3@5/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

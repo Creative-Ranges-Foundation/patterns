@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-029",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": [ "1" ], "string": 3, "fret": 5, "left": 1},
+          {"group": 1, "value": "quarter", "tones": [ "1" ], "string": 3, "fret": 5, "left": 2},
+          {"group": 1, "value": "quarter", "tones": [ "1" ], "string": 3, "fret": 5, "left": 3},
+          {"group": 1, "value": "quarter", "tones": [ "1" ], "string": 3, "fret": 5, "left": 4}
+        ]
+      }
+    ],
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E615",
+    "title": "Finger replacement on one fret",
+    "bpm": 55,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

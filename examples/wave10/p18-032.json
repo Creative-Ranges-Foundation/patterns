@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-032",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": [ "1," ], "string": 6, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "b3," ], "string": 6, "fret": 8, "left": 4},
+          {"group": 1, "value": "eighth", "tones": [ "4," ], "string": 5, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "5," ], "string": 5, "fret": 7, "left": 3},
+          {"group": 1, "value": "eighth", "tones": [ "b7," ], "string": 4, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 4, "fret": 7, "left": 3},
+          {"group": 2, "value": "eighth", "tones": [ "b3" ], "string": 3, "fret": 5, "left": 1},
+          {"group": 2, "value": "eighth", "tones": [ "4" ], "string": 3, "fret": 7, "left": 3},
+          {"group": 2, "value": "eighth", "tones": [ "5" ], "string": 2, "fret": 5, "left": 1},
+          {"group": 2, "value": "eighth", "tones": [ "b7" ], "string": 2, "fret": 8, "left": 4},
+          {"group": 2, "value": "eighth", "tones": [ "1'" ], "string": 1, "fret": 5, "left": 1},
+          {"group": 2, "value": "eighth", "tones": [ "b3'" ], "string": 1, "fret": 8, "left": 4}
+        ]
+      }
+    ],
+    "fretTonic": "A3",
+    "picking": "alternate"
+  },
+  "exercise": {
+    "id": "E618",
+    "title": "A minor pentatonic two per string",
+    "bpm": 64,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "A3"
+  }
+}

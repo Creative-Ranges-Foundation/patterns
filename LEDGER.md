@@ -624,18 +624,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-022 | Finger order 4231 |  | [example](examples/wave10/p18-022.json) |
 | P18-023 | Finger order 4312 |  | [example](examples/wave10/p18-023.json) |
 | P18-024 | Finger order 4321 |  | [example](examples/wave10/p18-024.json) |
-| P18-025 | Spider |  | proposed |
-| P18-026 | Reverse spider |  | proposed |
-| P18-027 | Diagonal spider |  | proposed |
-| P18-028 | Finger independence |  | proposed |
-| P18-029 | Replacement |  | proposed |
-| P18-030 | One per fret |  | proposed |
-| P18-031 | Shifting |  | proposed |
-| P18-032 | Two per string |  | proposed |
-| P18-033 | Three per string |  | proposed |
-| P18-034 | Four per string |  | proposed |
-| P18-035 | Crossing |  | proposed |
-| P18-036 | Skipping |  | proposed |
+| P18-025 | Spider |  | [example](examples/wave10/p18-025.json) |
+| P18-026 | Reverse spider |  | [example](examples/wave10/p18-026.json) |
+| P18-027 | Diagonal spider |  | [example](examples/wave10/p18-027.json) |
+| P18-028 | Finger independence |  | [example](examples/wave10/p18-028.json) |
+| P18-029 | Replacement |  | [example](examples/wave10/p18-029.json) |
+| P18-030 | One per fret |  | [example](examples/wave10/p18-030.json) |
+| P18-031 | Shifting |  | [example](examples/wave10/p18-031.json) |
+| P18-032 | Two per string |  | [example](examples/wave10/p18-032.json) |
+| P18-033 | Three per string |  | [example](examples/wave10/p18-033.json) |
+| P18-034 | Four per string |  | [example](examples/wave10/p18-034.json) |
+| P18-035 | Crossing |  | [example](examples/wave10/p18-035.json) |
+| P18-036 | Skipping |  | [example](examples/wave10/p18-036.json) |
 | P18-037 | Alternate picking |  | proposed |
 | P18-038 | Inside picking |  | proposed |
 | P18-039 | Outside picking |  | proposed |
@@ -1633,4 +1633,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-022 · Finger order 4231 | [E608 · Finger order 4231](examples/wave10/p18-022.json) | Beginner | Awaiting teacher |
 | P18-023 · Finger order 4312 | [E609 · Finger order 4312](examples/wave10/p18-023.json) | Beginner | Awaiting teacher |
 | P18-024 · Finger order 4321 | [E610 · Finger order 4321](examples/wave10/p18-024.json) | Beginner | Awaiting teacher |
+| P18-025 · Spider finger exchanges | [E611 · Spider finger exchanges](examples/wave10/p18-025.json) | Intermediate | Awaiting teacher |
+| P18-026 · Descending spider | [E612 · Descending spider](examples/wave10/p18-026.json) | Intermediate | Awaiting teacher |
+| P18-027 · Diagonal spider | [E613 · Diagonal spider](examples/wave10/p18-027.json) | Intermediate | Awaiting teacher |
+| P18-028 · Lift one finger at a time | [E614 · Lift one finger at a time](examples/wave10/p18-028.json) | Intermediate | Awaiting teacher |
+| P18-029 · Finger replacement on one fret | [E615 · Finger replacement on one fret](examples/wave10/p18-029.json) | Intermediate | Awaiting teacher |
+| P18-030 · C major in fifth position | [E616 · C major in fifth position](examples/wave10/p18-030.json) | Beginner | Awaiting teacher |
+| P18-031 · One-string A major with shifts | [E617 · One-string A major with shifts](examples/wave10/p18-031.json) | Intermediate | Awaiting teacher |
+| P18-032 · A minor pentatonic two per string | [E618 · A minor pentatonic two per string](examples/wave10/p18-032.json) | Beginner | Awaiting teacher |
+| P18-033 · G major three per string | [E619 · G major three per string](examples/wave10/p18-033.json) | Intermediate | Awaiting teacher |
+| P18-034 · Chromatic sixteenths four per string | [E620 · Chromatic sixteenths four per string](examples/wave10/p18-034.json) | Intermediate | Awaiting teacher |
+| P18-035 · Adjacent string crossings | [E621 · Adjacent string crossings](examples/wave10/p18-035.json) | Intermediate | Awaiting teacher |
+| P18-036 · Skipping a string | [E622 · Skipping a string](examples/wave10/p18-036.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->
