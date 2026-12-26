@@ -31,9 +31,9 @@
           {"group": 1, "value": "quarter", "tones": ["7"], "string": 2, "fret": 12, "fingers": ["m"], "technique": "harmonic"},
           {"group": 1, "value": "quarter", "tones": ["5"], "string": 1, "fret": 3, "fingers": ["i"]},
           {"group": 1, "value": "quarter", "tones": ["7"], "string": 1, "fret": 7, "fingers": ["m"]},
-          {"group": 2, "value": "quarter", "tones": ["10"], "string": 1, "fret": 12, "fingers": ["i"], "technique": "harmonic"},
+          {"group": 2, "value": "quarter", "tones": ["3,"], "string": 6, "fret": 12, "fingers": ["p"], "technique": "harmonic"},
           {"group": 2, "value": "quarter", "tones": ["5"], "string": 3, "fret": 12, "fingers": ["m"], "technique": "harmonic"},
-          {"group": 2, "value": "quarter", "tones": ["10"], "string": 1, "fret": 12, "fingers": ["i"]},
+          {"group": 2, "value": "quarter", "tones": ["3,"], "string": 4, "fret": 2, "fingers": ["p"]},
           {"group": 2, "value": "quarter", "tones": ["5"], "string": 1, "fret": 3, "fingers": ["m"]}
         ]
       }

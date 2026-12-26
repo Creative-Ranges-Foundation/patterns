@@ -1,6 +1,7 @@
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 import { catalogue, catalogueAliases, wave6 } from '../catalogue/index.js'
+import { strumVariant } from '../src/strum-shapes.js'
 import { transposeProgression } from '../src/parts.js'
 import { staticTilePreview } from '../src/outputs.js'
 
@@ -90,8 +91,13 @@ export function choices(s) {
   const rule = entries[s.pattern]?.document.pattern
   if (rule?.operation === 'rudiment' || rule?.operation === 'voices')
     return { sticking: true, percussion: rule.operation === 'voices', stack: false, scale: {}, quality: {}, rhythm: {} }
-  if (rule?.operation === 'score')
-    return { pitchedScore: true, stack: false, scale: {}, quality: {}, rhythm: {} }
+  if (rule?.operation === 'score') {
+    const row = entries[s.pattern]
+    const instruments = rule.id.startsWith('P16-') && row.instruments.includes('ukulele')
+      ? { guitar: 'Guitar', ukulele: 'Ukulele' } : null
+    const fixedKey = row.example.startsWith('wave9/') && Boolean(rule.fretTonic || instruments)
+    return { pitchedScore: true, instruments, fixedKey, stack: false, scale: {}, quality: {}, rhythm: {} }
+  }
   if (rule?.operation === 'parts')
     return { progression: true, stack: false, scale: {}, quality: {}, rhythm: {} }
   const stack = rule?.operation === 'stack'
@@ -159,13 +165,17 @@ export function normalize(input) {
   const quality = entries[s.pattern].document.pattern.quality
   if (quality && quality !== 'any') s.chord = quality
   const allowed = choices(s)
+  if (allowed.instruments)
+    s.instrument = Object.hasOwn(allowed.instruments, input.instrument) ? input.instrument
+      : entries[s.pattern].document.pattern.instrument
   if (allowed.tonic) s.scale = defaults.scale
   else if (!allowed.scale[s.scale]) s.scale = entries[s.pattern].document.exercise.scale ?? 'major'
   if (!allowed.quality[s.chord]) s.chord = 'major'
   if (!allowed.rhythm[s.rhythm]) s.rhythm = 'quarter'
   // Use the common enharmonic spelling that fits the key signature.
   const keys = keysFor(s)
-  if (!keys.includes(s.key))
+  if (allowed.fixedKey) s.key = keys[0]
+  else if (!keys.includes(s.key))
     s.key = keys[Object.keys(enharmonics).find((i) => enharmonics[i].includes(s.key))] ?? 'C'
   return s
 }
@@ -184,7 +194,8 @@ const enharmonics = [
   ['B', 'Cb'],
 ]
 export function keysFor(s) {
-  const { chord, pulse, progression, pitchedScore } = choices(s)
+  const { chord, pulse, progression, pitchedScore, fixedKey } = choices(s)
+  if (fixedKey) return [entries[s.pattern].document.exercise.tonic.slice(0, -1)]
   const home = progression && entries[s.pattern].document.exercise
   const minor = pitchedScore ? entries[s.pattern].document.pattern.mode === 'minor' : home
     ? home.tonic[0] === home.progression[0].root[0] && home.progression[0].quality.startsWith('minor')
@@ -194,7 +205,8 @@ export function keysFor(s) {
 
 export function build(s) {
   const { chord, pulse, progression, sticking, pitchedScore } = choices(s)
-  const source = entries[s.pattern].document
+  const document = entries[s.pattern].document
+  const source = s.instrument ? strumVariant(document, s.instrument) : document
   if (pitchedScore) {
     const tonic = s.key + source.exercise.tonic.at(-1)
     const title = source.exercise.title + (tonic === source.exercise.tonic ? '' : ' · ' + pretty(s.key)) +

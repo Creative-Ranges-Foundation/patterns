@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react'
 import { BookOpen, ChevronRight, X } from 'lucide-react'
-import { pilot, catalogue, catalogueAliases, kit, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave1 } from '../catalogue/index.js'
+import { pilot, catalogue, catalogueAliases, kit, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, wave1 } from '../catalogue/index.js'
 import { preset, pretty } from './model.js'
 import './pilot.css'
 
@@ -37,7 +37,7 @@ export function Pilot({ select }) {
   const [query, setQuery] = useState('')
   const [chord, setChord] = useState('')
   const [scope, setScope] = useState('contains')
-  const collection = { pilot, wave1, wave2, wave3, wave4, wave5, wave6, wave7, wave8, kit }[family]
+  const collection = { pilot, wave1, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9, kit }[family]
   const filtered = examples.filter(
     (row) =>
       (!family || (collection ? collection.some((p) => p.id === row.id)
@@ -72,6 +72,7 @@ export function Pilot({ select }) {
               <option value="wave6">Wave 6</option>
               <option value="wave7">Wave 7 · {wave7.length}</option>
               <option value="wave8">Wave 8 · {wave8.length}</option>
+              <option value="wave9">Wave 9 · {wave9.length}</option>
               <option value="kit">Kit</option>
               <option value="pilot">Original pilot</option>
               {Object.entries(categories).map(([id, name]) => (

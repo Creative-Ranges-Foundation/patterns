@@ -117,7 +117,7 @@ function simpleStack(pitches) {
 function pitchesFor(step, root, source, tuning) {
   if ((step.technique && step.technique !== 'staccato' || step.stroke || step.fingers) && !tuning) throw new Error('Fretted technique requires a fretted instrument')
   if (step.rest || isUnpitched(step.technique)) return []
-  if (step.fingers && (step.finger != null || step.fingers.length !== step.tones.length))
+  if (step.fingers && (step.string == null || step.finger != null || step.fingers.length !== step.tones.length))
     throw new Error('Each picked tone needs one finger')
   const at = (value, i) => Array.isArray(value) ? value[i] : value
   const pitches = step.tones.map((token, i) => {

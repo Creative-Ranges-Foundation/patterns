@@ -81,7 +81,7 @@
 
 .chord-shape__diagram {
   display: grid;
-  grid-template-columns: 1.3rem repeat(6, 1rem);
+  grid-template-columns: 1.3rem repeat(var(--guide-strings, 6), 1rem);
   grid-auto-rows: 1rem;
   line-height: 1rem;
 }

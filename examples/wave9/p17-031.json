@@ -50,7 +50,7 @@
           {"group": 3, "value": "quarter", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "fingers": ["p", "i", "m", "a"]},
           {"group": 3, "value": "quarter", "tones": ["1"], "string": 2, "fret": 1, "fingers": ["m"]},
           {"group": 3, "value": "half", "tones": ["3"], "string": 1, "fret": 0, "fingers": ["a"]},
-          {"group": 4, "value": "quarter", "tones": ["5,,", "5,", "2"], "string": [6, 3, 2], "fret": [3, 0, 3], "fingers": ["p", "i", "m"]},
+          {"group": 4, "value": "quarter", "tones": ["5,,", "7,,", "5,", "2"], "string": [6, 5, 3, 2], "fret": [3, 2, 0, 3], "fingers": ["p", "i", "m", "a"]},
           {"group": 4, "value": "quarter", "tones": ["5,"], "string": 3, "fret": 0, "fingers": ["i"]},
           {"group": 4, "value": "half", "tones": ["5"], "string": 1, "fret": 3, "fingers": ["a"]}
         ]

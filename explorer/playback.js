@@ -176,7 +176,7 @@ export function usePlayback(score) {
               continue
             }
             if (event.technique === 'slap') mutedStroke(when, false)
-            const gate = { 'palm-mute': 0.35, staccato: 0.48 }[event.technique ?? event.articulation] ?? 1
+            const gate = { 'palm-mute': 0.35, staccato: 0.48 }[event.technique] ?? 1
             const pitches = event.stroke
               ? [...event.pitches].sort((a, b) => event.stroke === 'D' ? b.string - a.string : a.string - b.string)
               : event.pitches

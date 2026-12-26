@@ -128,3 +128,8 @@ The corpus is accounted for when every ledger ID has a reviewed implementation, 
 | P13-019 | Three written staves show the sustained bass, repeating inner voice and melody separately. The right hand plays the upper two voices. |
 
 Wave 7 corrections cover bar length, accidental spacing and spelling, guitar clefs, the pentatonic fourths, gospel inversions, titles and individual arpeggio cues. In the fifth cycle, the spelling changes from F-sharp to D-flat at the enharmonic seam. Sounding fifths continue through that seam.
+
+
+## Wave 9 progress
+
+[97 examples](LEDGER.md#wave-9) close the remaining rows in bass, keyboard, strumming and fingerpicking. They include 34 bass, 25 keyboard, 18 strumming and 20 fingerpicking examples. The [reference catalogue](catalogue/wave9.json) records pitches, durations, picking fingers and technique. Style studies are original teaching reductions. All examples await teacher review. The next wave covers fretted technique and bowed strings.

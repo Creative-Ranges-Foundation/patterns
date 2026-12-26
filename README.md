@@ -8,9 +8,17 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 9
+
+**Pattern library → Wave 9** contains 97 bass, keyboard, strumming and fingerpicking exercises. The library has 579 examples and 17 aliases awaiting teacher review.
+
+Try [slap and pop octaves](examples/wave9/p14-048.json), [a two-bar montuno](examples/wave9/p15-037.json), [island strumming](examples/wave9/p16-021.json), [a forward banjo roll](examples/wave9/p17-022.json) or [fret-12 harmonics](examples/wave9/p17-032.json). Compatible strums offer Guitar and Ukulele. The island strum opens on Ukulele.
+
+Run `npm run wave9` to write `out/wave9`, and `node scripts/check-outputs.js --wave9 out/wave9` to render and check the 194 scores. Against the built Explorer, run `npm run test:explorer:wave9` and `npm run test:explorer:wave9 -- http://127.0.0.1:5318 --staff` for the catalogue staff-size audit. Set `EXPLORER_RANGE` to split either check into batches. Dense measures scroll inside the notation panel at a fixed staff size.
+
 ## Wave 8
 
-**Pattern library → Wave 8** contains 75 studies in extended harmony, jazz and bebop, and pedals and ostinatos. The library now has 482 examples and 17 aliases. All await teacher review.
+**Pattern library → Wave 8** contains 75 studies in extended harmony, jazz and bebop, and pedals and ostinatos. Wave 8 brought the library to 482 examples and 17 aliases. All await teacher review.
 
 Try [drop 2 voicings](examples/wave8/p07-013.json), [a minor ii–V–i line](examples/wave8/p12-018.json) or [the three-layer ostinato](examples/wave8/p13-019.json). Chord symbols carry slash basses where the written bass differs from the root. Tied pedals sustain through chord changes.
 

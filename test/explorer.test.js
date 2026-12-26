@@ -72,7 +72,7 @@ test('transposing repeated blues triplets preserves four beats and four groups',
 
 test('all Wave 4 keys load and mirror each part through Explorer settings', () => {
   let patternsChecked = 0
-  for (const pattern of Object.keys(patterns).filter((slug) => /^p1[4-7]-/.test(slug))) {
+  for (const pattern of Object.keys(patterns).filter(slug => choices({ pattern: slug }).progression)) {
     const settings = normalize({ pattern })
     const keys = keysFor(settings)
     assert.equal(keys.length, 12)

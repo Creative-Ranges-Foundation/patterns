@@ -43,8 +43,9 @@ import { usePlayback } from './playback.js'
 
 const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.PepperScore })))
 const CrfTiles = lazy(() => import('crftiles').then((m) => ({ default: m.CrfTiles })))
-const engrave = { barsPerLine: 'auto', zoom: 0.65, chordSymbols: true, names: false }
-const percussionEngrave = { ...engrave, barsPerLine: 1, zoom: 'fit' }
+const engrave = { barsPerLine: 'auto', zoom: 0.5, chordSymbols: true, names: false }
+const wideBarEngrave = { ...engrave, barsPerLine: 1 }
+const percussionEngrave = { ...wideBarEngrave, zoom: 'fit' }
 const engravingXML = xml => xml.replaceAll('<kind>major-seventh</kind>', '<kind text="maj7">major-seventh</kind>')
 const verovioBaseUrl = new URL('verovio/', location.href).href
 const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
@@ -125,6 +126,62 @@ function Export({ result }) {
   )
 }
 
+function Notation({ xml, sticking, player, onRender, onError }) {
+  const viewport = useRef(null)
+  const [width, setWidth] = useState(0)
+  const [expansion, setExpansion] = useState(null)
+  const expanded = expansion?.xml === xml && expansion.width === width
+  const notation = useMemo(() => engravingXML(xml), [xml])
+  useEffect(() => {
+    const frame = viewport.current
+    const observer = new ResizeObserver(() => setWidth(frame.clientWidth))
+    observer.observe(frame)
+    return () => observer.disconnect()
+  }, [])
+
+  function drawn() {
+    // PepperScore can shrink a single dense bar after it has exhausted its line breaks.
+    // Give that bar more room inside the panel while keeping its playback geometry.
+    if (!sticking) {
+      const frame = viewport.current
+      let required = expansion?.xml === xml && expansion.width === width ? expansion.minimum : frame.clientWidth
+      for (const system of frame.querySelectorAll('.score-system')) {
+        if (system.querySelectorAll('g.measure').length !== 1) continue
+        const lines = [...system.querySelectorAll('.staff:first-of-type > path')].slice(0, 5)
+        if (lines.length !== 5) continue
+        const height = lines[4].getBoundingClientRect().top - lines[0].getBoundingClientRect().top
+        if (height > 0 && height < 35.5) {
+          const missing = system.getBoundingClientRect().width * (36 / height - 1)
+          required = Math.max(required, frame.firstElementChild.clientWidth + Math.ceil(missing) + 4)
+        }
+      }
+      if (required > (expanded ? expansion.minimum : frame.clientWidth)) {
+        setExpansion({ xml, width, minimum: required })
+        return
+      }
+    }
+    onRender()
+  }
+
+  return (
+    <div className="notation-scroll" ref={viewport}>
+      <div style={expanded ? { minWidth: expansion.minimum } : undefined}>
+        <PepperScore
+          musicXml={notation}
+          clock={player.clock}
+          chrome="none"
+          persist={false}
+          audio={false}
+          settings={sticking ? percussionEngrave : expanded ? wideBarEngrave : engrave}
+          verovioBaseUrl={verovioBaseUrl}
+          onRender={drawn}
+          onError={onError}
+        />
+      </div>
+    </div>
+  )
+}
+
 function Preview({ result, player }) {
   const [failed, setFailed] = useState(null)
   const [renderedXml, setRenderedXml] = useState(null)
@@ -132,8 +189,6 @@ function Preview({ result, player }) {
   const failure = failed?.result === result ? failed.viewer : ''
   const sheet = result.sheet ?? result.preview
   const sticking = ['snare', 'percussion'].includes(result.score.instrument)
-  const engraving = sticking ? percussionEngrave : engrave
-  const notation = useMemo(() => engravingXML(xml), [xml])
   const guide = sticking || (result.score.parts && !sheet)
   const tilesPane = useRef(null)
   const event = player.position?.event
@@ -158,14 +213,7 @@ function Preview({ result, player }) {
           {failure === 'score' ? (
             <p role="alert">Unable to load notation. Try reloading this page.</p>
           ) : (
-            <PepperScore
-              musicXml={notation}
-              clock={player.clock}
-              chrome="none"
-              persist={false}
-              audio={false}
-              settings={engraving}
-              verovioBaseUrl={verovioBaseUrl}
+            <Notation xml={xml} sticking={sticking} player={player}
               onRender={() => setRenderedXml(xml)}
               onError={() => setFailed({ result, viewer: 'score' })}
             />
@@ -292,11 +340,12 @@ function App() {
         {unknown && <p className="notice" role="status">Pattern not found. Showing Diatonic triads.</p>}
         <section aria-label="Exercise settings" className="settings">
           <Field label="Pattern" value={s.pattern} groups={patternOptions} onChange={value => choose('pattern', value)} />
-          {!options.sticking && field(
+          {!options.sticking && !options.fixedKey && field(
             options.chord || options.pulse ? 'Root' : 'Key',
             'key',
             Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
           )}
+          {options.instruments && field('Instrument', 'instrument', options.instruments)}
           {options.sticking || options.progression || options.pitchedScore || options.pulse || options.tonic
             ? null
             : options.chord

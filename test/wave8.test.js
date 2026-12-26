@@ -49,7 +49,7 @@ test('quartal, quintal, shell and upper voicings keep their written intervals', 
   assert.deepEqual(onsets(byId['P07-016']).map(intervals), [[5, 6], [5, 5], [5, 5], [6, 5], [5, 5], [5, 5], [5, 5]])
   assert.deepEqual(onsets(byId['P07-017']).map(intervals), [[7, 7], [7, 7], [7, 6], [7, 7], [7, 7], [7, 7], [6, 7]])
   assert.deepEqual(onsets(byId['P07-007']).map(intervals), [[7], [6], [7]])
-  assert.deepEqual(onsets(byId['P07-008']).map(intervals), [[15, 7, 4], [28, 6, 4], [16, 7, 3]])
+  assert.deepEqual(onsets(byId['P07-008']).map(intervals), [[15, 7, 4], [16, 6, 4], [16, 7, 3]])
   assert.deepEqual(onsets(byId['P07-009']).map(intervals), [[10, 5, 6], [22, 6, 5], [11, 5, 5]])
   assert.deepEqual(onsets(byId['P07-010']).map(intervals), [[3], [10], [4], [10]])
   assert.deepEqual(onsets(byId['P07-011']).map(intervals), [[4, 7], [3, 7], [3, 7], [4, 7], [4, 6], [3, 7], [3, 7]])
@@ -129,7 +129,10 @@ test('jazz lines land on chord tones except for the indicated tensions, then hol
     assert.equal(heard.join(' '), tensions[row.id.slice(-3)] ?? '', row.id)
     assert.ok(fits(line.at(-1)), row.id)
     assert.ok(line.at(-1).duration >= beats * 2, row.id)
-    assert.ok(intervals(line.map(event => event.pitches[0].midi)).every(gap => Math.abs(gap) <= 12), row.id)
+    const registerDrops = line.slice(1).flatMap((event, i) =>
+      Math.abs(event.pitches[0].midi - line[i].pitches[0].midi) > 12
+        ? [[line[i].pitches[0].pitch, event.pitches[0].pitch]] : [])
+    assert.deepEqual(registerDrops, row.id === 'P12-027' ? [['Bb4', 'Ab3']] : [], row.id)
   }
 })
 

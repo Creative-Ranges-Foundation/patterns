@@ -60,3 +60,8 @@ Try E254 for five even taps to a beat, E282 for five right-hand taps over four l
 ## Wave 8
 
 [E415–E489](LEDGER.md#wave-8) cover 24 extended harmony studies, 29 original jazz lines and 22 pedals and ostinatos. The [references](catalogue/wave8.json) record pitches, chord symbols and durations. The jazz lines use straight written eighths and name accented tensions in the instructions. The pedal studies name each hand or layer and use ties for sustained notes across measures. Teacher review is pending.
+
+
+## Wave 9
+
+[E490–E586](LEDGER.md#wave-9) cover the remaining bass, keyboard, strumming and fingerpicking rows. The [references](catalogue/wave9.json) record the written starting key and separate parts or hands where they are used. Edited fretted versions use their written key and string positions. Review the short-fifth-string reach on banjo, hand independence on guitar and keyboard, and the feel of the stylistic reductions with a teacher.

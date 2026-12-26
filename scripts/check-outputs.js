@@ -4,11 +4,12 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8 } from '../catalogue/index.js'
+import { pilot, wave1Additions, wave2, wave3, wave4, wave5, wave6, wave7, wave8, wave9 } from '../catalogue/index.js'
 import { checkVoiceReference } from './voice-references.js'
 import { percussionVoices } from '../src/voices.js'
 import { checkStrokeReference } from './stroke-references.js'
 import { ticksPerQuarter } from '../src/timing.js'
+import { isUnpitched, techniqueMarks } from '../src/fretted.js'
 import { checkPartReference } from './part-references.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
@@ -18,9 +19,10 @@ const onlyWave5 = first === '--wave5'
 const onlyWave6 = first === '--wave6'
 const onlyWave7 = first === '--wave7'
 const onlyWave8 = first === '--wave8'
-const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 || onlyWave7 || onlyWave8 ? 'node_modules/pepperscore/dist/verovio' : second
+const onlyWave9 = first === '--wave9'
+const verovioDist = onlyWave4 || onlyWave5 || onlyWave6 || onlyWave7 || onlyWave8 || onlyWave9 ? 'node_modules/pepperscore/dist/verovio' : second
 if (!verovioDist)
-  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5, --wave6 --wave7 or --wave8 [pack directory]')
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4, --wave5, --wave6 --wave7, --wave8 or --wave9 [pack directory]')
 const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
 const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
 const toolkit = new VerovioToolkit(await create())
@@ -410,12 +412,23 @@ function checkScores(rows, expected, pack) {
       const svg = Array.from({ length: pages }, (_, i) => toolkit.renderToSVG(i + 1)).join('')
       const events = score.parts?.flatMap(part => part.events) ?? score.events
       const heads = events.reduce((sum, event) => sum + event.pitches.length, 0)
-      assert.equal(counts(svg, 'notehead'), heads, row.id)
+      const unpitched = events.filter(event => isUnpitched(event.technique)).length
+      assert.equal(counts(svg, 'notehead'), heads + unpitched, row.id)
+      if (onlyWave9) {
+        const harmonics = events.filter(event => event.technique === 'harmonic').length
+        assert.equal([...xml.matchAll(/<unpitched>/g)].length, unpitched, row.id)
+        assert.equal([...svg.matchAll(/href="#E0A9-/g)].length, unpitched, row.id + ' x noteheads')
+        assert.equal([...svg.matchAll(/href="#E0DB-/g)].length, harmonics, row.id + ' diamond noteheads')
+        assert.ok(counts(svg, 'artic') >= events.filter(event => event.accent || event.technique === 'staccato').length, row.id)
+        for (const technique of new Set(events.map(event => event.technique))) {
+          if (techniqueMarks[technique]) assert.ok(svg.includes(techniqueMarks[technique]), row.id + ' ' + technique)
+        }
+      }
       const ties = events.reduce((total, event) =>
         total + (event.tie === 'start' || event.tie === 'continue' ? event.pitches.length : 0), 0)
       assert.ok(counts(svg, 'tie') >= ties, row.id + ' visible ties')
       if (events.some(event => event.slur)) assert.ok(counts(svg, 'slur'), row.id)
-      if (score.instrument === 'guitar') {
+      if (['guitar', 'ukulele', 'banjo'].includes(score.instrument)) {
         assert.equal([...xml.matchAll(/<fret>/g)].length, heads, row.id)
         assert.equal([...xml.matchAll(/<string>/g)].length, heads, row.id)
       }
@@ -437,7 +450,8 @@ function checkScores(rows, expected, pack) {
   console.log({ rendered, playable, noteheads })
 }
 
-if (onlyWave8) checkScores(wave8, 150, second)
+if (onlyWave9) checkScores(wave9, 194, second)
+else if (onlyWave8) checkScores(wave8, 150, second)
 else if (onlyWave7) checkScores(wave7, 228, second)
 else if (onlyWave6) checkWave6(second)
 else if (onlyWave5) checkWave5(second)

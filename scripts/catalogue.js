@@ -238,6 +238,9 @@ for (const { id, name, target } of aliases) {
   assert.ok(line, id)
   ledger = ledger.replace(line, line.replace(/\| [^|]* \|$/, `| alias of ${target} |`))
 }
+assert.deepEqual(['P14', 'P15', 'P16', 'P17'].map(prefix => ninth.filter(row => row.id.startsWith(prefix)).length),
+  [34, 25, 18, 20])
+assert.doesNotMatch(ledger, /^\| P1[4-7]-[0-9]{3} \|.*\| proposed \|$/m)
 assert.doesNotMatch(ledger, /^\| P(?:22|23)-[0-9]{3} \|.*\| proposed \|$/m)
 assert.equal(seventh.length + seventhAliases.length, 125)
 assert.ok(seventhAliases.every(alias => alias.reason))

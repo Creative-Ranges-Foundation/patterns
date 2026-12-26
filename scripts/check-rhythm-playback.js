@@ -31,7 +31,7 @@ try {
     const click = AudioBufferSourceNode.prototype.start
     OscillatorNode.prototype.start = function (t) {
       window.attacks.push(t)
-      const voice = { start: t, midi: Math.round(69 + 12 * Math.log2(this.frequency.value / 440)) }
+      const voice = { start: t, type: this.type, midi: Math.round(69 + 12 * Math.log2(this.frequency.value / 440)) }
       scheduled.set(this, voice)
       window.voices.push(voice)
       return start.call(this, t)
@@ -72,7 +72,7 @@ try {
       const start = Math.min(...window.voices.map((voice) => voice.start))
       return {
         notes: window.voices.map((voice) => ({
-          midi: voice.midi, time: voice.start - start, length: voice.end - voice.start,
+          midi: voice.midi, time: voice.start - start, length: voice.end - voice.start, type: voice.type,
         })),
         clicks: window.clicks.map((tick) => tick - start),
       }
@@ -110,6 +110,29 @@ try {
     [53, 57, 60, 65], 'mirrored upstroke becomes a downstroke on the same four strings')
   assert.deepEqual(reverse.clicks.map((tick) => Math.round(tick * 12)), [6, 30])
   console.log('Wave 4 Web Audio durations, strum direction and muted clicks passed')
+
+  const slapped = await playFirstBar('p14-048')
+  assert.deepEqual(slapped.notes.map(note => note.midi), [36, 48, 36, 48])
+  assert.deepEqual(slapped.notes.map(note => note.type), ['triangle', 'sawtooth', 'triangle', 'sawtooth'])
+  assert.deepEqual(slapped.clicks.map(Math.round), [0, 2])
+  const dead = await playFirstBar('p14-034')
+  assert.equal(dead.notes.length, 6)
+  assert.deepEqual(dead.clicks.map(time => Math.round(time * 12)), [3, 15, 30, 42])
+  const palm = await playFirstBar('p16-016')
+  assert.ok(palm.notes.every(note => Math.abs(note.length - 0.175) < 0.001))
+  const hand = await playFirstBar('p17-027')
+  assert.deepEqual(hand.notes.map(note => note.midi), [48, 60, 43, 64])
+  assert.deepEqual(hand.clicks.map(Math.round), [1, 3])
+  const harmonic = await playFirstBar('p17-032')
+  assert.deepEqual(harmonic.notes.map(note => [note.midi, note.type]),
+    [[67, 'sine'], [71, 'sine'], [67, 'triangle'], [71, 'triangle']])
+  await p.goto(url + '/?pattern=p14-041&tempo=60')
+  await p.getByRole('button', { name: 'Play exercise', exact: true }).click()
+  await p.waitForFunction(() => window.voices[0]?.end)
+  const pickup = await p.evaluate(() => window.voices[0])
+  assert.equal(pickup.midi, 36)
+  assert.ok(Math.abs(pickup.end - pickup.start - 2) < 0.001)
+  console.log('Wave 9 Web Audio passed for technique attacks, muted hits, harmonics and the tied pickup')
 
   async function playFigure(id, { reverse = false, tempo = 60, loop = false } = {}) {
     await p.goto(url + '/?pattern=p23-' + id + '&tempo=' + tempo + '&reverse=' + reverse)

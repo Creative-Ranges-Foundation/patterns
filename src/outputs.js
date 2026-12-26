@@ -47,7 +47,7 @@ function noteXML(pitch, index, event, type, phase, layout) {
   const alter = pitch?.alter ? `<alter>${pitch.alter}</alter>` : ''
   const sound = pitch
     ? `<pitch><step>${pitch.step}</step>${alter}<octave>${pitch.octave}</octave></pitch>`
-    : isUnpitched(technique) ? '<unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched>' : '<rest/>'
+    : isUnpitched(technique) ? `<unpitched><display-step>${layout.clef === 'F' ? 'D' : 'B'}</display-step><display-octave>${layout.clef === 'F' ? 3 : 4}</display-octave></unpitched>` : '<rest/>'
   if (value) {
     const triple = value.includes('triplet') || value.startsWith('swing')
     const name =
@@ -113,11 +113,12 @@ function lineXML(score) {
 }
 
 
-function technicalXML(pitch, index, { stroke }) {
+function technicalXML(pitch, index, { stroke, technique }) {
   if (!stroke && (!pitch || (!pitch.string && pitch.finger == null))) return ''
   const bow = !index && stroke ? (stroke === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
   const finger = pitch?.finger != null ? `<fingering>${pitch.finger}</fingering>` : ''
-  return `<technical>${bow}${finger}${pitch?.string ? `<string>${pitch.string}</string><fret>${pitch.fret}</fret>` : ''}</technical>`
+  const harmonic = technique === 'harmonic' ? '<harmonic><natural/><sounding-pitch/></harmonic>' : ''
+  return `<technical>${bow}${harmonic}${finger}${pitch?.string ? `<string>${pitch.string}</string><fret>${pitch.fret}</fret>` : ''}</technical>`
 }
 
 const beamXML = (beams = []) =>
@@ -287,7 +288,9 @@ function partsXML(score) {
   const { title, bpm, meter: [beats, unit] } = exercise
   const piano = instrument === 'piano'
   const grandStaff = !measures && piano && parts.length === 2
-  const separate = grandStaff || Boolean(measures && parts.length > 1)
+  const guitarVoices = measures && instrument === 'guitar' && parts.length === 2 &&
+    parts.some(part => part.name === 'thumb') && parts.some(part => part.name === 'treble')
+  const separate = grandStaff || Boolean(measures && parts.length > 1 && !guitarVoices)
   const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name))
     : measures ? parts : [...parts].reverse() // The upper voice comes first so its rests sit above the thumb.
   const octaveClef = !piano && (!measures || instrument === 'guitar')
@@ -311,8 +314,9 @@ function partsXML(score) {
     if (!measures) lines.push('      ' + harmonyXML(events.find((event) => event.onset === onset).harmony))
     for (const [j, part] of voices.entries()) {
       if (j) lines.push(`      <backup><duration>${duration}</duration></backup>`)
-      const layout = { voice: grandStaff ? 1 : j + 1, staff: separate ? j + 1 : undefined,
-        stem: !measures && instrument === 'guitar' && voices.length === 2 ? (j ? 'down' : 'up') : undefined }
+      const layout = { clef: part.clef, voice: grandStaff ? 1 : j + 1, staff: separate ? j + 1 : undefined,
+        stem: guitarVoices ? (part.name === 'thumb' ? 'down' : 'up')
+          : !measures && instrument === 'guitar' && voices.length === 2 ? (j ? 'down' : 'up') : undefined }
       const measure = measures
         ? part.events.filter(event => event.onset >= onset && event.onset < onset + duration)
         : part.events.filter(event => event.group === degree)
