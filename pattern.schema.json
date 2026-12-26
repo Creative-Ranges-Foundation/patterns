@@ -21,6 +21,12 @@
   "oneOf": [
     {
       "properties": {
+        "pattern": { "type": "object", "properties": { "input": { "const": "percussion" } } },
+        "exercise": { "$ref": "#/definitions/voiceExercise" }
+      }
+    },
+    {
+      "properties": {
         "pattern": { "type": "object", "properties": { "input": { "const": "sticking" } } },
         "exercise": { "$ref": "#/definitions/rudimentExercise" }
       }
@@ -102,6 +108,102 @@
     }
   ],
   "definitions": {
+    "voiceRule": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "input", "operation", "voices"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "input": { "const": "percussion" },
+        "operation": { "const": "voices" },
+        "voices": {
+          "type": "array", "minItems": 1, "maxItems": 12,
+          "items": {
+            "type": "object", "additionalProperties": false, "required": ["name", "steps"],
+            "properties": {
+              "name": { "enum": ["clap", "pulse", "right", "left", "snare", "kick", "hat", "ride", "tom1", "tom2", "floor", "hatfoot"] },
+              "hand": { "enum": ["R", "L"] },
+              "steps": {
+                "type": "array", "minItems": 1, "maxItems": 1024,
+                "items": { "oneOf": [{ "$ref": "#/definitions/voiceStep" }, { "$ref": "#/definitions/voiceTuplet" }] }
+              }
+            }
+          }
+        }
+      }
+    },
+    "tempoRatio": {
+      "type": "array", "minItems": 2, "maxItems": 2,
+      "items": { "type": "integer", "minimum": 1, "maximum": 64 }
+    },
+    "voiceValue": {
+      "enum": ["whole", "half", "dotted-half", "quarter", "dotted-quarter",
+        "eighth", "dotted-eighth", "16th", "32nd", "quarter-triplet", "eighth-triplet", "16th-triplet"]
+    },
+    "voiceStroke": {
+      "type": "object",
+      "properties": {
+        "hand": { "enum": ["R", "L"] },
+        "rest": { "const": true },
+        "accent": { "type": "boolean" },
+        "tie": { "const": true },
+        "grace": { "enum": [1, 2] },
+        "double": { "const": true },
+        "buzz": { "const": true }
+      }
+    },
+    "voiceStep": {
+      "type": "object", "additionalProperties": false, "required": ["value"],
+      "$ref": "#/definitions/voiceStroke",
+      "properties": {
+        "value": { "$ref": "#/definitions/voiceValue" },
+        "hand": true, "rest": true, "accent": true, "tie": true, "grace": true, "double": true, "buzz": true
+      }
+    },
+    "voiceTuplet": {
+      "type": "object", "additionalProperties": false, "required": ["tuplet", "steps"],
+      "properties": {
+        "tuplet": {
+          "type": "object", "additionalProperties": false, "required": ["count", "inTimeOf", "value"],
+          "properties": {
+            "count": { "type": "integer", "minimum": 2, "maximum": 64 },
+            "inTimeOf": { "type": "integer", "minimum": 1, "maximum": 64 },
+            "value": { "$ref": "#/definitions/voiceValue" }
+          }
+        },
+        "steps": {
+          "type": "array", "minItems": 1, "maxItems": 64,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "$ref": "#/definitions/voiceStroke",
+            "properties": {
+              "hand": true, "rest": true, "accent": true, "tie": true, "grace": true, "double": true, "buzz": true
+            }
+          }
+        }
+      }
+    },
+    "voiceExercise": {
+      "type": "object", "additionalProperties": false, "required": ["id", "title", "bpm", "meter"],
+      "properties": {
+        "id": { "$ref": "#/definitions/id" },
+        "title": { "$ref": "#/definitions/title" },
+        "bpm": { "$ref": "#/definitions/bpm" },
+        "meter": { "$ref": "#/definitions/meter" },
+        "reverse": { "type": "boolean" },
+        "bars": {
+          "type": "array", "minItems": 1, "maxItems": 64,
+          "items": {
+            "type": "object", "additionalProperties": false,
+            "properties": {
+              "meter": { "$ref": "#/definitions/meter" },
+              "groups": { "type": "array", "minItems": 1, "maxItems": 12,
+                "items": { "type": "integer", "minimum": 1, "maximum": 12 } },
+              "tempoRatio": { "$ref": "#/definitions/tempoRatio" }
+            }
+          }
+        }
+      }
+    },
     "rudimentRule": {
       "type": "object",
       "additionalProperties": false,
@@ -823,6 +925,7 @@
     "pattern": {
       "oneOf": [
         { "$ref": "#/definitions/rudimentRule" },
+        { "$ref": "#/definitions/voiceRule" },
         {
           "$ref": "#/definitions/chordRule"
         },

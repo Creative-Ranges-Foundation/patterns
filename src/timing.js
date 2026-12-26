@@ -12,3 +12,20 @@ const quarters = {
 }
 
 export const noteTicks = (value, score) => quarters[value] * ticksPerQuarter(score)
+
+export function beatStarts({ meter: [beats, unit], groups }, score) {
+  const divisions = 4 * ticksPerQuarter(score) / unit
+  const compound = unit === 8 && beats >= 6 && beats % 3 === 0 ? 3 : 1
+  let tick = 0
+  return (groups ?? Array(beats / compound).fill(compound)).map(size => {
+    const start = tick
+    tick += size * divisions
+    return start
+  })
+}
+
+export function timeAtTick(score, tick) {
+  if (!score.bars) return tick * 60 / (ticksPerQuarter(score) * score.exercise.bpm)
+  return score.bars.reduce((seconds, bar) =>
+    seconds + Math.max(0, Math.min(bar.duration, tick - bar.onset)) * 60 / (ticksPerQuarter(score) * bar.bpm), 0)
+}

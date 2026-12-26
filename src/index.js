@@ -3,6 +3,7 @@ import Ajv from 'ajv'
 import schema from '../pattern.schema.json' with { type: 'json' }
 import { material } from './music.js'
 import { generateParts } from './parts.js'
+import { generatePercussion } from './voices.js'
 import { generateRudiment } from './rudiments.js'
 import { barTicks, noteTicks, ticksPerQuarter } from './timing.js'
 export { musicXML, tiles, UnsupportedTilesError } from './outputs.js'
@@ -30,6 +31,7 @@ export function generate(document) {
   const { pattern, exercise } = document
   if (/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF\p{Cs}]/u.test(exercise.title))
     throw new Error('Invalid XML character in title')
+  if (pattern.operation === 'voices') return generatePercussion(pattern, exercise)
   if (pattern.operation === 'rudiment') return generateRudiment(pattern, exercise)
   if (pattern.operation === 'parts') return generateParts(pattern, exercise)
   const { root, fifths, groups } = material(pattern, exercise)

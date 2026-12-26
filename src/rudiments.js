@@ -1,10 +1,14 @@
 import { barTicks, noteTicks } from './timing.js'
 
 const timing = { resolution: 840 }
-const halves = { whole: 'half', half: 'quarter', quarter: 'eighth', eighth: '16th', '16th': '32nd',
+export const halves = { whole: 'half', half: 'quarter', quarter: 'eighth', eighth: '16th', '16th': '32nd',
   'dotted-half': 'dotted-quarter', 'dotted-quarter': 'dotted-eighth',
   'quarter-triplet': 'eighth-triplet', 'eighth-triplet': '16th-triplet' }
 const other = (hand) => hand === 'R' ? 'L' : 'R'
+
+export function graceStrokes(hand, voice, onset, count) {
+  return Array.from({ length: count }, () => ({ hand: other(hand), voice, onset, duration: 0 }))
+}
 
 export function mirrorStrokes(events, total) {
   return events.toReversed().map((event) => {
@@ -51,8 +55,7 @@ export function generateRudiment(pattern, exercise) {
         ...(accent && { accent }),
         ...(double && { double }),
         ...(buzz && { buzz }),
-        ...(grace && { graces: Array.from({ length: grace }, () =>
-          ({ hand: other(lead), voice, onset, duration: 0 })) }),
+        ...(grace && { graces: graceStrokes(lead, voice, onset, grace) }),
       }
     }),
   ).flat()
