@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P21-030",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "violin",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "bowing",
+        "clef": "G",
+        "steps": [
+          {
+            "vibrato": 2,
+            "celloLeft": 3,
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "vibrato": 3,
+            "celloLeft": 3,
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "vibrato": 4,
+            "celloLeft": 3,
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          },
+          {"group": 1, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "fretTonic": "D4"
+  },
+  "exercise": {
+    "id": "E676",
+    "title": "Counted bowed vibrato",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "D4"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P21-025",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "violin",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "bowing",
+        "clef": "G",
+        "steps": [
+          {
+            "text": "Low 1",
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "6"
+            ],
+            "string": 2,
+            "fret": 2,
+            "left": 1
+          },
+          {
+            "text": "High 1",
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "6'"
+            ],
+            "string": 2,
+            "fret": 14,
+            "left": 1
+          },
+          {"group": 2, "value": "half", "tones": [ "6'" ], "string": 2, "fret": 14, "left": 1},
+          {
+            "text": "Low 1",
+            "group": 2,
+            "value": "half",
+            "tones": [
+              "6"
+            ],
+            "string": 2,
+            "fret": 2,
+            "left": 1
+          }
+        ]
+      }
+    ],
+    "fretTonic": "D4"
+  },
+  "exercise": {
+    "id": "E671",
+    "title": "Octave shift on one string",
+    "bpm": 48,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "D4"
+  }
+}

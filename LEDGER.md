@@ -770,22 +770,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P21-014 | Slurred pairs |  | [example](examples/wave10/p21-014.json) |
 | P21-015 | Slurred threes |  | [example](examples/wave10/p21-015.json) |
 | P21-016 | Slurred fours |  | [example](examples/wave10/p21-016.json) |
-| P21-017 | Slurred eights |  | proposed |
-| P21-018 | Two slurred two separate |  | proposed |
-| P21-019 | One separate three slurred |  | proposed |
-| P21-020 | Three separate one slurred |  | proposed |
-| P21-021 | Long and short |  | proposed |
-| P21-022 | Bow distribution |  | proposed |
-| P21-023 | Finger placement |  | proposed |
-| P21-024 | Shifts |  | proposed |
-| P21-025 | Octave shifts |  | proposed |
-| P21-026 | Double-stop thirds |  | proposed |
-| P21-027 | Double-stop sixths |  | proposed |
-| P21-028 | Double-stop octaves |  | proposed |
-| P21-029 | Drone and fingered note |  | proposed |
-| P21-030 | Vibrato pulses |  | proposed |
-| P21-031 | Pizzicato |  | proposed |
-| P21-032 | Arco and pizzicato |  | proposed |
+| P21-017 | Slurred eights |  | [example](examples/wave10/p21-017.json) |
+| P21-018 | Two slurred two separate |  | [example](examples/wave10/p21-018.json) |
+| P21-019 | One separate three slurred |  | [example](examples/wave10/p21-019.json) |
+| P21-020 | Three separate one slurred |  | [example](examples/wave10/p21-020.json) |
+| P21-021 | Long and short |  | [example](examples/wave10/p21-021.json) |
+| P21-022 | Bow distribution |  | [example](examples/wave10/p21-022.json) |
+| P21-023 | Finger placement |  | [example](examples/wave10/p21-023.json) |
+| P21-024 | Shifts |  | [example](examples/wave10/p21-024.json) |
+| P21-025 | Octave shifts |  | [example](examples/wave10/p21-025.json) |
+| P21-026 | Double-stop thirds |  | [example](examples/wave10/p21-026.json) |
+| P21-027 | Double-stop sixths |  | [example](examples/wave10/p21-027.json) |
+| P21-028 | Double-stop octaves |  | [example](examples/wave10/p21-028.json) |
+| P21-029 | Drone and fingered note |  | [example](examples/wave10/p21-029.json) |
+| P21-030 | Vibrato pulses |  | [example](examples/wave10/p21-030.json) |
+| P21-031 | Pizzicato |  | [example](examples/wave10/p21-031.json) |
+| P21-032 | Arco and pizzicato |  | [example](examples/wave10/p21-032.json) |
 
 ## 22 Rhythm and subdivision
 
@@ -1685,4 +1685,20 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P21-014 · Two notes per bow | [E660 · Two notes per bow](examples/wave10/p21-014.json) | Intermediate | Awaiting teacher |
 | P21-015 · Three notes per bow | [E661 · Three notes per bow](examples/wave10/p21-015.json) | Intermediate | Awaiting teacher |
 | P21-016 · Four notes per bow | [E662 · Four notes per bow](examples/wave10/p21-016.json) | Intermediate | Awaiting teacher |
+| P21-017 · Eight notes per bow | [E663 · Eight notes per bow](examples/wave10/p21-017.json) | Intermediate | Awaiting teacher |
+| P21-018 · Two slurred and two separate | [E664 · Two slurred and two separate](examples/wave10/p21-018.json) | Intermediate | Awaiting teacher |
+| P21-019 · One separate and three slurred | [E665 · One separate and three slurred](examples/wave10/p21-019.json) | Intermediate | Awaiting teacher |
+| P21-020 · Three separate notes and one slurred beat | [E666 · Three separate notes and one slurred beat](examples/wave10/p21-020.json) | Intermediate | Awaiting teacher |
+| P21-021 · One long bow and two short bows | [E667 · One long bow and two short bows](examples/wave10/p21-021.json) | Intermediate | Awaiting teacher |
+| P21-022 · Whole, half and quarter bow lengths | [E668 · Whole, half and quarter bow lengths](examples/wave10/p21-022.json) | Intermediate | Awaiting teacher |
+| P21-023 · Low and high second finger | [E669 · Low and high second finger](examples/wave10/p21-023.json) | Intermediate | Awaiting teacher |
+| P21-024 · First to third position with a guide finger | [E670 · First to third position with a guide finger](examples/wave10/p21-024.json) | Intermediate | Awaiting teacher |
+| P21-025 · Octave shift on one string | [E671 · Octave shift on one string](examples/wave10/p21-025.json) | Advanced | Awaiting teacher |
+| P21-026 · Bowed double-stop thirds | [E672 · Bowed double-stop thirds](examples/wave10/p21-026.json) | Intermediate | Awaiting teacher |
+| P21-027 · Bowed double-stop sixths | [E673 · Bowed double-stop sixths](examples/wave10/p21-027.json) | Intermediate | Awaiting teacher |
+| P21-028 · Bowed double-stop octaves | [E674 · Bowed double-stop octaves](examples/wave10/p21-028.json) | Advanced | Awaiting teacher |
+| P21-029 · Open-string drone under a melody | [E675 · Open-string drone under a melody](examples/wave10/p21-029.json) | Intermediate | Awaiting teacher |
+| P21-030 · Counted bowed vibrato | [E676 · Counted bowed vibrato](examples/wave10/p21-030.json) | Intermediate | Awaiting teacher |
+| P21-031 · Pizzicato broken triads | [E677 · Pizzicato broken triads](examples/wave10/p21-031.json) | Intermediate | Awaiting teacher |
+| P21-032 · Alternating arco and pizzicato | [E678 · Alternating arco and pizzicato](examples/wave10/p21-032.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P21-031",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "violin",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "bowing",
+        "clef": "G",
+        "steps": [
+          {
+            "technique": "pizzicato",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ],
+            "string": 4,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "celloLeft": 3,
+            "technique": "pizzicato",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ],
+            "string": 4,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "technique": "pizzicato",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ],
+            "string": 3,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "celloLeft": 3,
+            "technique": "pizzicato",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ],
+            "string": 4,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "technique": "pizzicato",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ],
+            "string": 3,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "celloLeft": 3,
+            "technique": "pizzicato",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "7,"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "technique": "pizzicato",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ],
+            "string": 2,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "celloLeft": 3,
+            "technique": "pizzicato",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "7,"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          }
+        ]
+      }
+    ],
+    "fretTonic": "G4"
+  },
+  "exercise": {
+    "id": "E677",
+    "title": "Pizzicato broken triads",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "G4"
+  }
+}
