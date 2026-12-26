@@ -87,8 +87,11 @@ export function musicXML(score) {
   const xml = score.instrument === 'snare' ? percussionXML(score)
     : score.instrument === 'percussion' ? voicesXML(score)
     : writeAccidentals(score.parts ? partsXML(score) : lineXML(score))
-  return score.exercise.prompt ? xml.replace('</work>', '</work><credit page="1"><credit-words>' +
-    escape(score.exercise.prompt) + '</credit-words></credit>') : xml
+  if (!score.exercise.prompt) return xml
+  const learner = xml.replace('</work>', '</work><credit page="1"><credit-words>' +
+    escape(score.exercise.prompt) + '</credit-words></credit>')
+  return score.exercise.blankTask ? learner.replace(/<time>.*?<\/time>/, '<time><senza-misura/></time>')
+    .replace(/      <direction>.*?<\/direction>\n/, '') : learner
 }
 
 function lineXML(score) {
@@ -300,9 +303,24 @@ function voicesXML(score) {
   return [...lines, '  </part>', '</score-partwise>', ''].join('\n')
 }
 
+function voicePartsXML(score) {
+  const parts = score.parts.map((part, i) => {
+    const xml = partsXML({ ...score, parts: [part] })
+    const start = xml.indexOf('  <part id="P1">')
+    return { name: part.name, id: 'P' + (i + 1), body: xml.slice(start, xml.indexOf('</score-partwise>'))
+      .replace('<part id="P1">', `<part id="P${i + 1}">`) }
+  })
+  return '<?xml version="1.0" encoding="UTF-8"?>\n<score-partwise version="4.0">\n' +
+    `  <work><work-title>${escape(score.exercise.title)}</work-title></work>\n` +
+    '  <part-list><part-group type="start" number="1"><group-symbol>bracket</group-symbol></part-group>' +
+    parts.map(({ name, id }) => `<score-part id="${id}"><part-name>${escape(name)}</part-name></score-part>`).join('') +
+    '<part-group type="stop" number="1"/></part-list>\n' + parts.map(part => part.body).join('') + '</score-partwise>\n'
+}
+
 function partsXML(score) {
   const { exercise, parts, instrument, events, occurrences, bar, fifths, measures, groups } = score
   const { title, bpm, meter: [beats, unit] } = exercise
+  if (instrument === 'voice' && parts.length > 1) return voicePartsXML(score)
   const piano = instrument === 'piano'
   const slapPop = parts.some(part => part.events.some(event => event.technique === 'slap' || event.technique === 'pop'))
   const bowedPart = Object.hasOwn(bowed, instrument)
@@ -330,7 +348,7 @@ function partsXML(score) {
   for (const [i, { onset, degree, duration = bar, implicit }] of (measures ?? occurrences).entries()) {
     lines.push(`    <measure number="${i + 1}"${implicit ? ' implicit="yes"' : ''}>`)
     if (i === 0) lines.push(
-      `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${separate ? `<staves>${voices.length}</staves>` : ''}${separate && instrument === 'voice' ? '<part-symbol>bracket</part-symbol>' : ''}${clefs}${interval}</attributes>`,
+      `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${separate ? `<staves>${voices.length}</staves>` : ''}${clefs}${interval}</attributes>`,
       `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
     )
     if (i === 0 && slapPop)

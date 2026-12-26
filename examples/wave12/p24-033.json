@@ -57,7 +57,7 @@
   },
   "exercise": {
     "id": "E790",
-    "title": "Hear an open harmonic ending",
+    "title": "Classify a phrase ending",
     "bpm": 112,
     "meter": [
       4,
@@ -77,6 +77,185 @@
         "choice": "Imperfect"
       },
       "variants": [
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5"]},
+                {"group": 2, "value": "whole", "tones": ["5"]},
+                {"group": 3, "value": "whole", "tones": ["#4"]},
+                {"group": 4, "value": "whole", "tones": ["5"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["7,"]},
+                {"group": 2, "value": "whole", "tones": ["1"]},
+                {"group": 3, "value": "whole", "tones": ["6,"]},
+                {"group": 4, "value": "whole", "tones": ["7,"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,"]},
+                {"group": 2, "value": "whole", "tones": ["3,"]},
+                {"group": 3, "value": "whole", "tones": ["2,"]},
+                {"group": 4, "value": "whole", "tones": ["2,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,,"]},
+                {"group": 2, "value": "whole", "tones": ["1,,"]},
+                {"group": 3, "value": "whole", "tones": ["2,,"]},
+                {"group": 4, "value": "whole", "tones": ["5,,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Perfect. The last two chords are V–I. The bass moves to the root of I and the leading note rises.",
+            "choice": "Perfect"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            },
+            {
+              "label": "Bar 4"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5"]},
+                {"group": 2, "value": "whole", "tones": ["5"]},
+                {"group": 3, "value": "whole", "tones": ["5"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["7,"]},
+                {"group": 2, "value": "whole", "tones": ["1"]},
+                {"group": 3, "value": "whole", "tones": ["7,"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,"]},
+                {"group": 2, "value": "whole", "tones": ["3,"]},
+                {"group": 3, "value": "whole", "tones": ["2,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,,"]},
+                {"group": 2, "value": "whole", "tones": ["1,,"]},
+                {"group": 3, "value": "whole", "tones": ["5,,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Plagal. The last two chords are IV–I. The same upper note is common to both chords.",
+            "choice": "Plagal"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Soprano",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5"]},
+                {"group": 2, "value": "whole", "tones": ["5"]},
+                {"group": 3, "value": "whole", "tones": ["#4"]},
+                {"group": 4, "value": "whole", "tones": ["5"]}
+              ]
+            },
+            {
+              "name": "Alto",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["7,"]},
+                {"group": 2, "value": "whole", "tones": ["1"]},
+                {"group": 3, "value": "whole", "tones": ["6,"]},
+                {"group": 4, "value": "whole", "tones": ["5,"]}
+              ]
+            },
+            {
+              "name": "Tenor",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,"]},
+                {"group": 2, "value": "whole", "tones": ["3,"]},
+                {"group": 3, "value": "whole", "tones": ["2,"]},
+                {"group": 4, "value": "whole", "tones": ["7,,"]}
+              ]
+            },
+            {
+              "name": "Bass",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["5,,"]},
+                {"group": 2, "value": "whole", "tones": ["1,,"]},
+                {"group": 3, "value": "whole", "tones": ["2,,"]},
+                {"group": 4, "value": "whole", "tones": ["3,,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Interrupted. V moves to vi. The leading note reaches home in the soprano, while the bass moves to scale degree 6.",
+            "choice": "Interrupted"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            },
+            {
+              "label": "Bar 4"
+            }
+          ]
+        },
         {
           "parts": [
             {

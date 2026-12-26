@@ -5,7 +5,7 @@ import assert from 'node:assert/strict'
 import { catalogue, pilot, wave2 } from '../catalogue/index.js'
 import { build, normalize, preset } from '../explorer/model.js'
 
-for (const row of catalogue.filter((entry) => !entry.reference.parts))
+for (const row of catalogue.filter((entry) => !entry.reference.parts && !entry.document.exercise.task))
   test('catalogue reference and reverse · ' + row.id, () => {
     const settings = preset(row)
     assert.deepEqual(normalize(Object.fromEntries(new URLSearchParams(settings))), settings)

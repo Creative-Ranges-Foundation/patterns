@@ -1,4 +1,6 @@
-# Proposed collection design
+# Collection design
+
+The catalogue accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example awaits teacher review.
 
 ## What belongs to what?
 
@@ -56,3 +58,10 @@ Use a versioned, typed rule. Scale positions, chord positions, chromatic offsets
 A scale in thirds and pentatonic skips may share a rule when both mean every other member. A pentatonic skip is not always a third. Give distinct meanings separate definitions. Preserve alternative names and link specialised teaching applications back to the shared rule.
 
 Exercises can later feed routines, lesson assignments, pathways, assessments, student toolkits and teacher updates. Verify existing collection names and key types before designing migrations.
+
+
+## Review and merge order
+
+Store learner views of listening tasks separately from teacher answer data. Each attempt uses the same exercise ID and a fixed variant number. The learner sheet shows the prompt and any permitted notation. The teacher pack includes the answer performance and text and a checklist of examples.
+
+Teachers still need to verify level, instrument technique and the clarity of feedback. Audio is a synthesized reference with equal-tempered pitches and approximate technique and percussion sounds. Merge the implementation branches in wave order from 1 through 12.

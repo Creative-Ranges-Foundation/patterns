@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
-import { generateTask, musicXML } from '../src/index.js'
+import { musicXML } from '../src/index.js'
+import { build } from './model.js'
 import { usePlayback } from './playback.js'
 
-export function Task({ document, tempo, reverse, onReverse, Notation }) {
+export function Task({ document, settings, onReverse, Notation }) {
   const [variant, setVariant] = useState(0)
   const [selection, select] = useState('')
   const [stage, setStage] = useState(0)
@@ -10,8 +11,7 @@ export function Task({ document, tempo, reverse, onReverse, Notation }) {
   const [notationError, setNotationError] = useState(false)
   const result = useRef(null)
   const prompt = useRef(null)
-  const task = useMemo(() => generateTask({ ...document, exercise: { ...document.exercise, bpm: tempo, reverse } }, variant),
-    [document, tempo, reverse, variant])
+  const { task } = useMemo(() => build(settings, variant), [settings, variant])
   const player = usePlayback(task.audio)
   const solution = usePlayback(task.answer.score)
   const revealed = stage > 0
@@ -56,7 +56,7 @@ export function Task({ document, tempo, reverse, onReverse, Notation }) {
         setPlayed(true)
         player.play(undefined, task.timing)
       }}>{player.position ? 'Stop' : played ? 'Replay' : 'Play'}</button>
-      {!task.reverseReason && <button className="btn" aria-pressed={reverse} onClick={onReverse}>Reverse</button>}
+      {!task.reverseReason && <button className="btn" aria-pressed={settings.reverse} onClick={onReverse}>Reverse</button>}
       <button className="btn" onClick={() => download(false)}>Download learner sheet</button>
     </div>
     <p role="status">{player.position ? player.position.phase ?? 'Listen' : ''}</p>

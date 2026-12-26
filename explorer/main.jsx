@@ -410,8 +410,8 @@ function App() {
           restore={change}
         />}
         {isTask ? <Suspense fallback={<p role="status">Loading notation…</p>}>
-          <Task key={s.pattern + s.tempo + s.reverse} document={document} tempo={s.tempo}
-            reverse={s.reverse} onReverse={() => change({ reverse: !s.reverse })} Notation={Notation} />
+          <Task key={s.pattern + s.tempo + s.reverse} document={document} settings={s}
+            onReverse={() => change({ reverse: !s.reverse })} Notation={Notation} />
         </Suspense> : error ? (
           <p role="alert">{error}</p>
         ) : (

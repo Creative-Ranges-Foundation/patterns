@@ -1,6 +1,6 @@
 # Building the teaching corpus
 
-The [ledger](LEDGER.md) lists 821 ideas in 24 categories. Preserve every ID. The first 244 targets are provisional teaching priorities. Some ideas will share a definition, and some need an instrument, an exercise or a teacher prompt to make sense.
+The [ledger](LEDGER.md) accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example awaits teacher review.
 
 ## Start with a pilot
 
@@ -14,7 +14,7 @@ All 89 planned Wave 1 examples are available for teacher review. The [80 additio
 
 ## Wave 2 progress
 
-The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs pending teacher review. The selection covers pentatonic groups and skips (P08-001–008), blues sequences, third inflections, a bass figure and triplets (P09-001–006, 015, 020), chromatic approaches and neighbours (P10-001–010) and digital cells (P11-001–006, 011–014). The last four digital cells add pentatonic, quartal and suspended sounds. P11-007–010 remain in the backlog because their chord-tone formulas overlap the arpeggio collection.
+The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs pending teacher review. The selection covers pentatonic groups and skips (P08-001–008), blues sequences, third inflections, a bass figure and triplets (P09-001–006, 015, 020), chromatic approaches and neighbours (P10-001–010) and digital cells (P11-001–006, 011–014). The last four digital cells add pentatonic, quartal and suspended sounds. Wave 7 links P11-007–010 to the matching arpeggios.
 
 ## Wave 3 progress
 
@@ -24,17 +24,7 @@ The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LED
 
 [54 references](LEDGER.md#wave-4) bring the library to 205 patterns. Selection prioritised accompaniment over full grooves, using reusable chord changes, common guitar shapes and exercises that isolate one playing skill. Ukulele players can practise the stroke rhythm on muted strings. Fretted shape references are for guitar.
 
-The following IDs stay proposed. Ranges use the family prefix named in each row.
-
-| Family | Proposed IDs | Reason |
-|---|---|---|
-| Bass (P14) | 002, 006, 008–013, 017–018, 020–028 | Closely related root, octave, walking and approach variations. The selected examples establish the vocabulary first. |
-| Bass (P14) | 032, 034–038, 040–041, 043–049 | Additional groove contexts, bass pedals and specialised articulation need separate teaching cues or technique support. |
-| Keyboard (P15) | 002, 004–005, 008–010, 016, 018–019, 032–033 | Variants of selected bass, arpeggio and pulse studies. Alberti (P15-008) overlaps P02-005. |
-| Keyboard (P15) | 022–030, 035–037, 039–040 | Further hand coordination, melody, harmony voicings and style studies need separate musical examples. |
-| Strumming (P16) | 010, 012–017, 019–025, 027–030 | Some overlap the straight and swung examples. Others need more style, articulation or metre-specific studies. Ukulele shape voicings need their own tuning and shape tables. |
-| Fingerpicking (P17) | 006, 008, 010, 013, 015–018, 020 | Variations of selected picking orders, alternating bass and treble repetition. |
-| Fingerpicking (P17) | 021–029, 031–032 | Banjo tuning and technique, percussion, harmonics, and further style and chord-melody examples require their own exercises. |
+Waves 9 and 10 complete the instrument studies that followed this first selection.
 
 ## Wave 5 progress
 
@@ -101,7 +91,7 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 
 An overlapping ID may be closed as `alias of ID` when both the musical behaviour and the teaching purpose match.
 
-Work in batches of 10–20 related ideas after the pilot. Prioritise shared rules and teacher demand. Keep a backlog of required schema or renderer extensions. A fingering order cannot produce a score until it has an instrument, position and pitch mapping. Ear training needs a prompt, answer and reveal behaviour. Record these gaps explicitly.
+Work in batches of 10–20 related ideas after the pilot. Prioritise shared rules and teacher demand. Keep a backlog of required schema or renderer extensions. A fingering order cannot produce a score until it has an instrument, position and pitch mapping. Record any new schema and renderer needs alongside the work.
 
 ## Author, generate and review
 
@@ -142,3 +132,10 @@ Wave 7 corrections cover bar length, accidental spacing and spelling, guitar cle
 ## Wave 11
 
 [79 examples](LEDGER.md#wave-11) cover keyboard fingering and coordination, vocal warmups and part singing, and wind and brass technique. Vocal patterns with new syllables, breathing or voice ranges remain distinct from earlier pitch studies. The D-based keyboard line connects the mirror and distance exercises. The full set awaits teacher review.
+
+
+## Wave 12 and teacher review
+
+[54 musicianship and ear-training exercises](LEDGER.md#wave-12) close P24. They cover pitch, harmony, dictation, motif work, time and coordination. These examples are distinct when the learner’s task differs. All 17 aliases come from earlier waves.
+
+Run `npm run review` for the review ZIP and the teacher checklist grouped by instrument. Check difficulty, practical technique and all written and sounding outputs. Voices, instruments and percussion are synthesized references. The sound of particular articulations, untempered intonation and real breath or reach need a teacher’s judgment. Preserve the dependency order when merging branches, from Wave 1 through Wave 12.

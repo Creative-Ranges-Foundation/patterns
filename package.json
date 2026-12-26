@@ -33,7 +33,9 @@
     "wave11": "node scripts/catalogue.js && node scripts/pilot-pack.js wave11",
     "wave10": "node scripts/catalogue.js && node scripts/pilot-pack.js wave10",
     "wave9": "node scripts/catalogue.js && node scripts/pilot-pack.js wave9",
-    "test:explorer:wave9": "node scripts/explorer-wave9.js"
+    "test:explorer:wave9": "node scripts/explorer-wave9.js",
+    "wave12": "node scripts/catalogue.js && node scripts/review-pack.js wave12",
+    "review": "node scripts/catalogue.js && node scripts/review-pack.js"
   },
   "dependencies": {
     "ajv": "^8.20.0"

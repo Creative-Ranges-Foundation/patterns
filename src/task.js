@@ -38,7 +38,7 @@ function blank(score) {
   const duration = barTicks(meter, score)
   const event = { onset: 0, duration, group: 1, value: 'whole', pitches: [] }
   return { patternId: score.patternId, exercise: { id: score.exercise.id, title: score.exercise.title,
-    meter, bpm: score.exercise.bpm }, resolution: ticksPerQuarter(score), bar: duration,
+    meter, bpm: score.exercise.bpm, blankTask: true }, resolution: ticksPerQuarter(score), bar: duration,
     fifths: 0, instrument: 'pitched', occurrences: [], focusChords: [], events: [event],
     parts: [{ name: 'Response', clef: 'G', events: [event] }],
     groups: [{ group: 1, onset: 0, duration }], measures: [{ onset: 0, duration }] }

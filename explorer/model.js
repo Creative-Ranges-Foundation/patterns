@@ -1,5 +1,5 @@
 import { studyVariant, winds } from '../src/study.js'
-import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
+import { generate, generateTask, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 import { catalogue, catalogueAliases, wave6 } from '../catalogue/index.js'
 import { bowed, bowedVariant } from '../src/technique.js'
@@ -211,9 +211,16 @@ export function keysFor(s) {
   return enharmonics.map((names, i) => names[Number(minor && [1, 8].includes(i))])
 }
 
-export function build(s) {
+export function build(s, variant = 0) {
   const { chord, pulse, progression, sticking, pitchedScore } = choices(s)
   const document = entries[s.pattern].document
+  if (document.exercise.task) {
+    const input = { ...document, exercise: { ...document.exercise, bpm: s.tempo,
+      ...(s.reverse && { reverse: true }) } }
+    const task = generateTask(input, variant)
+    return { input, task, score: task.learner, xml: musicXML(task.learner),
+      reason: 'Use the learner and answer sheets for this task' }
+  }
   const source = !s.instrument ? document : Object.hasOwn(bowed, s.instrument)
     ? bowedVariant(document, s.instrument)
     : document.pattern.instrument === 'voice' || winds[document.pattern.instrument]

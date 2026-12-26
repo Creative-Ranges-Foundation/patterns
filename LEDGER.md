@@ -1,8 +1,8 @@
 # Pattern build ledger
 
-These 821 teaching ideas include variations, aliases and exercise prompts. The initial 244 is a planning target across 16 categories before consolidation. A dash means no initial allocation. Keep IDs stable when sorting. Append new IDs within each category. Track each item here as proposed → defined → example → reviewed, or link it to a shared definition with “alias of ID”. Review requires a teacher to check the musical result and each claimed output. Example means a fixture exists, not a working generator.
+The catalogue accounts for **821 ledger IDs** with **804 examples** and **17 aliases** across 24 categories. Every example awaits teacher review. The initial 244 was a planning target across 16 categories. A dash means no initial allocation.
 
-There are 482 example patterns awaiting teacher review and 17 aliases. [Wave 8](#wave-8) closes extended harmony, jazz and bebop, and pedals and ostinatos. There are 322 rows still proposed.
+[Wave 12](#wave-12) closes musicianship and ear training with 54 listening and response tasks. A teacher still needs to check musical accuracy, difficulty, playability, notation and the timing of prompts and responses. Playback uses synthesized tones and percussion. Merge the implementation branches in wave order from 1 through 12.
 
 Numbers in compact runs are single degrees, with spaces between groups. In spaced formulas, 10 is a tenth. Accidentals modify major-scale degrees. Scale sequences index the chosen scale instead. P/i/m/a indicate picking fingers, D/U strokes, X a mute and - a skipped stroke. These are teaching sketches. Use explicit typed arrays for implementation.
 
@@ -1822,7 +1822,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P24-030 · Hear the middle chord in a three-chord turn | [E787 · Hear the middle chord in a three-chord turn](examples/wave12/p24-030.json) | Intermediate | Awaiting teacher |
 | P24-031 · Where does the harmony close? | [E788 · Where does the harmony close?](examples/wave12/p24-031.json) | Intermediate | Awaiting teacher |
 | P24-032 · Name the last two chords by ear | [E789 · Name the last two chords by ear](examples/wave12/p24-032.json) | Intermediate | Awaiting teacher |
-| P24-033 · Hear an open harmonic ending | [E790 · Hear an open harmonic ending](examples/wave12/p24-033.json) | Intermediate | Awaiting teacher |
+| P24-033 · Classify a phrase ending | [E790 · Classify a phrase ending](examples/wave12/p24-033.json) | Intermediate | Awaiting teacher |
 | P24-034 · Follow the bass through the ending | [E791 · Follow the bass through the ending](examples/wave12/p24-034.json) | Intermediate | Awaiting teacher |
 | P24-035 · Next root around the fifths | [E792 · Next root around the fifths](examples/wave12/p24-035.json) | Intermediate | Awaiting teacher |
 | P24-036 · Next root around the fourths | [E793 · Next root around the fourths](examples/wave12/p24-036.json) | Intermediate | Awaiting teacher |

@@ -74,3 +74,9 @@ Try E254 for five even taps to a beat, E282 for five right-hand taps over four l
 ## Wave 11
 
 [E679–E757](LEDGER.md#wave-11) cover piano finger substitutions, intervals, hand coordination and polyrhythm, then singing, tonguing, register crossings, valve combinations and slide positions. Review the mirrored D exercise, the sustained ah melisma, and the trumpet and trombone charts in the [Wave 11 catalogue](catalogue/wave11.json).
+
+## Wave 12
+
+E758–E811 cover P24-001 through P24-054. Each listening task has a prompt and a separate answer. The worked scores show one possible response for the open-ended prompts. Teacher review is pending for every exercise.
+
+Use `npm run wave12` for the Wave 12 ZIP and `npm run review` for all packs and the teacher checklist. After building the Explorer, run `node scripts/explorer-wave12.js` at the running preview. `EXPLORER_RANGE` and `EXPLORER_WIDTH` split the browser walkthrough.

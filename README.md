@@ -8,6 +8,16 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Complete catalogue
+
+The catalogue accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example awaits teacher review.
+
+Choose **Pattern library → Wave 12** for 54 listening, singing, writing and performance tasks. Play the prompt, answer, then reveal the score and explanation. Use Another when the exercise offers variants. `npm run wave12` writes `out/wave-12.zip`. `npm run review` writes `out/patterns-teacher-review.zip` with all wave packs and an instrument-grouped teacher checklist.
+
+Synthesized notes and percussion illustrate pitch, timing and articulation. Teacher review still covers how the examples feel on real instruments or voices, practical range and breath, notation and the level of each task.
+
+The branches build on each other. Merge `feat/pattern-wave-one` through `feat/pattern-wave-twelve` in wave order.
+
 ## Wave 9
 
 **Pattern library → Wave 9** contains 97 bass, keyboard, strumming and fingerpicking exercises.
