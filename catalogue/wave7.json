@@ -4822,5 +4822,281 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P10-023",
+    "slug": "p10-023",
+    "example": "wave7/p10-023",
+    "name": "Chromatic · Approach chord tones",
+    "aliases": [
+      "Approach chord tones"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Approach each major triad target by a semitone from below.",
+    "instruction": "Hear the chord tone as the arrival and play the leading notes lightly.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:B3",
+              "6:C4",
+              "6:D#4",
+              "6:E4",
+              "6:F#4",
+              "6:G4",
+              "6:B4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P10-024",
+    "slug": "p10-024",
+    "example": "wave7/p10-024",
+    "name": "Chromatic · Approach scale degrees",
+    "aliases": [
+      "Approach scale degrees"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Learn the lower semitone of each major degree.",
+    "instruction": "Say the target degree aloud and notice when the approach is already in the scale.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:B3",
+              "6:C4",
+              "6:C#4",
+              "6:D4",
+              "6:D#4",
+              "6:E4",
+              "6:E4",
+              "6:F4"
+            ],
+            [
+              "6:F#4",
+              "6:G4",
+              "6:G#4",
+              "6:A4",
+              "6:A#4",
+              "6:B4",
+              "6:B4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P10-025",
+    "slug": "p10-025",
+    "example": "wave7/p10-025",
+    "name": "Chromatic · Alternating approaches",
+    "aliases": [
+      "Alternating approaches"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones above and below a given note.",
+    "objective": "Alternate lower and upper chromatic approaches.",
+    "instruction": "Say below or above before each two-note pair.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:B3",
+              "6:C4",
+              "6:Eb4",
+              "6:D4",
+              "6:D#4",
+              "6:E4",
+              "6:Gb4",
+              "6:F4"
+            ],
+            [
+              "6:F#4",
+              "6:G4",
+              "6:Bb4",
+              "6:A4",
+              "6:A#4",
+              "6:B4",
+              "6:Db5",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P11-015",
+    "slug": "p11-015",
+    "example": "wave7/p11-015",
+    "name": "Digital cell · Ascending neighbour",
+    "aliases": [
+      "Ascending neighbour"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the numbered degrees from the tonic.",
+    "objective": "Use an upper neighbour before leaving the tonic.",
+    "instruction": "Touch D lightly and make the last skip clear.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "C4",
+        "E4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P11-016",
+    "slug": "p11-016",
+    "example": "wave7/p11-016",
+    "name": "Digital cell · Descending neighbour",
+    "aliases": [
+      "Descending neighbour"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the numbered degrees from the tonic.",
+    "objective": "Use a lower neighbour before dropping from degree three.",
+    "instruction": "Hear the second E as a return and the C as the arrival.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "D4",
+        "E4",
+        "C4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P11-017",
+    "slug": "p11-017",
+    "example": "wave7/p11-017",
+    "name": "Digital cell · Leap and resolve",
+    "aliases": [
+      "Leap and resolve"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the numbered degrees from the tonic.",
+    "objective": "Balance an opening fifth with a stepwise release.",
+    "instruction": "Let the first leap ring, then bring the energy down toward the third.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "F4",
+        "E4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P11-018",
+    "slug": "p11-018",
+    "example": "wave7/p11-018",
+    "name": "Digital cell · Enclosure",
+    "aliases": [
+      "Enclosure"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the numbered degrees from the tonic.",
+    "objective": "Bracket the tonic from above and below before continuing.",
+    "instruction": "Play D and B lightly, then settle on C before leaving for E.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "D4",
+        "B3",
+        "C4",
+        "E4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P11-019",
+    "slug": "p11-019",
+    "example": "wave7/p11-019",
+    "name": "Digital cell · Tonic resolution",
+    "aliases": [
+      "Tonic resolution"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the numbered degrees from the tonic.",
+    "objective": "Hear the leading tone pull the cell to the tonic.",
+    "instruction": "Use a single breath or gesture through the four-note resolution.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "D4",
+        "B3",
+        "C4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
   }
 ]

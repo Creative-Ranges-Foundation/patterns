@@ -40,5 +40,29 @@
     "name": "Shuffle bass",
     "target": "P14-030",
     "reason": "The existing blues-shuffle bass teaches the same swung repeating dominant-chord bass figure."
+  },
+  {
+    "id": "P11-007",
+    "name": "Triad with ninth",
+    "target": "P01-023",
+    "reason": "The 1–3–5–9 cell is the existing add-nine arpeggio, with the same extended triad objective."
+  },
+  {
+    "id": "P11-008",
+    "name": "Seventh",
+    "target": "P01-009",
+    "reason": "The existing major-seventh arpeggio already teaches 1–3–5–7."
+  },
+  {
+    "id": "P11-009",
+    "name": "Dominant",
+    "target": "P01-010",
+    "reason": "The existing dominant-seventh arpeggio already teaches 1–3–5–flat 7."
+  },
+  {
+    "id": "P11-010",
+    "name": "Minor seventh",
+    "target": "P01-011",
+    "reason": "The existing minor-seventh arpeggio already teaches 1–flat 3–5–flat 7."
   }
 ]

@@ -336,9 +336,9 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P10-020 | Four-note groups |  | [example](examples/wave7/p10-020.json) |
 | P10-021 | Wedge |  | [example](examples/wave7/p10-021.json) |
 | P10-022 | Expansion and contraction |  | [example](examples/wave7/p10-022.json) |
-| P10-023 | Approach chord tones |  | proposed |
-| P10-024 | Approach scale degrees |  | proposed |
-| P10-025 | Alternating approaches |  | proposed |
+| P10-023 | Approach chord tones |  | [example](examples/wave7/p10-023.json) |
+| P10-024 | Approach scale degrees |  | [example](examples/wave7/p10-024.json) |
+| P10-025 | Alternating approaches |  | [example](examples/wave7/p10-025.json) |
 
 ## 11 Digital cells
 
@@ -350,19 +350,19 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P11-004 | Permutation B | `1532` | [example](examples/wave2/p11-004.json) |
 | P11-005 | Permutation C | `3215` | [example](examples/wave2/p11-005.json) |
 | P11-006 | Permutation D | `5321` | [example](examples/wave2/p11-006.json) |
-| P11-007 | Triad with ninth | `1359` | proposed |
-| P11-008 | Seventh | `1357` | proposed |
-| P11-009 | Dominant | `1 3 5 b7` | proposed |
-| P11-010 | Minor seventh | `1 b3 5 b7` | proposed |
+| P11-007 | Triad with ninth | `1359` | alias of P01-023 |
+| P11-008 | Seventh | `1357` | alias of P01-009 |
+| P11-009 | Dominant | `1 3 5 b7` | alias of P01-010 |
+| P11-010 | Minor seventh | `1 b3 5 b7` | alias of P01-011 |
 | P11-011 | Major pentatonic | `1236` | [example](examples/wave2/p11-011.json) |
 | P11-012 | Minor pentatonic | `1 b3 4 5` | [example](examples/wave2/p11-012.json) |
 | P11-013 | Quartal | `1 4 b7 b10` | [example](examples/wave2/p11-013.json) |
 | P11-014 | Suspended | `1245` | [example](examples/wave2/p11-014.json) |
-| P11-015 | Ascending neighbour | `1213` | proposed |
-| P11-016 | Descending neighbour | `3231` | proposed |
-| P11-017 | Leap and resolve | `1543` | proposed |
-| P11-018 | Enclosure | `2 7 1 3` | proposed |
-| P11-019 | Tonic resolution | `3 2 7 1` | proposed |
+| P11-015 | Ascending neighbour | `1213` | [example](examples/wave7/p11-015.json) |
+| P11-016 | Descending neighbour | `3231` | [example](examples/wave7/p11-016.json) |
+| P11-017 | Leap and resolve | `1543` | [example](examples/wave7/p11-017.json) |
+| P11-018 | Enclosure | `2 7 1 3` | [example](examples/wave7/p11-018.json) |
+| P11-019 | Tonic resolution | `3 2 7 1` | [example](examples/wave7/p11-019.json) |
 
 ## 12 Jazz and bebop
 
@@ -1414,4 +1414,12 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P10-020 · Chromatic · Four-note groups | [E404 · Chromatic · Four-note groups](examples/wave7/p10-020.json) | Intermediate | Awaiting teacher |
 | P10-021 · Chromatic · Wedge | [E405 · Chromatic · Wedge](examples/wave7/p10-021.json) | Intermediate | Awaiting teacher |
 | P10-022 · Chromatic · Expansion and contraction | [E406 · Chromatic · Expansion and contraction](examples/wave7/p10-022.json) | Intermediate | Awaiting teacher |
+| P10-023 · Chromatic · Approach chord tones | [E407 · Chromatic · Approach chord tones](examples/wave7/p10-023.json) | Intermediate | Awaiting teacher |
+| P10-024 · Chromatic · Approach scale degrees | [E408 · Chromatic · Approach scale degrees](examples/wave7/p10-024.json) | Intermediate | Awaiting teacher |
+| P10-025 · Chromatic · Alternating approaches | [E409 · Chromatic · Alternating approaches](examples/wave7/p10-025.json) | Intermediate | Awaiting teacher |
+| P11-015 · Digital cell · Ascending neighbour | [E410 · Digital cell · Ascending neighbour](examples/wave7/p11-015.json) | Beginner | Awaiting teacher |
+| P11-016 · Digital cell · Descending neighbour | [E411 · Digital cell · Descending neighbour](examples/wave7/p11-016.json) | Beginner | Awaiting teacher |
+| P11-017 · Digital cell · Leap and resolve | [E412 · Digital cell · Leap and resolve](examples/wave7/p11-017.json) | Beginner | Awaiting teacher |
+| P11-018 · Digital cell · Enclosure | [E413 · Digital cell · Enclosure](examples/wave7/p11-018.json) | Beginner | Awaiting teacher |
+| P11-019 · Digital cell · Tonic resolution | [E414 · Digital cell · Tonic resolution](examples/wave7/p11-019.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->
