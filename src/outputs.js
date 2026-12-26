@@ -36,7 +36,7 @@ function noteXML(pitch, index, event, type, phase, layout) {
       (!index && tuplet ? `<tuplet type="${tuplet}"/>` : '') +
       (!index && accent ? '<articulations><accent/></articulations>' : '') +
       technicalXML(pitch, index, event)
-    return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tie ? `<tie type="${tie}"/>` : ''}${layout ? `<voice>${layout.voice}</voice>` : ''}<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}${triple ? '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>' : ''}${layout?.stem && pitch ? `<stem>${layout.stem}</stem>` : ''}${event.mute ? '<notehead>x</notehead>' : ''}${layout?.staff ? `<staff>${layout.staff}</staff>` : ''}${marks ? `<notations>${marks}</notations>` : ''}</note>`
+    return `<note>${index ? '<chord/>' : ''}${sound}<duration>${duration}</duration>${tie ? `<tie type="${tie}"/>` : ''}${layout ? `<voice>${layout.voice}</voice>` : ''}<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}${triple ? '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>' : ''}${layout?.stem && pitch ? `<stem>${layout.stem}</stem>` : ''}${event.mute ? '<notehead>x</notehead>' : ''}${layout?.staff ? `<staff>${layout.staff}</staff>` : ''}${index ? '' : beamXML(layout?.beams)}${marks ? `<notations>${marks}</notations>` : ''}</note>`
   }
   let timing = ''
   if (type === 'eighth-triplet') {
@@ -91,11 +91,35 @@ function technicalXML(pitch, index, { stroke }) {
   return `<technical>${bow}${finger}<string>${pitch.string}</string><fret>${pitch.fret}</fret></technical>`
 }
 
-function partsXML({ exercise, parts, instrument, events, occurrences, bar, ticksPerQuarter }) {
+const beamXML = (beams = []) =>
+  beams.map((type, i) => `<beam number="${i + 1}">${type}</beam>`).join('')
+
+// Join consecutive attacks shorter than a quarter within each beat.
+export function beamGroups(events, [, unit]) {
+  const beat = unit === 8 ? 18 : 12
+  const levels = (e) =>
+    !e?.pitches.length ? 0 : e.value.startsWith('16th') ? 2 : /^(dotted-)?eighth$|^swing-short$/.test(e.value) ? 1 : 0
+  const sameBeat = (a, b) => a && b && Math.floor(a.onset / beat) === Math.floor(b.onset / beat)
+  return events.map((e, i) => {
+    const [before, after] = [events[i - 1], events[i + 1]].map((n) => (sameBeat(e, n) ? levels(n) : 0))
+    if (!before && !after) return []
+    return Array.from({ length: levels(e) }, (_, level) => {
+      const left = before > level
+      const right = after > level
+      if (left && right) return 'continue'
+      if (left) return 'end'
+      if (right) return 'begin'
+      return before ? 'backward hook' : 'forward hook'
+    })
+  })
+}
+
+function partsXML({ exercise, parts, instrument, events, occurrences, bar, ticksPerQuarter, fifths }) {
   const { title, bpm, meter: [beats, unit] } = exercise
   const piano = instrument === 'piano'
   const grandStaff = piano && parts.length === 2
-  const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name)) : parts
+  const voices = grandStaff ? ['right', 'left'].map((name) => parts.find((part) => part.name === name))
+    : [...parts].reverse() // The upper voice comes first so its rests sit above the thumb.
   const clefs = (grandStaff ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
     `<clef${grandStaff ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${clef === 'F' ? 4 : 2}</line>${piano ? '' : '<clef-octave-change>-1</clef-octave-change>'}</clef>`,
   ).join('')
@@ -110,17 +134,19 @@ function partsXML({ exercise, parts, instrument, events, occurrences, bar, ticks
   for (const [i, { onset, degree }] of occurrences.entries()) {
     lines.push(`    <measure number="${i + 1}">`)
     if (i === 0) lines.push(
-      `      <attributes><divisions>${ticksPerQuarter}</divisions><key><fifths>0</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${grandStaff ? '<staves>2</staves>' : ''}${clefs}</attributes>`,
+      `      <attributes><divisions>${ticksPerQuarter}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${grandStaff ? '<staves>2</staves>' : ''}${clefs}</attributes>`,
       `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
     )
     lines.push('      ' + harmonyXML(events.find((event) => event.onset === onset).harmony))
     for (const [j, part] of voices.entries()) {
       if (j) lines.push(`      <backup><duration>${bar}</duration></backup>`)
       const layout = { voice: grandStaff ? 1 : j + 1, staff: grandStaff ? j + 1 : undefined,
-        stem: instrument === 'guitar' && voices.length === 2 ? (j ? 'up' : 'down') : undefined }
-      for (const event of part.events.filter((event) => event.group === degree)) {
+        stem: instrument === 'guitar' && voices.length === 2 ? (j ? 'down' : 'up') : undefined }
+      const measure = part.events.filter((event) => event.group === degree)
+      const beams = beamGroups(measure, exercise.meter)
+      for (const [k, event] of measure.entries()) {
         const notes = event.pitches.length ? event.pitches : [null]
-        notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null, layout)))
+        notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null, { ...layout, beams: beams[k] })))
       }
     }
     lines.push('    </measure>')

@@ -162,8 +162,10 @@ const enharmonics = [
 ]
 export function keysFor(s) {
   const { chord, pulse, progression } = choices(s)
-  if (progression) return enharmonics.map(([key]) => key)
-  const minor = chord ? s.chord.includes('minor') : !pulse && s.scale.includes('minor')
+  const home = progression && entries[s.pattern].document.exercise
+  const minor = home
+    ? home.tonic[0] === home.progression[0].root[0] && home.progression[0].quality.startsWith('minor')
+    : chord ? s.chord.includes('minor') : !pulse && s.scale.includes('minor')
   return enharmonics.map((names, i) => names[Number(minor && [1, 8].includes(i))])
 }
 

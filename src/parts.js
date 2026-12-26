@@ -113,6 +113,14 @@ function merge(parts, groups, bar) {
   return events
 }
 
+// Take the mode from the chord on the tonic.
+function signature(tonic, groups) {
+  const home = groups.find(({ harmony }) => harmony.root.name === tonic.name)
+  const minor = home?.harmony.kind.startsWith('minor')
+  const fifths = [0, 2, 4, -1, 1, 3, 5][letters.indexOf(tonic.step)] + tonic.alter * 7 - (minor ? 3 : 0)
+  return Math.abs(fifths) > 7 ? 0 : fifths
+}
+
 export function generateParts(pattern, exercise) {
   const bar = exercise.meter[0] * 48 / exercise.meter[1]
   const { instrument, strokes } = pattern
@@ -166,7 +174,7 @@ export function generateParts(pattern, exercise) {
   }
   return {
     patternId: pattern.id, exercise: { ...exercise }, ticksPerQuarter: 12,
-    bar, fifths: 0, root: parsePitch(exercise.tonic), instrument, parts,
+    bar, fifths: signature(parsePitch(exercise.tonic), groups), root: parsePitch(exercise.tonic), instrument, parts,
     events: merge(parts, groups, bar),
     occurrences: groups.map((entry, i) => ({
       degree: entry.group, chord: entry.harmony.symbol, onset: i * bar, duration: bar,

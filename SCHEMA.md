@@ -86,3 +86,5 @@ Each bar has one group and chord occurrence. The merged `events` array carries n
 Explorer transposition shifts the entire progression by one spelled interval. If needed the generator moves all played notes together by octaves to fit bass E1–G4 or piano A0–C8. Guitar chooses shapes for the new chords. Reverse mirrors each written note or rest over the full passage, swaps tie starts and stops, and keeps the string, fret and finger at the mirrored onset. A `strokes: "pendulum"` rule exchanges D and U while retaining the written notes and mute. A `"fixed"` rule keeps the direction.
 
 Catalogue parts references list events in bar order. `12:C4+E4` is a quarter-note dyad, `6:-` is an eighth rest and `6:E4@1/0/a` is string 1, fret 0, played with the ring finger. `:D` and `:U` label strokes, `x` marks a mute, and `>` marks an accent.
+
+Progression scores write the key signature from the exercise tonic, using minor when the tonic chord is minor. Short notes are beamed within each beat. In a two-voice guitar part the fingers are voice 1 with stems up and the thumb is voice 2 with stems down.

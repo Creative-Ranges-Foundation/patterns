@@ -153,7 +153,7 @@ function checkWave4(pack) {
       const noteXMLs = Array.from(xml.matchAll(/<note>(.*?)<\/note>/g), ([_, note]) => note)
       const tag = (fragment, name) => fragment.match(new RegExp('<' + name + '>([^<]+)</' + name + '>'))?.[1]
       const parts = score.instrument === 'piano' && score.parts.length === 2
-        ? ['right', 'left'].map((name) => score.parts.find((part) => part.name === name)) : score.parts
+        ? ['right', 'left'].map((name) => score.parts.find((part) => part.name === name)) : [...score.parts].reverse()
       const expectedNotes = score.occurrences.flatMap(({ degree }) => parts.flatMap((part) =>
         part.events.filter((event) => event.group === degree).flatMap((event) =>
           (event.pitches.length ? event.pitches : [null]).map((pitch) => ({

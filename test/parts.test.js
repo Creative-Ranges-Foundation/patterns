@@ -1,5 +1,6 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 import { guitarShape } from '../src/guitar.js'
 import { parsePitch } from '../src/music.js'
@@ -127,4 +128,21 @@ test('rejects malformed rules, invalid timing, unavailable approaches and unequa
     mutate(input)
     assert.throws(() => generate(input))
   }
+})
+
+test('notation beams within beats, keeps the upper voice first and writes the key', () => {
+  const load = (id) =>
+    JSON.parse(readFileSync(new URL('../examples/wave4/' + id + '.json', import.meta.url)))
+  const beams = (id) => musicXML(generate(load(id))).match(/<beam number="1">begin/g)?.length ?? 0
+  assert.equal(beams('p16-003'), 16)
+  assert.equal(beams('p16-009'), 16)
+  assert.equal(beams('p17-002'), 8)
+  assert.equal(beams('p16-005'), 0)
+  assert.equal(beams('p14-001'), 0)
+  const travis = musicXML(generate(load('p17-014')))
+  assert.match(travis, /<voice>1<\/voice>.*<stem>up/)
+  assert.match(travis, /<voice>2<\/voice>.*<stem>down/)
+  assert.match(musicXML(generate(load('p16-026'))), /<fifths>1</)
+  assert.match(musicXML(generate(load('p14-033'))), /<fifths>0</)
+  assert.match(musicXML(generate(transposeProgression(load('p16-001'), 'Eb'))), /<fifths>-3</)
 })
