@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-034",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "16th", "tones": ["1"]},
+          {"group": 1, "value": "16th", "technique": "dead"},
+          {"group": 1, "value": "16th", "rest": true},
+          {"group": 1, "value": "16th", "tones": ["5"]},
+          {"group": 1, "value": "16th", "rest": true},
+          {"group": 1, "value": "16th", "technique": "dead"},
+          {"group": 1, "value": "16th", "tones": ["8"]},
+          {"group": 1, "value": "16th", "rest": true},
+          {"group": 1, "value": "16th", "tones": ["5"]},
+          {"group": 1, "value": "16th", "rest": true},
+          {"group": 1, "value": "16th", "technique": "dead"},
+          {"group": 1, "value": "16th", "tones": ["3"]},
+          {"group": 1, "value": "16th", "rest": true},
+          {"group": 1, "value": "16th", "tones": ["5"]},
+          {"group": 1, "value": "16th", "technique": "dead"},
+          {"group": 1, "value": "16th", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E510",
+    "title": "Funk sixteenths with dead notes",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}

@@ -455,29 +455,29 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P14-024 | Double chromatic approach |  | [example](examples/wave9/p14-024.json) |
 | P14-025 | Diatonic approach |  | [example](examples/wave9/p14-025.json) |
 | P14-026 | Passing bass |  | [example](examples/wave9/p14-026.json) |
-| P14-027 | Leading-tone connections |  | proposed |
-| P14-028 | Common tones |  | proposed |
+| P14-027 | Leading-tone connections |  | [example](examples/wave9/p14-027.json) |
+| P14-028 | Common tones |  | [example](examples/wave9/p14-028.json) |
 | P14-029 | Boogie |  | [example](examples/wave4/p14-029.json) |
 | P14-030 | Blues shuffle |  | [example](examples/wave4/p14-030.json) |
 | P14-031 | Rock eighths |  | [example](examples/wave4/p14-031.json) |
-| P14-032 | Pop syncopation |  | proposed |
+| P14-032 | Pop syncopation |  | [example](examples/wave9/p14-032.json) |
 | P14-033 | Disco octaves |  | [example](examples/wave4/p14-033.json) |
-| P14-034 | Funk sixteenths |  | proposed |
-| P14-035 | Reggae |  | proposed |
-| P14-036 | Ska |  | proposed |
-| P14-037 | Country |  | proposed |
-| P14-038 | Rockabilly |  | proposed |
+| P14-034 | Funk sixteenths |  | [example](examples/wave9/p14-034.json) |
+| P14-035 | Reggae |  | [example](examples/wave9/p14-035.json) |
+| P14-036 | Ska |  | [example](examples/wave9/p14-036.json) |
+| P14-037 | Country |  | [example](examples/wave9/p14-037.json) |
+| P14-038 | Rockabilly |  | [example](examples/wave9/p14-038.json) |
 | P14-039 | Bossa nova |  | [example](examples/wave4/p14-039.json) |
-| P14-040 | Samba |  | proposed |
-| P14-041 | Tumbao |  | proposed |
+| P14-040 | Samba |  | [example](examples/wave9/p14-040.json) |
+| P14-041 | Tumbao |  | [example](examples/wave9/p14-041.json) |
 | P14-042 | Tresillo |  | [example](examples/wave4/p14-042.json) |
-| P14-043 | Gospel walk-up |  | proposed |
-| P14-044 | Gospel walk-down |  | proposed |
-| P14-045 | Lament |  | proposed |
-| P14-046 | Pedal |  | proposed |
-| P14-047 | Ostinato |  | proposed |
-| P14-048 | Slap and pop |  | proposed |
-| P14-049 | Muted notes |  | proposed |
+| P14-043 | Gospel walk-up |  | [example](examples/wave9/p14-043.json) |
+| P14-044 | Gospel walk-down |  | [example](examples/wave9/p14-044.json) |
+| P14-045 | Lament |  | [example](examples/wave9/p14-045.json) |
+| P14-046 | Pedal |  | [example](examples/wave9/p14-046.json) |
+| P14-047 | Ostinato |  | [example](examples/wave9/p14-047.json) |
+| P14-048 | Slap and pop |  | [example](examples/wave9/p14-048.json) |
+| P14-049 | Muted notes |  | [example](examples/wave9/p14-049.json) |
 
 ## 15 Keyboard accompaniment
 
@@ -1524,4 +1524,21 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P14-024 · Two chromatic steps into the root | [E504 · Two chromatic steps into the root](examples/wave9/p14-024.json) | Intermediate | Awaiting teacher |
 | P14-025 · Diatonic approaches to roots | [E505 · Diatonic approaches to roots](examples/wave9/p14-025.json) | Intermediate | Awaiting teacher |
 | P14-026 · Passing notes between bass roots | [E506 · Passing notes between bass roots](examples/wave9/p14-026.json) | Intermediate | Awaiting teacher |
+| P14-027 · Leading tones into bass roots | [E507 · Leading tones into bass roots](examples/wave9/p14-027.json) | Intermediate | Awaiting teacher |
+| P14-028 · Common tones across bass changes | [E508 · Common tones across bass changes](examples/wave9/p14-028.json) | Intermediate | Awaiting teacher |
+| P14-032 · Three-attack pop bass | [E509 · Three-attack pop bass](examples/wave9/p14-032.json) | Beginner | Awaiting teacher |
+| P14-034 · Funk sixteenths with dead notes | [E510 · Funk sixteenths with dead notes](examples/wave9/p14-034.json) | Advanced | Awaiting teacher |
+| P14-035 · One-drop bass exercise | [E511 · One-drop bass exercise](examples/wave9/p14-035.json) | Intermediate | Awaiting teacher |
+| P14-036 · Ska walking eighths | [E512 · Ska walking eighths](examples/wave9/p14-036.json) | Intermediate | Awaiting teacher |
+| P14-037 · Country bass and walk-ups | [E513 · Country bass and walk-ups](examples/wave9/p14-037.json) | Intermediate | Awaiting teacher |
+| P14-038 · Rockabilly walking and slap clicks | [E514 · Rockabilly walking and slap clicks](examples/wave9/p14-038.json) | Advanced | Awaiting teacher |
+| P14-040 · Samba root–fifth study | [E515 · Samba root–fifth study](examples/wave9/p14-040.json) | Intermediate | Awaiting teacher |
+| P14-041 · Tumbao bass anticipation | [E516 · Tumbao bass anticipation](examples/wave9/p14-041.json) | Advanced | Awaiting teacher |
+| P14-043 · Gospel walk-up to IV | [E517 · Gospel walk-up to IV](examples/wave9/p14-043.json) | Intermediate | Awaiting teacher |
+| P14-044 · Gospel walk-down through I–vi–IV–V | [E518 · Gospel walk-down through I–vi–IV–V](examples/wave9/p14-044.json) | Intermediate | Awaiting teacher |
+| P14-045 · Minor lament bass | [E519 · Minor lament bass](examples/wave9/p14-045.json) | Intermediate | Awaiting teacher |
+| P14-046 · Tonic bass pedal under changes | [E520 · Tonic bass pedal under changes](examples/wave9/p14-046.json) | Beginner | Awaiting teacher |
+| P14-047 · Bass ostinato over three chords | [E521 · Bass ostinato over three chords](examples/wave9/p14-047.json) | Intermediate | Awaiting teacher |
+| P14-048 · Slap and pop octaves | [E522 · Slap and pop octaves](examples/wave9/p14-048.json) | Advanced | Awaiting teacher |
+| P14-049 · Dead-note bass groove | [E523 · Dead-note bass groove](examples/wave9/p14-049.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

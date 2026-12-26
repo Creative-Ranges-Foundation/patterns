@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-041",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 5",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"], "tie": true},
+          {"group": 2, "value": "quarter", "tones": ["1"]},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "tones": ["4"], "tie": true},
+          {"group": 3, "value": "quarter", "tones": ["4"]},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["8"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["5"], "tie": true},
+          {"group": 4, "value": "quarter", "tones": ["5"]},
+          {"group": 4, "value": "eighth", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["9"]},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"group": 4, "value": "quarter", "tones": ["8"], "tie": true},
+          {"group": 5, "value": "quarter", "tones": ["8"]},
+          {"group": 5, "value": "eighth", "rest": true},
+          {"group": 5, "value": "eighth", "tones": ["5"]},
+          {"group": 5, "value": "half", "tones": ["1"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E516",
+    "title": "Tumbao bass anticipation",
+    "bpm": 86,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2",
+    "pickup": [
+      "quarter"
+    ]
+  }
+}

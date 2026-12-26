@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-044",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 5",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["8"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["8"]},
+          {"group": 1, "value": "quarter", "tones": ["7"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 2, "value": "quarter", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 3, "value": "quarter", "tones": ["4"]},
+          {"group": 3, "value": "quarter", "tones": ["3"]},
+          {"group": 3, "value": "quarter", "tones": ["2"]},
+          {"group": 3, "value": "quarter", "tones": ["4"]},
+          {"group": 4, "value": "quarter", "tones": ["5"]},
+          {"group": 4, "value": "quarter", "tones": ["2"]},
+          {"group": 4, "value": "quarter", "tones": ["6"]},
+          {"group": 4, "value": "quarter", "tones": ["7"]},
+          {"group": 5, "value": "half", "tones": ["8"]},
+          {"group": 5, "value": "half", "rest": true}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E518",
+    "title": "Gospel walk-down through I–vi–IV–V",
+    "bpm": 76,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}

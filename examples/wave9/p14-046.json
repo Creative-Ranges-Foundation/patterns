@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-046",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "half", "tones": ["1"]},
+          {"group": 1, "value": "half", "tones": ["1"]},
+          {"group": 2, "value": "half", "tones": ["1"]},
+          {"group": 2, "value": "half", "tones": ["1"]},
+          {"group": 3, "value": "half", "tones": ["1"]},
+          {"group": 3, "value": "half", "tones": ["1"]},
+          {"group": 4, "value": "whole", "tones": ["1"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E520",
+    "title": "Tonic bass pedal under changes",
+    "bpm": 68,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}

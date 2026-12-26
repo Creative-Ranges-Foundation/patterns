@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-049",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "tones": ["8"]},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "tones": ["1"], "technique": "staccato"},
+          {"group": 1, "value": "eighth", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "tones": ["8"]},
+          {"group": 1, "value": "eighth", "technique": "dead"},
+          {"group": 1, "value": "eighth", "tones": ["1"], "technique": "staccato"}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E523",
+    "title": "Dead-note bass groove",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}

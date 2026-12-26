@@ -903,5 +903,1015 @@
         "G"
       ]
     }
+  },
+  {
+    "id": "P14-027",
+    "slug": "p14-027",
+    "example": "wave9/p14-027",
+    "name": "Leading tones into bass roots",
+    "aliases": [
+      "P14-027"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Locate semitones in low register",
+    "objective": "Connect I–vi–IV–V with a lower leading tone into each root.",
+    "instruction": "Hear G-sharp, E, F-sharp and B lead into A, F, G and C. Keep each pickup on beat four.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "12:E2",
+              "12:G#2"
+            ],
+            [
+              "12:A2",
+              "12:E2",
+              "12:C2",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "12:A2",
+              "12:F#2"
+            ],
+            [
+              "12:G2",
+              "12:D3",
+              "12:G2",
+              "12:B2"
+            ],
+            [
+              "24:C3",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-028",
+    "slug": "p14-028",
+    "example": "wave9/p14-028",
+    "name": "Common tones across bass changes",
+    "aliases": [
+      "P14-028"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Read a tie over a barline",
+    "objective": "Hold a common tone while the chord changes around it.",
+    "instruction": "After the first low C, carry E into Am and C into F. Find each new root on beat two.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "12:E2",
+              "12:E2"
+            ],
+            [
+              "12:E2",
+              "12:A1",
+              "12:E2",
+              "12:C3"
+            ],
+            [
+              "12:C3",
+              "12:F2",
+              "12:A2",
+              "12:C3"
+            ],
+            [
+              "12:C3",
+              "12:C2",
+              "12:G2",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-032",
+    "slug": "p14-032",
+    "example": "wave9/p14-032",
+    "name": "Three-attack pop bass",
+    "aliases": [
+      "P14-032"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count eighth-note subdivisions",
+    "objective": "Place a bass pickup on the and of two.",
+    "instruction": "Count across the silent part of beat two. Put the second root on the and, then leave room before beat four.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "6:-",
+              "6:C2",
+              "12:-",
+              "12:C2"
+            ],
+            [
+              "12:F2",
+              "6:-",
+              "6:F2",
+              "12:-",
+              "12:F2"
+            ],
+            [
+              "12:G2",
+              "6:-",
+              "6:G2",
+              "12:-",
+              "12:G2"
+            ],
+            [
+              "12:C2",
+              "6:-",
+              "6:C2",
+              "12:-",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-034",
+    "slug": "p14-034",
+    "example": "wave9/p14-034",
+    "name": "Funk sixteenths with dead notes",
+    "aliases": [
+      "P14-034"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Count four subdivisions per beat",
+    "objective": "Keep separate spaces for a pitch, a click and silence.",
+    "instruction": "Use this one-bar reduction to practise the difference between releasing a note, damping it for a click and leaving a rest.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "3:C2",
+              "3:-~dead",
+              "3:-",
+              "3:G2",
+              "3:-",
+              "3:-~dead",
+              "3:C3",
+              "3:-",
+              "3:G2",
+              "3:-",
+              "3:-~dead",
+              "3:E2",
+              "3:-",
+              "3:G2",
+              "3:-~dead",
+              "3:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-035",
+    "slug": "p14-035",
+    "example": "wave9/p14-035",
+    "name": "One-drop bass exercise",
+    "aliases": [
+      "P14-035"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count a silent downbeat",
+    "objective": "Enter after beat one and feel the weight on three.",
+    "instruction": "Count beat one silently. Place the root on two and lean into three in this short one-drop reduction.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:-",
+              "12:C2",
+              "12:C2>",
+              "12:G2"
+            ],
+            [
+              "12:-",
+              "12:F2",
+              "12:F2>",
+              "12:C3"
+            ],
+            [
+              "12:-",
+              "12:G2",
+              "12:G2>",
+              "12:D3"
+            ],
+            [
+              "12:-",
+              "12:C2",
+              "12:C2>",
+              "12:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-036",
+    "slug": "p14-036",
+    "example": "wave9/p14-036",
+    "name": "Ska walking eighths",
+    "aliases": [
+      "P14-036"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Walk in even quarter notes",
+    "objective": "Keep a compact bass line moving in eighth notes.",
+    "instruction": "Use this ska reduction to place short eighths under an imagined offbeat guitar. Bring out the root on each downbeat.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "6:C2",
+              "6:E2",
+              "6:G2",
+              "6:A2",
+              "6:G2",
+              "6:E2",
+              "6:D2",
+              "6:E2"
+            ],
+            [
+              "6:F2",
+              "6:A2",
+              "6:C3",
+              "6:D3",
+              "6:C3",
+              "6:A2",
+              "6:G2",
+              "6:F#2"
+            ],
+            [
+              "6:G2",
+              "6:B2",
+              "6:D3",
+              "6:E3",
+              "6:D3",
+              "6:B2",
+              "6:A2",
+              "6:B2"
+            ],
+            [
+              "6:C3",
+              "6:G2",
+              "6:E2",
+              "6:G2",
+              "6:C3",
+              "6:G2",
+              "6:E2",
+              "6:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-037",
+    "slug": "p14-037",
+    "example": "wave9/p14-037",
+    "name": "Country bass and walk-ups",
+    "aliases": [
+      "P14-037"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Alternate a root and a fifth",
+    "objective": "Keep the 1–5 pulse over more than one bar per chord.",
+    "instruction": "Play root and fifth for a bar, then take the last two beats to walk into the next root in this country reduction.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G1",
+              "12:C2",
+              "12:G1"
+            ],
+            [
+              "12:C2",
+              "12:G1",
+              "12:D2",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:C2",
+              "12:F2",
+              "12:C2"
+            ],
+            [
+              "12:F2",
+              "12:C2",
+              "12:E2",
+              "12:F#2"
+            ],
+            [
+              "12:G2",
+              "12:D2",
+              "12:G2",
+              "12:D2"
+            ],
+            [
+              "12:G2",
+              "12:D2",
+              "12:A2",
+              "12:B2"
+            ],
+            [
+              "12:C3",
+              "12:G2",
+              "12:C3",
+              "12:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-038",
+    "slug": "p14-038",
+    "example": "wave9/p14-038",
+    "name": "Rockabilly walking and slap clicks",
+    "aliases": [
+      "P14-038"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Walk a triad in quarters and damp a string",
+    "objective": "Add a click between the pitched beats.",
+    "instruction": "Pluck the four walking notes on the beats and let the fingerboard click on each and in this rockabilly reduction.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "6:C2",
+              "6:-~dead",
+              "6:E2",
+              "6:-~dead",
+              "6:G2",
+              "6:-~dead",
+              "6:E2",
+              "6:-~dead"
+            ],
+            [
+              "6:F2",
+              "6:-~dead",
+              "6:A2",
+              "6:-~dead",
+              "6:C3",
+              "6:-~dead",
+              "6:A2",
+              "6:-~dead"
+            ],
+            [
+              "6:G2",
+              "6:-~dead",
+              "6:B2",
+              "6:-~dead",
+              "6:D3",
+              "6:-~dead",
+              "6:B2",
+              "6:-~dead"
+            ],
+            [
+              "6:C3",
+              "6:-~dead",
+              "6:G2",
+              "6:-~dead",
+              "6:E2",
+              "6:-~dead",
+              "6:C2",
+              "6:-~dead"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-040",
+    "slug": "p14-040",
+    "example": "wave9/p14-040",
+    "name": "Samba root–fifth study",
+    "aliases": [
+      "P14-040"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Read a dotted eighth and sixteenth",
+    "objective": "Place the short fifth just before each quarter-note beat.",
+    "instruction": "In this samba reduction, keep the dotted root relaxed and tuck the fifth into the last sixteenth of the beat.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "9:C2",
+              "3:G2",
+              "9:C2",
+              "3:G2",
+              "9:C2",
+              "3:G2",
+              "9:C2",
+              "3:G2"
+            ],
+            [
+              "9:F2",
+              "3:C3",
+              "9:F2",
+              "3:C3",
+              "9:F2",
+              "3:C3",
+              "9:F2",
+              "3:C3"
+            ],
+            [
+              "9:G2",
+              "3:D3",
+              "9:G2",
+              "3:D3",
+              "9:G2",
+              "3:D3",
+              "9:G2",
+              "3:D3"
+            ],
+            [
+              "9:C2",
+              "3:G2",
+              "9:C2",
+              "3:G2",
+              "9:C2",
+              "3:G2",
+              "9:C2",
+              "3:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-041",
+    "slug": "p14-041",
+    "example": "wave9/p14-041",
+    "name": "Tumbao bass anticipation",
+    "aliases": [
+      "P14-041"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Count the and of two and read a cross-bar tie",
+    "objective": "Anticipate the next root on beat four.",
+    "instruction": "Play this tumbao reduction from the pickup. Leave beat one tied and enter again on the and of two.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2"
+            ],
+            [
+              "12:C2",
+              "6:-",
+              "6:G2",
+              "12:-",
+              "12:F2"
+            ],
+            [
+              "12:F2",
+              "6:-",
+              "6:C3",
+              "12:-",
+              "12:G2"
+            ],
+            [
+              "12:G2",
+              "6:-",
+              "6:D3",
+              "12:-",
+              "12:C3"
+            ],
+            [
+              "12:C3",
+              "6:-",
+              "6:G2",
+              "24:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-043",
+    "slug": "p14-043",
+    "example": "wave9/p14-043",
+    "name": "Gospel walk-up to IV",
+    "aliases": [
+      "P14-043"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "C-major bass from C to F",
+    "objective": "Build momentum toward the subdominant.",
+    "instruction": "In this gospel reduction, lift C–D–E across the end of the second bar and land firmly on F.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "12:G2",
+              "12:C3",
+              "12:G2"
+            ],
+            [
+              "12:C2",
+              "12:C2",
+              "12:D2",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:C3",
+              "12:A2",
+              "12:F2"
+            ],
+            [
+              "24:C2",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-044",
+    "slug": "p14-044",
+    "example": "wave9/p14-044",
+    "name": "Gospel walk-down through I–vi–IV–V",
+    "aliases": [
+      "P14-044"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find the roots C, A, F and G",
+    "objective": "Use descending lines to connect three harmony changes.",
+    "instruction": "In this gospel reduction, lean on B between C and A, then step down through G to F before turning back up to G.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C3",
+              "12:G2",
+              "12:C3",
+              "12:B2"
+            ],
+            [
+              "12:A2",
+              "12:G2",
+              "12:F2",
+              "12:E2"
+            ],
+            [
+              "12:F2",
+              "12:E2",
+              "12:D2",
+              "12:F2"
+            ],
+            [
+              "12:G2",
+              "12:D2",
+              "12:A2",
+              "12:B2"
+            ],
+            [
+              "24:C3",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-045",
+    "slug": "p14-045",
+    "example": "wave9/p14-045",
+    "name": "Minor lament bass",
+    "aliases": [
+      "P14-045"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Read A natural minor",
+    "objective": "Follow a descending bass as the harmony turns to V.",
+    "instruction": "Keep A, G, F and E the same length. Hear G-sharp enter the harmony on E7 before you return to A.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "48:A2"
+            ],
+            [
+              "48:G2"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:E2"
+            ],
+            [
+              "48:A2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Am",
+        "G",
+        "F",
+        "E7",
+        "Am"
+      ]
+    }
+  },
+  {
+    "id": "P14-046",
+    "slug": "p14-046",
+    "example": "wave9/p14-046",
+    "name": "Tonic bass pedal under changes",
+    "aliases": [
+      "P14-046"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find a low C",
+    "objective": "Hear one bass pitch take a new role under changing chords.",
+    "instruction": "Keep every C the same weight under C, F and G. Hear it turn into the fifth of F and a fourth over G.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "24:C2",
+              "24:C2"
+            ],
+            [
+              "24:C2",
+              "24:C2"
+            ],
+            [
+              "24:C2",
+              "24:C2"
+            ],
+            [
+              "48:C2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-047",
+    "slug": "p14-047",
+    "example": "wave9/p14-047",
+    "name": "Bass ostinato over three chords",
+    "aliases": [
+      "P14-047"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Repeat a two-note bass figure without looking down",
+    "objective": "Keep a bar-long figure steady while the harmony changes.",
+    "instruction": "Repeat C–G–C with the same eighth-note pickup every bar. Listen for the tension under F and G.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2",
+              "6:-",
+              "6:G2",
+              "24:C3"
+            ],
+            [
+              "12:C2",
+              "6:-",
+              "6:G2",
+              "24:C3"
+            ],
+            [
+              "12:C2",
+              "6:-",
+              "6:G2",
+              "24:C3"
+            ],
+            [
+              "12:C2",
+              "6:-",
+              "6:G2",
+              "24:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-048",
+    "slug": "p14-048",
+    "example": "wave9/p14-048",
+    "name": "Slap and pop octaves",
+    "aliases": [
+      "P14-048"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Slap a low string and pop an octave",
+    "objective": "Balance the thumb attack and the popped note.",
+    "instruction": "Slap the low root and pop its octave. Use the rests to reset the hand and keep the pop from rushing.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "12:C2@3/3~slap",
+              "6:-",
+              "6:C3@1/5~pop",
+              "12:C2@3/3~slap",
+              "6:-",
+              "6:C3@1/5~pop"
+            ],
+            [
+              "12:F1@4/1~slap",
+              "6:-",
+              "6:F2@2/3~pop",
+              "12:F1@4/1~slap",
+              "6:-",
+              "6:F2@2/3~pop"
+            ],
+            [
+              "12:G1@4/3~slap",
+              "6:-",
+              "6:G2@2/5~pop",
+              "12:G1@4/3~slap",
+              "6:-",
+              "6:G2@2/5~pop"
+            ],
+            [
+              "12:C2@3/3~slap",
+              "6:-",
+              "6:C3@1/5~pop",
+              "12:C2@3/3~slap",
+              "6:-",
+              "6:C3@1/5~pop"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P14-049",
+    "slug": "p14-049",
+    "example": "wave9/p14-049",
+    "name": "Dead-note bass groove",
+    "aliases": [
+      "P14-049"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Damp a bass string without fretting it",
+    "objective": "Make an even click without sounding a pitch.",
+    "instruction": "Keep the clicks in the gaps around the root and fifth. Compare their dry sound with the short last root.",
+    "instruments": [
+      "bass"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bass",
+          "bars": [
+            [
+              "6:C2",
+              "6:-~dead",
+              "6:G2",
+              "6:-~dead",
+              "6:-~dead",
+              "6:C3",
+              "6:-~dead",
+              "6:C2~staccato"
+            ],
+            [
+              "6:C2",
+              "6:-~dead",
+              "6:G2",
+              "6:-~dead",
+              "6:-~dead",
+              "6:C3",
+              "6:-~dead",
+              "6:C2~staccato"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
   }
 ]

@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P14-036",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "tones": ["6"]},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["2"]},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 2, "value": "eighth", "tones": ["4"]},
+          {"group": 2, "value": "eighth", "tones": ["6"]},
+          {"group": 2, "value": "eighth", "tones": ["8"]},
+          {"group": 2, "value": "eighth", "tones": ["9"]},
+          {"group": 2, "value": "eighth", "tones": ["8"]},
+          {"group": 2, "value": "eighth", "tones": ["6"]},
+          {"group": 2, "value": "eighth", "tones": ["5"]},
+          {"group": 2, "value": "eighth", "tones": ["#4"]},
+          {"group": 3, "value": "eighth", "tones": ["5"]},
+          {"group": 3, "value": "eighth", "tones": ["7"]},
+          {"group": 3, "value": "eighth", "tones": ["9"]},
+          {"group": 3, "value": "eighth", "tones": ["10"]},
+          {"group": 3, "value": "eighth", "tones": ["9"]},
+          {"group": 3, "value": "eighth", "tones": ["7"]},
+          {"group": 3, "value": "eighth", "tones": ["6"]},
+          {"group": 3, "value": "eighth", "tones": ["7"]},
+          {"group": 4, "value": "eighth", "tones": ["8"]},
+          {"group": 4, "value": "eighth", "tones": ["5"]},
+          {"group": 4, "value": "eighth", "tones": ["3"]},
+          {"group": 4, "value": "eighth", "tones": ["5"]},
+          {"group": 4, "value": "eighth", "tones": ["8"]},
+          {"group": 4, "value": "eighth", "tones": ["5"]},
+          {"group": 4, "value": "eighth", "tones": ["3"]},
+          {"group": 4, "value": "eighth", "tones": ["1"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E512",
+    "title": "Ska walking eighths",
+    "bpm": 84,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}
