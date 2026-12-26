@@ -113,7 +113,7 @@ export function PlayingGuide({ score, position }) {
     .reduce((unit, event) => gcd(unit, gcd(event.onset, event.duration)), beat) : 1
   const minBar = Math.max(strummer || picker ? 164 : 208, 54 + density * (strummer || picker ? 24 : 38))
   return (
-    <div className="playing-guide">
+    <div className={score.measures ? 'playing-guide playing-guide--written' : 'playing-guide'}>
       {strummer && <p>↓ Down · ↑ Up · &gt; Accent · X Muted · ● Bass</p>}
       {picker && <p>{score.measures ? 'Fret and picking finger on each string. ' : ''}p Thumb · i Index · m Middle{score.instrument !== 'banjo' && ' · a Ring'}</p>}
       {techniques.length > 0 && <p>{techniques.map(technique => techniqueLabels[technique]).join(' · ')}</p>}
@@ -142,7 +142,9 @@ export function PlayingGuide({ score, position }) {
                   .flatMap(part => measureEvents(part, measure))
                 return (
                   <div className="playing-guide__row" key={key}>
-                    <span>{label}</span>
+                    <span aria-label={picker && score.measures ? label : undefined}>
+                      {picker && score.measures ? key + ' · ' + tuning[strings.indexOf(key)] : label}
+                    </span>
                     <div className="playing-guide__grid"
                       style={{ '--guide-beat': (100 / count.length) + '%' }}>
                       {events.map((event, j) => {

@@ -40,6 +40,10 @@
   border-top: 1px solid var(--line);
 }
 
+.playing-guide--written .playing-guide__row {
+  grid-template-columns: 4.6rem minmax(0, 1fr);
+}
+
 .playing-guide__count {
   font-size: 0.75rem;
   font-weight: 700;
