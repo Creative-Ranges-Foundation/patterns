@@ -162,7 +162,7 @@ function Preview({ result, player }) {
               chrome="none"
               persist={false}
               audio={false}
-              settings={sticking ? percussionEngrave : score.measures ? pitchedEngrave : engrave}
+              settings={sticking ? percussionEngrave : result.score.measures ? pitchedEngrave : engrave}
               verovioBaseUrl={verovioBaseUrl}
               onRender={() => setRenderedXml(xml)}
               onError={() => setFailed({ result, viewer: 'score' })}
