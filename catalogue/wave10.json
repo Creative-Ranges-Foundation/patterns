@@ -2019,7 +2019,7 @@
     "level": "Intermediate",
     "prerequisite": "Fret a note cleanly without squeezing",
     "objective": "Carry the same stroke direction through string changes.",
-    "instruction": "Play down–up–down on each three-note ascent and carry the last downstroke into the next string. On the return, use up–down–up.",
+    "instruction": "Use down–up–down on each string going up. Repeat the top G with an upstroke, then use up–down–up on each string coming back.",
     "instruments": [
       "guitar"
     ],
@@ -2035,11 +2035,15 @@
               "6:A3@4/7/3",
               "6:C4@3/5/1",
               "6:D4@3/7/3",
-              "6:Eb4@3/8/4",
+              "6:Eb4@3/8/4"
+            ],
+            [
               "6:E4@2/5/1",
               "6:F4@2/6/2",
               "6:G4@2/8/4",
-              "6:F4@2/6/2"
+              "6:G4@2/8/4",
+              "6:F4@2/6/2",
+              "6:E4@2/5/1"
             ],
             [
               "6:Eb4@3/8/4",
@@ -2047,11 +2051,7 @@
               "6:C4@3/5/1",
               "6:A3@4/7/3",
               "6:G#3@4/6/2",
-              "6:G3@4/5/1",
-              "6:G#3@4/6/2",
-              "6:C4@3/5/1",
-              "6:D4@3/7/3",
-              "6:Eb4@3/8/4"
+              "6:G3@4/5/1"
             ]
           ]
         }
@@ -2376,7 +2376,7 @@
     "level": "Intermediate",
     "prerequisite": "Fret a note cleanly without squeezing",
     "objective": "Match a whole-step target and return to the starting pitch in one note.",
-    "instruction": "Start on G at fret eight of B. Use fingers 1 and 2 to support 3. Hear A at the top and ease back to G without picking again.",
+    "instruction": "Play A at fret ten of the B string as a target. Fret G at eight, bend it up to match A, then release back to G.",
     "instruments": [
       "guitar"
     ],
@@ -2656,7 +2656,7 @@
     "level": "Intermediate",
     "prerequisite": "Fret a note cleanly without squeezing",
     "objective": "Switch root strings while keeping the barre at one fret.",
-    "instruction": "At fret three, move from a six-string E shape to the five-string A shape. Use a small ring-finger barre for the inner notes. Repeat at fret five.",
+    "instruction": "At fret three, move from a six-string E shape to the five-string A shape. Use a small ring-finger barre for the inner notes. Repeat at fret five. Use one downstroke at each change.",
     "instruments": [
       "guitar"
     ],
@@ -2695,7 +2695,7 @@
     "level": "Advanced",
     "prerequisite": "Fret a note cleanly without squeezing",
     "objective": "Connect one C chord through all five shapes in neck order.",
-    "instruction": "Name the C root in each grip: C, A, G, E and D shapes. Use a light index barre in the G shape and release it before moving up.",
+    "instruction": "Name the C root in each grip: C, A, G, E and D shapes. Use a light index barre in the G shape and release it before moving up. Use one downstroke at each change.",
     "instruments": [
       "guitar"
     ],
@@ -2784,7 +2784,7 @@
     "level": "Intermediate",
     "prerequisite": "Fret a note cleanly without squeezing",
     "objective": "Reuse one plucking finger as it comes to rest on the next string.",
-    "instruction": "Let the index fall through G–D–A–E in four even eighths. Use the middle finger for the second pass. Lift clear to reset.",
+    "instruction": "Lay finger 1 across fret five in a comfortable barre. Let one plucking finger come to rest on the next thicker string and continue the rake.",
     "instruments": [
       "bass"
     ],
@@ -2795,14 +2795,14 @@
           "name": "bass",
           "bars": [
             [
-              "6:C3@1/5/3",
-              "6:G2@2/5/3",
-              "6:D2@3/5/3",
-              "6:A1@4/5/3",
-              "6:C3@1/5/3",
-              "6:G2@2/5/3",
-              "6:D2@3/5/3",
-              "6:A1@4/5/3"
+              "6:C3@1/5/1",
+              "6:G2@2/5/1",
+              "6:D2@3/5/1",
+              "6:A1@4/5/1",
+              "6:C3@1/5/1",
+              "6:G2@2/5/1",
+              "6:D2@3/5/1",
+              "6:A1@4/5/1"
             ]
           ]
         }

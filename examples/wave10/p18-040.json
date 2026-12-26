@@ -8,10 +8,13 @@
     "instrument": "guitar",
     "groups": [
       {
-        "label": "Turn at the B string"
+        "label": "Toward the B string"
       },
       {
-        "label": "Turn at the D string"
+        "label": "Turn on the B string"
+      },
+      {
+        "label": "Toward the D string"
       }
     ],
     "parts": [
@@ -19,26 +22,24 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "eighth", "tones": ["5,"], "string": 4, "fret": 5, "left": 1},
-          {"group": 1, "value": "eighth", "tones": ["#5,"], "string": 4, "fret": 6, "left": 2},
-          {"group": 1, "value": "eighth", "tones": ["6,"], "string": 4, "fret": 7, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 5, "left": 1},
-          {"group": 1, "value": "eighth", "tones": ["2"], "string": 3, "fret": 7, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["b3"], "string": 3, "fret": 8, "left": 4},
-          {"group": 1, "value": "eighth", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
-          {"group": 1, "value": "eighth", "tones": ["4"], "string": 2, "fret": 6, "left": 2},
-          {"group": 1, "value": "eighth", "tones": ["5"], "string": 2, "fret": 8, "left": 4},
-          {"group": 1, "value": "eighth", "tones": ["4"], "string": 2, "fret": 6, "left": 2},
-          {"group": 2, "value": "eighth", "tones": ["b3"], "string": 3, "fret": 8, "left": 4},
-          {"group": 2, "value": "eighth", "tones": ["2"], "string": 3, "fret": 7, "left": 3},
-          {"group": 2, "value": "eighth", "tones": ["1"], "string": 3, "fret": 5, "left": 1},
-          {"group": 2, "value": "eighth", "tones": ["6,"], "string": 4, "fret": 7, "left": 3},
-          {"group": 2, "value": "eighth", "tones": ["#5,"], "string": 4, "fret": 6, "left": 2},
-          {"group": 2, "value": "eighth", "tones": ["5,"], "string": 4, "fret": 5, "left": 1},
-          {"group": 2, "value": "eighth", "tones": ["#5,"], "string": 4, "fret": 6, "left": 2},
-          {"group": 2, "value": "eighth", "tones": ["1"], "string": 3, "fret": 5, "left": 1},
-          {"group": 2, "value": "eighth", "tones": ["2"], "string": 3, "fret": 7, "left": 3},
-          {"group": 2, "value": "eighth", "tones": ["b3"], "string": 3, "fret": 8, "left": 4}
+          {"group": 1, "value": "eighth", "tones": [ "5," ], "string": 4, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "#5," ], "string": 4, "fret": 6, "left": 2},
+          {"group": 1, "value": "eighth", "tones": [ "6," ], "string": 4, "fret": 7, "left": 3},
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 7, "left": 3},
+          {"group": 1, "value": "eighth", "tones": [ "b3" ], "string": 3, "fret": 8, "left": 4},
+          {"group": 2, "value": "eighth", "tones": [ "3" ], "string": 2, "fret": 5, "left": 1},
+          {"group": 2, "value": "eighth", "tones": [ "4" ], "string": 2, "fret": 6, "left": 2},
+          {"group": 2, "value": "eighth", "tones": [ "5" ], "string": 2, "fret": 8, "left": 4},
+          {"group": 2, "value": "eighth", "tones": [ "5" ], "string": 2, "fret": 8, "left": 4},
+          {"group": 2, "value": "eighth", "tones": [ "4" ], "string": 2, "fret": 6, "left": 2},
+          {"group": 2, "value": "eighth", "tones": [ "3" ], "string": 2, "fret": 5, "left": 1},
+          {"group": 3, "value": "eighth", "tones": [ "b3" ], "string": 3, "fret": 8, "left": 4},
+          {"group": 3, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 7, "left": 3},
+          {"group": 3, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 5, "left": 1},
+          {"group": 3, "value": "eighth", "tones": [ "6," ], "string": 4, "fret": 7, "left": 3},
+          {"group": 3, "value": "eighth", "tones": [ "#5," ], "string": 4, "fret": 6, "left": 2},
+          {"group": 3, "value": "eighth", "tones": [ "5," ], "string": 4, "fret": 5, "left": 1}
         ]
       }
     ],
@@ -50,7 +51,7 @@
     "title": "Economy picking across three strings",
     "bpm": 56,
     "meter": [
-      5,
+      3,
       4
     ],
     "tonic": "C4"

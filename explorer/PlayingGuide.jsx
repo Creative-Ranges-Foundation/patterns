@@ -92,7 +92,19 @@ export function PlayingGuide({ score, position }) {
   const strummer = fretted && !picker
   const tuning = (tunings[score.instrument] ?? bowed[score.instrument] ?? []).toReversed().map(midi => tuningNames[midi % 12])
   const strings = tuning.map((_, i) => tuning.length - i)
-  const hasLinks = advanced && parts.some(part => part.events.some(event => event.link))
+  const attacks = parts.flatMap(part => part.events)
+  const used = (values, present) => Object.entries(values).filter(([key]) => present(key)).map(([, label]) => label)
+  const legend = [
+    ...used({ D: '↓ Down', U: '↑ Up' }, key => attacks.some(event => (strummer ? event.stroke : event.pick) === key)),
+    ...(strummer && attacks.some(event => event.accent) ? ['> Accent'] : []),
+    ...(strummer && attacks.some(event => event.mute || isUnpitched(event.technique)) ? ['X Muted'] : []),
+    ...(strummer && attacks.some(event => !event.stroke && event.pitches.length) ? ['● Bass'] : []),
+    ...(strummer && attacks.some(event => event.tie === 'continue' || event.tie === 'stop') ? ['Held continues the previous chord'] : []),
+    ...used({ hammer: 'H Hammer-on', pull: 'P Pull-off', tap: 'T Tap', slide: 'sl. Slide' },
+      key => attacks.some(event => event.link === key)),
+    ...used({ p: 'p Thumb', i: 'i Index', m: 'm Middle', a: 'a Ring' },
+      key => attacks.some(event => event.pitches.some(pitch => pitch.finger === key))),
+  ]
   const techniques = [...new Set(parts.flatMap(part => part.events.map(event => event.technique).filter(technique => techniqueLabels[technique])))]
   const rows = picker ? [...strings].reverse().map((string) => [string, 'String ' + string + (score.measures ? ' · ' + tuning[strings.indexOf(string)] : '')])
     : parts.map((part) => [part.name, displayName(part.name)])
@@ -116,13 +128,13 @@ export function PlayingGuide({ score, position }) {
   const gcd = (a, b) => b ? gcd(b, a % b) : a
   const columnUnit = score.measures ? parts.flatMap(part => part.events)
     .reduce((unit, event) => gcd(unit, gcd(event.onset, event.duration)), beat) : 1
-  const minBar = Math.max(strummer || picker ? 164 : 208, 54 + density * (advanced ? 60 : strummer || picker ? 24 : 38))
+  const minBar = Math.max(strummer || picker ? 164 : 208, 54 + density * (advanced ? 38 : strummer || picker ? 24 : 38))
   return (
     <div className={score.measures ? 'playing-guide playing-guide--written' : 'playing-guide'}>
-      {strummer && <p>↓ Down · ↑ Up · &gt; Accent · X Muted · ● Bass · Held continues the previous chord</p>}
-      {advanced && <p>{isBowed ? (score.instrument === 'cello' ? 'Open strings show 0. T marks the thumb.' : 'Open strings show 0.') : 'Fret followed by left-hand finger in parentheses. ↓ Down pick · ↑ Up pick · i Index · m Middle · a Ring.'}</p>}
-      {hasLinks && <p>H Hammer-on · P Pull-off · T Tap · sl. Slide</p>}
-      {picker && !advanced && <p>{score.measures ? 'Fret and picking finger on each string. ' : ''}p Thumb · i Index · m Middle{score.instrument !== 'banjo' && ' · a Ring'}</p>}
+      {advanced && <p>{isBowed
+        ? ['Open strings show 0.', attacks.some(event => event.pitches.some(pitch => pitch.left === 'T')) && 'T marks the thumb.'].filter(Boolean).join(' ')
+        : 'Fret followed by left-hand finger in parentheses.'}</p>}
+      {legend.length > 0 && <p>{legend.join(' · ')}</p>}
       {techniques.length > 0 && <p>{techniques.map(technique => techniqueLabels[technique]).join(' · ')}</p>}
       <div className="playing-guide__scroll" ref={guide} tabIndex={0} aria-label="Playing guide, scroll across measures">
         <div className="playing-guide__bars">
@@ -130,7 +142,8 @@ export function PlayingGuide({ score, position }) {
             const { degree, chord, onset, duration = bar } = measure
             const voicing = strummer && score.measures && strumShape(score.instrument, chord)
             const shape = measure.shape ?? (voicing ? { strings: voicing } : null)
-            const label = measure.implicit ? 'Pickup' : 'Measure ' + (i + 1)
+            const group = score.groups?.find(group => group.onset <= onset && onset < group.onset + group.duration)
+            const label = measure.implicit ? 'Pickup' : group?.label ?? 'Measure ' + (i + 1)
             return (
             <section key={degree} className="playing-guide__bar"
               aria-label={label + (chord ? ', ' + pretty(chord) : '')}

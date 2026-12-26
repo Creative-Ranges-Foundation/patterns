@@ -54,7 +54,8 @@ test('fretted pitches, grips, slur attacks, bends and pick paths hold in both di
         if (attack.pick && picked) {
           const delta = note.string - picked.pitches[0].string
           const toward = delta < 0 ? 'D' : 'U'
-          if (picking === 'economy' && delta) assert.equal(attack.pick, picked.pick, row.id)
+          if (picking === 'down') assert.equal(attack.pick, 'D', row.id)
+          else if (picking === 'economy' && delta) assert.equal(attack.pick, picked.pick, row.id)
           else assert.equal(attack.pick, flip(picked.pick), row.id)
           if (delta && picking === 'inside') assert.equal(attack.pick, toward, row.id)
           if (delta && picking === 'outside') assert.equal(attack.pick, flip(toward), row.id)

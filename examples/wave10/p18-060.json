@@ -16,14 +16,14 @@
         "name": "bass",
         "clef": "F",
         "steps": [
-          {"group": 1, "value": "eighth", "tones": ["1'"], "string": 1, "fret": 5, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["5"], "string": 2, "fret": 5, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["2"], "string": 3, "fret": 5, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["6,"], "string": 4, "fret": 5, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["1'"], "string": 1, "fret": 5, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["5"], "string": 2, "fret": 5, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["2"], "string": 3, "fret": 5, "left": 3},
-          {"group": 1, "value": "eighth", "tones": ["6,"], "string": 4, "fret": 5, "left": 3}
+          {"group": 1, "value": "eighth", "tones": [ "1'" ], "string": 1, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "5" ], "string": 2, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "6," ], "string": 4, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "1'" ], "string": 1, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "5" ], "string": 2, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "6," ], "string": 4, "fret": 5, "left": 1}
         ]
       }
     ],

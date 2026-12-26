@@ -14,7 +14,7 @@ toolkit.setOptions({
 })
 
 function boxes(svg) {
-  return [...svg.matchAll(/<g id="bbox-([^"]+)" class="(note|accid|stem|harm) bounding-box">\s*<rect x="(-?\d+)" y="(-?\d+)" height="(\d+)" width="(\d+)"/g)]
+  return [...svg.matchAll(/<g id="bbox-([^"]+)" class="(note|accid|stem|harm|text|beam|slur) bounding-box">\s*<rect x="(-?\d+)" y="(-?\d+)" height="(\d+)" width="(\d+)"/g)]
     .filter(([, , , , , height, width]) => Number(height) && Number(width))
     .map(([, id, type, x, y, h, w]) => ({
       id, type, left: +x, top: +y, right: +x + +w, bottom: +y + +h,
@@ -32,10 +32,12 @@ function intersection(a, b) {
 function collisionCandidates(geometry) {
   const candidates = []
   for (const [i, a] of geometry.entries()) {
-    if (a.type !== 'accid' && a.type !== 'harm') continue
+    if (!['accid', 'harm', 'text'].includes(a.type)) continue
     for (const [j, b] of geometry.entries()) {
       if (a.type === b.type && j <= i) continue
-      if ((a.type === 'harm') !== (b.type === 'harm')) continue
+      if (a.type === 'accid' && !['note', 'stem', 'accid'].includes(b.type)) continue
+      if (a.type === 'harm' && b.type !== 'harm') continue
+      if (a.type === 'text' && !['text', 'stem', 'beam', 'slur', 'note'].includes(b.type)) continue
       const area = intersection(a, b)
       if (area) candidates.push({ a, b, area })
     }
@@ -55,8 +57,10 @@ async function inkCollisions(page, svg, candidates) {
     const collisions = []
     async function mask(box, area) {
       const group = doc.getElementById(box.id)
-      const selector = { note: '.notehead', accid: 'use', stem: 'path', harm: 'text' }[box.type]
-      const content = [...group.querySelectorAll(selector)].map(element => element.outerHTML).join('')
+      const selector = { note: '.notehead', accid: 'use', stem: 'path', harm: 'text', beam: 'polygon', slur: 'path' }[box.type]
+      const content = box.type === 'text'
+        ? group.closest('text').cloneNode(false).outerHTML.replace('</text>', group.outerHTML + '</text>')
+        : [...group.querySelectorAll(selector)].map(element => element.outerHTML).join('')
       if (!content) throw new Error('Missing geometry for ' + box.type + ' ' + box.id)
       const img = new Image()
       const fragment = `<svg xmlns="${ns}" xmlns:xlink="http://www.w3.org/1999/xlink" width="${area[2]}" height="${area[3]}" viewBox="${area.join(' ')}">${defs}${content}</svg>`
@@ -87,7 +91,7 @@ let candidates = 0
 try {
   for (const row of catalogue) {
     const { pattern, exercise } = row.document
-    if (['rudiment', 'voices'].includes(pattern.operation)) continue
+    if (process.env.ENGRAVING_FAMILY && !row.id.startsWith(process.env.ENGRAVING_FAMILY)) continue
     const state = preset(row)
     const extraKeys = pattern.operation === 'score' ? keysFor(state).filter(key => key !== state.key) : []
     const keys = [null, ...['D', 'Bb', ...extraKeys].filter(key => extraKeys.includes(key)).filter((key, i, list) =>
@@ -118,4 +122,7 @@ try {
   await browser.close()
 }
 console.log({ rendered, accidentals, candidateIntersections: candidates, collisions: collisions.length })
-assert.deepEqual(collisions, [])
+if (collisions.length) {
+  console.error(collisions.join('\n'))
+  process.exitCode = 1
+}

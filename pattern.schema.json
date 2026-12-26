@@ -623,7 +623,7 @@
             "banjo", "violin", "viola", "cello"
           ]
         },
-        "picking": { "enum": ["alternate", "inside", "outside", "economy", "hybrid", "bass-alternate", "bass-rake"] },
+        "picking": { "enum": ["alternate", "inside", "outside", "economy", "down", "hybrid", "bass-alternate", "bass-rake"] },
         "reverseReason": { "type": "string", "minLength": 1 },
         "celloOctave": { "const": true },
         "spelling": { "const": "simple" },

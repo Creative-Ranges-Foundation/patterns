@@ -121,10 +121,10 @@ function technicalXML(pitch, index, { stroke, pick, bow: direction, technique },
   if (!stroke && !pick && !direction && (!pitch || (!pitch.string && pitch.finger == null))) return ''
   const bow = !index && (direction || stroke) ? ((direction ?? stroke) === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
   const leftSide = layout?.dyad ? (index ? 'above' : 'below') : layout?.bowed ? 'below' : undefined
-  const left = pitch?.left != null
+  const left = pitch?.left != null && (!layout?.bowed || leftSide === 'above')
     ? `<fingering${leftSide ? ` placement="${leftSide}"` : ''}>${pitch.left}</fingering>` : ''
   const picking = pick && !index ? (pick === 'D' ? '<down-bow/>' : '<up-bow/>') : ''
-  const finger = pitch?.finger != null && !(layout?.brush && index)
+  const finger = pitch?.finger != null && !(layout?.brush && index) && !(layout?.stem === 'down' && pitch.finger === 'p')
     ? `<fingering${(layout?.stem === 'down' && pitch.finger === 'p' || pitch.left != null) ? ' placement="below"' : ''}>${pitch.finger}</fingering>` : ''
   const harmonic = technique === 'harmonic' ? '<harmonic><natural/><sounding-pitch/></harmonic>' : ''
   return `<technical>${bow}${picking}${harmonic}${left}${finger}${pitch?.string && !layout?.bowed ? `<string>${pitch.string}</string><fret>${pitch.fret}</fret>` : ''}</technical>`
@@ -356,6 +356,10 @@ function partsXML(score) {
             .filter(label => label !== 'pizz.' && label !== 'arco' || part.events[part.events.indexOf(event) - 1]?.technique !== event.technique)
           if (labels.length) lines.push(`      <direction placement="above"><direction-type><words>${escape(labels.join(' · '))}</words></direction-type></direction>`)
         }
+        const below = bowedPart ? event.pitches[0]?.left
+          : layout.stem === 'down' && event.pitches.some(pitch => pitch.finger === 'p') ? 'p' : undefined
+        if (below != null)
+          lines.push(`      <direction placement="below"><direction-type><words halign="center" font-size="x-small">${below}</words></direction-type></direction>`)
         const notes = event.pitches.length ? event.pitches : [null]
         notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null,
           { ...layout, gesture, dyad: event.pitches.length === 2 && event.pitches.every(tone => tone.left != null), beams: beams[k], brush: instrument === 'banjo' && event.stroke === 'D' })))

@@ -91,7 +91,8 @@ export function performGestures(events, pattern) {
       if (mode !== 'bass-rake' || delta <= 0) pluck = pluck === 'i' ? 'm' : 'i'
       first.finger = pluck
     } else if (mode !== 'hybrid' || !first.finger) {
-      if (mode === 'economy' && !picked) {
+      if (mode === 'down') stroke = 'D'
+      else if (mode === 'economy' && !picked) {
         const firstCrossing = events.findIndex(other => other.pitches.length && other.pitches[0].string !== first.string)
         if (firstCrossing < 0) stroke = 'D'
         else {
@@ -127,7 +128,7 @@ export function gestureLabels(event) {
     link && { hammer: 'H', pull: 'P', tap: 'T', slide: 'sl.' }[link],
     bendLabel, vibrato && `Vib. ×${vibrato}`,
     portion, { pizzicato: 'pizz.', arco: 'arco', sautille: 'sautillé', portato: 'portato' }[technique],
-    articulation && { 'strong-accent': 'martelé', spiccato: 'spiccato', staccato: 'staccato', tenuto: 'tenuto' }[articulation],
+    technique !== 'portato' && articulation && { 'strong-accent': 'martelé', spiccato: 'spiccato', staccato: 'staccato', tenuto: 'tenuto' }[articulation],
     event.text,
   ].filter(Boolean)
 }
