@@ -77,7 +77,7 @@ const properties = {
       },
       chords: { type: 'array', items: text },
       parts: {
-        type: 'array', minItems: 1, maxItems: 2,
+        type: 'array', minItems: 1, maxItems: 8,
         items: {
           type: 'object', required: ['name', 'bars'], additionalProperties: false,
           properties: {

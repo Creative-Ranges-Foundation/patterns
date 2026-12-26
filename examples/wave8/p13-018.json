@@ -1,0 +1,224 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P13-018",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      },
+      {
+        "label": "Phrase 3"
+      },
+      {
+        "label": "Phrase 4"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "1",
+              "4",
+              "6"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "2",
+              "5",
+              "7"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "1,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "3,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "5,"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "2,"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E485",
+    "title": "Bass ostinato under changing chords",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

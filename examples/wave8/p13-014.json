@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P13-014",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      },
+      {
+        "label": "Phrase 3"
+      },
+      {
+        "label": "Phrase 4"
+      }
+    ],
+    "parts": [
+      {
+        "name": "right hand",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "half",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "dotted-quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "half",
+            "tones": [
+              "1"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "left hand",
+        "clef": "F",
+        "steps": [
+          {
+            "group": 1,
+            "value": "whole",
+            "tones": [
+              "1,",
+              "5,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 2,
+            "value": "whole",
+            "tones": [
+              "1,",
+              "5,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 3,
+            "value": "whole",
+            "tones": [
+              "1,",
+              "5,"
+            ],
+            "tie": true
+          },
+          {
+            "group": 4,
+            "value": "whole",
+            "tones": [
+              "1,",
+              "5,"
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "piano"
+  },
+  "exercise": {
+    "id": "E481",
+    "title": "Four-bar melody over a drone",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

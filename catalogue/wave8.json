@@ -3382,5 +3382,709 @@
         "C"
       ]
     }
+  },
+  {
+    "id": "P13-012",
+    "slug": "p13-012",
+    "example": "wave8/p13-012",
+    "name": "Double pedal beneath melody",
+    "aliases": [
+      "P13-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Hold an open fifth comfortably",
+    "objective": "Sustain two pedal pitches through a moving line.",
+    "instruction": "Hold the open fifth in the left hand through the barline and let the melody breathe above it.",
+    "instruments": [
+      "piano",
+      "any melody instrument with a drone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "12:E4",
+              "12:G4",
+              "12:A4",
+              "12:G4"
+            ],
+            [
+              "12:F4",
+              "12:E4",
+              "12:D4",
+              "12:C4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3+G3"
+            ],
+            [
+              "48:C3+G3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-013",
+    "slug": "p13-013",
+    "example": "wave8/p13-013",
+    "name": "Rhythmic tonic pedal",
+    "aliases": [
+      "P13-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count paired eighths against half notes",
+    "objective": "Keep an independent quarter–eighth–eighth figure against twice-per-bar harmony.",
+    "instruction": "Say long–short–short with each change and let the right hand hold for the full half note.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "24:E4+G4+C5",
+              "24:F4+A4+C5"
+            ],
+            [
+              "24:G4+B4+D5",
+              "24:E4+G4+C5"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "12:C3",
+              "6:C3",
+              "6:C3",
+              "12:C3",
+              "6:C3",
+              "6:C3"
+            ],
+            [
+              "12:C3",
+              "6:C3",
+              "6:C3",
+              "12:C3",
+              "6:C3",
+              "6:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-014",
+    "slug": "p13-014",
+    "example": "wave8/p13-014",
+    "name": "Four-bar melody over a drone",
+    "aliases": [
+      "P13-014"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play dotted quarter followed by an eighth",
+    "objective": "Phrase a four-bar melody over a continuous tonic and fifth.",
+    "instruction": "Shape the first two bars as a question. Let the longer A begin the answer and ease down to C.",
+    "instruments": [
+      "piano",
+      "any melody instrument with a drone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "12:E4",
+              "6:G4",
+              "6:A4",
+              "24:G4"
+            ],
+            [
+              "12:D4",
+              "12:F4",
+              "24:E4"
+            ],
+            [
+              "18:A4",
+              "6:G4",
+              "12:E4",
+              "12:D4"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "24:C4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3+G3"
+            ],
+            [
+              "48:C3+G3"
+            ],
+            [
+              "48:C3+G3"
+            ],
+            [
+              "48:C3+G3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-015",
+    "slug": "p13-015",
+    "example": "wave8/p13-015",
+    "name": "Triads over a tonic drone",
+    "aliases": [
+      "P13-015"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "C, B-flat and F triads",
+    "objective": "Hear three triads against the same bass pitch.",
+    "instruction": "Keep the low C down and listen to the B-flat triad darken the sound above it.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:Bb3+D4+F4"
+            ],
+            [
+              "48:A3+C4+F4"
+            ],
+            [
+              "48:G3+C4+E4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Bb/C",
+        "F/C",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P13-016",
+    "slug": "p13-016",
+    "example": "wave8/p13-016",
+    "name": "Arpeggios over a tonic drone",
+    "aliases": [
+      "P13-016"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Major triad arpeggios",
+    "objective": "Recognize the upper harmony when the bass does not change.",
+    "instruction": "Maintain the drone as the arpeggio climbs, folds back and climbs again before the final descent.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:C5"
+            ],
+            [
+              "12:C5",
+              "12:A4",
+              "12:F4",
+              "12:C4"
+            ],
+            [
+              "12:D4",
+              "12:G4",
+              "12:B4",
+              "12:D5"
+            ],
+            [
+              "12:C5",
+              "12:G4",
+              "12:E4",
+              "12:C4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F/C",
+        "G/C",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P13-017",
+    "slug": "p13-017",
+    "example": "wave8/p13-017",
+    "name": "Dorian vamp over a D drone",
+    "aliases": [
+      "P13-017"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "D minor and G major triads",
+    "objective": "Distinguish the Dorian sixth inside a two-chord vamp.",
+    "instruction": "Hear B natural in the G bars against the D drone. Give that note room before returning to D.",
+    "instruments": [
+      "piano",
+      "any melody instrument with a drone"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "12:D4",
+              "12:F4",
+              "12:A4",
+              "12:D5"
+            ],
+            [
+              "12:B4",
+              "6:A4",
+              "6:G4",
+              "24:B4"
+            ],
+            [
+              "12:C5",
+              "12:A4",
+              "6:F4",
+              "6:E4",
+              "12:D4"
+            ],
+            [
+              "12:G4",
+              "12:B4",
+              "12:A4",
+              "12:D4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "48:D3"
+            ],
+            [
+              "48:D3"
+            ],
+            [
+              "48:D3"
+            ],
+            [
+              "48:D3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm",
+        "G/D",
+        "Dm",
+        "G/D"
+      ]
+    }
+  },
+  {
+    "id": "P13-018",
+    "slug": "p13-018",
+    "example": "wave8/p13-018",
+    "name": "Bass ostinato under changing chords",
+    "aliases": [
+      "P13-018"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a quarter–eighth pattern evenly",
+    "objective": "Keep a four-bar accompaniment figure steady as the upper harmony moves.",
+    "instruction": "Practise the bass alone until it loops cleanly, then add one right-hand change per bar.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:C4+F4+A4"
+            ],
+            [
+              "48:D4+G4+B4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand",
+          "bars": [
+            [
+              "12:C3",
+              "6:G3",
+              "6:E3",
+              "12:G3",
+              "12:D3"
+            ],
+            [
+              "12:C3",
+              "6:G3",
+              "6:E3",
+              "12:G3",
+              "12:D3"
+            ],
+            [
+              "12:C3",
+              "6:G3",
+              "6:E3",
+              "12:G3",
+              "12:D3"
+            ],
+            [
+              "12:C3",
+              "6:G3",
+              "6:E3",
+              "12:G3",
+              "12:D3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-019",
+    "slug": "p13-019",
+    "example": "wave8/p13-019",
+    "name": "Repeating inner eighths",
+    "aliases": [
+      "P13-019"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Sustain a melody above a repeated thumb note",
+    "objective": "Balance three layers with distinct attacks and durations.",
+    "instruction": "Hold the bass and keep the thumb light on the repeated C while the top line changes fingers.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right hand melody",
+          "bars": [
+            [
+              "24:G4",
+              "24:A4"
+            ],
+            [
+              "24:F4",
+              "24:E4"
+            ],
+            [
+              "24:D4",
+              "24:G4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        },
+        {
+          "name": "right hand inner voice",
+          "bars": [
+            [
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4"
+            ],
+            [
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4"
+            ],
+            [
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4"
+            ],
+            [
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4",
+              "6:C4"
+            ]
+          ]
+        },
+        {
+          "name": "left hand bass",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-020",
+    "slug": "p13-020",
+    "example": "wave8/p13-020",
+    "name": "Offbeat ostinato",
+    "aliases": [
+      "P13-020"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count eighth rests and offbeats",
+    "objective": "Keep offbeat accents steady over a two-bar repeating figure.",
+    "instruction": "Tap the four beats and accent each C on the and of one or three.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:-",
+              "6:C4>",
+              "12:G4",
+              "6:-",
+              "6:C4>",
+              "12:F4"
+            ],
+            [
+              "6:-",
+              "6:C4>",
+              "12:G4",
+              "6:-",
+              "6:C4>",
+              "12:F4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-021",
+    "slug": "p13-021",
+    "example": "wave8/p13-021",
+    "name": "Additive ostinato",
+    "aliases": [
+      "P13-021"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count rests in 4/4",
+    "objective": "Grow a four-note figure by adding one event each bar.",
+    "instruction": "Play the new note into the next empty beat and keep the earlier notes exactly where they were.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "36:-"
+            ],
+            [
+              "12:C4",
+              "12:E4",
+              "24:-"
+            ],
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:-"
+            ],
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:A4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P13-022",
+    "slug": "p13-022",
+    "example": "wave8/p13-022",
+    "name": "Evolving ostinato",
+    "aliases": [
+      "P13-022"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Identify a one-note change by ear",
+    "objective": "Track one pitch substitution at a time in a recurring cell.",
+    "instruction": "Point to the changed note at each barline, then play the four bars at the same pace.",
+    "instruments": [
+      "piano",
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:A4"
+            ],
+            [
+              "12:C4",
+              "12:F4",
+              "12:G4",
+              "12:A4"
+            ],
+            [
+              "12:C4",
+              "12:F4",
+              "12:G4",
+              "12:B4"
+            ],
+            [
+              "12:D4",
+              "12:F4",
+              "12:G4",
+              "12:B4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

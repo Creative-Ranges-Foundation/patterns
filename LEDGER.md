@@ -413,17 +413,17 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P13-009 | Four-note | `1565` | [example](examples/wave8/p13-009.json) |
 | P13-010 | Sustained bass |  | [example](examples/wave8/p13-010.json) |
 | P13-011 | Sustained upper |  | [example](examples/wave8/p13-011.json) |
-| P13-012 | Double pedal |  | proposed |
-| P13-013 | Rhythmic pedal |  | proposed |
-| P13-014 | Drone and melody |  | proposed |
-| P13-015 | Chords over drone |  | proposed |
-| P13-016 | Arpeggios over drone |  | proposed |
-| P13-017 | Modal |  | proposed |
-| P13-018 | Repeating bass |  | proposed |
-| P13-019 | Repeating inner voice |  | proposed |
-| P13-020 | Syncopated |  | proposed |
-| P13-021 | Additive |  | proposed |
-| P13-022 | Evolving |  | proposed |
+| P13-012 | Double pedal |  | [example](examples/wave8/p13-012.json) |
+| P13-013 | Rhythmic pedal |  | [example](examples/wave8/p13-013.json) |
+| P13-014 | Drone and melody |  | [example](examples/wave8/p13-014.json) |
+| P13-015 | Chords over drone |  | [example](examples/wave8/p13-015.json) |
+| P13-016 | Arpeggios over drone |  | [example](examples/wave8/p13-016.json) |
+| P13-017 | Modal |  | [example](examples/wave8/p13-017.json) |
+| P13-018 | Repeating bass |  | [example](examples/wave8/p13-018.json) |
+| P13-019 | Repeating inner voice |  | [example](examples/wave8/p13-019.json) |
+| P13-020 | Syncopated |  | [example](examples/wave8/p13-020.json) |
+| P13-021 | Additive |  | [example](examples/wave8/p13-021.json) |
+| P13-022 | Evolving |  | [example](examples/wave8/p13-022.json) |
 
 ## 14 Bass
 
@@ -1491,4 +1491,15 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P13-009 · Four-note ostinato | [E476 · Four-note ostinato](examples/wave8/p13-009.json) | Beginner | Awaiting teacher |
 | P13-010 · Held tonic bass | [E477 · Held tonic bass](examples/wave8/p13-010.json) | Intermediate | Awaiting teacher |
 | P13-011 · Held top note | [E478 · Held top note](examples/wave8/p13-011.json) | Intermediate | Awaiting teacher |
+| P13-012 · Double pedal beneath melody | [E479 · Double pedal beneath melody](examples/wave8/p13-012.json) | Intermediate | Awaiting teacher |
+| P13-013 · Rhythmic tonic pedal | [E480 · Rhythmic tonic pedal](examples/wave8/p13-013.json) | Intermediate | Awaiting teacher |
+| P13-014 · Four-bar melody over a drone | [E481 · Four-bar melody over a drone](examples/wave8/p13-014.json) | Intermediate | Awaiting teacher |
+| P13-015 · Triads over a tonic drone | [E482 · Triads over a tonic drone](examples/wave8/p13-015.json) | Intermediate | Awaiting teacher |
+| P13-016 · Arpeggios over a tonic drone | [E483 · Arpeggios over a tonic drone](examples/wave8/p13-016.json) | Intermediate | Awaiting teacher |
+| P13-017 · Dorian vamp over a D drone | [E484 · Dorian vamp over a D drone](examples/wave8/p13-017.json) | Intermediate | Awaiting teacher |
+| P13-018 · Bass ostinato under changing chords | [E485 · Bass ostinato under changing chords](examples/wave8/p13-018.json) | Intermediate | Awaiting teacher |
+| P13-019 · Repeating inner eighths | [E486 · Repeating inner eighths](examples/wave8/p13-019.json) | Advanced | Awaiting teacher |
+| P13-020 · Offbeat ostinato | [E487 · Offbeat ostinato](examples/wave8/p13-020.json) | Intermediate | Awaiting teacher |
+| P13-021 · Additive ostinato | [E488 · Additive ostinato](examples/wave8/p13-021.json) | Beginner | Awaiting teacher |
+| P13-022 · Evolving ostinato | [E489 · Evolving ostinato](examples/wave8/p13-022.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->
