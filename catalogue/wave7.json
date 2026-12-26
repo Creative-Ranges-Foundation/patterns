@@ -1,0 +1,703 @@
+[
+  {
+    "id": "P01-026",
+    "slug": "p01-026",
+    "example": "wave7/p01-026",
+    "name": "Arpeggio · Dominant ninth",
+    "aliases": [
+      "Dominant ninth"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the ninth against the lifted dominant seventh.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:Bb4",
+              "24:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C9"
+      ]
+    }
+  },
+  {
+    "id": "P01-027",
+    "slug": "p01-027",
+    "example": "wave7/p01-027",
+    "name": "Arpeggio · Minor ninth",
+    "aliases": [
+      "Minor ninth"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the natural ninth above a minor seventh.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:G4",
+              "6:Bb4",
+              "24:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cm9"
+      ]
+    }
+  },
+  {
+    "id": "P01-028",
+    "slug": "p01-028",
+    "example": "wave7/p01-028",
+    "name": "Arpeggio · Minor major ninth",
+    "aliases": [
+      "Minor major ninth"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the major seventh inside the minor sound.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:G4",
+              "6:B4",
+              "24:D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "CmMaj9"
+      ]
+    }
+  },
+  {
+    "id": "P01-029",
+    "slug": "p01-029",
+    "example": "wave7/p01-029",
+    "name": "Arpeggio · Dominant eleventh",
+    "aliases": [
+      "Dominant eleventh"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the fourth rubbing against the major third.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:Bb4",
+              "6:D5",
+              "18:F5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C11"
+      ]
+    }
+  },
+  {
+    "id": "P01-030",
+    "slug": "p01-030",
+    "example": "wave7/p01-030",
+    "name": "Arpeggio · Minor eleventh",
+    "aliases": [
+      "Minor eleventh"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the eleventh above the minor third.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:G4",
+              "6:Bb4",
+              "6:D5",
+              "18:F5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cm11"
+      ]
+    }
+  },
+  {
+    "id": "P01-031",
+    "slug": "p01-031",
+    "example": "wave7/p01-031",
+    "name": "Arpeggio · Major 7#11",
+    "aliases": [
+      "Major 7#11"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the raised fourth on a major seventh chord.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:B4",
+              "24:F#5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj7#11"
+      ]
+    }
+  },
+  {
+    "id": "P01-032",
+    "slug": "p01-032",
+    "example": "wave7/p01-032",
+    "name": "Arpeggio · Major thirteenth",
+    "aliases": [
+      "Major thirteenth"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the gap from ninth to thirteenth.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:B4",
+              "6:D5",
+              "18:A5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cmaj13"
+      ]
+    }
+  },
+  {
+    "id": "P01-033",
+    "slug": "p01-033",
+    "example": "wave7/p01-033",
+    "name": "Arpeggio · Dominant thirteenth",
+    "aliases": [
+      "Dominant thirteenth"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the thirteenth over a lowered seventh.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:Bb4",
+              "6:D5",
+              "18:A5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C13"
+      ]
+    }
+  },
+  {
+    "id": "P01-034",
+    "slug": "p01-034",
+    "example": "wave7/p01-034",
+    "name": "Arpeggio · Minor thirteenth",
+    "aliases": [
+      "Minor thirteenth"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the natural thirteenth over a minor chord.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:G4",
+              "6:Bb4",
+              "6:D5",
+              "6:F5",
+              "12:A5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Cm13"
+      ]
+    }
+  },
+  {
+    "id": "P01-035",
+    "slug": "p01-035",
+    "example": "wave7/p01-035",
+    "name": "Arpeggio · Dominant 7b9",
+    "aliases": [
+      "Dominant 7b9"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the lowered ninth a semitone above the root class.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:Bb4",
+              "24:Db5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7b9"
+      ]
+    }
+  },
+  {
+    "id": "P01-036",
+    "slug": "p01-036",
+    "example": "wave7/p01-036",
+    "name": "Arpeggio · Dominant 7#9",
+    "aliases": [
+      "Dominant 7#9"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the raised ninth next to the major third.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:Bb4",
+              "24:D#5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7#9"
+      ]
+    }
+  },
+  {
+    "id": "P01-037",
+    "slug": "p01-037",
+    "example": "wave7/p01-037",
+    "name": "Arpeggio · Dominant 7b13",
+    "aliases": [
+      "Dominant 7b13"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the lowered thirteenth against the fifth.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:Bb4",
+              "24:Ab5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7b13"
+      ]
+    }
+  },
+  {
+    "id": "P01-038",
+    "slug": "p01-038",
+    "example": "wave7/p01-038",
+    "name": "Arpeggio · Dominant 7#11",
+    "aliases": [
+      "Dominant 7#11"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear the raised fourth above the dominant seventh.",
+    "instruction": "Play the rising chord evenly, hold the last tone and sing it back over the root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:G4",
+              "6:Bb4",
+              "24:F#5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7#11"
+      ]
+    }
+  },
+  {
+    "id": "P01-039",
+    "slug": "p01-039",
+    "example": "wave7/p01-039",
+    "name": "Arpeggio · Continuous inversions",
+    "aliases": [
+      "Continuous inversions"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Hear one triad through four starts.",
+    "instruction": "Point out the lowest pitch before each new inversion.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4"
+            ],
+            [
+              "12:E4",
+              "12:G4",
+              "12:C5"
+            ],
+            [
+              "12:G4",
+              "12:C5",
+              "12:E5"
+            ],
+            [
+              "12:C5",
+              "12:E5",
+              "12:G5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "C",
+        "C",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P01-040",
+    "slug": "p01-040",
+    "example": "wave7/p01-040",
+    "name": "Arpeggio · Open position",
+    "aliases": [
+      "Open position"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Keep a major triad clear in an open register.",
+    "instruction": "Move the whole hand after the fifth so the upper third does not rush.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "E5",
+        "C6"
+      ],
+      "ticks": 12,
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P01-041",
+    "slug": "p01-041",
+    "example": "wave7/p01-041",
+    "name": "Arpeggio · Spread triads",
+    "aliases": [
+      "Spread triads"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "Carry the same spread across I, IV and V.",
+    "instruction": "Play the root and fifth first, then add the lifted third.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:G4",
+              "12:E5"
+            ],
+            [
+              "12:F4",
+              "12:C5",
+              "12:A5"
+            ],
+            [
+              "12:G4",
+              "12:D5",
+              "12:B5"
+            ],
+            [
+              "12:C4",
+              "12:G4",
+              "12:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P01-042",
+    "slug": "p01-042",
+    "example": "wave7/p01-042",
+    "name": "Arpeggio · Diatonic arpeggios through a key",
+    "aliases": [
+      "Diatonic arpeggios through a key"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a root-position triad evenly.",
+    "objective": "End each diatonic triad on its own octave.",
+    "instruction": "Listen for the change in quality before playing each upper root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:C5"
+            ],
+            [
+              "12:D4",
+              "12:F4",
+              "12:A4",
+              "12:D5"
+            ],
+            [
+              "12:E4",
+              "12:G4",
+              "12:B4",
+              "12:E5"
+            ],
+            [
+              "12:F4",
+              "12:A4",
+              "12:C5",
+              "12:F5"
+            ],
+            [
+              "12:G4",
+              "12:B4",
+              "12:D5",
+              "12:G5"
+            ],
+            [
+              "12:A4",
+              "12:C5",
+              "12:E5",
+              "12:A5"
+            ],
+            [
+              "12:B4",
+              "12:D5",
+              "12:F5",
+              "12:B5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ]
+    }
+  }
+]

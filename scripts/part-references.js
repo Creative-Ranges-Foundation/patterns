@@ -23,13 +23,15 @@ export function checkPartReference(score, reference, pendulum) {
       if (reverse && pendulum)
         for (const [j, token] of expected.entries())
           expected[j] = token.replace(/:([DU])(?=x?>?$)/, (_, s) => s === 'D' ? ':U' : ':D')
-      const events = part.events.filter((event) => event.group === group)
+      const measure = score.measures?.[b]
+      const events = measure ? part.events.filter(event => event.onset >= onset && event.onset < onset + measure.duration)
+        : part.events.filter((event) => event.group === group)
       assert.deepEqual(events.map(cell), expected, score.patternId + ' ' + part.name + ' bar ' + (b + 1))
       for (const [j, token] of expected.entries()) {
         assert.equal(events[j].onset, onset)
         onset += Number(token.split(':')[0])
       }
-      assert.equal(onset, (b + 1) * score.bar)
+      assert.equal(onset, measure ? measure.onset + measure.duration : (b + 1) * score.bar)
     }
   }
 }

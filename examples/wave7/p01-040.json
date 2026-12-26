@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-040",
+    "input": "chord",
+    "operation": "chord-tones",
+    "quality": "major",
+    "positions": [
+      1,
+      3,
+      2,
+      1
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      1,
+      2
+    ]
+  },
+  "exercise": {
+    "id": "E315",
+    "title": "Arpeggio · Open position",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "root": "C4",
+    "chord": "C",
+    "duration": "quarter",
+    "texture": "broken"
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-042",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "2",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "3",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 5",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 6",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 7",
+        "chord": {
+          "root": "7",
+          "quality": "diminished"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "quarter",
+            "tones": [
+              "12"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 6,
+            "value": "quarter",
+            "tones": [
+              "13"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "7"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 7,
+            "value": "quarter",
+            "tones": [
+              "14"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E317",
+    "title": "Arpeggio · Diatonic arpeggios through a key",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

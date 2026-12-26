@@ -63,23 +63,23 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P01-023 | Add 9 |  | [example](examples/wave1/p01-023.json) |
 | P01-024 | Minor add 9 |  | [example](examples/wave1/p01-024.json) |
 | P01-025 | Major ninth |  | [example](examples/wave1/p01-025.json) |
-| P01-026 | Dominant ninth |  | proposed |
-| P01-027 | Minor ninth |  | proposed |
-| P01-028 | Minor major ninth |  | proposed |
-| P01-029 | Dominant eleventh |  | proposed |
-| P01-030 | Minor eleventh |  | proposed |
-| P01-031 | Major 7#11 |  | proposed |
-| P01-032 | Major thirteenth |  | proposed |
-| P01-033 | Dominant thirteenth |  | proposed |
-| P01-034 | Minor thirteenth |  | proposed |
-| P01-035 | Dominant 7b9 |  | proposed |
-| P01-036 | Dominant 7#9 |  | proposed |
-| P01-037 | Dominant 7b13 |  | proposed |
-| P01-038 | Dominant 7#11 |  | proposed |
-| P01-039 | Continuous inversions |  | proposed |
-| P01-040 | Open position |  | proposed |
-| P01-041 | Spread triads |  | proposed |
-| P01-042 | Diatonic arpeggios through a key |  | proposed |
+| P01-026 | Dominant ninth |  | [example](examples/wave7/p01-026.json) |
+| P01-027 | Minor ninth |  | [example](examples/wave7/p01-027.json) |
+| P01-028 | Minor major ninth |  | [example](examples/wave7/p01-028.json) |
+| P01-029 | Dominant eleventh |  | [example](examples/wave7/p01-029.json) |
+| P01-030 | Minor eleventh |  | [example](examples/wave7/p01-030.json) |
+| P01-031 | Major 7#11 |  | [example](examples/wave7/p01-031.json) |
+| P01-032 | Major thirteenth |  | [example](examples/wave7/p01-032.json) |
+| P01-033 | Dominant thirteenth |  | [example](examples/wave7/p01-033.json) |
+| P01-034 | Minor thirteenth |  | [example](examples/wave7/p01-034.json) |
+| P01-035 | Dominant 7b9 |  | [example](examples/wave7/p01-035.json) |
+| P01-036 | Dominant 7#9 |  | [example](examples/wave7/p01-036.json) |
+| P01-037 | Dominant 7b13 |  | [example](examples/wave7/p01-037.json) |
+| P01-038 | Dominant 7#11 |  | [example](examples/wave7/p01-038.json) |
+| P01-039 | Continuous inversions |  | [example](examples/wave7/p01-039.json) |
+| P01-040 | Open position |  | [example](examples/wave7/p01-040.json) |
+| P01-041 | Spread triads |  | [example](examples/wave7/p01-041.json) |
+| P01-042 | Diatonic arpeggios through a key |  | [example](examples/wave7/p01-042.json) |
 
 ## 2 Broken chords
 
@@ -1303,4 +1303,26 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P23-054 · Four limb coordination | [E298 · Four limb coordination](examples/wave6/p23-054.json) | Intermediate | Awaiting teacher |
 | P23-055 · Around the kit | [E299 · Around the kit](examples/wave6/p23-055.json) | Intermediate | Awaiting teacher |
 | P23-056 · Paradiddles over feet | [E300 · Paradiddles over feet](examples/wave6/p23-056.json) | Intermediate | Awaiting teacher |
+
+## Wave 7
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P01-026 · Arpeggio · Dominant ninth | [E301 · Arpeggio · Dominant ninth](examples/wave7/p01-026.json) | Advanced | Awaiting teacher |
+| P01-027 · Arpeggio · Minor ninth | [E302 · Arpeggio · Minor ninth](examples/wave7/p01-027.json) | Advanced | Awaiting teacher |
+| P01-028 · Arpeggio · Minor major ninth | [E303 · Arpeggio · Minor major ninth](examples/wave7/p01-028.json) | Advanced | Awaiting teacher |
+| P01-029 · Arpeggio · Dominant eleventh | [E304 · Arpeggio · Dominant eleventh](examples/wave7/p01-029.json) | Advanced | Awaiting teacher |
+| P01-030 · Arpeggio · Minor eleventh | [E305 · Arpeggio · Minor eleventh](examples/wave7/p01-030.json) | Advanced | Awaiting teacher |
+| P01-031 · Arpeggio · Major 7#11 | [E306 · Arpeggio · Major 7#11](examples/wave7/p01-031.json) | Advanced | Awaiting teacher |
+| P01-032 · Arpeggio · Major thirteenth | [E307 · Arpeggio · Major thirteenth](examples/wave7/p01-032.json) | Advanced | Awaiting teacher |
+| P01-033 · Arpeggio · Dominant thirteenth | [E308 · Arpeggio · Dominant thirteenth](examples/wave7/p01-033.json) | Advanced | Awaiting teacher |
+| P01-034 · Arpeggio · Minor thirteenth | [E309 · Arpeggio · Minor thirteenth](examples/wave7/p01-034.json) | Advanced | Awaiting teacher |
+| P01-035 · Arpeggio · Dominant 7b9 | [E310 · Arpeggio · Dominant 7b9](examples/wave7/p01-035.json) | Advanced | Awaiting teacher |
+| P01-036 · Arpeggio · Dominant 7#9 | [E311 · Arpeggio · Dominant 7#9](examples/wave7/p01-036.json) | Advanced | Awaiting teacher |
+| P01-037 · Arpeggio · Dominant 7b13 | [E312 · Arpeggio · Dominant 7b13](examples/wave7/p01-037.json) | Advanced | Awaiting teacher |
+| P01-038 · Arpeggio · Dominant 7#11 | [E313 · Arpeggio · Dominant 7#11](examples/wave7/p01-038.json) | Advanced | Awaiting teacher |
+| P01-039 · Arpeggio · Continuous inversions | [E314 · Arpeggio · Continuous inversions](examples/wave7/p01-039.json) | Intermediate | Awaiting teacher |
+| P01-040 · Arpeggio · Open position | [E315 · Arpeggio · Open position](examples/wave7/p01-040.json) | Intermediate | Awaiting teacher |
+| P01-041 · Arpeggio · Spread triads | [E316 · Arpeggio · Spread triads](examples/wave7/p01-041.json) | Intermediate | Awaiting teacher |
+| P01-042 · Arpeggio · Diatonic arpeggios through a key | [E317 · Arpeggio · Diatonic arpeggios through a key](examples/wave7/p01-042.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

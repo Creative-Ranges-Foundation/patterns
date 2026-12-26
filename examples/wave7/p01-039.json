@@ -1,0 +1,141 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P01-039",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "quarter",
+            "tones": [
+              "12"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E314",
+    "title": "Arpeggio · Continuous inversions",
+    "bpm": 66,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

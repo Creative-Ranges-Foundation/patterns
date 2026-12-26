@@ -13,8 +13,11 @@ import third from '../catalogue/wave3.json' with { type: 'json' }
 import fourth from '../catalogue/wave4.json' with { type: 'json' }
 import fifth from '../catalogue/wave5.json' with { type: 'json' }
 import sixth from '../catalogue/wave6.json' with { type: 'json' }
-import aliases from '../catalogue/wave6-aliases.json' with { type: 'json' }
-const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth, ...sixth]
+import seventh from '../catalogue/wave7.json' with { type: 'json' }
+import sixthAliases from '../catalogue/wave6-aliases.json' with { type: 'json' }
+import seventhAliases from '../catalogue/wave7-aliases.json' with { type: 'json' }
+const aliases = [...sixthAliases, ...seventhAliases]
+const records = [...original, ...added, ...second, ...third, ...fourth, ...fifth, ...sixth, ...seventh]
 assert.deepEqual(fifth.map(row => row.id),
   Array.from({ length: 40 }, (_, i) => 'P23-' + String(i + 1).padStart(3, '0')))
 assert.deepEqual(['P14', 'P15', 'P16', 'P17'].map((prefix) =>
@@ -22,13 +25,13 @@ assert.deepEqual(['P14', 'P15', 'P16', 'P17'].map((prefix) =>
 assert.equal(third.length, 23)
 assert.equal(records.filter(row => row.id.startsWith('P22-') && !sixth.includes(row)).length, 25)
 assert.deepEqual(['P22', 'P23'].map(prefix => sixth.filter(row => row.id.startsWith(prefix)).length), [35, 13])
-assert.equal(aliases.length, 6)
+assert.equal(sixthAliases.length, 6)
 const text = { type: 'string', pattern: '\\S' }
 const list = { type: 'array', minItems: 1, uniqueItems: true, items: text }
 const properties = {
   id: { type: 'string', pattern: '^P[0-9]{2}-[0-9]{3}$' },
   slug: { type: 'string', pattern: '^[a-z][a-z0-9-]*$' },
-  example: { type: 'string', pattern: '^(wave[123456]/)?[a-z][a-z0-9-]*$' },
+  example: { type: 'string', pattern: '^(wave[1234567]/)?[a-z][a-z0-9-]*$' },
   name: text,
   aliases: list,
   level: { enum: ['Beginner', 'Intermediate', 'Advanced'] },
@@ -89,8 +92,8 @@ const properties = {
 }
 const validate = new Ajv().compile({
   type: 'array',
-  minItems: 293,
-  maxItems: 293,
+  minItems: 293 + seventh.length,
+  maxItems: 293 + seventh.length,
   items: { type: 'object', required: Object.keys(properties), additionalProperties: false, properties },
 })
 assert.ok(validate(records), JSON.stringify(validate.errors))
@@ -103,7 +106,7 @@ function sync(file, content) {
 for (const field of ['id', 'slug', 'name', 'example'])
   assert.equal(new Set(records.map((row) => row[field])).size, records.length, field)
 assert.deepEqual(
-  [1, 2, 3, 4, 5, 6].map((n) => records.filter((r) => r.id.startsWith('P0' + n + '-')).length),
+  [1, 2, 3, 4, 5, 6].map((n) => records.filter((r) => !seventh.includes(r) && r.id.startsWith('P0' + n + '-')).length),
   [25, 12, 20, 10, 12, 10],
 )
 assert.deepEqual(
@@ -121,8 +124,11 @@ const imports = [
   "import fourth from './wave4.json' with {type:'json'}",
   "import fifth from './wave5.json' with {type:'json'}",
   "import sixth from './wave6.json' with {type:'json'}",
-  "export {default as catalogueAliases} from './wave6-aliases.json' with {type:'json'}",
-  'const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth]',
+  "import seventh from './wave7.json' with {type:'json'}",
+  "import sixthAliases from './wave6-aliases.json' with {type:'json'}",
+  "import seventhAliases from './wave7-aliases.json' with {type:'json'}",
+  'export const catalogueAliases = [...sixthAliases,...seventhAliases]',
+  'const records = [...original,...added,...second,...third,...fourth,...fifth,...sixth,...seventh]',
 ]
 const summary = [
   '## Twelve-pattern pilot',
@@ -131,22 +137,26 @@ const summary = [
   '|---|---|---|---|',
 ]
 const ids = new Set()
+const relationships = []
+const previousCount = records.length - seventh.length
 let ledger = read('LEDGER.md')
 for (const [i, row] of records.entries()) {
   if (i === original.length) summary.push('', '## Wave 1 additions', '', ...summary.slice(2, 4))
   if (i === original.length + added.length) summary.push('', '## Wave 2', '', ...summary.slice(2, 4))
-  if (i === records.length - third.length - fourth.length - fifth.length - sixth.length)
+  if (i === previousCount - third.length - fourth.length - fifth.length - sixth.length)
     summary.push('', '## Wave 3 additions', '', ...summary.slice(2, 4))
-  if (i === records.length - fourth.length - fifth.length - sixth.length)
+  if (i === previousCount - fourth.length - fifth.length - sixth.length)
     summary.push('', '## Wave 4', '', ...summary.slice(2, 4))
-  if (i === records.length - fifth.length - sixth.length) summary.push('', '## Wave 5', '', ...summary.slice(2, 4))
-  if (i === records.length - sixth.length) summary.push('', '## Wave 6', '', ...summary.slice(2, 4))
+  if (i === previousCount - fifth.length - sixth.length) summary.push('', '## Wave 5', '', ...summary.slice(2, 4))
+  if (i === previousCount - sixth.length) summary.push('', '## Wave 6', '', ...summary.slice(2, 4))
+  if (i === previousCount) summary.push('', '## Wave 7', '', ...summary.slice(2, 4))
   const file = 'examples/' + row.example + '.json'
   const doc = JSON.parse(read(file))
   assert.equal(doc.pattern.id, row.id)
   assert.ok(!ids.has(doc.exercise.id))
   ids.add(doc.exercise.id)
   const score = generate(doc)
+  relationships.push([score.focusChords, [...new Set(score.occurrences.map(occurrence => occurrence.chord))]])
   if (row.reference.voices) {
     checkVoiceReference(score, row.reference)
     checkVoiceReference(generate({ ...doc, exercise: { ...doc.exercise, reverse: true } }), row.reference, score)
@@ -158,6 +168,11 @@ for (const [i, row] of records.entries()) {
     checkPartReference(generate({ ...doc, exercise: { ...doc.exercise, reverse: true } }),
       row.reference, doc.pattern.strokes === 'pendulum')
   } else {
+    if (seventh.includes(row)) {
+      const reverse = generate({ ...doc, exercise: { ...doc.exercise, reverse: true } })
+      assert.deepEqual(reverse.events.map(event => event.pitches.map(note => note.pitch).join('+') || '-'),
+        row.reference.notes.toReversed(), row.id)
+    }
     assert.deepEqual(
       score.events.map((e) => e.pitches.map((n) => n.pitch).join('+') || '-'),
       row.reference.notes,
@@ -193,16 +208,18 @@ for (const [i, row] of records.entries()) {
 }
 imports.push(
   `const examples = [${records.map((_, i) => 'example' + i).join(', ')}]`,
-  'export const catalogue = records.map((row,i)=>({...row,document:examples[i]}))',
+  `const relationships = ${JSON.stringify(relationships)}`,
+  'export const catalogue = records.map((row,i)=>({...row,document:examples[i],focus:relationships[i][0],contains:relationships[i][1]}))',
   'export const pilot = catalogue.slice(0,original.length)',
   'export const wave1Additions = catalogue.slice(original.length, original.length + added.length)',
   'export const wave2 = catalogue.slice(original.length + added.length, original.length + added.length + second.length)',
-  'export const wave4 = catalogue.slice(-fourth.length - fifth.length - sixth.length, -fifth.length - sixth.length)',
-  'export const wave5 = catalogue.slice(-fifth.length - sixth.length, -sixth.length)',
-  'export const wave6 = catalogue.slice(-sixth.length)',
+  `export const wave4 = catalogue.slice(${previousCount} - fourth.length - fifth.length - sixth.length, ${previousCount} - fifth.length - sixth.length)`,
+  `export const wave5 = catalogue.slice(${previousCount} - fifth.length - sixth.length, ${previousCount} - sixth.length)`,
+  `export const wave6 = catalogue.slice(${previousCount} - sixth.length, ${previousCount})`,
   "export const kit = wave6.filter(row=>row.instruments.includes('drum kit'))",
-  "export const wave3 = catalogue.slice(0, -sixth.length).filter(row=>row.id.startsWith('P22-'))",
-  'export const wave1 = catalogue.filter(row=>/^P0[1-6]-/.test(row.id))',
+  `export const wave3 = catalogue.slice(0, ${previousCount} - sixth.length).filter(row=>row.id.startsWith('P22-'))`,
+  `export const wave1 = catalogue.slice(0,${previousCount}).filter(row=>/^P0[1-6]-/.test(row.id))`,
+  `export const wave7 = catalogue.slice(${previousCount})`,
 )
 const aliasIds = new Set()
 for (const { id, name, target } of aliases) {
