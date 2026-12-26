@@ -40,13 +40,12 @@
               1
             ]
           },
-          {"group": 1, "value": "quarter", "tones": [ "2'" ], "string": 1, "fret": 10, "left": 1},
+          {"group": 1, "value": "quarter", "tones": ["2'"], "string": 1, "fret": 10, "left": 1},
           {"group": 1, "value": "quarter", "rest": true}
         ]
       }
     ],
-    "fretTonic": "C4",
-    "reverseReason": "The unison bend teaches approaching the target from below with a fixed upper note."
+    "fretTonic": "C4"
   },
   "exercise": {
     "id": "E637",

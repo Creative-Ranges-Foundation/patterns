@@ -132,4 +132,9 @@ Wave 7 corrections cover bar length, accidental spacing and spelling, guitar cle
 
 ## Wave 9 progress
 
-[97 examples](LEDGER.md#wave-9) close the remaining rows in bass, keyboard, strumming and fingerpicking. They include 34 bass, 25 keyboard, 18 strumming and 20 fingerpicking examples. The [reference catalogue](catalogue/wave9.json) records pitches, durations, picking fingers and technique. Style studies are original teaching reductions. All examples await teacher review. The next wave covers fretted technique and bowed strings.
+[97 examples](LEDGER.md#wave-9) close the remaining rows in bass, keyboard, strumming and fingerpicking. They include 34 bass, 25 keyboard, 18 strumming and 20 fingerpicking examples. The [reference catalogue](catalogue/wave9.json) records pitches, durations, picking fingers and technique. Style studies are original teaching reductions. All examples await teacher review. Wave 10 covers fretted technique and bowed strings.
+
+
+## Wave 10
+
+[92 examples](LEDGER.md#wave-10) cover the fretted technique and bowed string families. The [reference catalogue](catalogue/wave10.json) records starting pitches, durations, string assignments and left-hand fingers. Bowed parts default to violin, and the Explorer keeps the same string numbers on viola and cello. All 92 examples await teacher review.

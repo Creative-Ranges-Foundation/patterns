@@ -16,39 +16,18 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 1, "fret": 5, "left": 1},
-          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 1, "fret": 7, "left": 3},
-          {
-            "text": "Position IX",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "3"
-            ],
-            "string": 1,
-            "fret": 9,
-            "left": 1
-          },
-          {"group": 1, "value": "eighth", "tones": [ "4" ], "string": 1, "fret": 10, "left": 2},
-          {"group": 1, "value": "eighth", "tones": [ "5" ], "string": 1, "fret": 12, "left": 4},
-          {
-            "text": "Position XIV",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "6"
-            ],
-            "string": 1,
-            "fret": 14,
-            "left": 1
-          },
-          {"group": 1, "value": "eighth", "tones": [ "7" ], "string": 1, "fret": 16, "left": 3},
-          {"group": 1, "value": "eighth", "tones": [ "1'" ], "string": 1, "fret": 17, "left": 4}
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 1, "fret": 5, "left": 1, "position": 5},
+          {"group": 1, "value": "eighth", "tones": ["2"], "string": 1, "fret": 7, "left": 3, "position": 5},
+          {"group": 1, "value": "eighth", "tones": ["3"], "string": 1, "fret": 9, "left": 1, "position": 9},
+          {"group": 1, "value": "eighth", "tones": ["4"], "string": 1, "fret": 10, "left": 2, "position": 9},
+          {"group": 1, "value": "eighth", "tones": ["5"], "string": 1, "fret": 12, "left": 4, "position": 9},
+          {"group": 1, "value": "eighth", "tones": ["6"], "string": 1, "fret": 14, "left": 1, "position": 14},
+          {"group": 1, "value": "eighth", "tones": ["7"], "string": 1, "fret": 16, "left": 3, "position": 14},
+          {"group": 1, "value": "eighth", "tones": ["1'"], "string": 1, "fret": 17, "left": 4, "position": 14}
         ]
       }
     ],
-    "fretTonic": "A4",
-    "reverseReason": "The position labels and index landings teach the ascending shifts."
+    "fretTonic": "A4"
   },
   "exercise": {
     "id": "E617",

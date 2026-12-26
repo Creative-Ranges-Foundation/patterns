@@ -19,14 +19,14 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "quarter", "tones": [ "1", "3" ], "string": [ 3, 2 ], "fret": [ 5, 5 ], "left": [ 1, 1 ]},
-          {"group": 1, "value": "quarter", "tones": [ "2", "4" ], "string": [ 3, 2 ], "fret": [ 7, 6 ], "left": [ 3, 2 ]},
-          {"group": 1, "value": "quarter", "tones": [ "3", "5" ], "string": [ 3, 2 ], "fret": [ 9, 8 ], "left": [ 3, 2 ]},
-          {"group": 1, "value": "quarter", "tones": [ "4", "6" ], "string": [ 3, 2 ], "fret": [ 10, 10 ], "left": [ 3, 3 ]},
-          {"group": 2, "value": "quarter", "tones": [ "3,", "1" ], "string": [ 4, 2 ], "fret": [ 2, 1 ], "left": [ 2, 1 ]},
-          {"group": 2, "value": "quarter", "tones": [ "4,", "2" ], "string": [ 4, 2 ], "fret": [ 3, 3 ], "left": [ 3, 4 ]},
-          {"group": 2, "value": "quarter", "tones": [ "5,", "3" ], "string": [ 4, 2 ], "fret": [ 5, 5 ], "left": [ 3, 4 ]},
-          {"group": 2, "value": "quarter", "tones": [ "6,", "4" ], "string": [ 4, 2 ], "fret": [ 7, 6 ], "left": [ 3, 2 ]}
+          {"group": 1, "value": "quarter", "tones": ["1", "3"], "string": [3, 2], "fret": [5, 5], "left": [1, 1]},
+          {"group": 1, "value": "quarter", "tones": ["2", "4"], "string": [3, 2], "fret": [7, 6], "left": [3, 2]},
+          {"group": 1, "value": "quarter", "tones": ["3", "5"], "string": [3, 2], "fret": [9, 8], "left": [3, 2]},
+          {"group": 1, "value": "quarter", "tones": ["4", "6"], "string": [3, 2], "fret": [10, 10], "left": [3, 3]},
+          {"group": 2, "value": "quarter", "tones": ["3,", "1"], "string": [4, 2], "fret": [2, 1], "left": [2, 1]},
+          {"group": 2, "value": "quarter", "tones": ["4,", "2"], "string": [4, 2], "fret": [3, 3], "left": [3, 4]},
+          {"group": 2, "value": "quarter", "tones": ["5,", "3"], "string": [4, 2], "fret": [5, 5], "left": [3, 4]},
+          {"group": 2, "value": "quarter", "tones": ["6,", "4"], "string": [4, 2], "fret": [7, 6], "left": [3, 2]}
         ]
       }
     ],

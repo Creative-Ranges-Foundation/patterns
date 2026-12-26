@@ -25,144 +25,21 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "technique": "arco",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "technique": "arco",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "celloLeft": 3,
-            "technique": "arco",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
+          {"technique": "arco", "group": 1, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"technique": "arco", "group": 1, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"celloLeft": 3, "technique": "arco", "group": 1, "value": "quarter", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
           {"group": 1, "value": "quarter", "rest": true},
-          {
-            "celloLeft": 4,
-            "technique": "pizzicato",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "4"
-            ],
-            "string": 3,
-            "fret": 5,
-            "left": 3
-          },
-          {
-            "technique": "pizzicato",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "technique": "pizzicato",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "6"
-            ],
-            "string": 2,
-            "fret": 2,
-            "left": 1
-          },
+          {"celloLeft": 4, "technique": "pizzicato", "group": 2, "value": "quarter", "tones": ["4"], "string": 3, "fret": 5, "left": 3},
+          {"technique": "pizzicato", "group": 2, "value": "quarter", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"technique": "pizzicato", "group": 2, "value": "quarter", "tones": ["6"], "string": 2, "fret": 2, "left": 1},
           {"group": 2, "value": "quarter", "rest": true},
-          {
-            "technique": "arco",
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "technique": "arco",
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "6"
-            ],
-            "string": 2,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "celloLeft": 3,
-            "technique": "arco",
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "7"
-            ],
-            "string": 2,
-            "fret": 4,
-            "left": 2
-          },
+          {"technique": "arco", "group": 3, "value": "quarter", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"technique": "arco", "group": 3, "value": "quarter", "tones": ["6"], "string": 2, "fret": 2, "left": 1},
+          {"celloLeft": 3, "technique": "arco", "group": 3, "value": "quarter", "tones": ["7"], "string": 2, "fret": 4, "left": 2},
           {"group": 3, "value": "quarter", "rest": true},
-          {
-            "technique": "pizzicato",
-            "group": 4,
-            "value": "quarter",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "technique": "pizzicato",
-            "group": 4,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "technique": "pizzicato",
-            "group": 4,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
+          {"technique": "pizzicato", "group": 4, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"technique": "pizzicato", "group": 4, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"technique": "pizzicato", "group": 4, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
           {"group": 4, "value": "quarter", "rest": true}
         ]
       }

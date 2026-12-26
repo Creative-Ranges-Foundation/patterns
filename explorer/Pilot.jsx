@@ -32,7 +32,7 @@ const examples = catalogue.map((row) => {
   const aliasNames = catalogueAliases.filter(alias => alias.target === row.id).flatMap(alias => [alias.id, alias.name])
   return { ...row, aliasNames }
 })
-const fingerOrders = wave10.filter(row => row.id.startsWith('P18-') && Number(row.id.slice(-3)) <= 24)
+export const fingerOrders = wave10.filter(row => row.id.startsWith('P18-') && Number(row.id.slice(-3)) <= 24)
 const counts = Object.fromEntries(Object.keys(categories).map(id => [id, examples.filter(row => row.id.startsWith(id)).length]))
 counts.fingers = fingerOrders.length
 const chords = [...new Set(examples.flatMap((row) => row.contains))].sort()

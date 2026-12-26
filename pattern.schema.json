@@ -157,6 +157,7 @@
                 "tenuto", "spiccato", "strong-accent"
               ]
             },
+            "position": { "type": "integer", "minimum": 1, "maximum": 24 },
             "left": { "$ref": "#/definitions/leftHand" },
             "celloLeft": { "$ref": "#/definitions/leftHand" },
             "link": { "enum": ["hammer", "pull", "tap", "slide"] },
@@ -262,6 +263,7 @@
                 "percussion"
               ]
             },
+            "dampedString": { "type": "integer", "minimum": 1, "maximum": 4 },
             "stroke": {
               "enum": [
                 "D",
@@ -343,6 +345,7 @@
                 "tenuto", "spiccato", "strong-accent"
               ]
             },
+            "position": { "type": "integer", "minimum": 1, "maximum": 24 },
             "left": { "$ref": "#/definitions/leftHand" },
             "celloLeft": { "$ref": "#/definitions/leftHand" },
             "link": { "enum": ["hammer", "pull", "tap", "slide"] },
@@ -498,6 +501,7 @@
                 "percussion"
               ]
             },
+            "dampedString": { "type": "integer", "minimum": 1, "maximum": 4 },
             "stroke": {
               "enum": [
                 "D",

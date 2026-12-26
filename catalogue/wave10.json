@@ -2138,7 +2138,7 @@
       "P18-043"
     ],
     "level": "Intermediate",
-    "prerequisite": "Fret a note cleanly without squeezing",
+    "prerequisite": "Hold the index finger steady while placing another finger",
     "objective": "Sound the second note of each pair with the fretting hand.",
     "instruction": "Pick fret five and drop the next finger just behind its fret. Listen for the same volume on both notes.",
     "instruments": [
@@ -2175,7 +2175,7 @@
       "P18-044"
     ],
     "level": "Intermediate",
-    "prerequisite": "Fret a note cleanly without squeezing",
+    "prerequisite": "Hold the index finger steady while placing another finger",
     "objective": "Sound an even lower note without a fresh pick stroke.",
     "instruction": "Set the index behind fret five before picking the high note. Release from the fingertip so the open motion is small and controlled.",
     "instruments": [
@@ -2557,11 +2557,11 @@
             [
               "6:A4@1/5/1",
               "6:C5@1/8/4",
-              "6:E5@1/12/2",
+              "6:E5@1/12",
               "6:C5@1/8/4",
               "6:A4@1/5/1",
               "6:C5@1/8/4",
-              "6:E5@1/12/2",
+              "6:E5@1/12",
               "6:A4@1/5/1"
             ]
           ]
@@ -2821,7 +2821,7 @@
     "level": "Beginner",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Draw one straight bow on each open string.",
-    "instruction": "Start on low G and give each string a whole quarter note. Stop on the new string before changing direction.",
+    "instruction": "Start on the lowest string and give each note a full quarter. Set the bow on the new string before changing direction.",
     "instruments": [
       "violin",
       "viola",
@@ -3374,7 +3374,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Keep the bow speed even in slurred pairs.",
-    "instruction": "Change bow after each pair. Keep the G on the D string so you can prepare the open A before the change.",
+    "instruction": "Change bow after each pair. Keep the last note of the second pair on the lower string so you can prepare the open upper string.",
     "instruments": [
       "violin",
       "viola",
@@ -3413,7 +3413,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Alternate directions through even three-note slurs.",
-    "instruction": "Keep enough bow for the third note. Make the open-A crossing within the up-bow feel as even as the first slur.",
+    "instruction": "Keep enough bow for the third note. Make the crossing within the up-bow feel as even as the first slur.",
     "instruments": [
       "violin",
       "viola",
@@ -3458,7 +3458,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Connect a four-note group while keeping the hand frame steady.",
-    "instruction": "Use one bow for each group of four. Time the fourth finger on G and D so it releases as the new bow starts.",
+    "instruction": "Use one bow per group of four. Release the last finger of the group as the next bow starts.",
     "instruments": [
       "violin",
       "viola",
@@ -3507,7 +3507,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Distribute a scale over one long bow in each direction.",
-    "instruction": "Use about half the bow by the open A. Keep the last four eighths moving at the same speed as the first four.",
+    "instruction": "Use about half the bow by the first crossing. Keep the last four eighths moving at the same speed as the first four.",
     "instruments": [
       "violin",
       "viola",
@@ -3634,7 +3634,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Fit two connected eighths into the last bow of a quarter-note pattern.",
-    "instruction": "After three single quarter notes, play two eighths in one bow on beat four. Let that bow travel about as far as the previous one.",
+    "instruction": "After three single quarter notes, play two eighths in one bow on the last beat. Let that bow travel about as far as each previous one.",
     "instruments": [
       "violin",
       "viola",
@@ -3716,7 +3716,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Allocate bow length to each written duration.",
-    "instruction": "Draw the first bar from frog to tip. Divide the next bar into two half bows. Use about a quarter of the bow for each note of the last bar.",
+    "instruction": "Draw the first bar from frog to tip. Divide the next bar into two upper-half bows. Move toward the middle in bar three, then use the rest to reset at the frog.",
     "instruments": [
       "violin",
       "viola",
@@ -3736,10 +3736,15 @@
               "24:F#4@3/4/2"
             ],
             [
+              "24:F#4@3/4/2",
+              "12:E4@3/2/1",
+              "12:D4@3/0/0"
+            ],
+            [
+              "12:-",
               "12:D4@3/0/0",
               "12:E4@3/2/1",
-              "12:F#4@3/4/2",
-              "12:G4@3/5/3"
+              "12:F#4@3/4/2"
             ]
           ]
         }
@@ -3835,7 +3840,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Use the first finger to guide a shift up and back.",
-    "instruction": "Play the first E in first position. Return to E after F-sharp and let 1 guide you to G. Release pressure for the return shift.",
+    "instruction": "Play the first note with 1 in first position. Return to it after the second note and let 1 guide the shift to third position. Lighten the finger for the return.",
     "instruments": [
       "violin",
       "viola",
@@ -3876,7 +3881,7 @@
     "level": "Advanced",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Land the same finger an octave away on the same string.",
-    "instruction": "Sound B with 1. Lighten the finger while the hand travels to the high B. Compare the two pitches before returning.",
+    "instruction": "Sound the low note with 1. Lighten the finger while the hand travels to the same pitch an octave higher. Compare the two before returning.",
     "instruments": [
       "violin",
       "viola",
@@ -4024,7 +4029,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Keep a steady drone while the melody moves above it.",
-    "instruction": "Balance open D against the A-string melody. Use just enough pressure to speak on both strings and keep the drone from swelling.",
+    "instruction": "Balance the open lower string against the melody on its upper neighbour. Use just enough pressure to speak on both strings and keep the drone from swelling.",
     "instruments": [
       "violin",
       "viola",
@@ -4065,7 +4070,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Fit two, three and four pulses into an even bow.",
-    "instruction": "Hold F-sharp and let the finger rock in time under the same steady bow speed. Use small pulses and listen for the pitch between them.",
+    "instruction": "Hold the first stopped pitch and let the finger rock in time under a steady bow. Keep the pulses small and listen for the pitch between them.",
     "instruments": [
       "violin",
       "viola",
@@ -4100,7 +4105,7 @@
     "level": "Intermediate",
     "prerequisite": "Play relaxed first-position quarter notes",
     "objective": "Play clean plucks across two strings without catching the next string.",
-    "instruction": "Pluck G–B–D and then D–F-sharp–A. Keep the bow secure and let each note ring until the next one.",
+    "instruction": "Climb root–third–fifth, then return to the third. Keep the bow secure and let each note ring until the next one.",
     "instruments": [
       "violin",
       "viola",

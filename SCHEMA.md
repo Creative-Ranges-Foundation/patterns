@@ -141,3 +141,10 @@ A pitched step may use `stroke: "D"` or `"U"`, and may set `technique` to `palm-
 A group may span several bars. The guide repeats the active chord over continuation bars. For an anticipation, write the next chord on the pickup note and repeat those pitches on the far side of the barline without a new attack. The harmony label can still change on the downbeat. A short opening pickup becomes a short final measure in reverse.
 
 The Explorer keeps Wave 9 fretted examples in their written key where they supply string and fret assignments. Compatible strumming examples can switch between the two C, F, G and Am shape sets while preserving rhythm and technique. The Island strum opens in high-G ukulele tuning. Reference tokens append the technique after a tilde, as in `12:E4@1/12/i~harmonic`. An unpitched example is `3:-~dead`. An equals sign marks the outward tie on references that check ties, such as `12:C2=`.
+
+
+### Fretted and bowed gestures
+
+In a written score, `left` gives the left-hand finger for each tone, using the same scalar or array layout as `string` and `fret`. Use 0 for the open string and `T` for the cello thumb. Bowed string offsets use the same semitone field as frets. The bowed MusicXML prints the finger and clef and the Explorer guide shows the string. A violin source can supply `celloLeft` overrides for a different cello hand frame. `celloOctave` puts the cello variant an octave higher for the thumb-position octave study.
+
+`picking` derives alternate, inside, outside, economy, hybrid or bass plucking from the order of the attacks. `link` connects a fretted tone to the previous note on its string with `hammer`, `pull`, `slide` or `tap`. `bend` supplies its `shape` and its size in `semitones`, and the resulting event adds `targetMidi`. `vibrato` counts cycles in one written note. Bowed lines alternate directions at each new bow and share a bow through a `slur`. `portion` labels the bow distribution. A rule with `reverseReason` rejects reversed generation and the Explorer disables the control with the explanation.

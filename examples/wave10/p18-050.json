@@ -16,7 +16,7 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "quarter", "tones": [ "6" ], "string": 2, "fret": 10, "left": 4},
+          {"group": 1, "value": "quarter", "tones": ["6"], "string": 2, "fret": 10, "left": 4},
           {
             "bend": {
               "shape": "pre-bend",
@@ -35,8 +35,7 @@
         ]
       }
     ],
-    "fretTonic": "C4",
-    "reverseReason": "The first A gives the target before the silent pre-bend."
+    "fretTonic": "C4"
   },
   "exercise": {
     "id": "E636",

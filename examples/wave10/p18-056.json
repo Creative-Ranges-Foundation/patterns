@@ -25,16 +25,15 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "whole", "tones": [ "1,", "3,", "5,", "1", "3" ], "string": [ 5, 4, 3, 2, 1 ], "fret": [ 3, 2, 0, 1, 0 ], "left": [ 3, 2, 0, 1, 0 ]},
-          {"group": 2, "value": "whole", "tones": [ "6,,", "3,", "6,", "1", "3" ], "string": [ 5, 4, 3, 2, 1 ], "fret": [ 0, 2, 2, 1, 0 ], "left": [ 0, 2, 3, 1, 0 ]},
-          {"group": 3, "value": "whole", "tones": [ "4,", "6,", "1", "4" ], "string": [ 4, 3, 2, 1 ], "fret": [ 3, 2, 1, 1 ], "left": [ 3, 2, 1, 1 ]},
-          {"group": 4, "value": "whole", "tones": [ "5,,", "7,,", "2,", "5,", "7,", "5" ], "string": [ 6, 5, 4, 3, 2, 1 ], "fret": [ 3, 2, 0, 0, 0, 3 ], "left": [ 2, 1, 0, 0, 0, 3 ]}
+          {"group": 1, "value": "whole", "tones": ["1,", "3,", "5,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [3, 2, 0, 1, 0], "left": [3, 2, 0, 1, 0]},
+          {"group": 2, "value": "whole", "tones": ["6,,", "3,", "6,", "1", "3"], "string": [5, 4, 3, 2, 1], "fret": [0, 2, 2, 1, 0], "left": [0, 2, 3, 1, 0]},
+          {"group": 3, "value": "whole", "tones": ["4,", "6,", "1", "4"], "string": [4, 3, 2, 1], "fret": [3, 2, 1, 1], "left": [3, 2, 1, 1]},
+          {"group": 4, "value": "whole", "tones": ["5,,", "7,,", "2,", "5,", "7,", "5"], "string": [6, 5, 4, 3, 2, 1], "fret": [3, 2, 0, 0, 0, 3], "left": [2, 1, 0, 0, 0, 3]}
         ]
       }
     ],
     "fretTonic": "C4",
-    "picking": "alternate",
-    "reverseReason": "The shared-finger instructions follow the forward chord loop."
+    "picking": "alternate"
   },
   "exercise": {
     "id": "E642",

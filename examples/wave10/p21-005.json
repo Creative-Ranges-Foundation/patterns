@@ -19,14 +19,14 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "quarter", "tones": [ "2," ], "string": 4, "fret": 2, "left": 1},
-          {"group": 1, "value": "quarter", "tones": [ "6," ], "string": 3, "fret": 2, "left": 1},
-          {"group": 1, "value": "quarter", "tones": [ "3" ], "string": 2, "fret": 2, "left": 1},
-          {"group": 1, "value": "quarter", "tones": [ "7" ], "string": 1, "fret": 2, "left": 1},
-          {"group": 2, "value": "quarter", "tones": [ "7" ], "string": 1, "fret": 2, "left": 1},
-          {"group": 2, "value": "quarter", "tones": [ "3" ], "string": 2, "fret": 2, "left": 1},
-          {"group": 2, "value": "quarter", "tones": [ "6," ], "string": 3, "fret": 2, "left": 1},
-          {"group": 2, "value": "quarter", "tones": [ "2," ], "string": 4, "fret": 2, "left": 1}
+          {"group": 1, "value": "quarter", "tones": ["2,"], "string": 4, "fret": 2, "left": 1},
+          {"group": 1, "value": "quarter", "tones": ["6,"], "string": 3, "fret": 2, "left": 1},
+          {"group": 1, "value": "quarter", "tones": ["3"], "string": 2, "fret": 2, "left": 1},
+          {"group": 1, "value": "quarter", "tones": ["7"], "string": 1, "fret": 2, "left": 1},
+          {"group": 2, "value": "quarter", "tones": ["7"], "string": 1, "fret": 2, "left": 1},
+          {"group": 2, "value": "quarter", "tones": ["3"], "string": 2, "fret": 2, "left": 1},
+          {"group": 2, "value": "quarter", "tones": ["6,"], "string": 3, "fret": 2, "left": 1},
+          {"group": 2, "value": "quarter", "tones": ["2,"], "string": 4, "fret": 2, "left": 1}
         ]
       }
     ],

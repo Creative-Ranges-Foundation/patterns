@@ -34,7 +34,7 @@ test('every catalogue score reads back at its sounding pitch in both directions'
   const marks = { 'flat-flat': -2, flat: -1, natural: 0, sharp: 1, 'double-sharp': 2 }
   let altered = 0
   for (const { id, document: { version, pattern, exercise } } of catalogue) {
-    for (const reverse of [false, true]) {
+    for (const reverse of pattern.reverseReason ? [false] : [false, true]) {
       const xml = musicXML(generate({ version, pattern, exercise: { ...exercise, reverse } }))
       const fifths = Number(xml.match(/<fifths>(-?\d+)/)?.[1] ?? 0)
       const inKey = step => fifths > 0 ? Number('FCGDAEB'.indexOf(step) < fifths) : 0 - Number('BEADGCF'.indexOf(step) < -fifths)

@@ -22,7 +22,8 @@ export function bowedVariant(document, instrument) {
   const tonic = transpose(parsePitch(exercise.tonic), ...shift).pitch
   return { ...document, pattern: { ...pattern, instrument, fretTonic: tonic,
     parts: pattern.parts.map(part => ({ ...part, clef: { violin: 'G', viola: 'C', cello: 'F' }[instrument],
-      steps: part.steps.map(move) })) }, exercise: { ...exercise, tonic } }
+      steps: part.steps.map(move) })) }, exercise: { ...exercise, tonic,
+      title: exercise.title.replace('on a D major phrase', 'on a ' + tonic.slice(0, -1) + ' major phrase') } }
 }
 
 const connection = (a, b) => {
@@ -37,8 +38,8 @@ export function reverseGestures(events, original) {
     if (incoming) {
       event.link = incoming === 'slide' ? 'slide' : connection(events[i - 1].pitches[0], event.pitches[0])
     }
-    if (event.bend?.shape === 'cycle') continue
-    if (event.bend) throw new Error('This bend has no playable reverse')
+    if (event.bend && event.bend.shape !== 'cycle')
+      event.bend = { ...event.bend, shape: event.bend.shape === 'bend' ? 'pre-bend' : 'bend' }
   }
 }
 
@@ -50,9 +51,14 @@ export function performGestures(events, pattern) {
   let picked = false
   let stroke = 'U'
   let pluck = 'm'
-  for (const event of events) {
+  let position
+  for (const [index, event] of events.entries()) {
     const [first, second] = event.pitches
     if (!first) continue
+    if (event.position && event.position !== position) {
+      position = event.position
+      event.text = 'Position ' + position
+    }
     if (bowing && second && (event.pitches.length !== 2 || Math.abs(first.string - second.string) !== 1))
       throw new Error('Bowed double stops require adjacent strings')
     if (event.link) {
@@ -85,11 +91,19 @@ export function performGestures(events, pattern) {
       if (mode !== 'bass-rake' || delta <= 0) pluck = pluck === 'i' ? 'm' : 'i'
       first.finger = pluck
     } else if (mode !== 'hybrid' || !first.finger) {
-      if (mode === 'economy' && delta) stroke = crossing
+      if (mode === 'economy' && !picked) {
+        const firstCrossing = events.findIndex(other => other.pitches.length && other.pitches[0].string !== first.string)
+        if (firstCrossing < 0) stroke = 'D'
+        else {
+          const direction = events[firstCrossing].pitches[0].string < first.string ? 'D' : 'U'
+          const attacks = events.slice(index, firstCrossing).filter(other => other.pitches.length && !other.link).length
+          stroke = attacks % 2 ? direction : opposite(direction)
+        }
+      } else if (mode === 'economy' && delta) stroke = crossing
       else if (mode === 'inside' || mode === 'outside') {
         if (delta) stroke = mode === 'inside' ? crossing : opposite(crossing)
         else if (!picked) {
-          const next = events.slice(events.indexOf(event) + 1).find(other => other.pitches[0]?.string !== first.string && other.pitches.length)
+          const next = events.slice(index + 1).find(other => other.pitches[0]?.string !== first.string && other.pitches.length)
           const direction = next?.pitches[0].string < first.string ? 'D' : 'U'
           stroke = mode === 'inside' ? opposite(direction) : direction
         } else stroke = opposite(stroke)

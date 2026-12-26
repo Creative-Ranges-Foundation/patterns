@@ -8,10 +8,10 @@
     "instrument": "violin",
     "groups": [
       {
-        "label": "G major"
+        "label": "Strings 4–3"
       },
       {
-        "label": "D major"
+        "label": "Strings 3–2"
       }
     ],
     "parts": [
@@ -19,54 +19,14 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "quarter", "tones": [ "1," ], "string": 4, "fret": 0, "left": 0},
-          {
-            "celloLeft": 3,
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3,"
-            ],
-            "string": 4,
-            "fret": 4,
-            "left": 2
-          },
-          {"group": 1, "value": "quarter", "tones": [ "5," ], "string": 3, "fret": 0, "left": 0},
-          {
-            "celloLeft": 3,
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3,"
-            ],
-            "string": 4,
-            "fret": 4,
-            "left": 2
-          },
-          {"group": 2, "value": "quarter", "tones": [ "5," ], "string": 3, "fret": 0, "left": 0},
-          {
-            "celloLeft": 3,
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "7,"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {"group": 2, "value": "quarter", "tones": [ "2" ], "string": 2, "fret": 0, "left": 0},
-          {
-            "celloLeft": 3,
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "7,"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          }
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 4, "fret": 0, "left": 0},
+          {"celloLeft": 3, "group": 1, "value": "quarter", "tones": ["3,"], "string": 4, "fret": 4, "left": 2},
+          {"group": 1, "value": "quarter", "tones": ["5,"], "string": 3, "fret": 0, "left": 0},
+          {"celloLeft": 3, "group": 1, "value": "quarter", "tones": ["3,"], "string": 4, "fret": 4, "left": 2},
+          {"group": 2, "value": "quarter", "tones": ["5,"], "string": 3, "fret": 0, "left": 0},
+          {"celloLeft": 3, "group": 2, "value": "quarter", "tones": ["7,"], "string": 3, "fret": 4, "left": 2},
+          {"group": 2, "value": "quarter", "tones": ["2"], "string": 2, "fret": 0, "left": 0},
+          {"celloLeft": 3, "group": 2, "value": "quarter", "tones": ["7,"], "string": 3, "fret": 4, "left": 2}
         ]
       }
     ],

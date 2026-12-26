@@ -37,158 +37,38 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "quarter", "tones": [ "1," ], "string": 4, "fret": 0, "left": 0},
-          {"group": 1, "value": "quarter", "tones": [ "2," ], "string": 4, "fret": 2, "left": 1},
-          {"group": 1, "value": "quarter", "tones": [ "b3," ], "string": 4, "fret": 3, "left": 2},
-          {
-            "celloLeft": 4,
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "4,"
-            ],
-            "string": 4,
-            "fret": 5,
-            "left": 3
-          },
-          {"group": 2, "value": "quarter", "tones": [ "1," ], "string": 4, "fret": 0, "left": 0},
-          {"group": 2, "value": "quarter", "tones": [ "2," ], "string": 4, "fret": 2, "left": 1},
-          {
-            "celloLeft": 3,
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "3,"
-            ],
-            "string": 4,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "celloLeft": 4,
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "4,"
-            ],
-            "string": 4,
-            "fret": 5,
-            "left": 3
-          },
-          {"group": 3, "value": "quarter", "tones": [ "5," ], "string": 3, "fret": 0, "left": 0},
-          {"group": 3, "value": "quarter", "tones": [ "6," ], "string": 3, "fret": 2, "left": 1},
-          {"group": 3, "value": "quarter", "tones": [ "b7," ], "string": 3, "fret": 3, "left": 2},
-          {
-            "celloLeft": 4,
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 5,
-            "left": 3
-          },
-          {"group": 4, "value": "quarter", "tones": [ "5," ], "string": 3, "fret": 0, "left": 0},
-          {"group": 4, "value": "quarter", "tones": [ "6," ], "string": 3, "fret": 2, "left": 1},
-          {
-            "celloLeft": 3,
-            "group": 4,
-            "value": "quarter",
-            "tones": [
-              "7,"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "celloLeft": 4,
-            "group": 4,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 5,
-            "left": 3
-          },
-          {"group": 5, "value": "quarter", "tones": [ "2" ], "string": 2, "fret": 0, "left": 0},
-          {"group": 5, "value": "quarter", "tones": [ "3" ], "string": 2, "fret": 2, "left": 1},
-          {"group": 5, "value": "quarter", "tones": [ "4" ], "string": 2, "fret": 3, "left": 2},
-          {
-            "celloLeft": 4,
-            "group": 5,
-            "value": "quarter",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 3
-          },
-          {"group": 6, "value": "quarter", "tones": [ "2" ], "string": 2, "fret": 0, "left": 0},
-          {"group": 6, "value": "quarter", "tones": [ "3" ], "string": 2, "fret": 2, "left": 1},
-          {
-            "celloLeft": 3,
-            "group": 6,
-            "value": "quarter",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "celloLeft": 4,
-            "group": 6,
-            "value": "quarter",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 3
-          },
-          {"group": 7, "value": "quarter", "tones": [ "6" ], "string": 1, "fret": 0, "left": 0},
-          {"group": 7, "value": "quarter", "tones": [ "7" ], "string": 1, "fret": 2, "left": 1},
-          {"group": 7, "value": "quarter", "tones": [ "1'" ], "string": 1, "fret": 3, "left": 2},
-          {
-            "celloLeft": 4,
-            "group": 7,
-            "value": "quarter",
-            "tones": [
-              "2'"
-            ],
-            "string": 1,
-            "fret": 5,
-            "left": 3
-          },
-          {"group": 8, "value": "quarter", "tones": [ "6" ], "string": 1, "fret": 0, "left": 0},
-          {"group": 8, "value": "quarter", "tones": [ "7" ], "string": 1, "fret": 2, "left": 1},
-          {
-            "celloLeft": 3,
-            "group": 8,
-            "value": "quarter",
-            "tones": [
-              "#1'"
-            ],
-            "string": 1,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "celloLeft": 4,
-            "group": 8,
-            "value": "quarter",
-            "tones": [
-              "2'"
-            ],
-            "string": 1,
-            "fret": 5,
-            "left": 3
-          }
+          {"group": 1, "value": "quarter", "tones": ["1,"], "string": 4, "fret": 0, "left": 0},
+          {"group": 1, "value": "quarter", "tones": ["2,"], "string": 4, "fret": 2, "left": 1},
+          {"group": 1, "value": "quarter", "tones": ["b3,"], "string": 4, "fret": 3, "left": 2},
+          {"celloLeft": 4, "group": 1, "value": "quarter", "tones": ["4,"], "string": 4, "fret": 5, "left": 3},
+          {"group": 2, "value": "quarter", "tones": ["1,"], "string": 4, "fret": 0, "left": 0},
+          {"group": 2, "value": "quarter", "tones": ["2,"], "string": 4, "fret": 2, "left": 1},
+          {"celloLeft": 3, "group": 2, "value": "quarter", "tones": ["3,"], "string": 4, "fret": 4, "left": 2},
+          {"celloLeft": 4, "group": 2, "value": "quarter", "tones": ["4,"], "string": 4, "fret": 5, "left": 3},
+          {"group": 3, "value": "quarter", "tones": ["5,"], "string": 3, "fret": 0, "left": 0},
+          {"group": 3, "value": "quarter", "tones": ["6,"], "string": 3, "fret": 2, "left": 1},
+          {"group": 3, "value": "quarter", "tones": ["b7,"], "string": 3, "fret": 3, "left": 2},
+          {"celloLeft": 4, "group": 3, "value": "quarter", "tones": ["1"], "string": 3, "fret": 5, "left": 3},
+          {"group": 4, "value": "quarter", "tones": ["5,"], "string": 3, "fret": 0, "left": 0},
+          {"group": 4, "value": "quarter", "tones": ["6,"], "string": 3, "fret": 2, "left": 1},
+          {"celloLeft": 3, "group": 4, "value": "quarter", "tones": ["7,"], "string": 3, "fret": 4, "left": 2},
+          {"celloLeft": 4, "group": 4, "value": "quarter", "tones": ["1"], "string": 3, "fret": 5, "left": 3},
+          {"group": 5, "value": "quarter", "tones": ["2"], "string": 2, "fret": 0, "left": 0},
+          {"group": 5, "value": "quarter", "tones": ["3"], "string": 2, "fret": 2, "left": 1},
+          {"group": 5, "value": "quarter", "tones": ["4"], "string": 2, "fret": 3, "left": 2},
+          {"celloLeft": 4, "group": 5, "value": "quarter", "tones": ["5"], "string": 2, "fret": 5, "left": 3},
+          {"group": 6, "value": "quarter", "tones": ["2"], "string": 2, "fret": 0, "left": 0},
+          {"group": 6, "value": "quarter", "tones": ["3"], "string": 2, "fret": 2, "left": 1},
+          {"celloLeft": 3, "group": 6, "value": "quarter", "tones": ["#4"], "string": 2, "fret": 4, "left": 2},
+          {"celloLeft": 4, "group": 6, "value": "quarter", "tones": ["5"], "string": 2, "fret": 5, "left": 3},
+          {"group": 7, "value": "quarter", "tones": ["6"], "string": 1, "fret": 0, "left": 0},
+          {"group": 7, "value": "quarter", "tones": ["7"], "string": 1, "fret": 2, "left": 1},
+          {"group": 7, "value": "quarter", "tones": ["1'"], "string": 1, "fret": 3, "left": 2},
+          {"celloLeft": 4, "group": 7, "value": "quarter", "tones": ["2'"], "string": 1, "fret": 5, "left": 3},
+          {"group": 8, "value": "quarter", "tones": ["6"], "string": 1, "fret": 0, "left": 0},
+          {"group": 8, "value": "quarter", "tones": ["7"], "string": 1, "fret": 2, "left": 1},
+          {"celloLeft": 3, "group": 8, "value": "quarter", "tones": ["#1'"], "string": 1, "fret": 4, "left": 2},
+          {"celloLeft": 4, "group": 8, "value": "quarter", "tones": ["2'"], "string": 1, "fret": 5, "left": 3}
         ]
       }
     ],

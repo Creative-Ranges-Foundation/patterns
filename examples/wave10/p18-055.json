@@ -22,9 +22,9 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "whole", "tones": [ "6,,", "6," ], "string": [ 6, 4 ], "fret": [ 5, 7 ], "left": [ 1, 3 ]},
-          {"group": 2, "value": "whole", "tones": [ "2,", "2" ], "string": [ 5, 3 ], "fret": [ 5, 7 ], "left": [ 1, 3 ]},
-          {"group": 3, "value": "whole", "tones": [ "5,", "5" ], "string": [ 4, 2 ], "fret": [ 5, 8 ], "left": [ 1, 4 ]}
+          {"group": 1, "value": "whole", "tones": ["6,,", "6,"], "string": [6, 4], "fret": [5, 7], "left": [1, 3]},
+          {"group": 2, "value": "whole", "tones": ["2,", "2"], "string": [5, 3], "fret": [5, 7], "left": [1, 3]},
+          {"group": 3, "value": "whole", "tones": ["5,", "5"], "string": [4, 2], "fret": [5, 8], "left": [1, 4]}
         ]
       }
     ],

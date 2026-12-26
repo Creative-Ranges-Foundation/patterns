@@ -16,84 +16,14 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 1, "fret": 5, "left": 1},
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "b3"
-            ],
-            "string": 1,
-            "fret": 8,
-            "left": 4
-          },
-          {
-            "link": "tap",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "5"
-            ],
-            "string": 1,
-            "fret": 12,
-            "left": 2
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "b3"
-            ],
-            "string": 1,
-            "fret": 8,
-            "left": 4
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "1"
-            ],
-            "string": 1,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "b3"
-            ],
-            "string": 1,
-            "fret": 8,
-            "left": 4
-          },
-          {
-            "link": "tap",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "5"
-            ],
-            "string": 1,
-            "fret": 12,
-            "left": 2
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "1"
-            ],
-            "string": 1,
-            "fret": 5,
-            "left": 1
-          }
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 1, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "eighth", "tones": ["b3"], "string": 1, "fret": 8, "left": 4},
+          {"link": "tap", "group": 1, "value": "eighth", "tones": ["5"], "string": 1, "fret": 12},
+          {"link": "pull", "group": 1, "value": "eighth", "tones": ["b3"], "string": 1, "fret": 8, "left": 4},
+          {"link": "pull", "group": 1, "value": "eighth", "tones": ["1"], "string": 1, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "eighth", "tones": ["b3"], "string": 1, "fret": 8, "left": 4},
+          {"link": "tap", "group": 1, "value": "eighth", "tones": ["5"], "string": 1, "fret": 12},
+          {"link": "pull", "group": 1, "value": "eighth", "tones": ["1"], "string": 1, "fret": 5, "left": 1}
         ]
       }
     ],

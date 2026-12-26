@@ -10,7 +10,7 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 
 ## Wave 9
 
-**Pattern library → Wave 9** contains 97 bass, keyboard, strumming and fingerpicking exercises. The library has 579 examples and 17 aliases awaiting teacher review.
+**Pattern library → Wave 9** contains 97 bass, keyboard, strumming and fingerpicking exercises.
 
 Try [slap and pop octaves](examples/wave9/p14-048.json), [a two-bar montuno](examples/wave9/p15-037.json), [island strumming](examples/wave9/p16-021.json), [a forward banjo roll](examples/wave9/p17-022.json) or [fret-12 harmonics](examples/wave9/p17-032.json). Compatible strums offer Guitar and Ukulele. The island strum opens on Ukulele.
 
@@ -158,3 +158,10 @@ Download the raw MusicXML for a score reader or import the raw tiles JSON into N
 2. Check the first examples with teachers in both players. Resolve pitch, spelling, rhythm and layout discrepancies before expanding the catalogue.
 3. Expand the validated chord, scale and rhythm families with new teaching examples. Keep testing transposition and register limits.
 4. Add Dottl grid examples, then instrument techniques and composite exercises. Keep complete accompaniment grooves in a groove library.
+
+
+## Wave 10
+
+**Pattern library → Wave 10** contains 60 fretted technique and 32 bowed string examples. The library has 671 examples and 17 aliases. Wave 10 awaits teacher review. The **Finger orders** collection groups all 24 permutations. Bowed studies offer Violin, Viola and Cello with instrument-specific clefs and fingerings.
+
+Run `npm run wave10` to write the teacher pack in `out/wave10`. The review archive is `out/wave-10.zip`. Run `node scripts/check-outputs.js --wave10 out/wave10` to check the pack against the reference and render each score. Use `node scripts/explorer-wave10.js` against the built Explorer, optionally with `EXPLORER_RANGE=25-48`. `node scripts/check-string-playback.js` checks the Web Audio pitch curves and attacks.

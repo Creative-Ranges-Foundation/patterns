@@ -26,7 +26,7 @@ import '@fontsource-variable/space-grotesk'
 import 'pepperscore/style.css'
 import 'crftiles/style.css'
 import './style.css'
-import { categories, Pilot, TeachingNote } from './Pilot.jsx'
+import { categories, fingerOrders, Pilot, TeachingNote } from './Pilot.jsx'
 import {
   entries,
   preset,
@@ -51,7 +51,8 @@ const verovioBaseUrl = new URL('verovio/', location.href).href
 const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
 
 const patternOptions = Object.entries(categories).map(([id, name]) =>
-  [name, Object.entries(entries).filter(([, row]) => row.id.startsWith(id)).map(([slug]) => [slug, patterns[slug]])])
+  [name, Object.entries(entries).filter(([, row]) => (id === 'fingers' ? fingerOrders.some(order => order.id === row.id)
+    : row.id.startsWith(id) && !fingerOrders.some(order => order.id === row.id))).map(([slug]) => [slug, patterns[slug]])])
 
 function Field({ label, value, options, groups, onChange }) {
   return (
@@ -152,7 +153,7 @@ function Notation({ xml, sticking, player, onRender, onError }) {
         const height = lines[4].getBoundingClientRect().top - lines[0].getBoundingClientRect().top
         if (height > 0 && height < 35.5) {
           const missing = system.getBoundingClientRect().width * (36 / height - 1)
-          required = Math.max(required, frame.firstElementChild.clientWidth + Math.ceil(missing) + 4)
+          required = Math.max(required, frame.firstElementChild.clientWidth + Math.ceil(missing) + 24)
         }
       }
       if (required > (expanded ? expansion.minimum : frame.clientWidth)) {

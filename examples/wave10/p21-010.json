@@ -16,95 +16,14 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "celloLeft": 3,
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "6"
-            ],
-            "string": 2,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "articulation": "spiccato",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          }
+          {"articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"celloLeft": 3, "articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["6"], "string": 2, "fret": 2, "left": 1},
+          {"articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"articulation": "spiccato", "group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 0, "left": 0}
         ]
       }
     ],

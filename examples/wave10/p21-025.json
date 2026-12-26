@@ -19,40 +19,10 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "text": "Low 1",
-            "group": 1,
-            "value": "half",
-            "tones": [
-              "6"
-            ],
-            "string": 2,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "text": "High 1",
-            "group": 1,
-            "value": "half",
-            "tones": [
-              "6'"
-            ],
-            "string": 2,
-            "fret": 14,
-            "left": 1
-          },
-          {"group": 2, "value": "half", "tones": [ "6'" ], "string": 2, "fret": 14, "left": 1},
-          {
-            "text": "Low 1",
-            "group": 2,
-            "value": "half",
-            "tones": [
-              "6"
-            ],
-            "string": 2,
-            "fret": 2,
-            "left": 1
-          }
+          {"text": "Low 1", "group": 1, "value": "half", "tones": ["6"], "string": 2, "fret": 2, "left": 1},
+          {"text": "High 1", "group": 1, "value": "half", "tones": ["6'"], "string": 2, "fret": 14, "left": 1},
+          {"group": 2, "value": "half", "tones": ["6'"], "string": 2, "fret": 14, "left": 1},
+          {"text": "Low 1", "group": 2, "value": "half", "tones": ["6"], "string": 2, "fret": 2, "left": 1}
         ]
       }
     ],

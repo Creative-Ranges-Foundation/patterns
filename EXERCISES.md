@@ -65,3 +65,8 @@ Try E254 for five even taps to a beat, E282 for five right-hand taps over four l
 ## Wave 9
 
 [E490–E586](LEDGER.md#wave-9) cover the remaining bass, keyboard, strumming and fingerpicking rows. The [references](catalogue/wave9.json) record the written starting key and separate parts or hands where they are used. Edited fretted versions use their written key and string positions. Review the short-fifth-string reach on banjo, hand independence on guitar and keyboard, and the feel of the stylistic reductions with a teacher.
+
+
+## Wave 10
+
+[E587–E678](LEDGER.md#wave-10) cover guitar finger orders, position studies, pick paths, slurs, bends, chord grips and bass plucking, then bowed strings through double stops and arco–pizzicato changes. Compare the D-major phrase in [P21-007 through P21-012](catalogue/wave10.json) to hear the bowing change. During teacher review, check the shape and pressure of the supported bends, the full G-shape CAGED grip and the cello thumb-position octaves.

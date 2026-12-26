@@ -157,7 +157,7 @@ function lineEvents(line, timing, root, source, simple, tuning) {
   const events = line.flatMap(({ steps, ratio }, id) => steps.map((step, i) => {
     const written = pitchesFor(step, root, source, tuning)
     const pitches = simple ? simpleStack(written) : written
-    const { value, group, rest, accent, tie, articulation, text, technique, stroke, link, bend, vibrato, portion } = step
+    const { value, group, rest, accent, tie, articulation, text, technique, stroke, link, bend, vibrato, portion, position, dampedString } = step
     const duration = durationOf(step, timing, ratio)
     const identity = pitches.map(p => tuning && p.string ? p.pitch + '@' + p.string : p.pitch).join()
     if (tie && !identity) throw new Error('Only pitched events may be tied')
@@ -172,7 +172,8 @@ function lineEvents(line, timing, root, source, simple, tuning) {
       ...(articulation && { articulation }), ...(text && { text }),
       ...(technique && { technique }), ...(stroke && { stroke }),
       ...(link && { link }), ...(bend && { bend: { ...bend, targetMidi: pitches[0].midi + bend.semitones } }),
-      ...(vibrato && { vibrato }), ...(portion && { portion }),
+      ...(vibrato && { vibrato }), ...(portion && { portion }), ...(position && { position }),
+      ...(dampedString && { dampedString }),
       ...(continuation || tie ? { tie: continuation ? tie ? 'continue' : 'stop' : 'start' } : {}),
       ...(ratio && { ratio, tupletId: id }),
       ...(steps.length > 1 && (i === 0 || i === steps.length - 1) &&

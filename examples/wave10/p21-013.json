@@ -16,104 +16,14 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "articulation": "staccato",
-            "slur": "start",
-            "group": 1,
-            "value": "dotted-eighth",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "articulation": "staccato",
-            "slur": "stop",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "articulation": "staccato",
-            "slur": "start",
-            "group": 1,
-            "value": "dotted-eighth",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "articulation": "staccato",
-            "celloLeft": 3,
-            "slur": "stop",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "articulation": "staccato",
-            "slur": "start",
-            "group": 1,
-            "value": "dotted-eighth",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "articulation": "staccato",
-            "slur": "stop",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "6"
-            ],
-            "string": 2,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "articulation": "staccato",
-            "slur": "start",
-            "group": 1,
-            "value": "dotted-eighth",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "articulation": "staccato",
-            "celloLeft": 3,
-            "slur": "stop",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "7"
-            ],
-            "string": 2,
-            "fret": 4,
-            "left": 2
-          }
+          {"articulation": "staccato", "slur": "start", "group": 1, "value": "dotted-eighth", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"articulation": "staccato", "slur": "stop", "group": 1, "value": "16th", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"articulation": "staccato", "slur": "start", "group": 1, "value": "dotted-eighth", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"articulation": "staccato", "celloLeft": 3, "slur": "stop", "group": 1, "value": "16th", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"articulation": "staccato", "slur": "start", "group": 1, "value": "dotted-eighth", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"articulation": "staccato", "slur": "stop", "group": 1, "value": "16th", "tones": ["6"], "string": 2, "fret": 2, "left": 1},
+          {"articulation": "staccato", "slur": "start", "group": 1, "value": "dotted-eighth", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"articulation": "staccato", "celloLeft": 3, "slur": "stop", "group": 1, "value": "16th", "tones": ["7"], "string": 2, "fret": 4, "left": 2}
         ]
       }
     ],

@@ -16,172 +16,22 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "16th", "tones": [ "3" ], "string": 2, "fret": 5, "left": 1},
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {
-            "link": "pull",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "3"
-            ],
-            "string": 2,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "16th",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          }
+          {"group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"link": "pull", "group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"link": "pull", "group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"link": "pull", "group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"link": "pull", "group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"link": "pull", "group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"link": "pull", "group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"link": "pull", "group": 1, "value": "16th", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "16th", "tones": ["#4"], "string": 2, "fret": 7, "left": 3}
         ]
       }
     ],

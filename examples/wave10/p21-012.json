@@ -19,107 +19,14 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "technique": "portato",
-            "articulation": "staccato",
-            "slur": "start",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "technique": "portato",
-            "articulation": "staccato",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "celloLeft": 3,
-            "technique": "portato",
-            "articulation": "staccato",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "technique": "portato",
-            "articulation": "staccato",
-            "slur": "stop",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "technique": "portato",
-            "articulation": "staccato",
-            "slur": "start",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "6"
-            ],
-            "string": 2,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "technique": "portato",
-            "articulation": "staccato",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "5"
-            ],
-            "string": 2,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "technique": "portato",
-            "articulation": "staccato",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "technique": "portato",
-            "articulation": "staccato",
-            "slur": "stop",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          }
+          {"technique": "portato", "articulation": "staccato", "slur": "start", "group": 1, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"technique": "portato", "articulation": "staccato", "group": 1, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"celloLeft": 3, "technique": "portato", "articulation": "staccato", "group": 1, "value": "quarter", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"technique": "portato", "articulation": "staccato", "slur": "stop", "group": 1, "value": "quarter", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"technique": "portato", "articulation": "staccato", "slur": "start", "group": 2, "value": "quarter", "tones": ["6"], "string": 2, "fret": 2, "left": 1},
+          {"technique": "portato", "articulation": "staccato", "group": 2, "value": "quarter", "tones": ["5"], "string": 2, "fret": 0, "left": 0},
+          {"technique": "portato", "articulation": "staccato", "group": 2, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"technique": "portato", "articulation": "staccato", "slur": "stop", "group": 2, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0}
         ]
       }
     ],

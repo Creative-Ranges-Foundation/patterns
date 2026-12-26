@@ -46,9 +46,7 @@ export function groupSummary(score, group) {
 }
 
 function ChordShape({ shape, strings, tuning }) {
-  const isBowed = Object.hasOwn(bowed, score.instrument)
-  const advanced = isBowed || score.patternId.startsWith('P18-')
-  const fretted = advanced || shape.strings.filter((n) => n.fret).map((n) => n.fret)
+  const fretted = shape.strings.filter((n) => n.fret).map((n) => n.fret)
   const first = Math.min(...fretted) <= 3 ? 1 : Math.min(...fretted)
   const rows = Math.max(3, Math.max(...fretted, first) - first + 1)
   const labels = strings.map((string, i) => {
@@ -94,6 +92,7 @@ export function PlayingGuide({ score, position }) {
   const strummer = fretted && !picker
   const tuning = (tunings[score.instrument] ?? bowed[score.instrument] ?? []).toReversed().map(midi => tuningNames[midi % 12])
   const strings = tuning.map((_, i) => tuning.length - i)
+  const hasLinks = advanced && parts.some(part => part.events.some(event => event.link))
   const techniques = [...new Set(parts.flatMap(part => part.events.map(event => event.technique).filter(technique => techniqueLabels[technique])))]
   const rows = picker ? [...strings].reverse().map((string) => [string, 'String ' + string + (score.measures ? ' · ' + tuning[strings.indexOf(string)] : '')])
     : parts.map((part) => [part.name, displayName(part.name)])
@@ -121,7 +120,8 @@ export function PlayingGuide({ score, position }) {
   return (
     <div className={score.measures ? 'playing-guide playing-guide--written' : 'playing-guide'}>
       {strummer && <p>↓ Down · ↑ Up · &gt; Accent · X Muted · ● Bass · Held continues the previous chord</p>}
-      {advanced && <p>{isBowed ? 'Open strings show 0. T marks the cello thumb.' : 'Fret followed by left-hand finger in parentheses. ↓ Down pick · ↑ Up pick · i Index · m Middle · a Ring.'}</p>}
+      {advanced && <p>{isBowed ? (score.instrument === 'cello' ? 'Open strings show 0. T marks the thumb.' : 'Open strings show 0.') : 'Fret followed by left-hand finger in parentheses. ↓ Down pick · ↑ Up pick · i Index · m Middle · a Ring.'}</p>}
+      {hasLinks && <p>H Hammer-on · P Pull-off · T Tap · sl. Slide</p>}
       {picker && !advanced && <p>{score.measures ? 'Fret and picking finger on each string. ' : ''}p Thumb · i Index · m Middle{score.instrument !== 'banjo' && ' · a Ring'}</p>}
       {techniques.length > 0 && <p>{techniques.map(technique => techniqueLabels[technique]).join(' · ')}</p>}
       <div className="playing-guide__scroll" ref={guide} tabIndex={0} aria-label="Playing guide, scroll across measures">
@@ -156,7 +156,7 @@ export function PlayingGuide({ score, position }) {
                       style={{ '--guide-beat': (100 / count.length) + '%' }}>
                       {events.map((event, j) => {
                         const content = picker ? event.pitches.filter((n) => n.string === key)
-                          .map(p => isBowed ? p.left : advanced ? `${p.fret} (${p.left})${p.finger ?? ''}`
+                          .map(p => isBowed ? p.left : advanced ? p.fret + (p.left == null ? '' : ` (${p.left})`) + (p.finger ?? '')
                             : score.measures ? p.fret + (p.finger ?? '') : p.finger).join('')
                           : strummer ? stroke(event) : event.pitches.map((p) => pretty(p.pitch)).join(' · ') || (isUnpitched(event.technique) ? 'X' : '–')
                         if (!content) return null

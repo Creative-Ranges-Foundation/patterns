@@ -19,64 +19,14 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "text": "First",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "celloLeft": 3,
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {"group": 1, "value": "quarter", "tones": [ "2" ], "string": 3, "fret": 2, "left": 1},
-          {
-            "text": "Third",
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "4"
-            ],
-            "string": 3,
-            "fret": 5,
-            "left": 1
-          },
-          {
-            "celloLeft": 3,
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "5"
-            ],
-            "string": 3,
-            "fret": 7,
-            "left": 2
-          },
-          {"group": 2, "value": "quarter", "tones": [ "4" ], "string": 3, "fret": 5, "left": 1},
-          {
-            "text": "First",
-            "group": 2,
-            "value": "quarter",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {"group": 2, "value": "quarter", "tones": [ "1" ], "string": 3, "fret": 0, "left": 0}
+          {"text": "First", "group": 1, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"celloLeft": 3, "group": 1, "value": "quarter", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"group": 1, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"text": "Third", "group": 1, "value": "quarter", "tones": ["4"], "string": 3, "fret": 5, "left": 1},
+          {"celloLeft": 3, "group": 2, "value": "quarter", "tones": ["5"], "string": 3, "fret": 7, "left": 2},
+          {"group": 2, "value": "quarter", "tones": ["4"], "string": 3, "fret": 5, "left": 1},
+          {"text": "First", "group": 2, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"group": 2, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0}
         ]
       }
     ],

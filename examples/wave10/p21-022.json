@@ -15,6 +15,9 @@
       },
       {
         "label": "Phrase 3"
+      },
+      {
+        "label": "Phrase 4"
       }
     ],
     "parts": [
@@ -22,91 +25,21 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "portion": "Whole bow",
-            "group": 1,
-            "value": "whole",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "portion": "Upper half",
-            "group": 2,
-            "value": "half",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "portion": "Lower half",
-            "celloLeft": 3,
-            "group": 2,
-            "value": "half",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "portion": "Frog",
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "1"
-            ],
-            "string": 3,
-            "fret": 0,
-            "left": 0
-          },
-          {
-            "portion": "Lower half",
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "2"
-            ],
-            "string": 3,
-            "fret": 2,
-            "left": 1
-          },
-          {
-            "portion": "Middle",
-            "celloLeft": 3,
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "portion": "Tip",
-            "celloLeft": 4,
-            "group": 3,
-            "value": "quarter",
-            "tones": [
-              "4"
-            ],
-            "string": 3,
-            "fret": 5,
-            "left": 3
-          }
+          {"portion": "Whole bow", "group": 1, "value": "whole", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"portion": "Upper half", "group": 2, "value": "half", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"portion": "Upper half", "celloLeft": 3, "group": 2, "value": "half", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"portion": "Upper half", "celloLeft": 3, "group": 3, "value": "half", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"portion": "Middle", "group": 3, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"portion": "Middle", "group": 3, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"portion": "Frog", "group": 4, "value": "quarter", "tones": ["1"], "string": 3, "fret": 0, "left": 0},
+          {"portion": "Frog", "group": 4, "value": "quarter", "tones": ["2"], "string": 3, "fret": 2, "left": 1},
+          {"portion": "Lower half", "celloLeft": 3, "group": 4, "value": "quarter", "tones": ["3"], "string": 3, "fret": 4, "left": 2}
         ]
       }
     ],
     "fretTonic": "D4",
-    "reverseReason": "The marked bow portions follow a sequence from frog to tip."
+    "reverseReason": "The marked bow portions and reset require a whole down bow at the start."
   },
   "exercise": {
     "id": "E668",

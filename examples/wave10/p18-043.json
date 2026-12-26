@@ -16,54 +16,14 @@
         "name": "guitar",
         "clef": "G",
         "steps": [
-          {"group": 1, "value": "eighth", "tones": [ "5," ], "string": 4, "fret": 5, "left": 1},
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "6,"
-            ],
-            "string": 4,
-            "fret": 7,
-            "left": 3
-          },
-          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 5, "left": 1},
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "b3"
-            ],
-            "string": 3,
-            "fret": 8,
-            "left": 4
-          },
-          {"group": 1, "value": "eighth", "tones": [ "3" ], "string": 2, "fret": 5, "left": 1},
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "#4"
-            ],
-            "string": 2,
-            "fret": 7,
-            "left": 3
-          },
-          {"group": 1, "value": "eighth", "tones": [ "6" ], "string": 1, "fret": 5, "left": 1},
-          {
-            "link": "hammer",
-            "group": 1,
-            "value": "eighth",
-            "tones": [
-              "1'"
-            ],
-            "string": 1,
-            "fret": 8,
-            "left": 4
-          }
+          {"group": 1, "value": "eighth", "tones": ["5,"], "string": 4, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "eighth", "tones": ["6,"], "string": 4, "fret": 7, "left": 3},
+          {"group": 1, "value": "eighth", "tones": ["1"], "string": 3, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "eighth", "tones": ["b3"], "string": 3, "fret": 8, "left": 4},
+          {"group": 1, "value": "eighth", "tones": ["3"], "string": 2, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "eighth", "tones": ["#4"], "string": 2, "fret": 7, "left": 3},
+          {"group": 1, "value": "eighth", "tones": ["6"], "string": 1, "fret": 5, "left": 1},
+          {"link": "hammer", "group": 1, "value": "eighth", "tones": ["1'"], "string": 1, "fret": 8, "left": 4}
         ]
       }
     ],

@@ -16,42 +16,9 @@
         "name": "bowing",
         "clef": "G",
         "steps": [
-          {
-            "vibrato": 2,
-            "celloLeft": 3,
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "vibrato": 3,
-            "celloLeft": 3,
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
-          {
-            "vibrato": 4,
-            "celloLeft": 3,
-            "group": 1,
-            "value": "quarter",
-            "tones": [
-              "3"
-            ],
-            "string": 3,
-            "fret": 4,
-            "left": 2
-          },
+          {"vibrato": 2, "celloLeft": 3, "group": 1, "value": "quarter", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"vibrato": 3, "celloLeft": 3, "group": 1, "value": "quarter", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
+          {"vibrato": 4, "celloLeft": 3, "group": 1, "value": "quarter", "tones": ["3"], "string": 3, "fret": 4, "left": 2},
           {"group": 1, "value": "quarter", "rest": true}
         ]
       }

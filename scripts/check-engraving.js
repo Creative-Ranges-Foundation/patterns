@@ -92,7 +92,7 @@ try {
     const extraKeys = pattern.operation === 'score' ? keysFor(state).filter(key => key !== state.key) : []
     const keys = [null, ...['D', 'Bb', ...extraKeys].filter(key => extraKeys.includes(key)).filter((key, i, list) =>
       list.indexOf(key) === i).slice(0, 2)]
-    for (const key of keys) for (const reverse of [false, true]) {
+    for (const key of keys) for (const reverse of pattern.reverseReason ? [false] : [false, true]) {
       const label = [row.id, key ?? state.key, reverse ? 'reverse' : 'forward'].join(' ')
       const score = key ? build({ ...state, key, reverse }).score :
         generate({ ...row.document, exercise: { ...exercise, reverse } })
