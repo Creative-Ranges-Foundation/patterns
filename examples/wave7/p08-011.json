@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-011",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "offsets": [
+      0,
+      1,
+      2,
+      4
+    ],
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E368",
+    "title": "Pentatonic · Four-note cells",
+    "bpm": 66,
+    "meter": [
+      2,
+      4
+    ],
+    "tonic": "C4",
+    "scale": "major-pentatonic",
+    "duration": "eighth",
+    "texture": "broken"
+  }
+}

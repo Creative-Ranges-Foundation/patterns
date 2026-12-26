@@ -1,0 +1,218 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-022",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "13"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "11"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "9"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "10"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "12"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "14"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "16"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "14"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "12"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "10"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E379",
+    "title": "Pentatonic · Target notes",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

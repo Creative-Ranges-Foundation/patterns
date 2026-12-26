@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-014",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ],
+            "string": 1,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "b10"
+            ],
+            "string": 1,
+            "fret": 11,
+            "text": "Shift here"
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "11"
+            ],
+            "string": 1,
+            "fret": 13
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "b10"
+            ],
+            "string": 1,
+            "fret": 11
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "b7"
+            ],
+            "string": 2,
+            "fret": 11,
+            "text": "Shift here"
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ],
+            "string": 2,
+            "fret": 13
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "b7"
+            ],
+            "string": 2,
+            "fret": 11
+          }
+        ]
+      }
+    ],
+    "instrument": "guitar",
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E371",
+    "title": "Pentatonic · Position shifts",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

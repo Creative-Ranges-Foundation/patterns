@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-010",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "offsets": [
+      0,
+      1,
+      2
+    ],
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E367",
+    "title": "Pentatonic · Triplet sequences",
+    "bpm": 66,
+    "meter": [
+      5,
+      4
+    ],
+    "tonic": "C4",
+    "scale": "major-pentatonic",
+    "duration": "eighth-triplet",
+    "texture": "broken"
+  }
+}

@@ -265,20 +265,20 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P08-006 | Alternating skips |  | [example](examples/wave2/p08-006.json) |
 | P08-007 | Double skips |  | [example](examples/wave2/p08-007.json) |
 | P08-008 | Ascending pairs |  | [example](examples/wave2/p08-008.json) |
-| P08-009 | Descending pairs |  | proposed |
-| P08-010 | Triplet sequences |  | proposed |
-| P08-011 | Four-note cells |  | proposed |
-| P08-012 | String pairs |  | proposed |
-| P08-013 | Box sequences |  | proposed |
-| P08-014 | Position shifts |  | proposed |
-| P08-015 | Position connections |  | proposed |
-| P08-016 | Octave displacement |  | proposed |
-| P08-017 | Major minor interchange |  | proposed |
-| P08-018 | Double stops |  | proposed |
-| P08-019 | Fourths |  | proposed |
-| P08-020 | Pedal |  | proposed |
-| P08-021 | Call and response |  | proposed |
-| P08-022 | Target notes |  | proposed |
+| P08-009 | Descending pairs |  | [example](examples/wave7/p08-009.json) |
+| P08-010 | Triplet sequences |  | [example](examples/wave7/p08-010.json) |
+| P08-011 | Four-note cells |  | [example](examples/wave7/p08-011.json) |
+| P08-012 | String pairs |  | [example](examples/wave7/p08-012.json) |
+| P08-013 | Box sequences |  | [example](examples/wave7/p08-013.json) |
+| P08-014 | Position shifts |  | [example](examples/wave7/p08-014.json) |
+| P08-015 | Position connections |  | [example](examples/wave7/p08-015.json) |
+| P08-016 | Octave displacement |  | [example](examples/wave7/p08-016.json) |
+| P08-017 | Major minor interchange |  | [example](examples/wave7/p08-017.json) |
+| P08-018 | Double stops |  | [example](examples/wave7/p08-018.json) |
+| P08-019 | Fourths |  | [example](examples/wave7/p08-019.json) |
+| P08-020 | Pedal |  | [example](examples/wave7/p08-020.json) |
+| P08-021 | Call and response |  | [example](examples/wave7/p08-021.json) |
+| P08-022 | Target notes |  | [example](examples/wave7/p08-022.json) |
 
 ## 9 Blues
 
@@ -1373,4 +1373,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P06-020 · Triads · Triad pairs | [E363 · Triads · Triad pairs](examples/wave7/p06-020.json) | Intermediate | Awaiting teacher |
 | P06-021 · Triads · Upper structures | [E364 · Triads · Upper structures](examples/wave7/p06-021.json) | Intermediate | Awaiting teacher |
 | P06-022 · Triads · Pedal note | [E365 · Triads · Pedal note](examples/wave7/p06-022.json) | Intermediate | Awaiting teacher |
+| P08-009 · Pentatonic · Descending pairs | [E366 · Pentatonic · Descending pairs](examples/wave7/p08-009.json) | Intermediate | Awaiting teacher |
+| P08-010 · Pentatonic · Triplet sequences | [E367 · Pentatonic · Triplet sequences](examples/wave7/p08-010.json) | Intermediate | Awaiting teacher |
+| P08-011 · Pentatonic · Four-note cells | [E368 · Pentatonic · Four-note cells](examples/wave7/p08-011.json) | Intermediate | Awaiting teacher |
+| P08-012 · Pentatonic · String pairs | [E369 · Pentatonic · String pairs](examples/wave7/p08-012.json) | Intermediate | Awaiting teacher |
+| P08-013 · Pentatonic · Box sequences | [E370 · Pentatonic · Box sequences](examples/wave7/p08-013.json) | Intermediate | Awaiting teacher |
+| P08-014 · Pentatonic · Position shifts | [E371 · Pentatonic · Position shifts](examples/wave7/p08-014.json) | Intermediate | Awaiting teacher |
+| P08-015 · Pentatonic · Position connections | [E372 · Pentatonic · Position connections](examples/wave7/p08-015.json) | Intermediate | Awaiting teacher |
+| P08-016 · Pentatonic · Octave displacement | [E373 · Pentatonic · Octave displacement](examples/wave7/p08-016.json) | Intermediate | Awaiting teacher |
+| P08-017 · Pentatonic · Major minor interchange | [E374 · Pentatonic · Major minor interchange](examples/wave7/p08-017.json) | Intermediate | Awaiting teacher |
+| P08-018 · Pentatonic · Double stops | [E375 · Pentatonic · Double stops](examples/wave7/p08-018.json) | Intermediate | Awaiting teacher |
+| P08-019 · Pentatonic · Fourths | [E376 · Pentatonic · Fourths](examples/wave7/p08-019.json) | Intermediate | Awaiting teacher |
+| P08-020 · Pentatonic · Pedal | [E377 · Pentatonic · Pedal](examples/wave7/p08-020.json) | Intermediate | Awaiting teacher |
+| P08-021 · Pentatonic · Call and response | [E378 · Pentatonic · Call and response](examples/wave7/p08-021.json) | Intermediate | Awaiting teacher |
+| P08-022 · Pentatonic · Target notes | [E379 · Pentatonic · Target notes](examples/wave7/p08-022.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

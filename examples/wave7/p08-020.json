@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-020",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "1",
+      "2",
+      "1",
+      "3",
+      "1",
+      "5",
+      "1",
+      "6",
+      "1",
+      "8"
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E377",
+    "title": "Pentatonic · Pedal",
+    "bpm": 66,
+    "meter": [
+      5,
+      4
+    ],
+    "tonic": "C4",
+    "duration": "eighth",
+    "texture": "broken"
+  }
+}

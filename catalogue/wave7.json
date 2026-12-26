@@ -2779,5 +2779,657 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P08-009",
+    "slug": "p08-009",
+    "example": "wave7/p08-009",
+    "name": "Pentatonic · Descending pairs",
+    "aliases": [
+      "Descending pairs"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Begin each pentatonic pair on its higher note.",
+    "instruction": "Hear the lower note as the destination even as the pairs climb.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "D4",
+        "C4",
+        "E4",
+        "D4",
+        "G4",
+        "E4",
+        "A4",
+        "G4",
+        "C5",
+        "A4"
+      ],
+      "ticks": 6,
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-010",
+    "slug": "p08-010",
+    "example": "wave7/p08-010",
+    "name": "Pentatonic · Triplet sequences",
+    "aliases": [
+      "Triplet sequences"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Fit three pentatonic notes into one steady beat.",
+    "instruction": "Tap the beat as the three-note cell travels to the next scale degree.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "D4",
+        "E4",
+        "G4",
+        "E4",
+        "G4",
+        "A4",
+        "G4",
+        "A4",
+        "C5",
+        "A4",
+        "C5",
+        "D5"
+      ],
+      "ticks": 4,
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-011",
+    "slug": "p08-011",
+    "example": "wave7/p08-011",
+    "name": "Pentatonic · Four-note cells",
+    "aliases": [
+      "Four-note cells"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Keep the first three pentatonic tones stepwise and skip the fourth index.",
+    "instruction": "Say the four index numbers with each new cell.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "E4",
+        "A4",
+        "D4",
+        "E4",
+        "G4",
+        "C5",
+        "E4",
+        "G4",
+        "A4",
+        "D5",
+        "G4",
+        "A4",
+        "C5",
+        "E5",
+        "A4",
+        "C5",
+        "D5",
+        "G5"
+      ],
+      "ticks": 6,
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-012",
+    "slug": "p08-012",
+    "example": "wave7/p08-012",
+    "name": "Pentatonic · String pairs",
+    "aliases": [
+      "String pairs"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Cross one adjacent string pair at a time inside box 1.",
+    "instruction": "Repeat each bar and listen for the string crossing to stay even.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C3@6/8",
+              "6:Eb3@6/11",
+              "6:F3@5/8",
+              "6:G3@5/10"
+            ],
+            [
+              "6:F3@5/8",
+              "6:G3@5/10",
+              "6:Bb3@4/8",
+              "6:C4@4/10"
+            ],
+            [
+              "6:Bb3@4/8",
+              "6:C4@4/10",
+              "6:Eb4@3/8",
+              "6:F4@3/10"
+            ],
+            [
+              "6:Eb4@3/8",
+              "6:F4@3/10",
+              "6:G4@2/8",
+              "6:Bb4@2/11"
+            ],
+            [
+              "6:G4@2/8",
+              "6:Bb4@2/11",
+              "6:C5@1/8",
+              "6:Eb5@1/11"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-013",
+    "slug": "p08-013",
+    "example": "wave7/p08-013",
+    "name": "Pentatonic · Box sequences",
+    "aliases": [
+      "Box sequences"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Move overlapping triples through box 1.",
+    "instruction": "Keep picking in alternation through each string change.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "4:C3@6/8",
+              "4:Eb3@6/11",
+              "4:F3@5/8",
+              "4:Eb3@6/11",
+              "4:F3@5/8",
+              "4:G3@5/10",
+              "4:F3@5/8",
+              "4:G3@5/10",
+              "4:Bb3@4/8",
+              "4:G3@5/10",
+              "4:Bb3@4/8",
+              "4:C4@4/10"
+            ],
+            [
+              "4:Bb3@4/8",
+              "4:C4@4/10",
+              "4:Eb4@3/8",
+              "4:C4@4/10",
+              "4:Eb4@3/8",
+              "4:F4@3/10",
+              "4:Eb4@3/8",
+              "4:F4@3/10",
+              "4:G4@2/8",
+              "4:F4@3/10",
+              "4:G4@2/8",
+              "4:Bb4@2/11"
+            ],
+            [
+              "4:G4@2/8",
+              "4:Bb4@2/11",
+              "4:C5@1/8",
+              "4:Bb4@2/11",
+              "4:C5@1/8",
+              "4:Eb5@1/11",
+              "12:Eb5@1/11",
+              "12:C5@1/8"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-014",
+    "slug": "p08-014",
+    "example": "wave7/p08-014",
+    "name": "Pentatonic · Position shifts",
+    "aliases": [
+      "Position shifts"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Find the next box by shifting on a single string.",
+    "instruction": "Shift at the shared fret, then repeat the connection on the adjacent string.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C5@1/8",
+              "12:Eb5@1/11",
+              "12:F5@1/13",
+              "12:Eb5@1/11"
+            ],
+            [
+              "12:G4@2/8",
+              "12:Bb4@2/11",
+              "12:C5@2/13",
+              "12:Bb4@2/11"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-015",
+    "slug": "p08-015",
+    "example": "wave7/p08-015",
+    "name": "Pentatonic · Position connections",
+    "aliases": [
+      "Position connections"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Connect box 1 ascending to box 2 descending.",
+    "instruction": "Keep the neck shift on the top string, then descend with the new hand position.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C3@6/8",
+              "6:Eb3@6/11",
+              "6:F3@5/8",
+              "6:G3@5/10",
+              "6:Bb3@4/8",
+              "6:C4@4/10"
+            ],
+            [
+              "6:Eb4@3/8",
+              "6:F4@3/10",
+              "6:G4@2/8",
+              "6:Bb4@2/11",
+              "6:C5@1/8",
+              "6:Eb5@1/11"
+            ],
+            [
+              "6:F5@1/13",
+              "6:Eb5@1/11",
+              "6:C5@2/13",
+              "6:Bb4@2/11",
+              "6:G4@3/12",
+              "6:F4@3/10"
+            ],
+            [
+              "6:Eb4@4/13",
+              "6:C4@4/10",
+              "6:Bb3@5/13",
+              "6:G3@5/10",
+              "6:F3@6/13",
+              "6:Eb3@6/11"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-016",
+    "slug": "p08-016",
+    "example": "wave7/p08-016",
+    "name": "Pentatonic · Octave displacement",
+    "aliases": [
+      "Octave displacement"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Displace every second pentatonic tone by an octave.",
+    "instruction": "Play the narrow version first, then keep its pulse through the wide jumps.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D5",
+              "6:E4",
+              "6:G5",
+              "6:A4",
+              "6:C6",
+              "6:A4",
+              "6:G5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-017",
+    "slug": "p08-017",
+    "example": "wave7/p08-017",
+    "name": "Pentatonic · Major minor interchange",
+    "aliases": [
+      "Major minor interchange"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Compare parallel major and minor pentatonic colours.",
+    "instruction": "Hear the two phrases share the root and fifth.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:G4",
+              "6:A4",
+              "18:C5"
+            ],
+            [
+              "6:C4",
+              "6:Eb4",
+              "6:F4",
+              "6:G4",
+              "6:Bb4",
+              "18:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-018",
+    "slug": "p08-018",
+    "example": "wave7/p08-018",
+    "name": "Pentatonic · Double stops",
+    "aliases": [
+      "Double stops"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Sound and balance two notes together on the first two strings.",
+    "instruction": "Let the pick and finger, or two fingers, land together.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C5@1/8+G4@2/8",
+              "12:Eb5@1/11+G4@2/8",
+              "12:C5@1/8+Bb4@2/11",
+              "12:Eb5@1/11+Bb4@2/11"
+            ],
+            [
+              "12:C5@1/8+Bb4@2/11",
+              "12:Eb5@1/11+G4@2/8",
+              "12:C5@1/8+G4@2/8",
+              "12:C5@1/8+G4@2/8"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-019",
+    "slug": "p08-019",
+    "example": "wave7/p08-019",
+    "name": "Pentatonic · Fourths",
+    "aliases": [
+      "Fourths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Use fixed fourths above major-pentatonic starting notes.",
+    "instruction": "Hear the upper F as the fourth over C before continuing.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:F4",
+              "6:D4",
+              "6:G4",
+              "6:E4",
+              "6:A4",
+              "6:G4",
+              "6:C5"
+            ],
+            [
+              "6:A4",
+              "6:D5",
+              "36:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-020",
+    "slug": "p08-020",
+    "example": "wave7/p08-020",
+    "name": "Pentatonic · Pedal",
+    "aliases": [
+      "Pedal"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Keep a repeated tonic between changing pentatonic tones.",
+    "instruction": "Play the tonic softly so the upper line remains audible.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "C4",
+        "E4",
+        "C4",
+        "G4",
+        "C4",
+        "A4",
+        "C4",
+        "C5"
+      ],
+      "ticks": 6,
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-021",
+    "slug": "p08-021",
+    "example": "wave7/p08-021",
+    "name": "Pentatonic · Call and response",
+    "aliases": [
+      "Call and response"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Use a two-bar question and two-bar answer.",
+    "instruction": "Leave the rests open, then make the last tonic sound like a reply.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:G4",
+              "24:-"
+            ],
+            [
+              "6:A4",
+              "6:G4",
+              "18:E4",
+              "18:-"
+            ],
+            [
+              "6:G4",
+              "6:A4",
+              "6:C5",
+              "6:D5",
+              "24:-"
+            ],
+            [
+              "6:C5",
+              "6:A4",
+              "6:G4",
+              "24:C4",
+              "6:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P08-022",
+    "slug": "p08-022",
+    "example": "wave7/p08-022",
+    "name": "Pentatonic · Target notes",
+    "aliases": [
+      "Target notes"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a pentatonic scale ascending and descending.",
+    "objective": "Land on root, third and fifth on three successive downbeats.",
+    "instruction": "Identify the target pitch against each chord before starting the run.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:G4",
+              "6:A4",
+              "6:G4",
+              "6:E4",
+              "6:D4"
+            ],
+            [
+              "6:A4",
+              "6:C5",
+              "6:D5",
+              "6:F5",
+              "6:A5",
+              "6:F5",
+              "6:D5",
+              "6:C5"
+            ],
+            [
+              "6:D5",
+              "6:E5",
+              "6:G5",
+              "6:B5",
+              "6:D6",
+              "6:B5",
+              "6:G5",
+              "6:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G"
+      ]
+    }
   }
 ]

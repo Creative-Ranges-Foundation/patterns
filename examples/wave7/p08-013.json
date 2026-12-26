@@ -1,0 +1,328 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-013",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      },
+      {
+        "label": "Phrase 3"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "1,"
+            ],
+            "string": 6,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "b3,"
+            ],
+            "string": 6,
+            "fret": 11
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "4,"
+            ],
+            "string": 5,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "b3,"
+            ],
+            "string": 6,
+            "fret": 11
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "4,"
+            ],
+            "string": 5,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "5,"
+            ],
+            "string": 5,
+            "fret": 10
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "4,"
+            ],
+            "string": 5,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "5,"
+            ],
+            "string": 5,
+            "fret": 10
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "b7,"
+            ],
+            "string": 4,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "5,"
+            ],
+            "string": 5,
+            "fret": 10
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "b7,"
+            ],
+            "string": 4,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth-triplet",
+            "tones": [
+              "1"
+            ],
+            "string": 4,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "b7,"
+            ],
+            "string": 4,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "1"
+            ],
+            "string": 4,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "b3"
+            ],
+            "string": 3,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "1"
+            ],
+            "string": 4,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "b3"
+            ],
+            "string": 3,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "4"
+            ],
+            "string": 3,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "b3"
+            ],
+            "string": 3,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "4"
+            ],
+            "string": 3,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "4"
+            ],
+            "string": 3,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth-triplet",
+            "tones": [
+              "b7"
+            ],
+            "string": 2,
+            "fret": 11
+          },
+          {
+            "group": 3,
+            "value": "eighth-triplet",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 8
+          },
+          {
+            "group": 3,
+            "value": "eighth-triplet",
+            "tones": [
+              "b7"
+            ],
+            "string": 2,
+            "fret": 11
+          },
+          {
+            "group": 3,
+            "value": "eighth-triplet",
+            "tones": [
+              "8"
+            ],
+            "string": 1,
+            "fret": 8
+          },
+          {
+            "group": 3,
+            "value": "eighth-triplet",
+            "tones": [
+              "b7"
+            ],
+            "string": 2,
+            "fret": 11
+          },
+          {
+            "group": 3,
+            "value": "eighth-triplet",
+            "tones": [
+              "8"
+            ],
+            "string": 1,
+            "fret": 8
+          },
+          {
+            "group": 3,
+            "value": "eighth-triplet",
+            "tones": [
+              "b10"
+            ],
+            "string": 1,
+            "fret": 11
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "b10"
+            ],
+            "string": 1,
+            "fret": 11
+          },
+          {
+            "group": 3,
+            "value": "quarter",
+            "tones": [
+              "8"
+            ],
+            "string": 1,
+            "fret": 8
+          }
+        ]
+      }
+    ],
+    "instrument": "guitar",
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E370",
+    "title": "Pentatonic · Box sequences",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

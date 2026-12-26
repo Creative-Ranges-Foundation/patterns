@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-012",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      },
+      {
+        "label": "Phrase 3"
+      },
+      {
+        "label": "Phrase 4"
+      },
+      {
+        "label": "Phrase 5"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1,"
+            ],
+            "string": 6,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b3,"
+            ],
+            "string": 6,
+            "fret": 11
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "4,"
+            ],
+            "string": 5,
+            "fret": 8
+          },
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ],
+            "string": 5,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "4,"
+            ],
+            "string": 5,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ],
+            "string": 5,
+            "fret": 10
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "b7,"
+            ],
+            "string": 4,
+            "fret": 8
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ],
+            "string": 4,
+            "fret": 10
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b7,"
+            ],
+            "string": 4,
+            "fret": 8
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ],
+            "string": 4,
+            "fret": 10
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ],
+            "string": 3,
+            "fret": 8
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ],
+            "string": 3,
+            "fret": 10
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ],
+            "string": 3,
+            "fret": 8
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ],
+            "string": 3,
+            "fret": 10
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 8
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ],
+            "string": 2,
+            "fret": 11
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 8
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "b7"
+            ],
+            "string": 2,
+            "fret": 11
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "8"
+            ],
+            "string": 1,
+            "fret": 8
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "b10"
+            ],
+            "string": 1,
+            "fret": 11
+          }
+        ]
+      }
+    ],
+    "instrument": "guitar",
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E369",
+    "title": "Pentatonic · String pairs",
+    "bpm": 66,
+    "meter": [
+      2,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

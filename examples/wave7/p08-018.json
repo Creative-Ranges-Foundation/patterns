@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-018",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "8",
+              "5"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              8,
+              8
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "b10",
+              "5"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              11,
+              8
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "8",
+              "b7"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              8,
+              11
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "b10",
+              "b7"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              11,
+              11
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "8",
+              "b7"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              8,
+              11
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "b10",
+              "5"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              11,
+              8
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "8",
+              "5"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              8,
+              8
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "8",
+              "5"
+            ],
+            "string": [
+              1,
+              2
+            ],
+            "fret": [
+              8,
+              8
+            ]
+          }
+        ]
+      }
+    ],
+    "instrument": "guitar",
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E375",
+    "title": "Pentatonic · Double stops",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

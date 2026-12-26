@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P08-009",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "each-degree-once",
+    "offsets": [
+      1,
+      0
+    ],
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E366",
+    "title": "Pentatonic · Descending pairs",
+    "bpm": 66,
+    "meter": [
+      2,
+      8
+    ],
+    "tonic": "C4",
+    "scale": "major-pentatonic",
+    "duration": "eighth",
+    "texture": "broken"
+  }
+}
