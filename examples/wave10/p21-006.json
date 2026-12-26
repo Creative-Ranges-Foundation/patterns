@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P21-006",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "violin",
+    "groups": [
+      {
+        "label": "G major"
+      },
+      {
+        "label": "D major"
+      }
+    ],
+    "parts": [
+      {
+        "name": "bowing",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": [ "1," ], "string": 4, "fret": 0, "left": 0},
+          {
+            "celloLeft": 3,
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ],
+            "string": 4,
+            "fret": 4,
+            "left": 2
+          },
+          {"group": 1, "value": "quarter", "tones": [ "5," ], "string": 3, "fret": 0, "left": 0},
+          {
+            "celloLeft": 3,
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3,"
+            ],
+            "string": 4,
+            "fret": 4,
+            "left": 2
+          },
+          {"group": 2, "value": "quarter", "tones": [ "5," ], "string": 3, "fret": 0, "left": 0},
+          {
+            "celloLeft": 3,
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "7,"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          },
+          {"group": 2, "value": "quarter", "tones": [ "2" ], "string": 2, "fret": 0, "left": 0},
+          {
+            "celloLeft": 3,
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "7,"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          }
+        ]
+      }
+    ],
+    "fretTonic": "G4"
+  },
+  "exercise": {
+    "id": "E652",
+    "title": "Broken G and D triads with crossings",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "G4"
+  }
+}

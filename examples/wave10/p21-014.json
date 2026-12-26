@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P21-014",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "violin",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "bowing",
+        "clef": "G",
+        "steps": [
+          {
+            "slur": "start",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ],
+            "string": 3,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "slur": "stop",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ],
+            "string": 3,
+            "fret": 2,
+            "left": 1
+          },
+          {
+            "celloLeft": 3,
+            "slur": "start",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "celloLeft": 4,
+            "slur": "stop",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ],
+            "string": 3,
+            "fret": 5,
+            "left": 3
+          },
+          {
+            "slur": "start",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "slur": "stop",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ],
+            "string": 2,
+            "fret": 2,
+            "left": 1
+          },
+          {
+            "celloLeft": 3,
+            "slur": "start",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "7"
+            ],
+            "string": 2,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "celloLeft": 4,
+            "slur": "stop",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1'"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 3
+          }
+        ]
+      }
+    ],
+    "fretTonic": "D4"
+  },
+  "exercise": {
+    "id": "E660",
+    "title": "Two notes per bow",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "D4"
+  }
+}

@@ -2809,5 +2809,691 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P21-001",
+    "slug": "p21-001",
+    "example": "wave10/p21-001",
+    "name": "Open strings with separate bows",
+    "aliases": [
+      "P21-001"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Draw one straight bow on each open string.",
+    "instruction": "Start on low G and give each string a whole quarter note. Stop on the new string before changing direction.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:G3@4/0/0",
+              "12:D4@3/0/0",
+              "12:A4@2/0/0",
+              "12:E5@1/0/0"
+            ],
+            [
+              "12:E5@1/0/0",
+              "12:A4@2/0/0",
+              "12:D4@3/0/0",
+              "12:G3@4/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-002",
+    "slug": "p21-002",
+    "example": "wave10/p21-002",
+    "name": "Adjacent bow crossings",
+    "aliases": [
+      "P21-002"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Keep a small change of bow level between neighbouring strings.",
+    "instruction": "Use short strokes in the middle. Bring the bow close to the next string just before the direction changes.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:G3@4/0/0",
+              "12:D4@3/0/0",
+              "12:G3@4/0/0",
+              "12:D4@3/0/0"
+            ],
+            [
+              "12:A4@2/0/0",
+              "12:E5@1/0/0",
+              "12:A4@2/0/0",
+              "12:E5@1/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-003",
+    "slug": "p21-003",
+    "example": "wave10/p21-003",
+    "name": "Bow crossings over a silent string",
+    "aliases": [
+      "P21-003"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Cross G–A and D–E without brushing the middle string.",
+    "instruction": "Pause the first time after each note to find the new bow level. Then play the same crossings as steady quarters.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:G3@4/0/0",
+              "12:A4@2/0/0",
+              "12:G3@4/0/0",
+              "12:A4@2/0/0"
+            ],
+            [
+              "12:D4@3/0/0",
+              "12:E5@1/0/0",
+              "12:D4@3/0/0",
+              "12:E5@1/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-004",
+    "slug": "p21-004",
+    "example": "wave10/p21-004",
+    "name": "Bowing across three strings",
+    "aliases": [
+      "P21-004"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Keep the bow in the same contact lane through a three-string turn.",
+    "instruction": "Travel through the middle string in order. Aim each bow at the next string without changing the contact point near the bridge.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:G3@4/0/0",
+              "12:D4@3/0/0",
+              "12:A4@2/0/0",
+              "12:D4@3/0/0"
+            ],
+            [
+              "12:D4@3/0/0",
+              "12:A4@2/0/0",
+              "12:E5@1/0/0",
+              "12:A4@2/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-005",
+    "slug": "p21-005",
+    "example": "wave10/p21-005",
+    "name": "Bowing across four strings",
+    "aliases": [
+      "P21-005"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Change bow levels through all four strings while fingers are down.",
+    "instruction": "Prepare the finger on the new string while the previous note rings. Let the bow arm make each level change smoothly.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:A3@4/2/1",
+              "12:E4@3/2/1",
+              "12:B4@2/2/1",
+              "12:F#5@1/2/1"
+            ],
+            [
+              "12:F#5@1/2/1",
+              "12:B4@2/2/1",
+              "12:E4@3/2/1",
+              "12:A3@4/2/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-006",
+    "slug": "p21-006",
+    "example": "wave10/p21-006",
+    "name": "Broken G and D triads with crossings",
+    "aliases": [
+      "P21-006"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Use two adjacent strings for each broken triad.",
+    "instruction": "Keep the lower finger ready to return after the open upper string. Listen for a clear fifth as you cross.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:G3@4/0/0",
+              "12:B3@4/4/2",
+              "12:D4@3/0/0",
+              "12:B3@4/4/2"
+            ],
+            [
+              "12:D4@3/0/0",
+              "12:F#4@3/4/2",
+              "12:A4@2/0/0",
+              "12:F#4@3/4/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-007",
+    "slug": "p21-007",
+    "example": "wave10/p21-007",
+    "name": "Détaché on a D major phrase",
+    "aliases": [
+      "P21-007"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Use an even separate bow for every note.",
+    "instruction": "Use a fresh bow for each note. This phrase carries through the next bowing studies so you can hear what changes when the bow changes.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:D4@3/0/0",
+              "12:E4@3/2/1",
+              "12:F#4@3/4/2",
+              "12:A4@2/0/0"
+            ],
+            [
+              "12:B4@2/2/1",
+              "12:A4@2/0/0",
+              "12:E4@3/2/1",
+              "12:D4@3/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-008",
+    "slug": "p21-008",
+    "example": "wave10/p21-008",
+    "name": "Legato on a D major phrase",
+    "aliases": [
+      "P21-008"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Connect four quarter notes in one bow.",
+    "instruction": "Start the four-note bow at an easy speed. Keep enough bow for the crossing on the final note of the first bar.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:D4@3/0/0",
+              "12:E4@3/2/1",
+              "12:F#4@3/4/2",
+              "12:A4@2/0/0"
+            ],
+            [
+              "12:B4@2/2/1",
+              "12:A4@2/0/0",
+              "12:E4@3/2/1",
+              "12:D4@3/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-009",
+    "slug": "p21-009",
+    "example": "wave10/p21-009",
+    "name": "Martelé on a D major phrase",
+    "aliases": [
+      "P21-009"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Give each stroke a clean bite followed by a release.",
+    "instruction": "Set a little weight before each attack and release it as soon as the note speaks. Leave room to set the next bow.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:D4@3/0/0",
+              "12:E4@3/2/1",
+              "12:F#4@3/4/2",
+              "12:A4@2/0/0"
+            ],
+            [
+              "12:B4@2/2/1",
+              "12:A4@2/0/0",
+              "12:E4@3/2/1",
+              "12:D4@3/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-010",
+    "slug": "p21-010",
+    "example": "wave10/p21-010",
+    "name": "Spiccato on a D major phrase",
+    "aliases": [
+      "P21-010"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Use a small rebound for each short eighth.",
+    "instruction": "Find the spot just below the middle where the bow rebounds. Let the sound stay short through the string changes.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "6:D4@3/0/0",
+              "6:E4@3/2/1",
+              "6:F#4@3/4/2",
+              "6:A4@2/0/0",
+              "6:B4@2/2/1",
+              "6:A4@2/0/0",
+              "6:E4@3/2/1",
+              "6:D4@3/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-011",
+    "slug": "p21-011",
+    "example": "wave10/p21-011",
+    "name": "Sautillé on a D major phrase",
+    "aliases": [
+      "P21-011"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Let the bow spring in quick repeated sixteenths.",
+    "instruction": "Use tiny rapid strokes near the balance point. Keep the hand soft and change notes every four strokes.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "3:D4@3/0/0~sautille",
+              "3:D4@3/0/0~sautille",
+              "3:D4@3/0/0~sautille",
+              "3:D4@3/0/0~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:F#4@3/4/2~sautille",
+              "3:F#4@3/4/2~sautille",
+              "3:F#4@3/4/2~sautille",
+              "3:F#4@3/4/2~sautille",
+              "3:A4@2/0/0~sautille",
+              "3:A4@2/0/0~sautille",
+              "3:A4@2/0/0~sautille",
+              "3:A4@2/0/0~sautille"
+            ],
+            [
+              "3:B4@2/2/1~sautille",
+              "3:B4@2/2/1~sautille",
+              "3:B4@2/2/1~sautille",
+              "3:B4@2/2/1~sautille",
+              "3:A4@2/0/0~sautille",
+              "3:A4@2/0/0~sautille",
+              "3:A4@2/0/0~sautille",
+              "3:A4@2/0/0~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:E4@3/2/1~sautille",
+              "3:D4@3/0/0~sautille",
+              "3:D4@3/0/0~sautille",
+              "3:D4@3/0/0~sautille",
+              "3:D4@3/0/0~sautille"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-012",
+    "slug": "p21-012",
+    "example": "wave10/p21-012",
+    "name": "Portato on a D major phrase",
+    "aliases": [
+      "P21-012"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Make four gentle pulses within the same bow stroke.",
+    "instruction": "Keep the bow moving in one direction for each group of four. Ease the pressure between the notes for a small space in the sound.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "12:D4@3/0/0~portato",
+              "12:E4@3/2/1~portato",
+              "12:F#4@3/4/2~portato",
+              "12:A4@2/0/0~portato"
+            ],
+            [
+              "12:B4@2/2/1~portato",
+              "12:A4@2/0/0~portato",
+              "12:E4@3/2/1~portato",
+              "12:D4@3/0/0~portato"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-013",
+    "slug": "p21-013",
+    "example": "wave10/p21-013",
+    "name": "Hooked dotted-eighth bowing",
+    "aliases": [
+      "P21-013"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Play a long and short note in the same bow, then change direction.",
+    "instruction": "Leave a small space before the sixteenth while the bow stays in contact. Begin the next pair in the opposite direction.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "9:D4@3/0/0",
+              "3:E4@3/2/1",
+              "9:D4@3/0/0",
+              "3:F#4@3/4/2",
+              "9:A4@2/0/0",
+              "3:B4@2/2/1",
+              "9:A4@2/0/0",
+              "3:C#5@2/4/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-014",
+    "slug": "p21-014",
+    "example": "wave10/p21-014",
+    "name": "Two notes per bow",
+    "aliases": [
+      "P21-014"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Keep the bow speed even in slurred pairs.",
+    "instruction": "Change bow after each pair. Keep the G on the D string so you can prepare the open A before the change.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "6:D4@3/0/0",
+              "6:E4@3/2/1",
+              "6:F#4@3/4/2",
+              "6:G4@3/5/3",
+              "6:A4@2/0/0",
+              "6:B4@2/2/1",
+              "6:C#5@2/4/2",
+              "6:D5@2/5/3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-015",
+    "slug": "p21-015",
+    "example": "wave10/p21-015",
+    "name": "Three notes per bow",
+    "aliases": [
+      "P21-015"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Alternate directions through even three-note slurs.",
+    "instruction": "Keep enough bow for the third note. Make the open-A crossing within the up-bow feel as even as the first slur.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "6:D4@3/0/0",
+              "6:E4@3/2/1",
+              "6:F#4@3/4/2",
+              "6:G4@3/5/3",
+              "6:A4@2/0/0",
+              "6:B4@2/2/1"
+            ],
+            [
+              "6:C#5@2/4/2",
+              "6:D5@2/5/3",
+              "6:E5@1/0/0",
+              "6:D5@2/5/3",
+              "6:C#5@2/4/2",
+              "6:B4@2/2/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P21-016",
+    "slug": "p21-016",
+    "example": "wave10/p21-016",
+    "name": "Four notes per bow",
+    "aliases": [
+      "P21-016"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play relaxed first-position quarter notes",
+    "objective": "Connect a four-note group while keeping the hand frame steady.",
+    "instruction": "Use one bow for each group of four. Time the fourth finger on G and D so it releases as the new bow starts.",
+    "instruments": [
+      "violin",
+      "viola",
+      "cello"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "bowing",
+          "bars": [
+            [
+              "6:D4@3/0/0",
+              "6:E4@3/2/1",
+              "6:F#4@3/4/2",
+              "6:G4@3/5/3",
+              "6:A4@2/0/0",
+              "6:B4@2/2/1",
+              "6:C#5@2/4/2",
+              "6:D5@2/5/3"
+            ],
+            [
+              "6:D5@2/5/3",
+              "6:C#5@2/4/2",
+              "6:B4@2/2/1",
+              "6:A4@2/0/0",
+              "6:G4@3/5/3",
+              "6:F#4@3/4/2",
+              "6:E4@3/2/1",
+              "6:D4@3/0/0"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

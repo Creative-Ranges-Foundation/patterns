@@ -754,22 +754,22 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P21-001 | Open strings |  | proposed |
-| P21-002 | Adjacent crossings |  | proposed |
-| P21-003 | Non-adjacent crossings |  | proposed |
-| P21-004 | Three-string crossings |  | proposed |
-| P21-005 | Four-string crossings |  | proposed |
-| P21-006 | Broken chord crossings |  | proposed |
-| P21-007 | Détaché |  | proposed |
-| P21-008 | Legato |  | proposed |
-| P21-009 | Martelé |  | proposed |
-| P21-010 | Spiccato |  | proposed |
-| P21-011 | Sautillé |  | proposed |
-| P21-012 | Portato |  | proposed |
-| P21-013 | Hooked bowing |  | proposed |
-| P21-014 | Slurred pairs |  | proposed |
-| P21-015 | Slurred threes |  | proposed |
-| P21-016 | Slurred fours |  | proposed |
+| P21-001 | Open strings |  | [example](examples/wave10/p21-001.json) |
+| P21-002 | Adjacent crossings |  | [example](examples/wave10/p21-002.json) |
+| P21-003 | Non-adjacent crossings |  | [example](examples/wave10/p21-003.json) |
+| P21-004 | Three-string crossings |  | [example](examples/wave10/p21-004.json) |
+| P21-005 | Four-string crossings |  | [example](examples/wave10/p21-005.json) |
+| P21-006 | Broken chord crossings |  | [example](examples/wave10/p21-006.json) |
+| P21-007 | Détaché |  | [example](examples/wave10/p21-007.json) |
+| P21-008 | Legato |  | [example](examples/wave10/p21-008.json) |
+| P21-009 | Martelé |  | [example](examples/wave10/p21-009.json) |
+| P21-010 | Spiccato |  | [example](examples/wave10/p21-010.json) |
+| P21-011 | Sautillé |  | [example](examples/wave10/p21-011.json) |
+| P21-012 | Portato |  | [example](examples/wave10/p21-012.json) |
+| P21-013 | Hooked bowing |  | [example](examples/wave10/p21-013.json) |
+| P21-014 | Slurred pairs |  | [example](examples/wave10/p21-014.json) |
+| P21-015 | Slurred threes |  | [example](examples/wave10/p21-015.json) |
+| P21-016 | Slurred fours |  | [example](examples/wave10/p21-016.json) |
 | P21-017 | Slurred eights |  | proposed |
 | P21-018 | Two slurred two separate |  | proposed |
 | P21-019 | One separate three slurred |  | proposed |
@@ -1669,4 +1669,20 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-058 · C major through five CAGED shapes | [E644 · C major through five CAGED shapes](examples/wave10/p18-058.json) | Advanced | Awaiting teacher |
 | P18-059 · Bass index and middle alternation | [E645 · Bass index and middle alternation](examples/wave10/p18-059.json) | Beginner | Awaiting teacher |
 | P18-060 · Bass raking toward the lowest string | [E646 · Bass raking toward the lowest string](examples/wave10/p18-060.json) | Intermediate | Awaiting teacher |
+| P21-001 · Open strings with separate bows | [E647 · Open strings with separate bows](examples/wave10/p21-001.json) | Beginner | Awaiting teacher |
+| P21-002 · Adjacent bow crossings | [E648 · Adjacent bow crossings](examples/wave10/p21-002.json) | Beginner | Awaiting teacher |
+| P21-003 · Bow crossings over a silent string | [E649 · Bow crossings over a silent string](examples/wave10/p21-003.json) | Beginner | Awaiting teacher |
+| P21-004 · Bowing across three strings | [E650 · Bowing across three strings](examples/wave10/p21-004.json) | Beginner | Awaiting teacher |
+| P21-005 · Bowing across four strings | [E651 · Bowing across four strings](examples/wave10/p21-005.json) | Beginner | Awaiting teacher |
+| P21-006 · Broken G and D triads with crossings | [E652 · Broken G and D triads with crossings](examples/wave10/p21-006.json) | Intermediate | Awaiting teacher |
+| P21-007 · Détaché on a D major phrase | [E653 · Détaché on a D major phrase](examples/wave10/p21-007.json) | Intermediate | Awaiting teacher |
+| P21-008 · Legato on a D major phrase | [E654 · Legato on a D major phrase](examples/wave10/p21-008.json) | Intermediate | Awaiting teacher |
+| P21-009 · Martelé on a D major phrase | [E655 · Martelé on a D major phrase](examples/wave10/p21-009.json) | Intermediate | Awaiting teacher |
+| P21-010 · Spiccato on a D major phrase | [E656 · Spiccato on a D major phrase](examples/wave10/p21-010.json) | Intermediate | Awaiting teacher |
+| P21-011 · Sautillé on a D major phrase | [E657 · Sautillé on a D major phrase](examples/wave10/p21-011.json) | Intermediate | Awaiting teacher |
+| P21-012 · Portato on a D major phrase | [E658 · Portato on a D major phrase](examples/wave10/p21-012.json) | Intermediate | Awaiting teacher |
+| P21-013 · Hooked dotted-eighth bowing | [E659 · Hooked dotted-eighth bowing](examples/wave10/p21-013.json) | Intermediate | Awaiting teacher |
+| P21-014 · Two notes per bow | [E660 · Two notes per bow](examples/wave10/p21-014.json) | Intermediate | Awaiting teacher |
+| P21-015 · Three notes per bow | [E661 · Three notes per bow](examples/wave10/p21-015.json) | Intermediate | Awaiting teacher |
+| P21-016 · Four notes per bow | [E662 · Four notes per bow](examples/wave10/p21-016.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

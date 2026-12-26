@@ -1,0 +1,126 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P21-009",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "violin",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "bowing",
+        "clef": "G",
+        "steps": [
+          {
+            "articulation": "strong-accent",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1"
+            ],
+            "string": 3,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "articulation": "strong-accent",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ],
+            "string": 3,
+            "fret": 2,
+            "left": 1
+          },
+          {
+            "celloLeft": 3,
+            "articulation": "strong-accent",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3"
+            ],
+            "string": 3,
+            "fret": 4,
+            "left": 2
+          },
+          {
+            "articulation": "strong-accent",
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "articulation": "strong-accent",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "6"
+            ],
+            "string": 2,
+            "fret": 2,
+            "left": 1
+          },
+          {
+            "articulation": "strong-accent",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 0,
+            "left": 0
+          },
+          {
+            "articulation": "strong-accent",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "2"
+            ],
+            "string": 3,
+            "fret": 2,
+            "left": 1
+          },
+          {
+            "articulation": "strong-accent",
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "1"
+            ],
+            "string": 3,
+            "fret": 0,
+            "left": 0
+          }
+        ]
+      }
+    ],
+    "fretTonic": "D4"
+  },
+  "exercise": {
+    "id": "E655",
+    "title": "Martelé on a D major phrase",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "D4"
+  }
+}
