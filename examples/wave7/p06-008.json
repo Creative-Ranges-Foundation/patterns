@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-008",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Study"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "2",
+              "#4",
+              "6"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3",
+              "#5",
+              "7"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "#4",
+              "#6",
+              "#8"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "#5",
+              "#7",
+              "#9"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E352",
+    "title": "Triads · Parallel major",
+    "bpm": 66,
+    "meter": [
+      5,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-019",
+    "input": "scale",
+    "operation": "stack",
+    "starts": "each-degree-once",
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "overflow": "continue-up",
+    "voicing": "open"
+  },
+  "exercise": {
+    "id": "E362",
+    "title": "Triads · Spread",
+    "bpm": 66,
+    "meter": [
+      7,
+      4
+    ],
+    "tonic": "C4",
+    "scale": "major",
+    "duration": "quarter",
+    "texture": "block"
+  }
+}

@@ -199,29 +199,29 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P06-003 | Alternating directions |  | [example](examples/wave1/p06-003.json) |
 | P06-004 | Diatonic first inversions |  | [example](examples/wave1/p06-004.json) |
 | P06-005 | Diatonic second inversions |  | [example](examples/wave1/p06-005.json) |
-| P06-006 | Inversion cycle |  | proposed |
-| P06-007 | Closest inversion |  | proposed |
-| P06-008 | Parallel major |  | proposed |
-| P06-009 | Parallel minor |  | proposed |
-| P06-010 | Chromatic ascent |  | proposed |
-| P06-011 | Chromatic descent |  | proposed |
-| P06-012 | Circle of fourths |  | proposed |
-| P06-013 | Circle of fifths |  | proposed |
-| P06-014 | Relative pairs |  | proposed |
-| P06-015 | Parallel pairs |  | proposed |
-| P06-016 | Alternating qualities |  | proposed |
+| P06-006 | Inversion cycle |  | [example](examples/wave7/p06-006.json) |
+| P06-007 | Closest inversion |  | [example](examples/wave7/p06-007.json) |
+| P06-008 | Parallel major |  | [example](examples/wave7/p06-008.json) |
+| P06-009 | Parallel minor |  | [example](examples/wave7/p06-009.json) |
+| P06-010 | Chromatic ascent |  | [example](examples/wave7/p06-010.json) |
+| P06-011 | Chromatic descent |  | [example](examples/wave7/p06-011.json) |
+| P06-012 | Circle of fourths |  | [example](examples/wave7/p06-012.json) |
+| P06-013 | Circle of fifths |  | [example](examples/wave7/p06-013.json) |
+| P06-014 | Relative pairs |  | [example](examples/wave7/p06-014.json) |
+| P06-015 | Parallel pairs |  | [example](examples/wave7/p06-015.json) |
+| P06-016 | Alternating qualities |  | [example](examples/wave7/p06-016.json) |
 | P06-017 | Open |  | [example](examples/wave1/p06-017.json) |
-| P06-018 | Closed |  | proposed |
-| P06-019 | Spread |  | proposed |
-| P06-020 | Triad pairs |  | proposed |
-| P06-021 | Upper structures |  | proposed |
-| P06-022 | Pedal note |  | proposed |
-| P06-023 | Permutation A | `135` | proposed |
+| P06-018 | Closed |  | [example](examples/wave7/p06-018.json) |
+| P06-019 | Spread |  | [example](examples/wave7/p06-019.json) |
+| P06-020 | Triad pairs |  | [example](examples/wave7/p06-020.json) |
+| P06-021 | Upper structures |  | [example](examples/wave7/p06-021.json) |
+| P06-022 | Pedal note |  | [example](examples/wave7/p06-022.json) |
+| P06-023 | Permutation A | `135` | alias of P06-001 |
 | P06-024 | Permutation B | `153` | [example](examples/wave1/p06-024.json) |
 | P06-025 | Permutation C | `315` | [example](examples/wave1/p06-025.json) |
 | P06-026 | Permutation D | `351` | [example](examples/wave1/p06-026.json) |
 | P06-027 | Permutation E | `513` | [example](examples/wave1/p06-027.json) |
-| P06-028 | Permutation F | `531` | proposed |
+| P06-028 | Permutation F | `531` | alias of P06-002 |
 
 ## 7 Extended harmony
 
@@ -1357,4 +1357,20 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P05-017 · Five-finger study · Inside out | [E347 · Five-finger study · Inside out](examples/wave7/p05-017.json) | Beginner | Awaiting teacher |
 | P05-018 · Five-finger study · Pyramid | [E348 · Five-finger study · Pyramid](examples/wave7/p05-018.json) | Beginner | Awaiting teacher |
 | P05-020 · Five-finger study · Minor five-note | [E349 · Five-finger study · Minor five-note](examples/wave7/p05-020.json) | Beginner | Awaiting teacher |
+| P06-006 · Triads · Inversion cycle | [E350 · Triads · Inversion cycle](examples/wave7/p06-006.json) | Intermediate | Awaiting teacher |
+| P06-007 · Triads · Closest inversion | [E351 · Triads · Closest inversion](examples/wave7/p06-007.json) | Intermediate | Awaiting teacher |
+| P06-008 · Triads · Parallel major | [E352 · Triads · Parallel major](examples/wave7/p06-008.json) | Intermediate | Awaiting teacher |
+| P06-009 · Triads · Parallel minor | [E353 · Triads · Parallel minor](examples/wave7/p06-009.json) | Intermediate | Awaiting teacher |
+| P06-010 · Triads · Chromatic ascent | [E354 · Triads · Chromatic ascent](examples/wave7/p06-010.json) | Intermediate | Awaiting teacher |
+| P06-011 · Triads · Chromatic descent | [E355 · Triads · Chromatic descent](examples/wave7/p06-011.json) | Intermediate | Awaiting teacher |
+| P06-012 · Triads · Circle of fourths | [E356 · Triads · Circle of fourths](examples/wave7/p06-012.json) | Intermediate | Awaiting teacher |
+| P06-013 · Triads · Circle of fifths | [E357 · Triads · Circle of fifths](examples/wave7/p06-013.json) | Intermediate | Awaiting teacher |
+| P06-014 · Triads · Relative pairs | [E358 · Triads · Relative pairs](examples/wave7/p06-014.json) | Intermediate | Awaiting teacher |
+| P06-015 · Triads · Parallel pairs | [E359 · Triads · Parallel pairs](examples/wave7/p06-015.json) | Intermediate | Awaiting teacher |
+| P06-016 · Triads · Alternating qualities | [E360 · Triads · Alternating qualities](examples/wave7/p06-016.json) | Intermediate | Awaiting teacher |
+| P06-018 · Triads · Closed | [E361 · Triads · Closed](examples/wave7/p06-018.json) | Intermediate | Awaiting teacher |
+| P06-019 · Triads · Spread | [E362 · Triads · Spread](examples/wave7/p06-019.json) | Intermediate | Awaiting teacher |
+| P06-020 · Triads · Triad pairs | [E363 · Triads · Triad pairs](examples/wave7/p06-020.json) | Intermediate | Awaiting teacher |
+| P06-021 · Triads · Upper structures | [E364 · Triads · Upper structures](examples/wave7/p06-021.json) | Intermediate | Awaiting teacher |
+| P06-022 · Triads · Pedal note | [E365 · Triads · Pedal note](examples/wave7/p06-022.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

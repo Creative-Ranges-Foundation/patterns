@@ -2078,5 +2078,706 @@
       "ticks": 12,
       "chords": []
     }
+  },
+  {
+    "id": "P06-006",
+    "slug": "p06-006",
+    "example": "wave7/p06-006",
+    "name": "Triads · Inversion cycle",
+    "aliases": [
+      "Inversion cycle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Keep one triad shape moving through inversions in both directions.",
+    "instruction": "Identify the bottom voice at each change.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:E4+G4+C5",
+              "12:G4+C5+E5",
+              "12:C5+E5+G5"
+            ],
+            [
+              "12:G4+C5+E5",
+              "12:E4+G4+C5",
+              "12:C4+E4+G4",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P06-007",
+    "slug": "p06-007",
+    "example": "wave7/p06-007",
+    "name": "Triads · Closest inversion",
+    "aliases": [
+      "Closest inversion"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Connect I–IV–V–I using small voice movements.",
+    "instruction": "Hold the common note mentally while the other voices change.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:C4+F4+A4",
+              "12:B3+D4+G4",
+              "12:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P06-008",
+    "slug": "p06-008",
+    "example": "wave7/p06-008",
+    "name": "Triads · Parallel major",
+    "aliases": [
+      "Parallel major"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Move a major triad shape in whole tones.",
+    "instruction": "Keep the major third against each new root.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:D4+F#4+A4",
+              "12:E4+G#4+B4",
+              "12:F#4+A#4+C#5",
+              "12:G#4+B#4+D#5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P06-009",
+    "slug": "p06-009",
+    "example": "wave7/p06-009",
+    "name": "Triads · Parallel minor",
+    "aliases": [
+      "Parallel minor"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Keep the minor quality through whole-step shifts.",
+    "instruction": "Listen for the lower third at every new position.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+Eb4+G4",
+              "12:D4+F4+A4",
+              "12:E4+G4+B4",
+              "12:F#4+A4+C#5",
+              "12:G#4+B4+D#5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P06-010",
+    "slug": "p06-010",
+    "example": "wave7/p06-010",
+    "name": "Triads · Chromatic ascent",
+    "aliases": [
+      "Chromatic ascent"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Carry a major triad up through the span of a fifth.",
+    "instruction": "Shift all three notes together by a semitone each beat.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:Db4+F4+Ab4",
+              "12:D4+F#4+A4",
+              "12:Eb4+G4+Bb4"
+            ],
+            [
+              "12:E4+G#4+B4",
+              "12:F4+A4+C5",
+              "12:F#4+A#4+C#5",
+              "12:G4+B4+D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Db",
+        "D",
+        "Eb",
+        "E",
+        "F",
+        "F#",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P06-011",
+    "slug": "p06-011",
+    "example": "wave7/p06-011",
+    "name": "Triads · Chromatic descent",
+    "aliases": [
+      "Chromatic descent"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Carry a major triad down through the span of a fifth.",
+    "instruction": "Shift all three notes together by a semitone each beat.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:G4+B4+D5",
+              "12:F#4+A#4+C#5",
+              "12:F4+A4+C5",
+              "12:E4+G#4+B4"
+            ],
+            [
+              "12:Eb4+G4+Bb4",
+              "12:D4+F#4+A4",
+              "12:Db4+F4+Ab4",
+              "12:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "G",
+        "F#",
+        "F",
+        "E",
+        "Eb",
+        "D",
+        "Db",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P06-012",
+    "slug": "p06-012",
+    "example": "wave7/p06-012",
+    "name": "Triads · Circle of fourths",
+    "aliases": [
+      "Circle of fourths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Visit twelve major triads by fourths.",
+    "instruction": "Name each new root before the attack and keep the voicings in close register.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:F4+A4+C5",
+              "12:Bb4+D5+F5",
+              "12:Eb4+G4+Bb4"
+            ],
+            [
+              "12:Ab4+C5+Eb5",
+              "12:Db4+F4+Ab4",
+              "12:Gb4+Bb4+Db5",
+              "12:B4+D#5+F#5"
+            ],
+            [
+              "12:E4+G#4+B4",
+              "12:A4+C#5+E5",
+              "12:D4+F#4+A4",
+              "12:G4+B4+D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "Bb",
+        "Eb",
+        "Ab",
+        "Db",
+        "Gb",
+        "B",
+        "E",
+        "A",
+        "D",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P06-013",
+    "slug": "p06-013",
+    "example": "wave7/p06-013",
+    "name": "Triads · Circle of fifths",
+    "aliases": [
+      "Circle of fifths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Visit twelve major triads by fifths.",
+    "instruction": "Name each new root before the attack and keep the voicings in close register.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:G4+B4+D5",
+              "12:D4+F#4+A4",
+              "12:A4+C#5+E5"
+            ],
+            [
+              "12:E4+G#4+B4",
+              "12:B4+D#5+F#5",
+              "12:F#4+A#4+C#5",
+              "12:C#4+E#4+G#4"
+            ],
+            [
+              "12:Ab4+C5+Eb5",
+              "12:Eb4+G4+Bb4",
+              "12:Bb4+D5+F5",
+              "12:F4+A4+C5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "G",
+        "D",
+        "A",
+        "E",
+        "B",
+        "F#",
+        "C#",
+        "Ab",
+        "Eb",
+        "Bb",
+        "F"
+      ]
+    }
+  },
+  {
+    "id": "P06-014",
+    "slug": "p06-014",
+    "example": "wave7/p06-014",
+    "name": "Triads · Relative pairs",
+    "aliases": [
+      "Relative pairs"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Find the relative minor of each major triad.",
+    "instruction": "Name the shared tones before moving to the relative chord.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:A4+C5+E5"
+            ],
+            [
+              "12:F4+A4+C5",
+              "12:D4+F4+A4"
+            ],
+            [
+              "12:G4+B4+D5",
+              "12:E4+G4+B4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "Dm",
+        "G",
+        "Em"
+      ]
+    }
+  },
+  {
+    "id": "P06-015",
+    "slug": "p06-015",
+    "example": "wave7/p06-015",
+    "name": "Triads · Parallel pairs",
+    "aliases": [
+      "Parallel pairs"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Hear major become minor on a fixed root.",
+    "instruction": "Keep the outer voices steady and listen to the third fall a semitone.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:C4+Eb4+G4"
+            ],
+            [
+              "12:F4+A4+C5",
+              "12:F4+Ab4+C5"
+            ],
+            [
+              "12:G4+B4+D5",
+              "12:G4+Bb4+D5"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Cm",
+        "F",
+        "Fm",
+        "G",
+        "Gm"
+      ]
+    }
+  },
+  {
+    "id": "P06-016",
+    "slug": "p06-016",
+    "example": "wave7/p06-016",
+    "name": "Triads · Alternating qualities",
+    "aliases": [
+      "Alternating qualities"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Distinguish major, minor, diminished and augmented qualities.",
+    "instruction": "Sing the note that changes before replaying each pair.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:C4+Eb4+G4",
+              "12:C4+Eb4+Gb4",
+              "12:C4+E4+G#4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Cm",
+        "Cdim",
+        "Caug"
+      ]
+    }
+  },
+  {
+    "id": "P06-018",
+    "slug": "p06-018",
+    "example": "wave7/p06-018",
+    "name": "Triads · Closed",
+    "aliases": [
+      "Closed"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Keep each diatonic triad as a single compact attack.",
+    "instruction": "Listen for the diminished fifth in the last triad.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4+E4+G4",
+        "D4+F4+A4",
+        "E4+G4+B4",
+        "F4+A4+C5",
+        "G4+B4+D5",
+        "A4+C5+E5",
+        "B4+D5+F5"
+      ],
+      "ticks": 12,
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ]
+    }
+  },
+  {
+    "id": "P06-019",
+    "slug": "p06-019",
+    "example": "wave7/p06-019",
+    "name": "Triads · Spread",
+    "aliases": [
+      "Spread"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Balance wide diatonic voicings as simultaneous chords.",
+    "instruction": "Use two hands and make the lifted third audible.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4+G4+E5",
+        "D4+A4+F5",
+        "E4+B4+G5",
+        "F4+C5+A5",
+        "G4+D5+B5",
+        "A4+E5+C6",
+        "B4+F5+D6"
+      ],
+      "ticks": 12,
+      "chords": [
+        "C",
+        "Dm",
+        "Em",
+        "F",
+        "G",
+        "Am",
+        "Bdim"
+      ]
+    }
+  },
+  {
+    "id": "P06-020",
+    "slug": "p06-020",
+    "example": "wave7/p06-020",
+    "name": "Triads · Triad pairs",
+    "aliases": [
+      "Triad pairs"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Trade C and D triads while changing inversions.",
+    "instruction": "Keep hearing two chord identities as their bottom notes move.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:F#4+A4+D5",
+              "12:G4+C5+E5",
+              "12:D4+F#4+A4"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "D",
+        "C",
+        "D"
+      ]
+    }
+  },
+  {
+    "id": "P06-021",
+    "slug": "p06-021",
+    "example": "wave7/p06-021",
+    "name": "Triads · Upper structures",
+    "aliases": [
+      "Upper structures"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Hear a D triad as extensions above C7.",
+    "instruction": "Hold C and B flat below, then identify the ninth, raised eleventh and thirteenth in the upper part.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:D4+F#4+A4",
+              "12:D4+F#4+A4",
+              "12:D4+F#4+A4",
+              "12:D4+F#4+A4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "48:C3+Bb3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C7"
+      ]
+    }
+  },
+  {
+    "id": "P06-022",
+    "slug": "p06-022",
+    "example": "wave7/p06-022",
+    "name": "Triads · Pedal note",
+    "aliases": [
+      "Pedal note"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play root-position major and minor triads.",
+    "objective": "Hear the same low tonic support changing triads.",
+    "instruction": "Sustain the pedal evenly while the upper hand changes chord.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "upper",
+          "bars": [
+            [
+              "12:C4+E4+G4",
+              "12:F4+A4+C5",
+              "12:G4+B4+D5",
+              "12:C4+E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "lower",
+          "bars": [
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

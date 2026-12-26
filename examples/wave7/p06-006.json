@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-006",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "3",
+              "5",
+              "8"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "5",
+              "8",
+              "10"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "quarter",
+            "tones": [
+              "8",
+              "10",
+              "12"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "5",
+              "8",
+              "10"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "3",
+              "5",
+              "8"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "tones": [
+              "1",
+              "3",
+              "5"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E350",
+    "title": "Triads · Inversion cycle",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

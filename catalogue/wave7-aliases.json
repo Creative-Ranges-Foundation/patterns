@@ -16,5 +16,17 @@
     "name": "Major five-note",
     "target": "P05-003",
     "reason": "The major walk already climbs the five notes and returns with the same five-finger objective."
+  },
+  {
+    "id": "P06-023",
+    "name": "Permutation A",
+    "target": "P06-001",
+    "reason": "The existing diatonic ascent already practises 1–3–5 on each scale degree."
+  },
+  {
+    "id": "P06-028",
+    "name": "Permutation F",
+    "target": "P06-002",
+    "reason": "The existing descending diatonic triads already practise 5–3–1 on each scale degree."
   }
 ]

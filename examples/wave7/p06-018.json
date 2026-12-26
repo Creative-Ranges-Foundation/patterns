@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P06-018",
+    "input": "scale",
+    "operation": "stack",
+    "starts": "each-degree-once",
+    "offsets": [
+      0,
+      2,
+      4
+    ],
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E361",
+    "title": "Triads · Closed",
+    "bpm": 66,
+    "meter": [
+      7,
+      4
+    ],
+    "tonic": "C4",
+    "scale": "major",
+    "duration": "quarter",
+    "texture": "block"
+  }
+}
