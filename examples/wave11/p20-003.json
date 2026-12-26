@@ -26,22 +26,19 @@
           {"group": 1, "value": "eighth", "lyric": {"text": "no"}, "tones": ["3"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "no"}, "tones": ["5"]},
           {"group": 1, "value": "eighth", "lyric": {"text": "no"}, "tones": ["3"]},
-          {"group": 1, "value": "dotted-quarter", "lyric": {"text": "no"}, "breath": true, "tones": ["1"]},
-          {"group": 1, "value": "dotted-quarter", "rest": true},
+          {"group": 1, "value": "quarter", "lyric": {"text": "no"}, "breath": true, "tones": ["1"]},
           {"group": 1, "value": "quarter", "rest": true},
           {"group": 2, "value": "eighth", "lyric": {"text": "no"}, "tones": ["b2"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "no"}, "tones": ["4"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "no"}, "tones": ["b6"]},
           {"group": 2, "value": "eighth", "lyric": {"text": "no"}, "tones": ["4"]},
-          {"group": 2, "value": "dotted-quarter", "lyric": {"text": "no"}, "breath": true, "tones": ["b2"]},
-          {"group": 2, "value": "dotted-quarter", "rest": true},
+          {"group": 2, "value": "quarter", "lyric": {"text": "no"}, "breath": true, "tones": ["b2"]},
           {"group": 2, "value": "quarter", "rest": true},
           {"group": 3, "value": "eighth", "lyric": {"text": "no"}, "tones": ["2"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "no"}, "tones": ["#4"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "no"}, "tones": ["6"]},
           {"group": 3, "value": "eighth", "lyric": {"text": "no"}, "tones": ["#4"]},
-          {"group": 3, "value": "dotted-quarter", "lyric": {"text": "no"}, "tones": ["2"]},
-          {"group": 3, "value": "dotted-quarter", "rest": true},
+          {"group": 3, "value": "quarter", "lyric": {"text": "no"}, "tones": ["2"]},
           {"group": 3, "value": "quarter", "rest": true}
         ]
       }
@@ -52,8 +49,8 @@
     "title": "Vocal triad on no",
     "bpm": 60,
     "meter": [
-      12,
-      8
+      4,
+      4
     ],
     "tonic": "C4"
   }
