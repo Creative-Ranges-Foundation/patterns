@@ -508,21 +508,21 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P15-023 | Split arpeggios |  | [example](examples/wave9/p15-023.json) |
 | P15-024 | Hand over hand |  | [example](examples/wave9/p15-024.json) |
 | P15-025 | Melody and chord |  | [example](examples/wave9/p15-025.json) |
-| P15-026 | Melody and broken chord |  | proposed |
-| P15-027 | Melody and independent bass |  | proposed |
-| P15-028 | Chordal melody |  | proposed |
-| P15-029 | Four-way close |  | proposed |
-| P15-030 | Gospel |  | proposed |
+| P15-026 | Melody and broken chord |  | [example](examples/wave9/p15-026.json) |
+| P15-027 | Melody and independent bass |  | [example](examples/wave9/p15-027.json) |
+| P15-028 | Chordal melody |  | [example](examples/wave9/p15-028.json) |
+| P15-029 | Four-way close |  | [example](examples/wave9/p15-029.json) |
+| P15-030 | Gospel |  | [example](examples/wave9/p15-030.json) |
 | P15-031 | Pop ballad |  | [example](examples/wave4/p15-031.json) |
-| P15-032 | Pop eighths |  | proposed |
-| P15-033 | Rock |  | proposed |
+| P15-032 | Pop eighths |  | [example](examples/wave9/p15-032.json) |
+| P15-033 | Rock |  | [example](examples/wave9/p15-033.json) |
 | P15-034 | Jazz shells |  | [example](examples/wave4/p15-034.json) |
-| P15-035 | Rootless jazz |  | proposed |
-| P15-036 | Bossa nova |  | proposed |
-| P15-037 | Montuno |  | proposed |
+| P15-035 | Rootless jazz |  | [example](examples/wave9/p15-035.json) |
+| P15-036 | Bossa nova |  | [example](examples/wave9/p15-036.json) |
+| P15-037 | Montuno |  | [example](examples/wave9/p15-037.json) |
 | P15-038 | Reggae offbeats |  | [example](examples/wave4/p15-038.json) |
-| P15-039 | Syncopated stabs |  | proposed |
-| P15-040 | Pad and melody |  | proposed |
+| P15-039 | Syncopated stabs |  | [example](examples/wave9/p15-039.json) |
+| P15-040 | Pad and melody |  | [example](examples/wave9/p15-040.json) |
 
 ## 16 Guitar and ukulele strumming
 
@@ -1554,4 +1554,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P15-023 · Arpeggio divided between hands | [E534 · Arpeggio divided between hands](examples/wave9/p15-023.json) | Intermediate | Awaiting teacher |
 | P15-024 · Hand over hand through three octaves | [E535 · Hand over hand through three octaves](examples/wave9/p15-024.json) | Advanced | Awaiting teacher |
 | P15-025 · Eight-beat tune with held chords | [E536 · Eight-beat tune with held chords](examples/wave9/p15-025.json) | Beginner | Awaiting teacher |
+| P15-026 · Eight-beat tune over broken chords | [E537 · Eight-beat tune over broken chords](examples/wave9/p15-026.json) | Intermediate | Awaiting teacher |
+| P15-027 · Eight-beat tune with independent bass | [E538 · Eight-beat tune with independent bass](examples/wave9/p15-027.json) | Intermediate | Awaiting teacher |
+| P15-028 · Eight-beat chordal melody | [E539 · Eight-beat chordal melody](examples/wave9/p15-028.json) | Intermediate | Awaiting teacher |
+| P15-029 · Four-way close keyboard voicings | [E540 · Four-way close keyboard voicings](examples/wave9/p15-029.json) | Advanced | Awaiting teacher |
+| P15-030 · Gospel keyboard passing chords | [E541 · Gospel keyboard passing chords](examples/wave9/p15-030.json) | Advanced | Awaiting teacher |
+| P15-032 · Pop piano eighths | [E542 · Pop piano eighths](examples/wave9/p15-032.json) | Intermediate | Awaiting teacher |
+| P15-033 · Rock piano with driving fifths | [E543 · Rock piano with driving fifths](examples/wave9/p15-033.json) | Intermediate | Awaiting teacher |
+| P15-035 · Rootless A and B jazz voicings | [E544 · Rootless A and B jazz voicings](examples/wave9/p15-035.json) | Advanced | Awaiting teacher |
+| P15-036 · Bossa nova keyboard comping | [E545 · Bossa nova keyboard comping](examples/wave9/p15-036.json) | Advanced | Awaiting teacher |
+| P15-037 · Two-bar montuno in 2–3 son clave | [E546 · Two-bar montuno in 2–3 son clave](examples/wave9/p15-037.json) | Advanced | Awaiting teacher |
+| P15-039 · Syncopated keyboard stabs | [E547 · Syncopated keyboard stabs](examples/wave9/p15-039.json) | Intermediate | Awaiting teacher |
+| P15-040 · Soft chord pad under a melody | [E548 · Soft chord pad under a melody](examples/wave9/p15-040.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

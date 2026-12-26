@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-039",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "4",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 4",
+        "chord": {
+          "root": "5",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["3", "5", "8"], "technique": "staccato"},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["3", "5", "8"], "technique": "staccato"},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["3", "6", "8"], "technique": "staccato"},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["3", "6", "8"], "technique": "staccato"},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["4", "6", "8"], "technique": "staccato"},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["4", "6", "8"], "technique": "staccato"},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 4, "value": "eighth", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["2", "5", "7"], "technique": "staccato"},
+          {"group": 4, "value": "quarter", "rest": true},
+          {"group": 4, "value": "eighth", "rest": true},
+          {"group": 4, "value": "eighth", "tones": ["2", "5", "7"], "technique": "staccato"},
+          {"group": 4, "value": "quarter", "rest": true}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1,"]},
+          {"group": 2, "value": "whole", "tones": ["6,,"]},
+          {"group": 3, "value": "whole", "tones": ["4,,"]},
+          {"group": 4, "value": "whole", "tones": ["5,,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E547",
+    "title": "Syncopated keyboard stabs",
+    "bpm": 84,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

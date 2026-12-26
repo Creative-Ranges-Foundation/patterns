@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-026",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "6",
+          "quality": "minor"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "eighth", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "tones": ["8"]},
+          {"group": 1, "value": "half", "tones": ["7"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 2, "value": "quarter", "tones": ["8"]},
+          {"group": 2, "value": "quarter", "tones": ["7"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "tones": ["3,"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"]},
+          {"group": 1, "value": "eighth", "tones": ["3,"]},
+          {"group": 1, "value": "eighth", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"]},
+          {"group": 1, "value": "eighth", "tones": ["3,"]},
+          {"group": 1, "value": "eighth", "tones": ["5,"]},
+          {"group": 2, "value": "eighth", "tones": ["6,,"]},
+          {"group": 2, "value": "eighth", "tones": ["1,"]},
+          {"group": 2, "value": "eighth", "tones": ["3,"]},
+          {"group": 2, "value": "eighth", "tones": ["1,"]},
+          {"group": 2, "value": "eighth", "tones": ["6,,"]},
+          {"group": 2, "value": "eighth", "tones": ["3,"]},
+          {"group": 2, "value": "eighth", "tones": ["1,"]},
+          {"group": 2, "value": "eighth", "tones": ["3,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E537",
+    "title": "Eight-beat tune over broken chords",
+    "bpm": 68,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

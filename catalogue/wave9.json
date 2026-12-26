@@ -2889,5 +2889,866 @@
         "F"
       ]
     }
+  },
+  {
+    "id": "P15-026",
+    "slug": "p15-026",
+    "example": "wave9/p15-026",
+    "name": "Eight-beat tune over broken chords",
+    "aliases": [
+      "P15-026"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play a broken C and Am triad",
+    "objective": "Bring out a melody against moving inner notes.",
+    "instruction": "Give the rising E–G–C phrase room to breathe. Keep the left-hand eighths lower in volume even when the tune holds.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:E4",
+              "6:G4",
+              "6:C5",
+              "24:B4"
+            ],
+            [
+              "12:A4",
+              "12:C5",
+              "12:B4",
+              "12:A4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C3",
+              "6:E3",
+              "6:G3",
+              "6:E3",
+              "6:C3",
+              "6:G3",
+              "6:E3",
+              "6:G3"
+            ],
+            [
+              "6:A2",
+              "6:C3",
+              "6:E3",
+              "6:C3",
+              "6:A2",
+              "6:E3",
+              "6:C3",
+              "6:E3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am"
+      ]
+    }
+  },
+  {
+    "id": "P15-027",
+    "slug": "p15-027",
+    "example": "wave9/p15-027",
+    "name": "Eight-beat tune with independent bass",
+    "aliases": [
+      "P15-027"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count through a tied or held note",
+    "objective": "Keep bass and melody phrased independently.",
+    "instruction": "Hold A over the moving bass, then play the short upper notes while the left hand sustains. Practise the exchange without pedal.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "24:A4",
+              "12:G4",
+              "12:F4"
+            ],
+            [
+              "12:D4",
+              "12:B4",
+              "24:G4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:F2",
+              "12:A2",
+              "24:C3"
+            ],
+            [
+              "24:G2",
+              "6:B2",
+              "6:A2",
+              "12:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P15-028",
+    "slug": "p15-028",
+    "example": "wave9/p15-028",
+    "name": "Eight-beat chordal melody",
+    "aliases": [
+      "P15-028"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Move between triad inversions",
+    "objective": "Keep a tune audible on top of changing chords.",
+    "instruction": "Sing the upper E–G–A–G before playing the block chords. Play the lower notes more lightly and let the final C settle.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:G3+C4+E4",
+              "12:C4+E4+G4",
+              "12:C4+F4+A4",
+              "12:C4+F4+G4"
+            ],
+            [
+              "12:B3+D4+G4",
+              "12:G3+B3+D4",
+              "24:E3+G3+C4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:C3",
+              "24:F2"
+            ],
+            [
+              "24:G2",
+              "24:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-029",
+    "slug": "p15-029",
+    "example": "wave9/p15-029",
+    "name": "Four-way close keyboard voicings",
+    "aliases": [
+      "P15-029"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Recognise chord tones under a melody",
+    "objective": "Fit three lower voices within an octave of a moving top note.",
+    "instruction": "Voice the top F–E–F–D–C slightly louder. Track the inner tones as the four notes move from Dm7 to Cmaj7.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:A3+C4+D4+F4"
+            ],
+            [
+              "24:F3+G3+B3+E4",
+              "24:G3+B3+D4+F4"
+            ],
+            [
+              "24:E3+G3+B3+D4",
+              "24:E3+G3+B3+C4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:-"
+            ],
+            [
+              "48:-"
+            ],
+            [
+              "48:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P15-030",
+    "slug": "p15-030",
+    "example": "wave9/p15-030",
+    "name": "Gospel keyboard passing chords",
+    "aliases": [
+      "P15-030"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Play inverted triads and a diminished passing chord",
+    "objective": "Hear chromatic voice leading connect two stable chords.",
+    "instruction": "In this gospel reduction, listen for E rising to F as E diminished moves to F. Keep the bass change as clear as the upper voices.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "24:G3+C4+E4",
+              "24:G3+Bb3+E4"
+            ],
+            [
+              "24:A3+C4+F4",
+              "24:B3+D4+F4"
+            ],
+            [
+              "48:G3+C4+E4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:C3",
+              "24:E3"
+            ],
+            [
+              "24:F3",
+              "24:G2"
+            ],
+            [
+              "48:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Edim",
+        "F",
+        "G7",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-032",
+    "slug": "p15-032",
+    "example": "wave9/p15-032",
+    "name": "Pop piano eighths",
+    "aliases": [
+      "P15-032"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Change triad inversions without hesitation",
+    "objective": "Keep eighth notes even under a repeated pop chord loop.",
+    "instruction": "In this pop reduction, break each right-hand chord into two sounds. Accent the bass on one and keep the repeated top notes light.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:E4+G4",
+              "6:C5",
+              "6:E4+G4",
+              "6:C5",
+              "6:E4+G4",
+              "6:C5",
+              "6:E4+G4",
+              "6:C5"
+            ],
+            [
+              "6:D4+G4",
+              "6:B4",
+              "6:D4+G4",
+              "6:B4",
+              "6:D4+G4",
+              "6:B4",
+              "6:D4+G4",
+              "6:B4"
+            ],
+            [
+              "6:E4+A4",
+              "6:C5",
+              "6:E4+A4",
+              "6:C5",
+              "6:E4+A4",
+              "6:C5",
+              "6:E4+A4",
+              "6:C5"
+            ],
+            [
+              "6:F4+A4",
+              "6:C5",
+              "6:F4+A4",
+              "6:C5",
+              "6:F4+A4",
+              "6:C5",
+              "6:F4+A4",
+              "6:C5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:C3",
+              "24:G2"
+            ],
+            [
+              "24:G2",
+              "24:D3"
+            ],
+            [
+              "24:A2",
+              "24:E3"
+            ],
+            [
+              "24:F2",
+              "24:C3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "G",
+        "Am",
+        "F"
+      ]
+    }
+  },
+  {
+    "id": "P15-033",
+    "slug": "p15-033",
+    "example": "wave9/p15-033",
+    "name": "Rock piano with driving fifths",
+    "aliases": [
+      "P15-033"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Play left-hand open fifths",
+    "objective": "Keep a steady eighth-note bass under backbeat chords.",
+    "instruction": "Treat this as a short rock reduction. Keep the left wrist loose through the repeated fifths and snap the upper chords onto two and four.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:-",
+              "12:E4+G4+C5>",
+              "12:-",
+              "12:E4+G4+C5>"
+            ],
+            [
+              "12:-",
+              "12:F4+A4+C5>",
+              "12:-",
+              "12:F4+A4+C5>"
+            ],
+            [
+              "12:-",
+              "12:D4+G4+B4>",
+              "12:-",
+              "12:D4+G4+B4>"
+            ],
+            [
+              "12:-",
+              "12:E4+G4+C5>",
+              "12:-",
+              "12:E4+G4+C5>"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "6:C3+G3",
+              "6:C3+G3",
+              "6:C3+A3",
+              "6:C3+G3",
+              "6:C3+G3",
+              "6:C3+G3",
+              "6:C3+A3",
+              "6:C3+G3"
+            ],
+            [
+              "6:F2+C3",
+              "6:F2+C3",
+              "6:F2+D3",
+              "6:F2+C3",
+              "6:F2+C3",
+              "6:F2+C3",
+              "6:F2+D3",
+              "6:F2+C3"
+            ],
+            [
+              "6:G2+D3",
+              "6:G2+D3",
+              "6:G2+E3",
+              "6:G2+D3",
+              "6:G2+D3",
+              "6:G2+D3",
+              "6:G2+E3",
+              "6:G2+D3"
+            ],
+            [
+              "6:C3+G3",
+              "6:C3+G3",
+              "6:C3+A3",
+              "6:C3+G3",
+              "6:C3+G3",
+              "6:C3+G3",
+              "6:C3+A3",
+              "6:C3+G3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "F",
+        "G",
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-035",
+    "slug": "p15-035",
+    "example": "wave9/p15-035",
+    "name": "Rootless A and B jazz voicings",
+    "aliases": [
+      "P15-035"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Find thirds, sevenths, ninths and thirteenths",
+    "objective": "Hear two inversions of the same rootless harmony.",
+    "instruction": "In bars one to three hear the lowest voice F–F–E. Repeat ii–V–I in the B position and follow C–B–B. Imagine the roots below.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "48:F3+A3+C4+E4"
+            ],
+            [
+              "48:F3+A3+B3+E4"
+            ],
+            [
+              "48:E3+G3+B3+D4"
+            ],
+            [
+              "48:C4+E4+F4+A4"
+            ],
+            [
+              "48:B3+E4+F4+A4"
+            ],
+            [
+              "48:B3+D4+E4+G4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:-"
+            ],
+            [
+              "48:-"
+            ],
+            [
+              "48:-"
+            ],
+            [
+              "48:-"
+            ],
+            [
+              "48:-"
+            ],
+            [
+              "48:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7",
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P15-036",
+    "slug": "p15-036",
+    "example": "wave9/p15-036",
+    "name": "Bossa nova keyboard comping",
+    "aliases": [
+      "P15-036"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Place and-of-beat chords over steady bass",
+    "objective": "Keep syncopated upper voicings relaxed against an even bass.",
+    "instruction": "In this bossa reduction, count the right-hand chord on the and of two in the first bar and the and of one in the second. Keep the bass on one and three.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "12:F4+A4+C5",
+              "6:-",
+              "6:F4+A4+C5",
+              "12:-",
+              "12:F4+A4+C5"
+            ],
+            [
+              "6:-",
+              "6:F4+B4+D5",
+              "12:-",
+              "12:F4+B4+D5",
+              "6:-",
+              "6:F4+B4+D5"
+            ],
+            [
+              "12:E4+G4+B4",
+              "6:-",
+              "6:E4+G4+B4",
+              "12:-",
+              "12:E4+G4+B4"
+            ],
+            [
+              "6:-",
+              "6:E4+G4+B4",
+              "12:-",
+              "12:E4+G4+B4",
+              "6:-",
+              "6:E4+G4+B4"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "24:D3",
+              "24:A2"
+            ],
+            [
+              "24:G2",
+              "24:D3"
+            ],
+            [
+              "24:C3",
+              "24:G2"
+            ],
+            [
+              "24:C3",
+              "24:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "Dm7",
+        "G7",
+        "Cmaj7"
+      ]
+    }
+  },
+  {
+    "id": "P15-037",
+    "slug": "p15-037",
+    "example": "wave9/p15-037",
+    "name": "Two-bar montuno in 2–3 son clave",
+    "aliases": [
+      "P15-037"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Count eighth-note upbeats in a two-bar cycle",
+    "objective": "Keep a repeated piano figure aligned with 2–3 son clave.",
+    "instruction": "Clap beats two and three in bar one, then one, the and of two and four in bar two. Keep those five accents clear in this short montuno reduction.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:-",
+              "6:E4+G4",
+              "12:G4+C5>",
+              "6:E4+G4>",
+              "6:G4+C5",
+              "6:-",
+              "6:E4+G4"
+            ],
+            [
+              "12:G4+C5>",
+              "6:-",
+              "6:E4+G4>",
+              "6:G4+C5",
+              "6:-",
+              "12:E4+G4>"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "12:C3",
+              "6:-",
+              "6:G2",
+              "12:C3",
+              "6:-",
+              "6:G2"
+            ],
+            [
+              "12:C3",
+              "6:-",
+              "6:G2",
+              "12:C3",
+              "6:-",
+              "6:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C"
+      ]
+    }
+  },
+  {
+    "id": "P15-039",
+    "slug": "p15-039",
+    "example": "wave9/p15-039",
+    "name": "Syncopated keyboard stabs",
+    "aliases": [
+      "P15-039"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Read half-beat rests",
+    "objective": "Place short chords on subdivisions against a steady bass.",
+    "instruction": "Count two twice before playing. The upper chords answer on the and of one and the and of three. Release them immediately.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "6:-",
+              "6:E4+G4+C5~staccato",
+              "12:-",
+              "6:-",
+              "6:E4+G4+C5~staccato",
+              "12:-"
+            ],
+            [
+              "6:-",
+              "6:E4+A4+C5~staccato",
+              "12:-",
+              "6:-",
+              "6:E4+A4+C5~staccato",
+              "12:-"
+            ],
+            [
+              "6:-",
+              "6:F4+A4+C5~staccato",
+              "12:-",
+              "6:-",
+              "6:F4+A4+C5~staccato",
+              "12:-"
+            ],
+            [
+              "6:-",
+              "6:D4+G4+B4~staccato",
+              "12:-",
+              "6:-",
+              "6:D4+G4+B4~staccato",
+              "12:-"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:C3"
+            ],
+            [
+              "48:A2"
+            ],
+            [
+              "48:F2"
+            ],
+            [
+              "48:G2"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "G"
+      ]
+    }
+  },
+  {
+    "id": "P15-040",
+    "slug": "p15-040",
+    "example": "wave9/p15-040",
+    "name": "Soft chord pad under a melody",
+    "aliases": [
+      "P15-040"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sustain chords evenly without pedal",
+    "objective": "Keep a line prominent over slow harmonic motion.",
+    "instruction": "Hold each lower chord at a soft level for the full bar. Let the melody swell toward its high A before settling into C.",
+    "instruments": [
+      "piano"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "right",
+          "bars": [
+            [
+              "24:E5",
+              "12:G5",
+              "12:E5"
+            ],
+            [
+              "24:C5",
+              "12:E5",
+              "12:G5"
+            ],
+            [
+              "24:A5",
+              "12:G5",
+              "12:F5"
+            ],
+            [
+              "48:E5"
+            ]
+          ]
+        },
+        {
+          "name": "left",
+          "bars": [
+            [
+              "48:C3+E3+G3"
+            ],
+            [
+              "48:A2+C3+E3"
+            ],
+            [
+              "48:F2+A2+C3"
+            ],
+            [
+              "48:C3+E3+G3"
+            ]
+          ]
+        }
+      ],
+      "chords": [
+        "C",
+        "Am",
+        "F",
+        "C"
+      ]
+    }
   }
 ]

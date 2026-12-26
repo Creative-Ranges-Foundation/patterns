@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-036",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "2",
+          "quality": "minor-seventh"
+        }
+      },
+      {
+        "label": "Phrase 2",
+        "chord": {
+          "root": "5",
+          "quality": "dominant"
+        }
+      },
+      {
+        "label": "Phrase 3",
+        "chord": {
+          "root": "1",
+          "quality": "major-seventh"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["4", "6", "8"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["4", "6", "8"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 1, "value": "quarter", "tones": ["4", "6", "8"]},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["4", "7", "9"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "tones": ["4", "7", "9"]},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["4", "7", "9"]},
+          {"group": 3, "value": "quarter", "tones": ["3", "5", "7"]},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["3", "5", "7"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["3", "5", "7"]},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["3", "5", "7"]},
+          {"group": 3, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["3", "5", "7"]},
+          {"group": 3, "value": "eighth", "rest": true},
+          {"group": 3, "value": "eighth", "tones": ["3", "5", "7"]}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "half", "tones": ["2,"]},
+          {"group": 1, "value": "half", "tones": ["6,,"]},
+          {"group": 2, "value": "half", "tones": ["5,,"]},
+          {"group": 2, "value": "half", "tones": ["2,"]},
+          {"group": 3, "value": "half", "tones": ["1,"]},
+          {"group": 3, "value": "half", "tones": ["5,,"]},
+          {"group": 3, "value": "half", "tones": ["1,"]},
+          {"group": 3, "value": "half", "tones": ["5,,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E545",
+    "title": "Bossa nova keyboard comping",
+    "bpm": 80,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

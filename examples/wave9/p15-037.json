@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P15-037",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "piano",
+    "groups": [
+      {
+        "label": "Phrase 1",
+        "chord": {
+          "root": "1",
+          "quality": "major"
+        }
+      }
+    ],
+    "parts": [
+      {
+        "name": "right",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["3", "5"]},
+          {"group": 1, "value": "quarter", "tones": ["5", "8"], "accent": true},
+          {"group": 1, "value": "eighth", "tones": ["3", "5"], "accent": true},
+          {"group": 1, "value": "eighth", "tones": ["5", "8"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["3", "5"]},
+          {"group": 1, "value": "quarter", "tones": ["5", "8"], "accent": true},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["3", "5"], "accent": true},
+          {"group": 1, "value": "eighth", "tones": ["5", "8"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "quarter", "tones": ["3", "5"], "accent": true}
+        ]
+      },
+      {
+        "name": "left",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["5,,"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["5,,"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["5,,"]},
+          {"group": 1, "value": "quarter", "tones": ["1,"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["5,,"]}
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E546",
+    "title": "Two-bar montuno in 2–3 son clave",
+    "bpm": 86,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
