@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-043",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["6"]},
+          {"group": 1, "value": "quarter", "tones": ["7"]},
+          {"group": 1, "value": "quarter", "tones": ["1'"]},
+          {"group": 1, "value": "quarter", "tones": ["7"]},
+          {"group": 2, "value": "quarter", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 2, "value": "quarter", "tones": ["7"]},
+          {"group": 2, "value": "quarter", "tones": ["1'"]}
+        ]
+      },
+      {
+        "name": "Harmony",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "quarter", "tones": ["7,"]},
+          {"group": 2, "value": "quarter", "tones": ["1"]},
+          {"group": 2, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E800",
+    "title": "Add a sixth below",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "complete",
+      "prompt": "Listen to the C-major melody. On your instrument, play one diatonic sixth below each note.",
+      "heard": {
+        "parts": [
+          "Melody"
+        ]
+      },
+      "hidden": "unheard",
+      "response": {
+        "bars": 2,
+        "countIn": true
+      },
+      "answer": {
+        "text": "C lies below A and B lies below G. Count both endpoints to get six scale steps in the interval."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

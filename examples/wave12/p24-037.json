@@ -1,0 +1,207 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-037",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+          {"group": 2, "value": "whole", "tones": ["1", "3", "5"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E794",
+    "title": "Name the diatonic chord",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear the C-major tonic chord and a second chord. Choose the Roman numeral of the second chord.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "I. The second chord is C–E–G, rooted on degree 1.",
+        "choice": "I"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["2", "4", "6"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "ii. The second chord is D–F–A, rooted on degree 2.",
+            "choice": "ii"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["3", "5", "7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "iii. The second chord is E–G–B, rooted on degree 3.",
+            "choice": "iii"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["4", "6", "1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "IV. The second chord is F–A–C, rooted on degree 4.",
+            "choice": "IV"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["5", "7", "2'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "V. The second chord is G–B–D, rooted on degree 5.",
+            "choice": "V"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["6,", "1", "3"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "vi. The second chord is A–C–E, rooted on degree 6.",
+            "choice": "vi"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+                {"group": 2, "value": "whole", "tones": ["7,", "2", "4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "vii°. The second chord is B–D–F, rooted on degree 7.",
+            "choice": "vii°"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "I",
+        "ii",
+        "iii",
+        "IV",
+        "V",
+        "vi",
+        "vii°"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-052",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E809",
+    "title": "Clap and say the count",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "perform",
+      "prompt": "Clap the written rhythm and say “1 and 2 and 3 and 4 and” without stopping through the rests.",
+      "heard": {},
+      "hidden": "labels",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Bar one claps on 1, and, 2, the and of 3, and 4. Bar two claps on 1, 2, 3 and its and. Keep saying every count."
+      },
+      "variants": [],
+      "reverseReason": "The written count starts at the front of each bar."
+    }
+  }
+}

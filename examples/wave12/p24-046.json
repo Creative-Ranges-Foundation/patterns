@@ -1,0 +1,120 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-046",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E803",
+    "title": "Write two bars of claps",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "echo",
+      "prompt": "Listen to the claps and write two bars of 4/4. Mark the rests as well as the sounds.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 2,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Bar one ends with a quarter rest. Bar two has a clap on the “and” of three."
+      },
+      "variants": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth",
+                  "rest": true
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Bar one leaves beat two silent. In bar two, beat three has one eighth clap and an eighth rest."
+          }
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    }
+  }
+}

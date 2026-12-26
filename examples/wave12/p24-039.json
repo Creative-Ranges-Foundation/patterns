@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-039",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Sung line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["4"]},
+          {"group": 2, "value": "whole", "tones": ["4"]},
+          {"group": 3, "value": "whole", "tones": ["3"]}
+        ]
+      },
+      {
+        "name": "Chords",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["2,", "4,", "6,", "1"]},
+          {"group": 2, "value": "whole", "tones": ["5,", "7,", "2", "4"]},
+          {"group": 3, "value": "whole", "tones": ["1,", "3,", "5,", "7,"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E796",
+    "title": "Sing through a jazz cadence",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "sing",
+      "prompt": "Hear ii–V–I in C. Sing the guide tone named in each bar, and keep the note or move by step at each change.",
+      "heard": {
+        "parts": [
+          "Chords"
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "F is the third of Dm7 and the seventh of G7. It falls a semitone to E, the third of Cmaj7."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Sung line",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1'"]},
+                {"group": 2, "value": "whole", "tones": ["7"]},
+                {"group": 3, "value": "whole", "tones": ["7"]}
+              ]
+            },
+            {
+              "name": "Chords",
+              "clef": "F",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2,", "4,", "6,", "1"]},
+                {"group": 2, "value": "whole", "tones": ["5,", "7,", "2", "4"]},
+                {"group": 3, "value": "whole", "tones": ["1,", "3,", "5,", "7,"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "C is the seventh of Dm7. It falls to B, the third of G7, which stays as the seventh of Cmaj7."
+          },
+          "set": "Sing seventh, third, seventh.",
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order.",
+      "set": "Sing third, seventh, third."
+    },
+    "tonic": "C4"
+  }
+}

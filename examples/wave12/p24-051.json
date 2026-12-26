@@ -1,0 +1,395 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-051",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "accent": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          }
+        ]
+      },
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter",
+            "accent": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "accent": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "accent": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "accent": true
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E808",
+    "title": "Hear how beats group",
+    "bpm": 72,
+    "meter": [
+      2,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Listen for the strong beat that starts each bar and the smaller groups within it. Choose the meter.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "2/4. Each bar has two beats, with two eighth notes per beat.",
+        "choice": "2/4"
+      },
+      "variants": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                }
+              ]
+            },
+            {
+              "name": "pulse",
+              "steps": [
+                {
+                  "value": "quarter",
+                  "accent": true
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "accent": true
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "accent": true
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "accent": true
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "3/4. There are three beats, each with two eighth notes.",
+            "choice": "3/4"
+          },
+          "meter": [
+            3,
+            4
+          ]
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth",
+                  "accent": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                }
+              ]
+            },
+            {
+              "name": "pulse",
+              "steps": [
+                {
+                  "value": "dotted-quarter",
+                  "accent": true
+                },
+                {
+                  "value": "dotted-quarter"
+                },
+                {
+                  "value": "dotted-quarter",
+                  "accent": true
+                },
+                {
+                  "value": "dotted-quarter"
+                },
+                {
+                  "value": "dotted-quarter",
+                  "accent": true
+                },
+                {
+                  "value": "dotted-quarter"
+                },
+                {
+                  "value": "dotted-quarter",
+                  "accent": true
+                },
+                {
+                  "value": "dotted-quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "6/8. There are two main beats, each divided into three eighth notes.",
+            "choice": "6/8"
+          },
+          "meter": [
+            6,
+            8
+          ]
+        }
+      ],
+      "choices": [
+        "2/4",
+        "3/4",
+        "6/8"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    }
+  }
+}

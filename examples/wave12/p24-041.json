@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-041",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["5"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 2, "value": "quarter", "tones": ["7"]},
+          {"group": 2, "value": "quarter", "tones": ["1'"]}
+        ]
+      },
+      {
+        "name": "Chords",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1,", "3,", "5,"]},
+          {"group": 1, "value": "quarter", "tones": ["5,", "7,", "2"]},
+          {"group": 1, "value": "quarter", "tones": ["1,", "3,", "5,"]},
+          {"group": 1, "value": "quarter", "tones": ["4,", "6,", "1"]},
+          {"group": 2, "value": "quarter", "tones": ["5,", "7,", "2"]},
+          {"group": 2, "value": "quarter", "tones": ["4,", "6,", "1"]},
+          {"group": 2, "value": "quarter", "tones": ["5,", "7,", "2"]},
+          {"group": 2, "value": "quarter", "tones": ["1,", "3,", "5,"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E798",
+    "title": "Choose chords for scale notes",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "create",
+      "prompt": "Hear the C-major scale. For each note, choose I, IV or V so the chord contains the melody note and the phrase comes home at the end.",
+      "heard": {
+        "parts": [
+          "Melody"
+        ]
+      },
+      "hidden": "unheard",
+      "response": {
+        "bars": 2,
+        "countIn": false
+      },
+      "answer": {
+        "text": "I–V–I–IV, then V–IV–V–I supports each melody note. The last two notes have a dominant-to-tonic setting.",
+        "criteria": "Check that each melody note belongs to its chord. Finish with tonic and make the approach sound settled."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

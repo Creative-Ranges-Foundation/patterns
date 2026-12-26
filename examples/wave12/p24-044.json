@@ -1,0 +1,122 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-044",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E801",
+    "title": "Echo a clapped rhythm",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "echo",
+      "prompt": "Listen to two bars of claps. Clap them back at the clicks, keeping the silences the same length.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 2,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Bar one leaves beat three empty. In bar two the first offbeat is silent."
+      },
+      "variants": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "eighth",
+                  "rest": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Bar one ends with a rest. Bar two has a clap on the “and” of two."
+          }
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    }
+  }
+}

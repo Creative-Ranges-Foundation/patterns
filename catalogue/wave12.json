@@ -4128,5 +4128,2226 @@
         }
       ]
     }
+  },
+  {
+    "id": "P24-035",
+    "slug": "p24-035",
+    "example": "wave12/p24-035",
+    "name": "Next root around the fifths",
+    "aliases": [
+      "P24-035"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find an upward fifth on a keyboard.",
+    "objective": "Continue a cycle by fifth and name its next key.",
+    "instruction": "Hear C as the reference, then two roots from the circle of fifths. Name the next root, ignoring octave changes.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "24:Bb4",
+              "24:F4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Bb4",
+                  "24:F4"
+                ],
+                [
+                  "48:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:F4",
+                  "24:C4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:C4",
+                  "24:G4"
+                ],
+                [
+                  "48:D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:G4",
+                  "24:D4"
+                ],
+                [
+                  "48:A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:D4",
+                  "24:A4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:A4",
+                  "24:E4"
+                ],
+                [
+                  "48:B4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:E4",
+                  "24:B4"
+                ],
+                [
+                  "48:F#4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:B4",
+                  "24:F#4"
+                ],
+                [
+                  "48:Db4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:F#4",
+                  "24:Db4"
+                ],
+                [
+                  "48:Ab4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Db4",
+                  "24:Ab4"
+                ],
+                [
+                  "48:Eb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Ab4",
+                  "24:Eb4"
+                ],
+                [
+                  "48:Bb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Eb4",
+                  "24:Bb4"
+                ],
+                [
+                  "48:F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-036",
+    "slug": "p24-036",
+    "example": "wave12/p24-036",
+    "name": "Next root around the fourths",
+    "aliases": [
+      "P24-036"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find an upward fourth on a keyboard.",
+    "objective": "Continue a cycle by fourth and name its next key.",
+    "instruction": "Hear C as the reference, then two roots from the circle of fourths. Name the next root, ignoring octave changes.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "24:D4",
+              "24:G4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:D4",
+                  "24:G4"
+                ],
+                [
+                  "48:C4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:G4",
+                  "24:C4"
+                ],
+                [
+                  "48:F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:C4",
+                  "24:F4"
+                ],
+                [
+                  "48:Bb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:F4",
+                  "24:Bb4"
+                ],
+                [
+                  "48:Eb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Bb4",
+                  "24:Eb4"
+                ],
+                [
+                  "48:Ab4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Eb4",
+                  "24:Ab4"
+                ],
+                [
+                  "48:Db4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Ab4",
+                  "24:Db4"
+                ],
+                [
+                  "48:Gb4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Db4",
+                  "24:Gb4"
+                ],
+                [
+                  "48:B4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:Gb4",
+                  "24:B4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:B4",
+                  "24:E4"
+                ],
+                [
+                  "48:A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:E4",
+                  "24:A4"
+                ],
+                [
+                  "48:D4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "24:A4",
+                  "24:D4"
+                ],
+                [
+                  "48:G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-037",
+    "slug": "p24-037",
+    "example": "wave12/p24-037",
+    "name": "Name the diatonic chord",
+    "aliases": [
+      "P24-037"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Build triads on the degrees of C major.",
+    "objective": "Link a diatonic triad to its position in the key.",
+    "instruction": "Hear the C-major tonic chord and a second chord. Choose the Roman numeral of the second chord.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:C4+E4+G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:D4+F4+A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:E4+G4+B4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:F4+A4+C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:G4+B4+D5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:A3+C4+E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:B3+D4+F4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-038",
+    "slug": "p24-038",
+    "example": "wave12/p24-038",
+    "name": "Sing each chord from the root",
+    "aliases": [
+      "P24-038"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sing a major or minor triad upwards.",
+    "objective": "Find a triad’s three tones against its sustained sound.",
+    "instruction": "Sing root, third and fifth over each held chord, one note per beat, then rest on beat four.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Sung line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:-"
+            ],
+            [
+              "12:F4",
+              "12:A4",
+              "12:C5",
+              "12:-"
+            ],
+            [
+              "12:D4",
+              "12:F4",
+              "12:A4",
+              "12:-"
+            ]
+          ]
+        },
+        {
+          "name": "Chords",
+          "bars": [
+            [
+              "48:C4+E4+G4"
+            ],
+            [
+              "48:F4+A4+C5"
+            ],
+            [
+              "48:D4+F4+A4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Sung line",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:E4",
+                  "12:G4",
+                  "12:-"
+                ],
+                [
+                  "12:F4",
+                  "12:A4",
+                  "12:C5",
+                  "12:-"
+                ],
+                [
+                  "12:D4",
+                  "12:F4",
+                  "12:A4",
+                  "12:-"
+                ]
+              ]
+            },
+            {
+              "name": "Chords",
+              "bars": [
+                [
+                  "48:C4+E4+G4"
+                ],
+                [
+                  "48:F4+A4+C5"
+                ],
+                [
+                  "48:D4+F4+A4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Sung line",
+              "bars": [
+                [
+                  "12:D4",
+                  "12:F4",
+                  "12:A4",
+                  "12:-"
+                ],
+                [
+                  "12:E4",
+                  "12:G4",
+                  "12:B4",
+                  "12:-"
+                ],
+                [
+                  "12:C4",
+                  "12:E4",
+                  "12:G4",
+                  "12:-"
+                ]
+              ]
+            },
+            {
+              "name": "Chords",
+              "bars": [
+                [
+                  "48:D4+F4+A4"
+                ],
+                [
+                  "48:E4+G4+B4"
+                ],
+                [
+                  "48:C4+E4+G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-039",
+    "slug": "p24-039",
+    "example": "wave12/p24-039",
+    "name": "Sing through a jazz cadence",
+    "aliases": [
+      "P24-039"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Find a chord’s third and seventh.",
+    "objective": "Hear how thirds and sevenths connect through ii–V–I.",
+    "instruction": "Hear ii–V–I in C. Sing the guide tone named in each bar, and keep the note or move by step at each change.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Sung line",
+          "bars": [
+            [
+              "48:F4"
+            ],
+            [
+              "48:F4"
+            ],
+            [
+              "48:E4"
+            ]
+          ]
+        },
+        {
+          "name": "Chords",
+          "bars": [
+            [
+              "48:D3+F3+A3+C4"
+            ],
+            [
+              "48:G3+B3+D4+F4"
+            ],
+            [
+              "48:C3+E3+G3+B3"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Sung line",
+              "bars": [
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:F4"
+                ],
+                [
+                  "48:E4"
+                ]
+              ]
+            },
+            {
+              "name": "Chords",
+              "bars": [
+                [
+                  "48:D3+F3+A3+C4"
+                ],
+                [
+                  "48:G3+B3+D4+F4"
+                ],
+                [
+                  "48:C3+E3+G3+B3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Sung line",
+              "bars": [
+                [
+                  "48:C5"
+                ],
+                [
+                  "48:B4"
+                ],
+                [
+                  "48:B4"
+                ]
+              ]
+            },
+            {
+              "name": "Chords",
+              "bars": [
+                [
+                  "48:D3+F3+A3+C4"
+                ],
+                [
+                  "48:G3+B3+D4+F4"
+                ],
+                [
+                  "48:C3+E3+G3+B3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-040",
+    "slug": "p24-040",
+    "example": "wave12/p24-040",
+    "name": "Name the sounding bass",
+    "aliases": [
+      "P24-040"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Name notes in a C-major triad.",
+    "objective": "Identify a bass note without using the position of the other voices.",
+    "instruction": "Hear a reference C and then a chord. Name the lowest note you hear in that chord.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "48:C4"
+            ],
+            [
+              "48:C4+E4+G4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "48:C4+E4+G4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "48:E4+G4+C5"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "48:C4"
+                ],
+                [
+                  "48:G3+C4+E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-041",
+    "slug": "p24-041",
+    "example": "wave12/p24-041",
+    "name": "Choose chords for scale notes",
+    "aliases": [
+      "P24-041"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Spell I, IV and V in C major.",
+    "objective": "Harmonise a scale with primary triads.",
+    "instruction": "Hear the C-major scale. For each note, choose I, IV or V so the chord contains the melody note and the phrase comes home at the end.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:F4"
+            ],
+            [
+              "12:G4",
+              "12:A4",
+              "12:B4",
+              "12:C5"
+            ]
+          ]
+        },
+        {
+          "name": "Chords",
+          "bars": [
+            [
+              "12:C3+E3+G3",
+              "12:G3+B3+D4",
+              "12:C3+E3+G3",
+              "12:F3+A3+C4"
+            ],
+            [
+              "12:G3+B3+D4",
+              "12:F3+A3+C4",
+              "12:G3+B3+D4",
+              "12:C3+E3+G3"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:D4",
+                  "12:E4",
+                  "12:F4"
+                ],
+                [
+                  "12:G4",
+                  "12:A4",
+                  "12:B4",
+                  "12:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Chords",
+              "bars": [
+                [
+                  "12:C3+E3+G3",
+                  "12:G3+B3+D4",
+                  "12:C3+E3+G3",
+                  "12:F3+A3+C4"
+                ],
+                [
+                  "12:G3+B3+D4",
+                  "12:F3+A3+C4",
+                  "12:G3+B3+D4",
+                  "12:C3+E3+G3"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-042",
+    "slug": "p24-042",
+    "example": "wave12/p24-042",
+    "name": "Add a third below",
+    "aliases": [
+      "P24-042"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count intervals down in C major.",
+    "objective": "Track a harmony line at a fixed diatonic interval.",
+    "instruction": "Listen to the C-major melody. On your instrument, play one diatonic third below each note.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:E4",
+              "12:F4",
+              "12:G4",
+              "12:A4"
+            ],
+            [
+              "12:G4",
+              "12:F4",
+              "12:E4",
+              "12:G4"
+            ]
+          ]
+        },
+        {
+          "name": "Harmony",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:F4"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "12:C4",
+              "12:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:E4",
+                  "12:F4",
+                  "12:G4",
+                  "12:A4"
+                ],
+                [
+                  "12:G4",
+                  "12:F4",
+                  "12:E4",
+                  "12:G4"
+                ]
+              ]
+            },
+            {
+              "name": "Harmony",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:D4",
+                  "12:E4",
+                  "12:F4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "12:C4",
+                  "12:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-043",
+    "slug": "p24-043",
+    "example": "wave12/p24-043",
+    "name": "Add a sixth below",
+    "aliases": [
+      "P24-043"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count intervals down in C major.",
+    "objective": "Track a harmony line at a fixed diatonic interval.",
+    "instruction": "Listen to the C-major melody. On your instrument, play one diatonic sixth below each note.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:A4",
+              "12:B4",
+              "12:C5",
+              "12:B4"
+            ],
+            [
+              "12:G4",
+              "12:A4",
+              "12:B4",
+              "12:C5"
+            ]
+          ]
+        },
+        {
+          "name": "Harmony",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4",
+              "12:E4",
+              "12:D4"
+            ],
+            [
+              "12:B3",
+              "12:C4",
+              "12:D4",
+              "12:E4"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:A4",
+                  "12:B4",
+                  "12:C5",
+                  "12:B4"
+                ],
+                [
+                  "12:G4",
+                  "12:A4",
+                  "12:B4",
+                  "12:C5"
+                ]
+              ]
+            },
+            {
+              "name": "Harmony",
+              "bars": [
+                [
+                  "12:C4",
+                  "12:D4",
+                  "12:E4",
+                  "12:D4"
+                ],
+                [
+                  "12:B3",
+                  "12:C4",
+                  "12:D4",
+                  "12:E4"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-044",
+    "slug": "p24-044",
+    "example": "wave12/p24-044",
+    "name": "Echo a clapped rhythm",
+    "aliases": [
+      "P24-044"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Clap quarters and pairs of eighths steadily.",
+    "objective": "Retain a pair of rhythm bars across the handover.",
+    "instruction": "Listen to two bars of claps. Clap them back at the clicks, keeping the silences the same length.",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1260 2520",
+            "0 840 1680 2100 2520"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1260 2520",
+                "0 840 1680 2100 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 420 840 1680",
+                "0 1260 1680 2100 2520"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-045",
+    "slug": "p24-045",
+    "example": "wave12/p24-045",
+    "name": "Fill a beat with the matching rhythm",
+    "aliases": [
+      "P24-045"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Count four beats and clap eighth notes.",
+    "objective": "Recover a short rhythmic cell from a model.",
+    "instruction": "Hear a one-bar model and a repeat with beat three blank. Clap what the repeat left out.",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1680 2100 2520",
+            "0 840 1680 2100 2520"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1680 2100 2520",
+                "0 840 1680 2100 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 2100 2520",
+                "0 840 2100 2520"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-046",
+    "slug": "p24-046",
+    "example": "wave12/p24-046",
+    "name": "Write two bars of claps",
+    "aliases": [
+      "P24-046"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Write quarter and eighth rhythms and rests.",
+    "objective": "Translate attacks and gaps into written rhythm.",
+    "instruction": "Listen to the claps and write two bars of 4/4. Mark the rests as well as the sounds.",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1260 1680",
+            "0 840 2100 2520"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1260 1680",
+                "0 840 2100 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 420 1680 2520",
+                "0 840 1680 2520"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-047",
+    "slug": "p24-047",
+    "example": "wave12/p24-047",
+    "name": "Find a steady pulse",
+    "aliases": [
+      "P24-047"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Tap a regular pulse.",
+    "objective": "Keep a steady beat under shifting onsets.",
+    "instruction": "Tap four steady beats per bar under the phrase, even when its notes land between your taps.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Melody",
+          "bars": [
+            [
+              "12:C4",
+              "6:-",
+              "6:E4",
+              "12:G4",
+              "12:D4"
+            ],
+            [
+              "6:-",
+              "6:F4",
+              "12:A4",
+              "6:G4",
+              "6:E4",
+              "12:C4"
+            ]
+          ]
+        },
+        {
+          "name": "Tap",
+          "bars": [
+            [
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion"
+            ],
+            [
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "bars": [
+                [
+                  "12:C4",
+                  "6:-",
+                  "6:E4",
+                  "12:G4",
+                  "12:D4"
+                ],
+                [
+                  "6:-",
+                  "6:F4",
+                  "12:A4",
+                  "6:G4",
+                  "6:E4",
+                  "12:C4"
+                ]
+              ]
+            },
+            {
+              "name": "Tap",
+              "bars": [
+                [
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion"
+                ],
+                [
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-048",
+    "slug": "p24-048",
+    "example": "wave12/p24-048",
+    "name": "Find the gap in the beat",
+    "aliases": [
+      "P24-048"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count four steady beats.",
+    "objective": "Use an internal pulse to locate an unplayed beat.",
+    "instruction": "The first bar has four taps. One of the four taps is missing in the second bar. Which beat is silent?",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840 1680 2520",
+            "0 840 1680 2520",
+            "0 840 1680 2520"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1680 2520",
+                "0 840 1680 2520",
+                "0 840 1680 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1680 2520",
+                "0 840 1680 2520",
+                "0 840 1680 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1680 2520",
+                "0 840 1680 2520",
+                "0 840 1680 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1680 2520",
+                "0 840 1680 2520",
+                "0 840 1680 2520"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-049",
+    "slug": "p24-049",
+    "example": "wave12/p24-049",
+    "name": "Hear the beat subdivision",
+    "aliases": [
+      "P24-049"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Hear four steady beats.",
+    "objective": "Differentiate two, three and four attacks per beat.",
+    "instruction": "Hear four reference taps, then a bar of evenly spaced smaller notes. Choose how many smaller notes fit in each beat.",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "pulse",
+          "bars": [
+            "0 840 1680 2520",
+            ""
+          ]
+        },
+        {
+          "name": "clap",
+          "bars": [
+            "",
+            "0 420 840 1260 1680 2100 2520 2940"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "pulse",
+              "bars": [
+                "0 840 1680 2520",
+                ""
+              ]
+            },
+            {
+              "name": "clap",
+              "bars": [
+                "",
+                "0 420 840 1260 1680 2100 2520 2940"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "pulse",
+              "bars": [
+                "0 840 1680 2520",
+                ""
+              ]
+            },
+            {
+              "name": "clap",
+              "bars": [
+                "",
+                "0 280 560 840 1120 1400 1680 1960 2240 2520 2800 3080"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "pulse",
+              "bars": [
+                "0 840 1680 2520",
+                ""
+              ]
+            },
+            {
+              "name": "clap",
+              "bars": [
+                "",
+                "0 210 420 630 840 1050 1260 1470 1680 1890 2100 2310 2520 2730 2940 3150"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-050",
+    "slug": "p24-050",
+    "example": "wave12/p24-050",
+    "name": "Locate the louder beat",
+    "aliases": [
+      "P24-050"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count four beats starting from the count-in.",
+    "objective": "Locate a dynamic accent against the beat count.",
+    "instruction": "Count along with the opening click. In the following claps, choose which beat is accented.",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 840> 1680 2520"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840> 1680 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1680> 2520"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 840 1680 2520>"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0> 840 1680 2520"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-051",
+    "slug": "p24-051",
+    "example": "wave12/p24-051",
+    "name": "Hear how beats group",
+    "aliases": [
+      "P24-051"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Count twos and threes and hear beats divided into three.",
+    "objective": "Hear simple duple, simple triple and compound duple grouping.",
+    "instruction": "Listen for the strong beat that starts each bar and the smaller groups within it. Choose the meter.",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0> 420 840 1260",
+            "0> 420 840 1260",
+            "0> 420 840 1260",
+            "0> 420 840 1260"
+          ]
+        },
+        {
+          "name": "pulse",
+          "bars": [
+            "0> 840",
+            "0> 840",
+            "0> 840",
+            "0> 840"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0> 420 840 1260",
+                "0> 420 840 1260",
+                "0> 420 840 1260",
+                "0> 420 840 1260"
+              ]
+            },
+            {
+              "name": "pulse",
+              "bars": [
+                "0> 840",
+                "0> 840",
+                "0> 840",
+                "0> 840"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0> 420 840 1260 1680 2100",
+                "0> 420 840 1260 1680 2100",
+                "0> 420 840 1260 1680 2100",
+                "0> 420 840 1260 1680 2100"
+              ]
+            },
+            {
+              "name": "pulse",
+              "bars": [
+                "0> 840 1680",
+                "0> 840 1680",
+                "0> 840 1680",
+                "0> 840 1680"
+              ]
+            }
+          ],
+          "chords": []
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0> 420 840 1260 1680 2100",
+                "0> 420 840 1260 1680 2100",
+                "0> 420 840 1260 1680 2100",
+                "0> 420 840 1260 1680 2100"
+              ]
+            },
+            {
+              "name": "pulse",
+              "bars": [
+                "0> 1260",
+                "0> 1260",
+                "0> 1260",
+                "0> 1260"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-052",
+    "slug": "p24-052",
+    "example": "wave12/p24-052",
+    "name": "Clap and say the count",
+    "aliases": [
+      "P24-052"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Read eighth notes, quarter notes and rests.",
+    "objective": "Keep the spoken subdivision independent of the claps.",
+    "instruction": "Clap the written rhythm and say “1 and 2 and 3 and 4 and” without stopping through the rests.",
+    "instruments": [
+      "percussion"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "voices": [
+        {
+          "name": "clap",
+          "bars": [
+            "0 420 840 2100 2520",
+            "0 840 1680 2100"
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "bars": [
+                "0 420 840 2100 2520",
+                "0 840 1680 2100"
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-053",
+    "slug": "p24-053",
+    "example": "wave12/p24-053",
+    "name": "Clap while singing",
+    "aliases": [
+      "P24-053"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Sing a four-note tune and clap offbeats.",
+    "objective": "Coordinate a vocal line with a separate clap rhythm.",
+    "instruction": "Sing the melody along with the model. Add the claps you see on the lower staff, including the claps between sung attacks.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Sing",
+          "bars": [
+            [
+              "24:E4",
+              "12:G4",
+              "12:F4"
+            ],
+            [
+              "12:E4",
+              "12:D4",
+              "24:C4"
+            ]
+          ]
+        },
+        {
+          "name": "Clap",
+          "bars": [
+            [
+              "6:-",
+              "6:-~percussion",
+              "12:-~percussion",
+              "6:-",
+              "6:-~percussion",
+              "12:-~percussion"
+            ],
+            [
+              "12:-~percussion",
+              "6:-",
+              "6:-~percussion",
+              "12:-~percussion",
+              "12:-"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Sing",
+              "bars": [
+                [
+                  "24:E4",
+                  "12:G4",
+                  "12:F4"
+                ],
+                [
+                  "12:E4",
+                  "12:D4",
+                  "24:C4"
+                ]
+              ]
+            },
+            {
+              "name": "Clap",
+              "bars": [
+                [
+                  "6:-",
+                  "6:-~percussion",
+                  "12:-~percussion",
+                  "6:-",
+                  "6:-~percussion",
+                  "12:-~percussion"
+                ],
+                [
+                  "12:-~percussion",
+                  "6:-",
+                  "6:-~percussion",
+                  "12:-~percussion",
+                  "12:-"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
+  },
+  {
+    "id": "P24-054",
+    "slug": "p24-054",
+    "example": "wave12/p24-054",
+    "name": "Tap quarters under syncopation",
+    "aliases": [
+      "P24-054"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Tap quarters while counting eighth notes.",
+    "objective": "Separate the tactus from syncopated vocal attacks.",
+    "instruction": "Tap the lower staff in quarters and sing the melody without moving its offbeat entries onto the taps.",
+    "instruments": [
+      "ear training"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "Sing",
+          "bars": [
+            [
+              "6:-",
+              "6:E4",
+              "12:G4",
+              "6:-",
+              "6:A4",
+              "12:G4"
+            ],
+            [
+              "6:-",
+              "6:F4",
+              "12:E4",
+              "6:-",
+              "6:D4",
+              "12:C4"
+            ]
+          ]
+        },
+        {
+          "name": "Tap",
+          "bars": [
+            [
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion"
+            ],
+            [
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion",
+              "12:-~percussion"
+            ]
+          ]
+        }
+      ],
+      "chords": [],
+      "attempts": [
+        {
+          "parts": [
+            {
+              "name": "Sing",
+              "bars": [
+                [
+                  "6:-",
+                  "6:E4",
+                  "12:G4",
+                  "6:-",
+                  "6:A4",
+                  "12:G4"
+                ],
+                [
+                  "6:-",
+                  "6:F4",
+                  "12:E4",
+                  "6:-",
+                  "6:D4",
+                  "12:C4"
+                ]
+              ]
+            },
+            {
+              "name": "Tap",
+              "bars": [
+                [
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion"
+                ],
+                [
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion",
+                  "12:-~percussion"
+                ]
+              ]
+            }
+          ],
+          "chords": []
+        }
+      ]
+    }
   }
 ]

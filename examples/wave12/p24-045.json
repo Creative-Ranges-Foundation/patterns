@@ -1,0 +1,133 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-045",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E802",
+    "title": "Fill a beat with the matching rhythm",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "complete",
+      "prompt": "Hear a one-bar model and a repeat with beat three blank. Clap what the repeat left out.",
+      "heard": {
+        "omit": [
+          {
+            "group": 2,
+            "event": 3
+          },
+          {
+            "group": 2,
+            "event": 4
+          }
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 1,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Beat three takes two eighth notes, on “three” and “and”."
+      },
+      "variants": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "eighth",
+                  "rest": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "eighth",
+                  "rest": true
+                },
+                {
+                  "value": "eighth"
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Wait on beat three, then clap its “and”."
+          },
+          "heard": {
+            "omit": [
+              {
+                "group": 2,
+                "event": 4
+              }
+            ]
+          }
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    }
+  }
+}

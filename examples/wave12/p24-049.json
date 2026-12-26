@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-049",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "pulse",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          }
+        ]
+      },
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          },
+          {
+            "value": "eighth"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E806",
+    "title": "Hear the beat subdivision",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear four reference taps, then a bar of evenly spaced smaller notes. Choose how many smaller notes fit in each beat.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "Two eighth notes. There are 2 evenly spaced attacks per beat.",
+        "choice": "Two eighth notes"
+      },
+      "variants": [
+        {
+          "voices": [
+            {
+              "name": "pulse",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                }
+              ]
+            },
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                },
+                {
+                  "value": "eighth-triplet"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Three triplet eighths. There are 3 evenly spaced attacks per beat.",
+            "choice": "Three triplet eighths"
+          }
+        },
+        {
+          "voices": [
+            {
+              "name": "pulse",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                }
+              ]
+            },
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "quarter",
+                  "rest": true
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                },
+                {
+                  "value": "16th"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Four sixteenth notes. There are 4 evenly spaced attacks per beat.",
+            "choice": "Four sixteenth notes"
+          }
+        }
+      ],
+      "choices": [
+        "Two eighth notes",
+        "Three triplet eighths",
+        "Four sixteenth notes"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    }
+  }
+}

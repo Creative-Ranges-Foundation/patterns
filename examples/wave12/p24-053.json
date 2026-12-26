@@ -1,0 +1,73 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-053",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Sing",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "half", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "half", "tones": ["1"]}
+        ]
+      },
+      {
+        "name": "Clap",
+        "clef": "percussion",
+        "steps": [
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E810",
+    "title": "Clap while singing",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "perform",
+      "prompt": "Sing the melody along with the model. Add the claps you see on the lower staff, including the claps between sung attacks.",
+      "heard": {},
+      "hidden": "labels",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "In bar one the first clap falls after the sung E begins. In bar two sustain C while you clap on beat three."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

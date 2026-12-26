@@ -1,0 +1,397 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-035",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1"]},
+          {"group": 2, "value": "half", "tones": ["b7"]},
+          {"group": 2, "value": "half", "tones": ["4"]},
+          {"group": 3, "value": "whole", "tones": ["1"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E792",
+    "title": "Next root around the fifths",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear C as the reference, then two roots from the circle of fifths. Name the next root, ignoring octave changes.",
+      "heard": {
+        "groups": [
+          1,
+          2
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "C is next. Each new root is a fifth up, allowing an octave change.",
+        "choice": "C"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["4"]},
+                {"group": 2, "value": "half", "tones": ["1"]},
+                {"group": 3, "value": "whole", "tones": ["5"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "G is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "G"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["5"]},
+                {"group": 3, "value": "whole", "tones": ["2"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "D is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "D"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["5"]},
+                {"group": 2, "value": "half", "tones": ["2"]},
+                {"group": 3, "value": "whole", "tones": ["6"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "A is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "A"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["2"]},
+                {"group": 2, "value": "half", "tones": ["6"]},
+                {"group": 3, "value": "whole", "tones": ["3"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "E is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "E"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["6"]},
+                {"group": 2, "value": "half", "tones": ["3"]},
+                {"group": 3, "value": "whole", "tones": ["7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "B is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "B"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["3"]},
+                {"group": 2, "value": "half", "tones": ["7"]},
+                {"group": 3, "value": "whole", "tones": ["#4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "F# is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "F#"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["7"]},
+                {"group": 2, "value": "half", "tones": ["#4"]},
+                {"group": 3, "value": "whole", "tones": ["b2"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Db is next. Each new root is a fifth up, allowing an octave change. The cycle changes enharmonic spelling here to keep the key signature simple.",
+            "choice": "Db"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["#4"]},
+                {"group": 2, "value": "half", "tones": ["b2"]},
+                {"group": 3, "value": "whole", "tones": ["b6"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Ab is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "Ab"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["b2"]},
+                {"group": 2, "value": "half", "tones": ["b6"]},
+                {"group": 3, "value": "whole", "tones": ["b3"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Eb is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "Eb"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["b6"]},
+                {"group": 2, "value": "half", "tones": ["b3"]},
+                {"group": 3, "value": "whole", "tones": ["b7"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Bb is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "Bb"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "half", "tones": ["b3"]},
+                {"group": 2, "value": "half", "tones": ["b7"]},
+                {"group": 3, "value": "whole", "tones": ["4"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "F is next. Each new root is a fifth up, allowing an octave change.",
+            "choice": "F"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "C",
+        "D",
+        "Db",
+        "E",
+        "Eb",
+        "F",
+        "F#",
+        "G",
+        "A",
+        "Ab",
+        "B",
+        "Bb"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

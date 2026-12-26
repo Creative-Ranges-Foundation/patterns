@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-048",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E805",
+    "title": "Find the gap in the beat",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "The first bar has four taps. One of the four taps is missing in the second bar. Which beat is silent?",
+      "heard": {
+        "omit": [
+          {
+            "group": 2,
+            "event": 2
+          }
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Beat 2 is silent in the middle bar. Its beat still takes the same amount of time.",
+        "choice": "Beat 2"
+      },
+      "variants": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Beat 4 is silent in the middle bar. Its beat still takes the same amount of time.",
+            "choice": "Beat 4"
+          },
+          "heard": {
+            "omit": [
+              {
+                "group": 2,
+                "event": 4
+              }
+            ]
+          }
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Beat 1 is silent in the middle bar. Its beat still takes the same amount of time.",
+            "choice": "Beat 1"
+          },
+          "heard": {
+            "omit": [
+              {
+                "group": 2,
+                "event": 1
+              }
+            ]
+          }
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Beat 3 is silent in the middle bar. Its beat still takes the same amount of time.",
+            "choice": "Beat 3"
+          },
+          "heard": {
+            "omit": [
+              {
+                "group": 2,
+                "event": 3
+              }
+            ]
+          }
+        }
+      ],
+      "choices": [
+        "Beat 1",
+        "Beat 2",
+        "Beat 3",
+        "Beat 4"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    }
+  }
+}

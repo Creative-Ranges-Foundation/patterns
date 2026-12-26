@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-040",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1"]},
+          {"group": 2, "value": "whole", "tones": ["1", "3", "5"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E797",
+    "title": "Name the sounding bass",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Hear a reference C and then a chord. Name the lowest note you hear in that chord.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": false
+      },
+      "answer": {
+        "text": "C. The lowest note is C4, the root of the chord.",
+        "choice": "C"
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "whole", "tones": ["3", "5", "1'"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "E. The lowest note is E4, the third of the chord.",
+            "choice": "E"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        },
+        {
+          "parts": [
+            {
+              "name": "Melody",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["1"]},
+                {"group": 2, "value": "whole", "tones": ["5,", "1", "3"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "G. The lowest note is G3, the fifth of the chord.",
+            "choice": "G"
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            }
+          ]
+        }
+      ],
+      "choices": [
+        "C",
+        "E",
+        "G"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

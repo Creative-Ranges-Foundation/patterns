@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-047",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Melody",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "tones": ["2"]},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 2, "value": "eighth", "tones": ["5"]},
+          {"group": 2, "value": "eighth", "tones": ["3"]},
+          {"group": 2, "value": "quarter", "tones": ["1"]}
+        ]
+      },
+      {
+        "name": "Tap",
+        "clef": "percussion",
+        "steps": [
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E804",
+    "title": "Find a steady pulse",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "perform",
+      "prompt": "Tap four steady beats per bar under the phrase, even when its notes land between your taps.",
+      "heard": {
+        "parts": [
+          "Melody"
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Tap eight evenly spaced quarter notes. The first offbeat of bar two belongs to the melody while your tap falls on one."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

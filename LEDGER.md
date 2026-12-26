@@ -954,26 +954,26 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P24-032 | Plagal cadence |  | [example](examples/wave12/p24-032.json) |
 | P24-033 | Imperfect cadence |  | [example](examples/wave12/p24-033.json) |
 | P24-034 | Interrupted cadence |  | [example](examples/wave12/p24-034.json) |
-| P24-035 | Circle of fifths |  | proposed |
-| P24-036 | Circle of fourths |  | proposed |
-| P24-037 | Diatonic chord identification |  | proposed |
-| P24-038 | Chord-tone singing |  | proposed |
-| P24-039 | Guide-tone singing |  | proposed |
-| P24-040 | Bass identification |  | proposed |
-| P24-041 | Harmonise scale |  | proposed |
-| P24-042 | Melody in thirds |  | proposed |
-| P24-043 | Melody in sixths |  | proposed |
-| P24-044 | Rhythm echo |  | proposed |
-| P24-045 | Rhythm completion |  | proposed |
-| P24-046 | Rhythm dictation |  | proposed |
-| P24-047 | Pulse |  | proposed |
-| P24-048 | Missing beat |  | proposed |
-| P24-049 | Subdivision recognition |  | proposed |
-| P24-050 | Accent recognition |  | proposed |
-| P24-051 | Metre |  | proposed |
-| P24-052 | Clap and count |  | proposed |
-| P24-053 | Clap and sing |  | proposed |
-| P24-054 | Independent pulse and melody |  | proposed |
+| P24-035 | Circle of fifths |  | [example](examples/wave12/p24-035.json) |
+| P24-036 | Circle of fourths |  | [example](examples/wave12/p24-036.json) |
+| P24-037 | Diatonic chord identification |  | [example](examples/wave12/p24-037.json) |
+| P24-038 | Chord-tone singing |  | [example](examples/wave12/p24-038.json) |
+| P24-039 | Guide-tone singing |  | [example](examples/wave12/p24-039.json) |
+| P24-040 | Bass identification |  | [example](examples/wave12/p24-040.json) |
+| P24-041 | Harmonise scale |  | [example](examples/wave12/p24-041.json) |
+| P24-042 | Melody in thirds |  | [example](examples/wave12/p24-042.json) |
+| P24-043 | Melody in sixths |  | [example](examples/wave12/p24-043.json) |
+| P24-044 | Rhythm echo |  | [example](examples/wave12/p24-044.json) |
+| P24-045 | Rhythm completion |  | [example](examples/wave12/p24-045.json) |
+| P24-046 | Rhythm dictation |  | [example](examples/wave12/p24-046.json) |
+| P24-047 | Pulse |  | [example](examples/wave12/p24-047.json) |
+| P24-048 | Missing beat |  | [example](examples/wave12/p24-048.json) |
+| P24-049 | Subdivision recognition |  | [example](examples/wave12/p24-049.json) |
+| P24-050 | Accent recognition |  | [example](examples/wave12/p24-050.json) |
+| P24-051 | Metre |  | [example](examples/wave12/p24-051.json) |
+| P24-052 | Clap and count |  | [example](examples/wave12/p24-052.json) |
+| P24-053 | Clap and sing |  | [example](examples/wave12/p24-053.json) |
+| P24-054 | Independent pulse and melody |  | [example](examples/wave12/p24-054.json) |
 
 <!-- pilot -->
 ## Twelve-pattern pilot
@@ -1824,4 +1824,24 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P24-032 · Name the last two chords by ear | [E789 · Name the last two chords by ear](examples/wave12/p24-032.json) | Intermediate | Awaiting teacher |
 | P24-033 · Hear an open harmonic ending | [E790 · Hear an open harmonic ending](examples/wave12/p24-033.json) | Intermediate | Awaiting teacher |
 | P24-034 · Follow the bass through the ending | [E791 · Follow the bass through the ending](examples/wave12/p24-034.json) | Intermediate | Awaiting teacher |
+| P24-035 · Next root around the fifths | [E792 · Next root around the fifths](examples/wave12/p24-035.json) | Intermediate | Awaiting teacher |
+| P24-036 · Next root around the fourths | [E793 · Next root around the fourths](examples/wave12/p24-036.json) | Intermediate | Awaiting teacher |
+| P24-037 · Name the diatonic chord | [E794 · Name the diatonic chord](examples/wave12/p24-037.json) | Intermediate | Awaiting teacher |
+| P24-038 · Sing each chord from the root | [E795 · Sing each chord from the root](examples/wave12/p24-038.json) | Intermediate | Awaiting teacher |
+| P24-039 · Sing through a jazz cadence | [E796 · Sing through a jazz cadence](examples/wave12/p24-039.json) | Intermediate | Awaiting teacher |
+| P24-040 · Name the sounding bass | [E797 · Name the sounding bass](examples/wave12/p24-040.json) | Intermediate | Awaiting teacher |
+| P24-041 · Choose chords for scale notes | [E798 · Choose chords for scale notes](examples/wave12/p24-041.json) | Intermediate | Awaiting teacher |
+| P24-042 · Add a third below | [E799 · Add a third below](examples/wave12/p24-042.json) | Intermediate | Awaiting teacher |
+| P24-043 · Add a sixth below | [E800 · Add a sixth below](examples/wave12/p24-043.json) | Intermediate | Awaiting teacher |
+| P24-044 · Echo a clapped rhythm | [E801 · Echo a clapped rhythm](examples/wave12/p24-044.json) | Beginner | Awaiting teacher |
+| P24-045 · Fill a beat with the matching rhythm | [E802 · Fill a beat with the matching rhythm](examples/wave12/p24-045.json) | Intermediate | Awaiting teacher |
+| P24-046 · Write two bars of claps | [E803 · Write two bars of claps](examples/wave12/p24-046.json) | Intermediate | Awaiting teacher |
+| P24-047 · Find a steady pulse | [E804 · Find a steady pulse](examples/wave12/p24-047.json) | Beginner | Awaiting teacher |
+| P24-048 · Find the gap in the beat | [E805 · Find the gap in the beat](examples/wave12/p24-048.json) | Beginner | Awaiting teacher |
+| P24-049 · Hear the beat subdivision | [E806 · Hear the beat subdivision](examples/wave12/p24-049.json) | Beginner | Awaiting teacher |
+| P24-050 · Locate the louder beat | [E807 · Locate the louder beat](examples/wave12/p24-050.json) | Beginner | Awaiting teacher |
+| P24-051 · Hear how beats group | [E808 · Hear how beats group](examples/wave12/p24-051.json) | Beginner | Awaiting teacher |
+| P24-052 · Clap and say the count | [E809 · Clap and say the count](examples/wave12/p24-052.json) | Beginner | Awaiting teacher |
+| P24-053 · Clap while singing | [E810 · Clap while singing](examples/wave12/p24-053.json) | Intermediate | Awaiting teacher |
+| P24-054 · Tap quarters under syncopation | [E811 · Tap quarters under syncopation](examples/wave12/p24-054.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

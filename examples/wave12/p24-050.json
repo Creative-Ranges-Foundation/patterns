@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-050",
+    "input": "percussion",
+    "operation": "voices",
+    "voices": [
+      {
+        "name": "clap",
+        "steps": [
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter",
+            "accent": true
+          },
+          {
+            "value": "quarter"
+          },
+          {
+            "value": "quarter"
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E807",
+    "title": "Locate the louder beat",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "identify",
+      "prompt": "Count along with the opening click. In the following claps, choose which beat is accented.",
+      "heard": {},
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Beat 2 is stronger than the three other beats.",
+        "choice": "Beat 2"
+      },
+      "variants": [
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "accent": true
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Beat 3 is stronger than the three other beats.",
+            "choice": "Beat 3"
+          }
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter",
+                  "accent": true
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Beat 4 is stronger than the three other beats.",
+            "choice": "Beat 4"
+          }
+        },
+        {
+          "voices": [
+            {
+              "name": "clap",
+              "steps": [
+                {
+                  "value": "quarter",
+                  "accent": true
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                },
+                {
+                  "value": "quarter"
+                }
+              ]
+            }
+          ],
+          "answer": {
+            "text": "Beat 1 is stronger than the three other beats.",
+            "choice": "Beat 1"
+          }
+        }
+      ],
+      "choices": [
+        "Beat 1",
+        "Beat 2",
+        "Beat 3",
+        "Beat 4"
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    }
+  }
+}

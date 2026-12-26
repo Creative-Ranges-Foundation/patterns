@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-054",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Sing",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "eighth", "rest": true},
+          {"group": 1, "value": "eighth", "tones": ["6"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["3"]},
+          {"group": 2, "value": "eighth", "rest": true},
+          {"group": 2, "value": "eighth", "tones": ["2"]},
+          {"group": 2, "value": "quarter", "tones": ["1"]}
+        ]
+      },
+      {
+        "name": "Tap",
+        "clef": "percussion",
+        "steps": [
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 1, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"},
+          {"group": 2, "value": "quarter", "technique": "percussion"}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E811",
+    "title": "Tap quarters under syncopation",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "perform",
+      "prompt": "Tap the lower staff in quarters and sing the melody without moving its offbeat entries onto the taps.",
+      "heard": {},
+      "hidden": "labels",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "Keep tapping on beats 1–4. E and A enter on the “and” of one and three in bar one, and F and D do the same in bar two."
+      },
+      "variants": [],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}

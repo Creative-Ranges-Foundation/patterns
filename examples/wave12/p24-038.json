@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P24-038",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "parts": [
+      {
+        "name": "Sung line",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": ["1"]},
+          {"group": 1, "value": "quarter", "tones": ["3"]},
+          {"group": 1, "value": "quarter", "tones": ["5"]},
+          {"group": 1, "value": "quarter", "rest": true},
+          {"group": 2, "value": "quarter", "tones": ["4"]},
+          {"group": 2, "value": "quarter", "tones": ["6"]},
+          {"group": 2, "value": "quarter", "tones": ["1'"]},
+          {"group": 2, "value": "quarter", "rest": true},
+          {"group": 3, "value": "quarter", "tones": ["2"]},
+          {"group": 3, "value": "quarter", "tones": ["4"]},
+          {"group": 3, "value": "quarter", "tones": ["6"]},
+          {"group": 3, "value": "quarter", "rest": true}
+        ]
+      },
+      {
+        "name": "Chords",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": ["1", "3", "5"]},
+          {"group": 2, "value": "whole", "tones": ["4", "6", "1'"]},
+          {"group": 3, "value": "whole", "tones": ["2", "4", "6"]}
+        ]
+      }
+    ],
+    "groups": [
+      {
+        "label": "Bar 1"
+      },
+      {
+        "label": "Bar 2"
+      },
+      {
+        "label": "Bar 3"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E795",
+    "title": "Sing each chord from the root",
+    "bpm": 72,
+    "meter": [
+      4,
+      4
+    ],
+    "task": {
+      "kind": "sing",
+      "prompt": "Sing root, third and fifth over each held chord, one note per beat, then rest on beat four.",
+      "heard": {
+        "parts": [
+          "Chords"
+        ]
+      },
+      "hidden": "notes",
+      "response": {
+        "bars": 0,
+        "countIn": true
+      },
+      "answer": {
+        "text": "C–E–G, F–A–C and D–F–A start on each root. The last chord has a minor third."
+      },
+      "variants": [
+        {
+          "parts": [
+            {
+              "name": "Sung line",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "quarter", "tones": ["2"]},
+                {"group": 1, "value": "quarter", "tones": ["4"]},
+                {"group": 1, "value": "quarter", "tones": ["6"]},
+                {"group": 1, "value": "quarter", "rest": true},
+                {"group": 2, "value": "quarter", "tones": ["3"]},
+                {"group": 2, "value": "quarter", "tones": ["5"]},
+                {"group": 2, "value": "quarter", "tones": ["7"]},
+                {"group": 2, "value": "quarter", "rest": true},
+                {"group": 3, "value": "quarter", "tones": ["1"]},
+                {"group": 3, "value": "quarter", "tones": ["3"]},
+                {"group": 3, "value": "quarter", "tones": ["5"]},
+                {"group": 3, "value": "quarter", "rest": true}
+              ]
+            },
+            {
+              "name": "Chords",
+              "clef": "G",
+              "steps": [
+                {"group": 1, "value": "whole", "tones": ["2", "4", "6"]},
+                {"group": 2, "value": "whole", "tones": ["3", "5", "7"]},
+                {"group": 3, "value": "whole", "tones": ["1", "3", "5"]}
+              ]
+            }
+          ],
+          "answer": {
+            "text": "D–F–A and E–G–B start with minor thirds. C–E–G starts with a major third."
+          },
+          "groups": [
+            {
+              "label": "Bar 1"
+            },
+            {
+              "label": "Bar 2"
+            },
+            {
+              "label": "Bar 3"
+            }
+          ]
+        }
+      ],
+      "reverseReason": "The prompt and response have a fixed order."
+    },
+    "tonic": "C4"
+  }
+}
