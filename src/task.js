@@ -1,0 +1,76 @@
+import { mergeParts } from './parts.js'
+import { barTicks, beatStarts, ticksPerQuarter } from './timing.js'
+
+const end = event => event.onset + event.duration
+
+function project(score, select) {
+  const pitched = Boolean(score.parts)
+  const names = pitched ? score.parts.map(part => part.name) : score.voices
+  const groups = pitched ? score.groups.map(({ group, onset, duration }) => ({ group, onset, duration })) : null
+  const groupIds = pitched ? groups.map(group => group.group) : score.bars.map((_, i) => i + 1)
+  const { groups: wanted = groupIds, parts = names, omit = [] } = select
+  if (wanted.some(group => !groupIds.includes(group)) || parts.some(name => !names.includes(name)))
+    throw new Error('Task selection refers to an unknown group or part')
+  const eventsFor = (events, name) => {
+    const indices = new Map()
+    return events.map(event => {
+      const index = (indices.get(event.group) ?? 0) + 1
+      indices.set(event.group, index)
+      if (parts.includes(name) && wanted.includes(event.group) &&
+          !omit.some(item => item.group === event.group && item.event === index && (!item.part || item.part === name)))
+        return event
+      const { onset, duration, value, group, ratio, tupletId, tuplet, voice } = event
+      return { onset, duration, value, group, pitches: [], ...(voice && { voice, rest: true }),
+        ...(ratio && { ratio, tupletId, tuplet }) }
+    })
+  }
+  if (pitched) {
+    const lines = score.parts.map(part => ({ ...part, events: eventsFor(part.events, part.name) }))
+    return { ...score, parts: lines, groups, events: mergeParts(lines, groups, end(score.measures.at(-1))),
+      occurrences: [], focusChords: [] }
+  }
+  return { ...score, events: names.flatMap(name =>
+    eventsFor(score.events.filter(event => event.voice === name), name)).sort((a, b) => a.onset - b.onset) }
+}
+
+function blank(score) {
+  const meter = [4, 4]
+  const duration = barTicks(meter, score)
+  const event = { onset: 0, duration, group: 1, value: 'whole', pitches: [] }
+  return { patternId: score.patternId, exercise: { id: score.exercise.id, title: score.exercise.title,
+    meter, bpm: score.exercise.bpm }, resolution: ticksPerQuarter(score), bar: duration,
+    fifths: 0, instrument: 'pitched', occurrences: [], focusChords: [], events: [event],
+    parts: [{ name: 'Response', clef: 'G', events: [event] }],
+    groups: [{ group: 1, onset: 0, duration }], measures: [{ onset: 0, duration }] }
+}
+
+export function taskAttempt(document, index, render) {
+  const { exercise: { task, ...exercise }, pattern } = document
+  if (!task || !Number.isInteger(index) || index < 0 || index > task.variants.length)
+    throw new RangeError('Unknown task variant')
+  if (exercise.reverse && task.reverseReason) throw new Error(task.reverseReason)
+  const variant = index ? task.variants[index - 1] : {}
+  const { parts, voices, groups, meter, tonic, set, ...overrides } = variant
+  const { kind, prompt, heard, hidden, response, answer, choices, stages } = { ...task, ...overrides }
+  if (kind === 'identify' && (!choices?.includes(answer.choice) || choices.length < 2))
+    throw new Error('An identify task needs a correct choice among its options')
+  if (kind === 'create' && !answer.criteria) throw new Error('A create task needs success criteria')
+  const score = render({ version: document.version, pattern: { ...pattern,
+    ...(parts && { parts }), ...(voices && { voices }), ...(groups && { groups }) },
+  exercise: { ...exercise, ...(meter && { meter }), ...(tonic && { tonic }) } })
+  const audio = project(score, heard)
+  const last = heard.groups && Math.max(...heard.groups)
+  const cutoff = last && end((audio.groups ?? audio.bars)[last - 1])
+  if (cutoff) {
+    audio.events = audio.events.filter(event => event.onset < cutoff)
+    if (audio.parts) audio.parts = audio.parts.map(part => ({ ...part, events: part.events.filter(event => event.onset < cutoff) }))
+    if (audio.bars) audio.bars = audio.bars.filter(bar => bar.onset < cutoff)
+  }
+  const learner = hidden === 'notes' ? blank(score) : project(score, hidden === 'unheard' ? heard : {})
+  learner.exercise = { ...learner.exercise, prompt }
+  const beatTicks = beatStarts(score.exercise, score)
+  const timing = { beatTicks, bar: barTicks(score.exercise.meter, score), countIn: response.countIn, bars: response.bars }
+  return { kind, prompt, set, choices, audio, learner, notation: hidden !== 'notes', timing,
+    reverseReason: task.reverseReason,
+    answer: { ...answer, score, stages: stages?.map(groups => project(score, { groups })) ?? [] } }
+}

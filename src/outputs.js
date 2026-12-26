@@ -84,9 +84,11 @@ function noteXML(pitch, index, event, type, phase, layout) {
 }
 
 export function musicXML(score) {
-  if (score.instrument === 'snare') return percussionXML(score)
-  if (score.instrument === 'percussion') return voicesXML(score)
-  return writeAccidentals(score.parts ? partsXML(score) : lineXML(score))
+  const xml = score.instrument === 'snare' ? percussionXML(score)
+    : score.instrument === 'percussion' ? voicesXML(score)
+    : writeAccidentals(score.parts ? partsXML(score) : lineXML(score))
+  return score.exercise.prompt ? xml.replace('</work>', '</work><credit page="1"><credit-words>' +
+    escape(score.exercise.prompt) + '</credit-words></credit>') : xml
 }
 
 function lineXML(score) {
@@ -315,7 +317,7 @@ function partsXML(score) {
     : measures ? parts : [...parts].reverse() // The upper voice comes first so its rests sit above the thumb.
   const octaveClef = instrument === 'guitar' || instrument === 'bass' || score.patternId === 'P09-014'
   const clefs = (separate ? voices : voices.slice(0, 1)).map(({ clef }, i) =>
-    `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign><line>${{ F: 4, C: 3, G: 2 }[clef]}</line>${octaveClef ? '<clef-octave-change>-1</clef-octave-change>' : ''}</clef>`,
+    `<clef${separate ? ` number="${i + 1}"` : ''}><sign>${clef}</sign>${clef === 'percussion' ? '' : `<line>${{ F: 4, C: 3, G: 2 }[clef]}</line>`}${octaveClef ? '<clef-octave-change>-1</clef-octave-change>' : ''}</clef>`,
   ).join('')
   const partName = { piano: 'Piano', bass: 'Bass', guitar: 'Guitar', ukulele: 'Ukulele', banjo: 'Banjo', violin: 'Violin', viola: 'Viola', cello: 'Cello' }[instrument] ?? wind?.name ?? (instrument === 'voice' ? 'Voice' : 'Study')
   const lines = [
@@ -414,6 +416,7 @@ export function staticTilePreview(score) {
 
 function tileDocument(score, visualOnly) {
   const { exercise, root, parts, instrument } = score
+  if (exercise.prompt) throw new UnsupportedTilesError('Use the learner and answer sheets for this task')
   let { events } = score
   if (instrument === 'percussion') throw new UnsupportedTilesError('Tiles cannot show unpitched percussion voices')
   if (instrument === 'snare') throw new UnsupportedTilesError('Tiles cannot show unpitched percussion sticking')

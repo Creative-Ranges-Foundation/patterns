@@ -74,7 +74,7 @@ export function usePlayback(score) {
     },
     [],
   )
-  async function play(group) {
+  async function play(group, task) {
     stop()
     setError('')
     try {
@@ -94,7 +94,11 @@ export function usePlayback(score) {
       const length = multiVoice ? timeAtTick(score, end.onset + end.duration) - offsetTime
         : (end.onset + end.duration - offset) * seconds
       const percussion = multiVoice || score.instrument === 'snare'
-      const start = ctx.currentTime + (percussion ? 0.15 : 0.035)
+      const firstClick = ctx.currentTime + (percussion ? 0.15 : 0.035)
+      const countIn = task?.countIn ? task.bar * seconds : 0
+      const start = firstClick + countIn
+      const responseStart = start + length
+      const finish = responseStart + (task?.bars ?? 0) * (task?.bar ?? 0) * seconds
       let cues = []
       let previousStroke
       const previousByVoice = new Map()
@@ -190,6 +194,12 @@ export function usePlayback(score) {
               }
             const pulse = duration * seconds
             const when = next + (event.onset - offset) * seconds
+            if (event.percussionCue) {
+              const name = event.percussionCue
+              if (!percussionBuffers.current.has(name)) percussionBuffers.current.set(name, percussionBuffer(ctx, name))
+              playPercussion(ctx, percussionBuffers.current.get(name), name, { ...event, when }, sound)
+              continue
+            }
             if (event.mute || isUnpitched(event.technique)) {
               mutedStroke(when, event.accent)
               continue
@@ -213,6 +223,16 @@ export function usePlayback(score) {
         }
         next += length
       }
+      function countBar(at) {
+        task.beatTicks.forEach((beat, i) => {
+          const voice = ctx.createOscillator()
+          voice.frequency.value = i === 0 ? 1400 : 950
+          sound(voice, 0.11, at + beat * seconds, 0.045, 0.002)
+        })
+      }
+      if (countIn) countBar(firstClick)
+      for (let bar = 0; bar < (task?.bars ?? 0); bar++)
+        countBar(responseStart + bar * task.bar * seconds)
       schedule()
       clock.notify('play')
       let last = -1
@@ -221,7 +241,17 @@ export function usePlayback(score) {
       function tick() {
         if (active.current !== run) return
         const now = ctx.currentTime
-        if (now >= next && !repeat.current) return stop()
+        if (task && now < start) {
+          setPosition({ phase: 'Count-in' })
+          run.frame = requestAnimationFrame(tick)
+          return
+        }
+        if (now >= next && !repeat.current) {
+          if (!task || now >= finish) return stop()
+          setPosition({ phase: 'Your turn' })
+          run.frame = requestAnimationFrame(tick)
+          return
+        }
         if (percussion && now >= nextPercussionStart) percussionStart = nextPercussionStart
         if (repeat.current && now >= next - (percussion ? 0.15 : 0.06)) {
           next = Math.max(next, now + (percussion ? 0.075 : 0))

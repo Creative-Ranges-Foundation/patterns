@@ -767,7 +767,8 @@
                 "enum": [
                   "G",
                   "F",
-                  "C"
+                  "C",
+                  "percussion"
                 ]
               },
               "steps": {
@@ -784,6 +785,69 @@
         }
       }
     },
+    "taskSelection": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "groups": { "$ref": "#/definitions/taskGroups" },
+        "parts": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+        "omit": { "type": "array", "items": {
+          "type": "object", "additionalProperties": false, "required": ["group", "event"],
+          "properties": {
+            "group": { "type": "integer", "minimum": 1 },
+            "event": { "type": "integer", "minimum": 1 },
+            "part": { "type": "string", "minLength": 1 }
+          }
+        } }
+      }
+    },
+    "taskGroups": {
+      "type": "array", "minItems": 1, "uniqueItems": true, "items": { "type": "integer", "minimum": 1 }
+    },
+    "taskAnswer": {
+      "type": "object", "additionalProperties": false, "required": ["text"],
+      "properties": {
+        "text": { "$ref": "#/definitions/title" },
+        "choice": { "$ref": "#/definitions/title" },
+        "criteria": { "$ref": "#/definitions/title" }
+      }
+    },
+    "task": {
+      "type": "object", "additionalProperties": false,
+      "required": ["kind", "prompt", "heard", "hidden", "response", "answer", "variants"],
+      "properties": {
+        "kind": { "enum": ["identify", "echo", "complete", "sing", "perform", "create"] },
+        "prompt": { "$ref": "#/definitions/title" },
+        "heard": { "$ref": "#/definitions/taskSelection" },
+        "hidden": { "enum": ["notes", "unheard", "labels"] },
+        "response": {
+          "type": "object", "additionalProperties": false, "required": ["bars", "countIn"],
+          "properties": {
+            "bars": { "type": "integer", "minimum": 0, "maximum": 8 },
+            "countIn": { "type": "boolean" }
+          }
+        },
+        "answer": { "$ref": "#/definitions/taskAnswer" },
+        "choices": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "#/definitions/title" } },
+        "stages": { "type": "array", "minItems": 1, "items": { "$ref": "#/definitions/taskGroups" } },
+        "reverseReason": { "$ref": "#/definitions/title" },
+        "variants": {
+          "type": "array", "maxItems": 48, "items": {
+            "type": "object", "additionalProperties": false, "required": ["answer"],
+            "properties": {
+              "parts": { "$ref": "#/definitions/scoreRule/properties/parts" },
+              "groups": { "$ref": "#/definitions/scoreRule/properties/groups" },
+              "voices": { "$ref": "#/definitions/voiceRule/properties/voices" },
+              "tonic": { "$ref": "#/definitions/scoreExercise/properties/tonic" },
+              "meter": { "$ref": "#/definitions/meter" },
+              "heard": { "$ref": "#/definitions/taskSelection" },
+              "choices": { "$ref": "#/definitions/task/properties/choices" },
+              "set": { "$ref": "#/definitions/title" },
+              "answer": { "$ref": "#/definitions/taskAnswer" }
+            }
+          }
+        }
+      }
+    },
     "scoreExercise": {
       "type": "object",
       "additionalProperties": false,
@@ -795,6 +859,7 @@
         "tonic"
       ],
       "properties": {
+        "task": { "$ref": "#/definitions/task" },
         "id": {
           "$ref": "#/definitions/id"
         },
@@ -911,6 +976,7 @@
     "voiceExercise": {
       "type": "object", "additionalProperties": false, "required": ["id", "title", "bpm", "meter"],
       "properties": {
+        "task": { "$ref": "#/definitions/task" },
         "id": { "$ref": "#/definitions/id" },
         "title": { "$ref": "#/definitions/title" },
         "bpm": { "$ref": "#/definitions/bpm" },

@@ -1,3 +1,4 @@
+import { Task } from './Task.jsx'
 import { StickingGuide } from './StickingGuide.jsx'
 import { percussionVoices } from '../src/voices.js'
 import { stickingText } from './sticking.js'
@@ -271,13 +272,15 @@ function App() {
   const [s, set] = useState(initial.settings)
   const [unknown, setUnknown] = useState(initial.unknown)
   const [copied, copy] = useState(false)
+  const document = entries[s.pattern].document
+  const isTask = Boolean(document.exercise.task)
   const { result, error } = useMemo(() => {
     try {
-      return { result: build(s) }
+      return isTask ? {} : { result: build(s) }
     } catch (e) {
       return { error: e.message }
     }
-  }, [s])
+  }, [s, isTask])
   const player = usePlayback(result?.score)
   const { position } = player
   const options = choices(s)
@@ -285,7 +288,9 @@ function App() {
     player.stop()
     const next = normalize({ ...s, ...patch })
     const url = new URL(location.href)
-    url.search = new URLSearchParams(next)
+    const task = entries[next.pattern].document.exercise.task
+    url.search = new URLSearchParams(task ? { pattern: next.pattern, tempo: next.tempo,
+      ...(next.reverse && { reverse: 'true' }) } : next)
     history.replaceState(null, '', url)
     set(next)
     setUnknown(false)
@@ -326,7 +331,7 @@ function App() {
               {copied ? <Check size={17} /> : <Link2 size={17} />}
               <span>{copied ? 'Copied' : 'Copy link'}</span>
             </button>
-            <Export result={result} />
+            {!isTask && <Export result={result} />}
           </div>
         </div>
       </header>
@@ -341,18 +346,18 @@ function App() {
         {unknown && <p className="notice" role="status">Pattern not found. Showing Diatonic triads.</p>}
         <section aria-label="Exercise settings" className="settings">
           <Field label="Pattern" value={s.pattern} groups={patternOptions} onChange={value => choose('pattern', value)} />
-          {!options.sticking && !options.fixedKey && field(
+          {!isTask && !options.sticking && !options.fixedKey && field(
             options.chord || options.pulse ? 'Root' : 'Key',
             'key',
             Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
           )}
-          {options.instruments && field(options.voice ? 'Voice' : 'Instrument', 'instrument', options.instruments)}
-          {options.sticking || options.progression || options.pitchedScore || options.pulse || options.tonic
+          {!isTask && options.instruments && field(options.voice ? 'Voice' : 'Instrument', 'instrument', options.instruments)}
+          {isTask || options.sticking || options.progression || options.pitchedScore || options.pulse || options.tonic
             ? null
             : options.chord
               ? field('Chord', 'chord', options.quality)
               : field('Scale', 'scale', options.scale)}
-          {!options.progression && !options.pitchedScore && !options.sticking && field('Rhythm', 'rhythm', options.rhythm)}
+          {!isTask && !options.progression && !options.pitchedScore && !options.sticking && field('Rhythm', 'rhythm', options.rhythm)}
           {options.stack && (
             <Field
               label="Texture"
@@ -400,11 +405,14 @@ function App() {
             </div>
           </div>
         </section>
-        <TeachingNote
+        {!isTask && <TeachingNote
           row={s.pattern === 'thirds' && s.scale.endsWith('pentatonic') ? null : entries[s.pattern]}
           restore={change}
-        />
-        {error ? (
+        />}
+        {isTask ? <Suspense fallback={<p role="status">Loading notation…</p>}>
+          <Task key={s.pattern + s.tempo + s.reverse} document={document} tempo={s.tempo}
+            reverse={s.reverse} onReverse={() => change({ reverse: !s.reverse })} Notation={Notation} />
+        </Suspense> : error ? (
           <p role="alert">{error}</p>
         ) : (
           <>

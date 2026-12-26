@@ -90,6 +90,8 @@ export const rhythms = {
 }
 export const pretty = (name) => name.replace(/([A-G])b/g, '$1♭').replaceAll('#', '♯')
 export function choices(s) {
+  if (entries[s.pattern]?.document.exercise.task) return { task: true,
+    reverseReason: entries[s.pattern].document.exercise.task.reverseReason, stack: false, scale: {}, quality: {}, rhythm: {} }
   const rule = entries[s.pattern]?.document.pattern
   if (rule?.operation === 'rudiment' || rule?.operation === 'voices')
     return { sticking: true, percussion: rule.operation === 'voices', stack: false, scale: {}, quality: {}, rhythm: {} }
@@ -158,7 +160,7 @@ export function normalize(input) {
     if (Object.hasOwn(opts, input[field])) s[field] = input[field]
   }
   if (/^[A-G][b#]?$/.test(input.key)) s.key = input.key
-  if (choices(s).sticking || choices(s).pitchedScore)
+  if (choices(s).sticking || choices(s).pitchedScore || choices(s).task)
     s.tempo = entries[s.pattern].document.exercise.bpm
   if (Number.isInteger(+input.tempo) && +input.tempo >= 40 && +input.tempo <= 180) s.tempo = +input.tempo
   s.reverse = input.reverse === true || input.reverse === 'true'

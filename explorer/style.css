@@ -509,3 +509,45 @@ small {
     min-width: 0;
   }
 }
+
+.task {
+  background: var(--surface, white);
+  border: 1px solid var(--line, #d8dce4);
+  border-radius: 12px;
+  margin-block: 1rem;
+  padding: clamp(.85rem, 3vw, 1.5rem);
+  min-width: 0;
+}
+
+.task h2 {
+  margin-top: 0;
+}
+
+.task-controls, .task fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem;
+  margin-block: .75rem;
+}
+
+.task fieldset {
+  border: 1px solid var(--line, #d8dce4);
+  border-radius: 8px;
+  min-width: 0;
+  padding: .65rem;
+}
+
+.task fieldset label {
+  display: inline-flex;
+  gap: .35rem;
+  padding: .3rem;
+}
+
+.task-result {
+  margin-block: .75rem;
+  padding: .75rem;
+  border-inline-start: 3px solid currentColor;
+}
+
+.task-correct { color: #087044; }
+.task-incorrect { color: #b12b38; }

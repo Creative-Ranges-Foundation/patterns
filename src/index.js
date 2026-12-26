@@ -1,3 +1,4 @@
+import { taskAttempt } from './task.js'
 import { timedCell, timedEvents } from './rhythm.js'
 import Ajv from 'ajv'
 import schema from '../pattern.schema.json' with { type: 'json' }
@@ -24,11 +25,21 @@ function applyRhythm(attacks, rhythm) {
   return pulses
 }
 
-export function generate(document) {
+function validateDocument(document) {
   if (!validate(document)) {
     const error = validate.errors[0]
     throw new TypeError((error.instancePath || 'document') + ' ' + error.message)
   }
+}
+
+export function generateTask(document, index = 0) {
+  validateDocument(document)
+  return taskAttempt(document, index, generate)
+}
+
+export function generate(document) {
+  if (document?.exercise?.task) return generateTask(document).learner
+  validateDocument(document)
   const { pattern, exercise } = document
   if (/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF\p{Cs}]/u.test(exercise.title))
     throw new Error('Invalid XML character in title')

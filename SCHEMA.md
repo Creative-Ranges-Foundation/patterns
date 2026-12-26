@@ -160,3 +160,35 @@ Use `dynamic` for `p`, `mp`, `mf` or `f`. A `hairpin` of `rise` or `fall` starts
 Wind instrument names are `trumpet`, `horn`, `trombone`, `flute`, `clarinet` and `alto`. Generated pitches carry concert pitch and a `written` pitch. MusicXML uses the written key and supplies the instrument transposition. The guide shows both registers for transposing instruments. Trumpet and trombone steps can supply `partial` to derive valves or slide position. Partials 2 through 6 and 8 are supported. The voice selector offers the written study in High and moves Low down a perfect fifth. The first warmup key is C in High and F in Low.
 
 Native Tiles cannot preserve the markings in these studies. The Explorer uses MusicXML and its own playback.
+
+## Learner tasks
+
+A score or percussion exercise may include a `task` beside its tempo and meter.
+The existing rule still describes the full reference performance. `kind` is
+`identify`, `echo`, `complete`, `sing`, `perform` or `create`. `prompt` tells
+the learner what to do. `heard` selects groups and named parts or percussion
+voices. An optional `omit` entry names a group and the one-based event within
+that group and part, to silence a note or beat in place.
+
+`hidden: "notes"` keeps notation offscreen and gives the learner a neutral
+writing sheet. `"unheard"` shows the sounding reference with the response
+masked. `"labels"` shows the score without its chord or group labels.
+`response.countIn` adds a bar of clicks. `response.bars` gives the learner
+that many bars of counted response after the prompt. In compound meter the
+click follows the dotted beat.
+
+`answer.text` explains the result. Identify tasks supply `choices` and the
+matching `answer.choice`. Create tasks supply `answer.criteria` and a sample
+performance. Optional `stages` give successive sets of groups to reveal before
+the full answer. `variants` are ordered overrides of existing score parts,
+groups, voices, meter or tonic, with their own answer and optional heard
+selection, choices or teaching set. Variant zero uses the main rule. A
+`reverseReason` disables Reverse when the exercise depends on order.
+
+`generate` returns the learner score. `generateTask(document, index)` returns
+the learner score, prompt audio, response timing and an explicit answer with
+its score and optional stages. Keep answer data out of pre-reveal interfaces.
+The CLI writes a learner sheet and a separate `-answer.musicxml` sheet for each
+variant. The teacher's events file contains both with answers under `answer`.
+Microphone input, scoring, accounts and saved progress belong to the consuming
+app.

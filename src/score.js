@@ -151,12 +151,14 @@ function pitchesFor(step, root, source, tuning) {
   return pitches
 }
 
-function lineEvents(line, timing, root, source, simple, tuning, instrument) {
+function lineEvents(line, timing, root, source, simple, tuning, instrument, clef) {
   let onset = 0
   let continuation
   let slur = false
   const events = line.flatMap(({ steps, ratio }, id) => steps.map((step, i) => {
-    const written = pitchesFor(step, root, source, tuning)
+    const cue = clef === 'percussion' && step.technique === 'percussion'
+    if (clef === 'percussion' && !cue && !step.rest) throw new Error('Percussion staves require unpitched strokes')
+    const written = cue ? [] : pitchesFor(step, root, source, tuning)
     const pitches = simple ? simpleStack(written) : written
     if (step.keys) {
       const fingers = step.keys.flatMap(key => key.split('–'))
@@ -183,6 +185,7 @@ function lineEvents(line, timing, root, source, simple, tuning, instrument) {
     const event = { group, onset, duration, value, pitches,
       ...(rest && { rest }), ...(accent && { accent }), ...(step.slur && { slur: step.slur }),
       ...(articulation && { articulation }), ...(text && { text }),
+      ...(cue && { percussionCue: 'clap' }),
       ...(technique && { technique }), ...(stroke && { stroke }),
       ...(link && { link }), ...(bend && { bend: { ...bend, targetMidi: pitches[0].midi + bend.semitones } }),
       ...(vibrato && { vibrato }), ...(portion && { portion }), ...(position && { position }),
@@ -258,7 +261,7 @@ export function generateScore(pattern, exercise) {
   const lines = pattern.parts.map(part => cells(part.steps))
   const timing = resolution(lines, pickup)
   const parts = pattern.parts.map(({ name, clef }, i) => ({
-    name, clef, events: lineEvents(lines[i], timing, root, source, pattern.spelling === 'simple', tuning, pattern.instrument),
+    name, clef, events: lineEvents(lines[i], timing, root, source, pattern.spelling === 'simple', tuning, pattern.instrument, clef),
   }))
   if (new Set(parts.map(part => part.name)).size !== parts.length) throw new Error('Duplicate score part name')
   const starts = boundaries(parts[0].events, pattern.groups)
