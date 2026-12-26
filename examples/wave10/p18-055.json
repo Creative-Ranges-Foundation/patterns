@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-055",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "E and D strings"
+      },
+      {
+        "label": "A and G strings"
+      },
+      {
+        "label": "D and B strings"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "whole", "tones": [ "6,,", "6," ], "string": [ 6, 4 ], "fret": [ 5, 7 ], "left": [ 1, 3 ]},
+          {"group": 2, "value": "whole", "tones": [ "2,", "2" ], "string": [ 5, 3 ], "fret": [ 5, 7 ], "left": [ 1, 3 ]},
+          {"group": 3, "value": "whole", "tones": [ "5,", "5" ], "string": [ 4, 2 ], "fret": [ 5, 8 ], "left": [ 1, 4 ]}
+        ]
+      }
+    ],
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E641",
+    "title": "Octaves on three string pairs",
+    "bpm": 56,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

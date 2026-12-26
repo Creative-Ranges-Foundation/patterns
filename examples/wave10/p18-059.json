@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-059",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "bass",
+    "groups": [
+      {
+        "label": "One string"
+      },
+      {
+        "label": "Across strings"
+      }
+    ],
+    "parts": [
+      {
+        "name": "bass",
+        "clef": "F",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 3, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 3},
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 3, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 3},
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 3, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 3},
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 3, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 3},
+          {"group": 2, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 3, "left": 1},
+          {"group": 2, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 3},
+          {"group": 2, "value": "eighth", "tones": [ "3" ], "string": 2, "fret": 2, "left": 1},
+          {"group": 2, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 5, "left": 3},
+          {"group": 2, "value": "eighth", "tones": [ "4" ], "string": 2, "fret": 3, "left": 2},
+          {"group": 2, "value": "eighth", "tones": [ "5" ], "string": 2, "fret": 5, "left": 4},
+          {"group": 2, "value": "eighth", "tones": [ "6" ], "string": 1, "fret": 2, "left": 1},
+          {"group": 2, "value": "eighth", "tones": [ "5" ], "string": 2, "fret": 5, "left": 4}
+        ]
+      }
+    ],
+    "fretTonic": "C2",
+    "picking": "bass-alternate"
+  },
+  "exercise": {
+    "id": "E645",
+    "title": "Bass index and middle alternation",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C2"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-051",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {
+            "bend": {
+              "shape": "bend",
+              "semitones": 2
+            },
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "1'",
+              "2'"
+            ],
+            "string": [
+              2,
+              1
+            ],
+            "fret": [
+              13,
+              10
+            ],
+            "left": [
+              3,
+              1
+            ]
+          },
+          {"group": 1, "value": "quarter", "tones": [ "2'" ], "string": 1, "fret": 10, "left": 1},
+          {"group": 1, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "fretTonic": "C4",
+    "reverseReason": "The unison bend teaches approaching the target from below with a fixed upper note."
+  },
+  "exercise": {
+    "id": "E637",
+    "title": "Unison bend",
+    "bpm": 55,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

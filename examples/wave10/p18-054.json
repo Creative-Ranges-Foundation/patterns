@@ -1,0 +1,114 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-054",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 1, "fret": 5, "left": 1},
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ],
+            "string": 1,
+            "fret": 8,
+            "left": 4
+          },
+          {
+            "link": "tap",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ],
+            "string": 1,
+            "fret": 12,
+            "left": 2
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ],
+            "string": 1,
+            "fret": 8,
+            "left": 4
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ],
+            "string": 1,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "b3"
+            ],
+            "string": 1,
+            "fret": 8,
+            "left": 4
+          },
+          {
+            "link": "tap",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ],
+            "string": 1,
+            "fret": 12,
+            "left": 2
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ],
+            "string": 1,
+            "fret": 5,
+            "left": 1
+          }
+        ]
+      }
+    ],
+    "fretTonic": "A4",
+    "picking": "alternate",
+    "reverseReason": "Reversal would move the tap to a note assigned to the fretting hand."
+  },
+  "exercise": {
+    "id": "E640",
+    "title": "Two-hand tapped A minor triad",
+    "bpm": 50,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "A4"
+  }
+}

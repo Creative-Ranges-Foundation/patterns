@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-050",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": [ "6" ], "string": 2, "fret": 10, "left": 4},
+          {
+            "bend": {
+              "shape": "pre-bend",
+              "semitones": 1
+            },
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "#5"
+            ],
+            "string": 2,
+            "fret": 9,
+            "left": 3
+          },
+          {"group": 1, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "fretTonic": "C4",
+    "reverseReason": "The first A gives the target before the silent pre-bend."
+  },
+  "exercise": {
+    "id": "E636",
+    "title": "Pre-bend and release",
+    "bpm": 56,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

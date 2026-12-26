@@ -648,18 +648,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-046 | Legato groups |  | [example](examples/wave10/p18-046.json) |
 | P18-047 | Trills |  | [example](examples/wave10/p18-047.json) |
 | P18-048 | Slides |  | [example](examples/wave10/p18-048.json) |
-| P18-049 | Bend release |  | proposed |
-| P18-050 | Pre-bends |  | proposed |
-| P18-051 | Unison bends |  | proposed |
-| P18-052 | Vibrato pulses |  | proposed |
-| P18-053 | Double stops |  | proposed |
-| P18-054 | Tapping |  | proposed |
-| P18-055 | Octave shapes |  | proposed |
-| P18-056 | Chord transitions |  | proposed |
-| P18-057 | Barre transitions |  | proposed |
-| P18-058 | CAGED connections |  | proposed |
-| P18-059 | Bass alternating fingers |  | proposed |
-| P18-060 | Bass raking |  | proposed |
+| P18-049 | Bend release |  | [example](examples/wave10/p18-049.json) |
+| P18-050 | Pre-bends |  | [example](examples/wave10/p18-050.json) |
+| P18-051 | Unison bends |  | [example](examples/wave10/p18-051.json) |
+| P18-052 | Vibrato pulses |  | [example](examples/wave10/p18-052.json) |
+| P18-053 | Double stops |  | [example](examples/wave10/p18-053.json) |
+| P18-054 | Tapping |  | [example](examples/wave10/p18-054.json) |
+| P18-055 | Octave shapes |  | [example](examples/wave10/p18-055.json) |
+| P18-056 | Chord transitions |  | [example](examples/wave10/p18-056.json) |
+| P18-057 | Barre transitions |  | [example](examples/wave10/p18-057.json) |
+| P18-058 | CAGED connections |  | [example](examples/wave10/p18-058.json) |
+| P18-059 | Bass alternating fingers |  | [example](examples/wave10/p18-059.json) |
+| P18-060 | Bass raking |  | [example](examples/wave10/p18-060.json) |
 
 ## 19 Keyboard technique
 
@@ -1657,4 +1657,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-046 · Three-note legato groups | [E632 · Three-note legato groups](examples/wave10/p18-046.json) | Intermediate | Awaiting teacher |
 | P18-047 · Written sixteenth-note trill | [E633 · Written sixteenth-note trill](examples/wave10/p18-047.json) | Intermediate | Awaiting teacher |
 | P18-048 · Slides up and back | [E634 · Slides up and back](examples/wave10/p18-048.json) | Intermediate | Awaiting teacher |
+| P18-049 · Bend and release | [E635 · Bend and release](examples/wave10/p18-049.json) | Intermediate | Awaiting teacher |
+| P18-050 · Pre-bend and release | [E636 · Pre-bend and release](examples/wave10/p18-050.json) | Intermediate | Awaiting teacher |
+| P18-051 · Unison bend | [E637 · Unison bend](examples/wave10/p18-051.json) | Intermediate | Awaiting teacher |
+| P18-052 · Counted guitar vibrato | [E638 · Counted guitar vibrato](examples/wave10/p18-052.json) | Intermediate | Awaiting teacher |
+| P18-053 · Thirds and sixths double stops | [E639 · Thirds and sixths double stops](examples/wave10/p18-053.json) | Intermediate | Awaiting teacher |
+| P18-054 · Two-hand tapped A minor triad | [E640 · Two-hand tapped A minor triad](examples/wave10/p18-054.json) | Advanced | Awaiting teacher |
+| P18-055 · Octaves on three string pairs | [E641 · Octaves on three string pairs](examples/wave10/p18-055.json) | Intermediate | Awaiting teacher |
+| P18-056 · Common fingers through C, Am, F and G | [E642 · Common fingers through C, Am, F and G](examples/wave10/p18-056.json) | Intermediate | Awaiting teacher |
+| P18-057 · E-shape and A-shape barre changes | [E643 · E-shape and A-shape barre changes](examples/wave10/p18-057.json) | Intermediate | Awaiting teacher |
+| P18-058 · C major through five CAGED shapes | [E644 · C major through five CAGED shapes](examples/wave10/p18-058.json) | Advanced | Awaiting teacher |
+| P18-059 · Bass index and middle alternation | [E645 · Bass index and middle alternation](examples/wave10/p18-059.json) | Beginner | Awaiting teacher |
+| P18-060 · Bass raking toward the lowest string | [E646 · Bass raking toward the lowest string](examples/wave10/p18-060.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

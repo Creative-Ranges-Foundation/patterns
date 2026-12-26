@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-049",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "A target, then G–A–G"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "quarter", "tones": [ "6" ], "string": 2, "fret": 10, "left": 4},
+          {
+            "bend": {
+              "shape": "cycle",
+              "semitones": 2
+            },
+            "group": 1,
+            "value": "half",
+            "tones": [
+              "5"
+            ],
+            "string": 2,
+            "fret": 8,
+            "left": 3
+          },
+          {"group": 1, "value": "quarter", "rest": true}
+        ]
+      }
+    ],
+    "fretTonic": "C4"
+  },
+  "exercise": {
+    "id": "E635",
+    "title": "Bend and release",
+    "bpm": 55,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
