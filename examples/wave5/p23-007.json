@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-007",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E219",
+    "title": "Five stroke roll",
+    "bpm": 44,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

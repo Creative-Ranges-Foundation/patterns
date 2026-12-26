@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-033",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "eighth",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "eighth",
+        "hand": "L",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E245",
+    "title": "Double drag tap",
+    "bpm": 52,
+    "meter": [
+      6,
+      8
+    ],
+    "repeats": 4
+  }
+}

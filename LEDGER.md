@@ -2,7 +2,7 @@
 
 These 821 teaching ideas include variations, aliases and exercise prompts. The initial 244 is a planning target across 16 categories before consolidation. A dash means no initial allocation. Keep IDs stable when sorting. Append new IDs within each category. Track each item here as proposed → defined → example → reviewed, or link it to a shared definition with “alias of ID”. Review requires a teacher to check the musical result and each claimed output. Example means a fixture exists, not a working generator.
 
-There are 205 example patterns awaiting teacher review, including [54 accompaniment patterns](#wave-4).
+There are 245 example patterns awaiting teacher review, including [40 snare rudiments](#wave-5).
 
 Numbers in compact runs are single degrees, with spaces between groups. In spaced formulas, 10 is a tenth. Accidentals modify major-scale degrees. Scale sequences index the chosen scale instead. P/i/m/a indicate picking fingers, D/U strokes, X a mute and - a skipped stroke. These are teaching sketches. Use explicit typed arrays for implementation.
 
@@ -859,46 +859,46 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 | ID | Idea | Sketch | State |
 |---|---|---|---|
-| P23-001 | Single stroke roll |  | proposed |
-| P23-002 | Single stroke four |  | proposed |
-| P23-003 | Single stroke seven |  | proposed |
-| P23-004 | Multiple bounce roll |  | proposed |
-| P23-005 | Triple stroke roll |  | proposed |
-| P23-006 | Double stroke open roll |  | proposed |
-| P23-007 | Five stroke roll |  | proposed |
-| P23-008 | Six stroke roll |  | proposed |
-| P23-009 | Seven stroke roll |  | proposed |
-| P23-010 | Nine stroke roll |  | proposed |
-| P23-011 | Ten stroke roll |  | proposed |
-| P23-012 | Eleven stroke roll |  | proposed |
-| P23-013 | Thirteen stroke roll |  | proposed |
-| P23-014 | Fifteen stroke roll |  | proposed |
-| P23-015 | Seventeen stroke roll |  | proposed |
-| P23-016 | Single paradiddle |  | proposed |
-| P23-017 | Double paradiddle |  | proposed |
-| P23-018 | Triple paradiddle |  | proposed |
-| P23-019 | Single paradiddle-diddle |  | proposed |
-| P23-020 | Flam |  | proposed |
-| P23-021 | Flam accent |  | proposed |
-| P23-022 | Flam tap |  | proposed |
-| P23-023 | Flamacue |  | proposed |
-| P23-024 | Flam paradiddle |  | proposed |
-| P23-025 | Single flammed mill |  | proposed |
-| P23-026 | Flam paradiddle-diddle |  | proposed |
-| P23-027 | Pataflafla |  | proposed |
-| P23-028 | Swiss army triplet |  | proposed |
-| P23-029 | Inverted flam tap |  | proposed |
-| P23-030 | Flam drag |  | proposed |
-| P23-031 | Drag |  | proposed |
-| P23-032 | Single drag tap |  | proposed |
-| P23-033 | Double drag tap |  | proposed |
-| P23-034 | Lesson 25 |  | proposed |
-| P23-035 | Single dragadiddle |  | proposed |
-| P23-036 | Drag paradiddle 1 |  | proposed |
-| P23-037 | Drag paradiddle 2 |  | proposed |
-| P23-038 | Single ratamacue |  | proposed |
-| P23-039 | Double ratamacue |  | proposed |
-| P23-040 | Triple ratamacue |  | proposed |
+| P23-001 | Single stroke roll |  | [example](examples/wave5/p23-001.json) |
+| P23-002 | Single stroke four |  | [example](examples/wave5/p23-002.json) |
+| P23-003 | Single stroke seven |  | [example](examples/wave5/p23-003.json) |
+| P23-004 | Multiple bounce roll |  | [example](examples/wave5/p23-004.json) |
+| P23-005 | Triple stroke roll |  | [example](examples/wave5/p23-005.json) |
+| P23-006 | Double stroke open roll |  | [example](examples/wave5/p23-006.json) |
+| P23-007 | Five stroke roll |  | [example](examples/wave5/p23-007.json) |
+| P23-008 | Six stroke roll |  | [example](examples/wave5/p23-008.json) |
+| P23-009 | Seven stroke roll |  | [example](examples/wave5/p23-009.json) |
+| P23-010 | Nine stroke roll |  | [example](examples/wave5/p23-010.json) |
+| P23-011 | Ten stroke roll |  | [example](examples/wave5/p23-011.json) |
+| P23-012 | Eleven stroke roll |  | [example](examples/wave5/p23-012.json) |
+| P23-013 | Thirteen stroke roll |  | [example](examples/wave5/p23-013.json) |
+| P23-014 | Fifteen stroke roll |  | [example](examples/wave5/p23-014.json) |
+| P23-015 | Seventeen stroke roll |  | [example](examples/wave5/p23-015.json) |
+| P23-016 | Single paradiddle |  | [example](examples/wave5/p23-016.json) |
+| P23-017 | Double paradiddle |  | [example](examples/wave5/p23-017.json) |
+| P23-018 | Triple paradiddle |  | [example](examples/wave5/p23-018.json) |
+| P23-019 | Single paradiddle-diddle |  | [example](examples/wave5/p23-019.json) |
+| P23-020 | Flam |  | [example](examples/wave5/p23-020.json) |
+| P23-021 | Flam accent |  | [example](examples/wave5/p23-021.json) |
+| P23-022 | Flam tap |  | [example](examples/wave5/p23-022.json) |
+| P23-023 | Flamacue |  | [example](examples/wave5/p23-023.json) |
+| P23-024 | Flam paradiddle |  | [example](examples/wave5/p23-024.json) |
+| P23-025 | Single flammed mill |  | [example](examples/wave5/p23-025.json) |
+| P23-026 | Flam paradiddle-diddle |  | [example](examples/wave5/p23-026.json) |
+| P23-027 | Pataflafla |  | [example](examples/wave5/p23-027.json) |
+| P23-028 | Swiss army triplet |  | [example](examples/wave5/p23-028.json) |
+| P23-029 | Inverted flam tap |  | [example](examples/wave5/p23-029.json) |
+| P23-030 | Flam drag |  | [example](examples/wave5/p23-030.json) |
+| P23-031 | Drag |  | [example](examples/wave5/p23-031.json) |
+| P23-032 | Single drag tap |  | [example](examples/wave5/p23-032.json) |
+| P23-033 | Double drag tap |  | [example](examples/wave5/p23-033.json) |
+| P23-034 | Lesson 25 |  | [example](examples/wave5/p23-034.json) |
+| P23-035 | Single dragadiddle |  | [example](examples/wave5/p23-035.json) |
+| P23-036 | Drag paradiddle 1 |  | [example](examples/wave5/p23-036.json) |
+| P23-037 | Drag paradiddle 2 |  | [example](examples/wave5/p23-037.json) |
+| P23-038 | Single ratamacue |  | [example](examples/wave5/p23-038.json) |
+| P23-039 | Double ratamacue |  | [example](examples/wave5/p23-039.json) |
+| P23-040 | Triple ratamacue |  | [example](examples/wave5/p23-040.json) |
 | P23-041 | Alternating singles |  | proposed |
 | P23-042 | Alternating doubles |  | proposed |
 | P23-043 | Alternating triples |  | proposed |
@@ -1205,4 +1205,49 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P17-014 · Travis | [E210 · Travis](examples/wave4/p17-014.json) | Advanced | Awaiting teacher |
 | P17-019 · Classical tremolo | [E211 · Classical tremolo](examples/wave4/p17-019.json) | Advanced | Awaiting teacher |
 | P17-030 · Fingerpicked waltz | [E212 · Fingerpicked waltz](examples/wave4/p17-030.json) | Beginner | Awaiting teacher |
+
+## Wave 5
+
+| Pattern | Reference exercise | Level | Review |
+|---|---|---|---|
+| P23-001 · Single stroke roll | [E213 · Single stroke roll](examples/wave5/p23-001.json) | Beginner | Awaiting teacher |
+| P23-002 · Single stroke four | [E214 · Single stroke four](examples/wave5/p23-002.json) | Beginner | Awaiting teacher |
+| P23-003 · Single stroke seven | [E215 · Single stroke seven](examples/wave5/p23-003.json) | Intermediate | Awaiting teacher |
+| P23-004 · Multiple bounce roll | [E216 · Multiple bounce roll](examples/wave5/p23-004.json) | Beginner | Awaiting teacher |
+| P23-005 · Triple stroke roll | [E217 · Triple stroke roll](examples/wave5/p23-005.json) | Intermediate | Awaiting teacher |
+| P23-006 · Double stroke open roll | [E218 · Double stroke open roll](examples/wave5/p23-006.json) | Beginner | Awaiting teacher |
+| P23-007 · Five stroke roll | [E219 · Five stroke roll](examples/wave5/p23-007.json) | Intermediate | Awaiting teacher |
+| P23-008 · Six stroke roll | [E220 · Six stroke roll](examples/wave5/p23-008.json) | Intermediate | Awaiting teacher |
+| P23-009 · Seven stroke roll | [E221 · Seven stroke roll](examples/wave5/p23-009.json) | Intermediate | Awaiting teacher |
+| P23-010 · Nine stroke roll | [E222 · Nine stroke roll](examples/wave5/p23-010.json) | Intermediate | Awaiting teacher |
+| P23-011 · Ten stroke roll | [E223 · Ten stroke roll](examples/wave5/p23-011.json) | Intermediate | Awaiting teacher |
+| P23-012 · Eleven stroke roll | [E224 · Eleven stroke roll](examples/wave5/p23-012.json) | Intermediate | Awaiting teacher |
+| P23-013 · Thirteen stroke roll | [E225 · Thirteen stroke roll](examples/wave5/p23-013.json) | Advanced | Awaiting teacher |
+| P23-014 · Fifteen stroke roll | [E226 · Fifteen stroke roll](examples/wave5/p23-014.json) | Advanced | Awaiting teacher |
+| P23-015 · Seventeen stroke roll | [E227 · Seventeen stroke roll](examples/wave5/p23-015.json) | Advanced | Awaiting teacher |
+| P23-016 · Single paradiddle | [E228 · Single paradiddle](examples/wave5/p23-016.json) | Beginner | Awaiting teacher |
+| P23-017 · Double paradiddle | [E229 · Double paradiddle](examples/wave5/p23-017.json) | Intermediate | Awaiting teacher |
+| P23-018 · Triple paradiddle | [E230 · Triple paradiddle](examples/wave5/p23-018.json) | Intermediate | Awaiting teacher |
+| P23-019 · Single paradiddle-diddle | [E231 · Single paradiddle-diddle](examples/wave5/p23-019.json) | Intermediate | Awaiting teacher |
+| P23-020 · Flam | [E232 · Flam](examples/wave5/p23-020.json) | Beginner | Awaiting teacher |
+| P23-021 · Flam accent | [E233 · Flam accent](examples/wave5/p23-021.json) | Intermediate | Awaiting teacher |
+| P23-022 · Flam tap | [E234 · Flam tap](examples/wave5/p23-022.json) | Intermediate | Awaiting teacher |
+| P23-023 · Flamacue | [E235 · Flamacue](examples/wave5/p23-023.json) | Intermediate | Awaiting teacher |
+| P23-024 · Flam paradiddle | [E236 · Flam paradiddle](examples/wave5/p23-024.json) | Intermediate | Awaiting teacher |
+| P23-025 · Single flammed mill | [E237 · Single flammed mill](examples/wave5/p23-025.json) | Intermediate | Awaiting teacher |
+| P23-026 · Flam paradiddle-diddle | [E238 · Flam paradiddle-diddle](examples/wave5/p23-026.json) | Intermediate | Awaiting teacher |
+| P23-027 · Pataflafla | [E239 · Pataflafla](examples/wave5/p23-027.json) | Advanced | Awaiting teacher |
+| P23-028 · Swiss army triplet | [E240 · Swiss army triplet](examples/wave5/p23-028.json) | Intermediate | Awaiting teacher |
+| P23-029 · Inverted flam tap | [E241 · Inverted flam tap](examples/wave5/p23-029.json) | Advanced | Awaiting teacher |
+| P23-030 · Flam drag | [E242 · Flam drag](examples/wave5/p23-030.json) | Intermediate | Awaiting teacher |
+| P23-031 · Drag | [E243 · Drag](examples/wave5/p23-031.json) | Beginner | Awaiting teacher |
+| P23-032 · Single drag tap | [E244 · Single drag tap](examples/wave5/p23-032.json) | Intermediate | Awaiting teacher |
+| P23-033 · Double drag tap | [E245 · Double drag tap](examples/wave5/p23-033.json) | Intermediate | Awaiting teacher |
+| P23-034 · Lesson 25 | [E246 · Lesson 25](examples/wave5/p23-034.json) | Intermediate | Awaiting teacher |
+| P23-035 · Single dragadiddle | [E247 · Single dragadiddle](examples/wave5/p23-035.json) | Advanced | Awaiting teacher |
+| P23-036 · Drag paradiddle 1 | [E248 · Drag paradiddle 1](examples/wave5/p23-036.json) | Intermediate | Awaiting teacher |
+| P23-037 · Drag paradiddle 2 | [E249 · Drag paradiddle 2](examples/wave5/p23-037.json) | Advanced | Awaiting teacher |
+| P23-038 · Single ratamacue | [E250 · Single ratamacue](examples/wave5/p23-038.json) | Intermediate | Awaiting teacher |
+| P23-039 · Double ratamacue | [E251 · Double ratamacue](examples/wave5/p23-039.json) | Advanced | Awaiting teacher |
+| P23-040 · Triple ratamacue | [E252 · Triple ratamacue](examples/wave5/p23-040.json) | Advanced | Awaiting teacher |
 <!-- /pilot -->

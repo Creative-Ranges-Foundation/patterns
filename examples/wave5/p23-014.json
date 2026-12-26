@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-014",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E226",
+    "title": "Fifteen stroke roll",
+    "bpm": 42,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

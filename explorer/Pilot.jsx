@@ -1,6 +1,6 @@
 import React, { useRef, useState } from 'react'
 import { BookOpen, ChevronRight, X } from 'lucide-react'
-import { pilot, catalogue, wave2, wave3, wave4 } from '../catalogue/index.js'
+import { pilot, catalogue, wave2, wave3, wave4, wave5 } from '../catalogue/index.js'
 import { generate } from '../src/index.js'
 import { preset, pretty } from './model.js'
 import './pilot.css'
@@ -22,6 +22,7 @@ const categories = {
   P16: 'Strumming',
   P17: 'Fingerpicking',
   P22: 'Rhythm',
+  P23: 'Rudiments',
 }
 const examples = catalogue.map((row) => {
   const score = generate(row.document)
@@ -34,20 +35,11 @@ export function Pilot({ select }) {
   const [query, setQuery] = useState('')
   const [chord, setChord] = useState('')
   const [scope, setScope] = useState('contains')
+  const collection = { pilot, wave2, wave3, wave4, wave5 }[family]
   const filtered = examples.filter(
     (row) =>
-      (!family ||
-        (family === 'pilot'
-          ? pilot.some((p) => p.id === row.id)
-          : family === 'wave1'
-            ? /^P0[1-6]-/.test(row.id)
-            : family === 'wave2'
-              ? wave2.some((p) => p.id === row.id)
-              : family === 'wave3'
-                ? wave3.some((p) => p.id === row.id)
-                : family === 'wave4'
-                ? wave4.some((p) => p.id === row.id)
-                : row.id.startsWith(family))) &&
+      (!family || (collection ? collection.some((p) => p.id === row.id)
+        : family === 'wave1' ? /^P0[1-6]-/.test(row.id) : row.id.startsWith(family))) &&
       (!chord || row[scope].includes(chord)) &&
       [row.id, row.name, row.level, row.document.exercise.title, ...row.aliases, ...row.instruments]
         .join(' ')
@@ -74,6 +66,7 @@ export function Pilot({ select }) {
               <option value="wave2">Wave 2</option>
               <option value="wave3">Wave 3 · Rhythm</option>
               <option value="wave4">Wave 4</option>
+              <option value="wave5">Wave 5</option>
               <option value="pilot">Original pilot</option>
               {Object.entries(categories).map(([id, name]) => (
                 <option key={id} value={id}>

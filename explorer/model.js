@@ -22,7 +22,7 @@ export function preset(row) {
   return normalize({
     ...defaults,
     pattern: row.slug,
-    key: (exercise.root ?? exercise.tonic ?? exercise.pitch).slice(0, -1),
+    key: (exercise.root ?? exercise.tonic ?? exercise.pitch)?.slice(0, -1),
     scale: exercise.scale,
     chord:
       pattern.quality === 'any'
@@ -71,6 +71,8 @@ export const rhythms = {
 export const pretty = (name) => name.replace(/([A-G])b/g, '$1♭').replaceAll('#', '♯')
 export function choices(s) {
   const rule = entries[s.pattern]?.document.pattern
+  if (rule?.operation === 'rudiment')
+    return { sticking: true, stack: false, scale: {}, quality: {}, rhythm: {} }
   if (rule?.operation === 'parts')
     return { progression: true, stack: false, scale: {}, quality: {}, rhythm: {} }
   const stack = rule?.operation === 'stack'
@@ -126,6 +128,8 @@ export function normalize(input) {
     if (Object.hasOwn(opts, input[field])) s[field] = input[field]
   }
   if (/^[A-G][b#]?$/.test(input.key)) s.key = input.key
+  if (entries[s.pattern].document.pattern.input === 'sticking')
+    s.tempo = entries[s.pattern].document.exercise.bpm
   if (Number.isInteger(+input.tempo) && +input.tempo >= 40 && +input.tempo <= 180) s.tempo = +input.tempo
   s.reverse = input.reverse === true || input.reverse === 'true'
   s.block = (input.block === true || input.block === 'true') && choices(s).stack
@@ -170,12 +174,14 @@ export function keysFor(s) {
 }
 
 export function build(s) {
-  const { chord, pulse, progression } = choices(s)
+  const { chord, pulse, progression, sticking } = choices(s)
   const source = entries[s.pattern].document
-  if (progression) {
-    const input = transposeProgression(source, s.key)
+  if (progression || sticking) {
+    const input = sticking
+      ? { ...source, exercise: { ...source.exercise } }
+      : transposeProgression(source, s.key)
     input.exercise.bpm = s.tempo
-    if (source.exercise.tonic !== input.exercise.tonic)
+    if (progression && source.exercise.tonic !== input.exercise.tonic)
       input.exercise.title += ' · ' + pretty(s.key)
     if (s.reverse) {
       input.exercise.reverse = true

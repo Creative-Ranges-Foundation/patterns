@@ -8,9 +8,15 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 5
+
+Choose **Pattern library → Wave 5** or **Rudiments** for 40 snare exercises in the 245-pattern library. Try the [five stroke roll](examples/wave5/p23-007.json), [flamacue](examples/wave5/p23-023.json) or [triple ratamacue](examples/wave5/p23-040.json). Figure buttons play the displayed sticking. Use Tempo, Reverse and Loop to practise with the two-hand guide.
+
+Run `npm run wave5` to write a review pack to `out/wave5`, or pass a new folder after `--`. Run `node scripts/check-outputs.js --wave5 out/wave5` to compare both directions with [hand-written references](catalogue/wave5.json) and render all 80 MusicXML scores. The scores and guides include accents, buzzes, flams and drags. Teacher review is pending.
+
 ## Wave 4
 
-Choose **Pattern library → Wave 4** for 54 accompaniment exercises in the 205-pattern library. Each has a key selector, tempo, loop and reverse. Chord buttons play one bar. The playing guide shows stroke directions, picking fingers or keyboard hands on a beat grid. Guitar guides also show the fretted shapes. Bass uses the pitch guide where possible.
+Choose **Pattern library → Wave 4** for 54 accompaniment exercises. Each has a key selector, tempo, loop and reverse. Chord buttons play one bar. The playing guide shows stroke directions, picking fingers or keyboard hands on a beat grid. Guitar guides also show the fretted shapes. Bass uses the pitch guide where possible.
 
 | Family | Count | Try this |
 |---|---:|---|

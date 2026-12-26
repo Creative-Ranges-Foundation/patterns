@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-031",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "quarter",
+        "hand": "R",
+        "grace": 2
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E243",
+    "title": "Drag",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-019",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "accent": true
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E231",
+    "title": "Single paradiddle-diddle",
+    "bpm": 54,
+    "meter": [
+      6,
+      8
+    ],
+    "repeats": 4
+  }
+}

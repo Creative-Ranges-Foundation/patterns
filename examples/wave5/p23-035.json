@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-035",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "accent": true,
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E247",
+    "title": "Single dragadiddle",
+    "bpm": 44,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

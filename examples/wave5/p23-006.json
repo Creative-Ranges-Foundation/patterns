@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-006",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E218",
+    "title": "Double stroke open roll",
+    "bpm": 56,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

@@ -1,3 +1,4 @@
+import { checkStrokeReference } from '../scripts/stroke-references.js'
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { catalogue, pilot, wave2 } from '../catalogue/index.js'
@@ -13,6 +14,12 @@ for (const row of catalogue.filter((entry) => !entry.reference.parts))
     if (pilot.includes(row) || wave2.includes(row)) assert.ok(forward.sheet)
     for (const reverse of [false, true]) {
       const result = build({ ...settings, reverse })
+      if (row.reference.strokes) {
+        checkStrokeReference(result.score, row.reference)
+        assert.match(result.reason, /unpitched percussion/)
+        assert.equal(result.sheet, undefined)
+        continue
+      }
       const expected = reverse ? [...row.reference.notes].reverse() : row.reference.notes
       assert.deepEqual(
         result.score.events.map((event) => event.pitches[0]?.pitch ?? '-'),

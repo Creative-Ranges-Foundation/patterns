@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-001",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E213",
+    "title": "Single stroke roll",
+    "bpm": 60,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

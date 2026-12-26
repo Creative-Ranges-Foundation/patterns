@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-022",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true,
+        "grace": 1
+      },
+      {
+        "value": "eighth",
+        "hand": "R"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E234",
+    "title": "Flam tap",
+    "bpm": 58,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

@@ -18,7 +18,7 @@ The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs pend
 
 ## Wave 3 progress
 
-The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LEDGER.md#wave-3-additions). There are 151 distinct patterns awaiting teacher review. P07-001 sits outside the five planned waves. Wave 4 adds the first 54 instrument patterns. The 40 rudiments in Wave 5 remain open. Thirty-second notes, quintuplets and septuplets need finer timing resolution than 12 ticks per quarter.
+The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LEDGER.md#wave-3-additions). There are 151 distinct patterns awaiting teacher review. P07-001 sits outside the five planned waves. Wave 4 adds the first 54 instrument patterns. Wave 5 introduces the finer timing grid needed for 32nds, quintuplets and septuplets.
 
 ## Wave 4 progress
 
@@ -36,6 +36,19 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 | Fingerpicking (P17) | 006, 008, 010, 013, 015–018, 020 | Variations of selected picking orders, alternating bass and treble repetition. |
 | Fingerpicking (P17) | 021–029, 031–032 | Banjo tuning and technique, percussion, harmonics, and further style and chord-melody examples require their own exercises. |
 
+## Wave 5 progress
+
+[40 snare rudiments](LEDGER.md#wave-5) bring the library to 245 patterns. P23-041 onward remains proposed. Each new exercise uses two bars. Its sticking and accent design was checked against public descriptions of the rudiments. The practice figures use the brief's timing and lead choices. [PAS rudiment index](https://pas.org/rudiments/) · [MuseScore sticking chart](https://musescore.com/articles/materials/drums/drum-rudiments) · [Guitar Composers ToolBox chart](https://guitarcomposerstoolbox.com/drum-rudiments/)
+
+| IDs | Reference differences and practice choices |
+|---|---|
+| 008, 009, 011, 012, 014 | Published charts show or specify opposite-lead versions of these rolls. This set uses the brief's fixed lead. The first figure has the same stroke count, sticking and finishing accents. |
+| 023 | The sticking chart permits either lead. This exercise alternates successive figures and gives each closing flam a full quarter. |
+| 028 | The Swiss army triplet can be studied as two figures per lead. This exercise keeps one lead throughout to isolate its same-hand tap. |
+| 030 | The middle diddle divides an eighth into two written sixteenths. Diddles occupying a sixteenth write as two 32nds. |
+| 034 | Lesson 25 is also taught with alternating leads. This exercise keeps one lead and accents the last stroke. |
+| 036–037 | Accent practice varies between sources. These exercises mark the opening stroke and keep the dragged strokes low, as in the brief. [Metronotuner drag paradiddle 1](https://metronotuner.com/en/drums/rudiments/drag-paradiddle-1/) · [Drumeo drag paradiddle 1](https://www.drumeo.com/beat/?p=9435) |
+
 ## Work through the queue
 
 | Wave | Ledger categories | Initial allocation | Work needed |
@@ -45,7 +58,19 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 | 3 | 22 | 25 | Mixed durations, accents, rests, ties and subdivision rules |
 | 4 | 14–17 | 54 | Bass and keyboard parts, strings, stroke direction and picking fingers |
 | 5 | 23 | 40 | Rudiment sticking, ornaments, accents and percussion playback |
-| Expansion | 07, 12–13, 18–21, 24 plus all remaining rows | Open | Extended harmony, improvisation, pedals, instrument techniques and listening tasks |
+
+
+| Wave | Contents |
+|---|---|
+| 6 | Remaining rhythm (22) and sticking, limb and kit patterns (23) |
+| 7 | Remaining arpeggios to triads (01–06), pentatonic to cells (08–11) |
+| 8 | Extended harmony, jazz, pedals (07, 12, 13) |
+| 9 | Remaining bass, keyboard, strumming, fingerpicking (14–17) |
+| 10 | Fretted technique and bowed strings (18, 21) |
+| 11 | Keyboard technique, voice, wind and brass (19, 20) |
+| 12 | Musicianship and ear training (24) |
+
+An overlapping ID may be closed as `alias of ID` when both the musical behaviour and the teaching purpose match.
 
 Work in batches of 10–20 related ideas after the pilot. Prioritise shared rules and teacher demand. Keep a backlog of required schema or renderer extensions. A fingering order cannot produce a score until it has an instrument, position and pitch mapping. Ear training needs a prompt, answer and reveal behaviour. Record these gaps explicitly.
 

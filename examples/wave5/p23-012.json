@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-012",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "dotted-eighth",
+        "hand": "L",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E224",
+    "title": "Eleven stroke roll",
+    "bpm": 42,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

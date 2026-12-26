@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-034",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E246",
+    "title": "Lesson 25",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

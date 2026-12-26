@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-013",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E225",
+    "title": "Thirteen stroke roll",
+    "bpm": 42,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

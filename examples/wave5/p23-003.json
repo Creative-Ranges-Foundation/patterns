@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-003",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "quarter",
+        "hand": "R"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E215",
+    "title": "Single stroke seven",
+    "bpm": 48,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

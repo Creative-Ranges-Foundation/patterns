@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-038",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th-triplet",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "eighth",
+        "hand": "L",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E250",
+    "title": "Single ratamacue",
+    "bpm": 48,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

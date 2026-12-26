@@ -42,3 +42,7 @@ E020–E099 are listed with the corresponding pattern IDs in the [generated refe
 ## Wave 4
 
 [E159–E212](LEDGER.md#wave-4) cover bass, keyboard, strumming and fingerpicking. Each [reference](catalogue/wave4.json) records exact notes, written ticks and guitar technique per part. For E164, check the short approach notes and held final root. For E176, listen for a sustained chord over the bass figure. For E195, check the X strokes on beats two and four. For E210, listen for steady thumb quarters under treble syncopation. The pack includes both directions under each exercise ID. Review the performance and fingering with a teacher before publication.
+
+## Wave 5
+
+[E213–E252](LEDGER.md#wave-5) cover the 40 snare rudiments. The [independent references](catalogue/wave5.json) record the onset, duration, hand, accents and grace notes of each stroke in the first figure, plus lead alternation. Each exercise fills two bars at its starting tempo. Ask teachers to check the spacing of flams and drags, evenness of doubles and placement of accents on a pad or snare. Forward and reverse use the same exercise ID.

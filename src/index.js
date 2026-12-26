@@ -3,10 +3,11 @@ import Ajv from 'ajv'
 import schema from '../pattern.schema.json' with { type: 'json' }
 import { material } from './music.js'
 import { generateParts } from './parts.js'
+import { generateRudiment } from './rudiments.js'
+import { barTicks, noteTicks, ticksPerQuarter } from './timing.js'
 export { musicXML, tiles, UnsupportedTilesError } from './outputs.js'
 
 const validate = new Ajv({ strict: true }).compile(schema)
-const ticks = { half: 24, quarter: 12, eighth: 6, '16th': 3, 'eighth-triplet': 4 }
 
 // Apply whole cells inside each group so a rest cannot consume the next chord.
 function applyRhythm(attacks, rhythm) {
@@ -29,15 +30,16 @@ export function generate(document) {
   const { pattern, exercise } = document
   if (/[\x00-\x08\x0B\x0C\x0E-\x1F\uFFFE\uFFFF\p{Cs}]/u.test(exercise.title))
     throw new Error('Invalid XML character in title')
+  if (pattern.operation === 'rudiment') return generateRudiment(pattern, exercise)
   if (pattern.operation === 'parts') return generateParts(pattern, exercise)
   const { root, fifths, groups } = material(pattern, exercise)
   const rhythm = pattern.input === 'rhythm' ? pattern : exercise.rhythm
   const cell = rhythm?.operation === 'timed' ? timedCell(rhythm.steps, exercise.reverse) : null
   if (cell && exercise.duration !== 'quarter') throw new Error('Timed rhythms use a quarter-note unit')
   let cursor = 0
-  const duration = ticks[exercise.duration]
-  const bar = (exercise.meter[0] * 48) / exercise.meter[1]
-  if ((!cell && bar % duration) || (exercise.duration === 'eighth-triplet' && bar % 12))
+  const duration = noteTicks(exercise.duration)
+  const bar = barTicks(exercise.meter)
+  if ((!cell && bar % duration) || (exercise.duration === 'eighth-triplet' && bar % ticksPerQuarter()))
     throw new Error('Pulse must divide the bar into complete beats')
   const events = []
   const occurrences = []
@@ -63,7 +65,7 @@ export function generate(document) {
       if (
         (cursor % bar) + pulse.duration > bar ||
         (pulse.tuplet === 'start' &&
-          (cursor % bar) + (pulse.value.startsWith('swing') ? 12 : pulse.duration * 3) > bar)
+          (cursor % bar) + (pulse.value.startsWith('swing') ? ticksPerQuarter() : pulse.duration * 3) > bar)
       )
         throw new Error('Rhythm crosses a barline')
       events.push({
@@ -79,7 +81,7 @@ export function generate(document) {
   return {
     patternId: pattern.id,
     exercise: { ...exercise },
-    ticksPerQuarter: 12,
+    ticksPerQuarter: ticksPerQuarter(),
     bar,
     fifths,
     root,

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-020",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "quarter",
+        "hand": "R",
+        "grace": 1
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E232",
+    "title": "Flam",
+    "bpm": 64,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

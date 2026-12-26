@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-040",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "eighth",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "16th-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "eighth",
+        "hand": "L",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E252",
+    "title": "Triple ratamacue",
+    "bpm": 44,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

@@ -1,3 +1,4 @@
+import { barTicks, ticksPerQuarter } from './timing.js'
 import { chords, harmony, letters, note, parsePitch } from './music.js'
 import { guitarShape } from './guitar.js'
 import { timedCell } from './rhythm.js'
@@ -122,7 +123,7 @@ function signature(tonic, groups) {
 }
 
 export function generateParts(pattern, exercise) {
-  const bar = exercise.meter[0] * 48 / exercise.meter[1]
+  const bar = barTicks(exercise.meter)
   const { instrument, strokes } = pattern
   const isGuitar = instrument === 'guitar'
   const names = new Set(pattern.parts.map((part) => part.name))
@@ -173,7 +174,7 @@ export function generateParts(pattern, exercise) {
       part.events = part.events.reverse().map((event) => mirror(event, groups.length * bar, strokes === 'pendulum'))
   }
   return {
-    patternId: pattern.id, exercise: { ...exercise }, ticksPerQuarter: 12,
+    patternId: pattern.id, exercise: { ...exercise }, ticksPerQuarter: ticksPerQuarter(),
     bar, fifths: signature(parsePitch(exercise.tonic), groups), root: parsePitch(exercise.tonic), instrument, parts,
     events: merge(parts, groups, bar),
     occurrences: groups.map((entry, i) => ({

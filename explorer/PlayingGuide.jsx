@@ -1,3 +1,4 @@
+import { ticksPerQuarter } from '../src/timing.js'
 import React, { useEffect, useRef } from 'react'
 import { pretty } from './model.js'
 import './playing-guide.css'
@@ -66,7 +67,7 @@ function ChordShape({ shape }) {
 }
 
 export function PlayingGuide({ score, position }) {
-  const { parts, bar, occurrences, exercise, ticksPerQuarter } = score
+  const { parts, bar, occurrences, exercise } = score
   const picker = score.instrument === 'guitar' && parts[0].name !== 'strum'
   const strummer = score.instrument === 'guitar' && !picker
   const rows = picker ? [...strings].reverse().map((string) => [string, 'String ' + string])
@@ -83,7 +84,7 @@ export function PlayingGuide({ score, position }) {
     if (step.left < bounds.left) panel.scrollLeft += step.left - bounds.left - 8
     if (step.right > bounds.right) panel.scrollLeft += step.right - bounds.right + 8
   }, [tick])
-  const beat = 4 * ticksPerQuarter / exercise.meter[1]
+  const beat = 4 * ticksPerQuarter(score) / exercise.meter[1]
   const count = Array.from({ length: exercise.meter[0] }, (_, i) => i + 1)
   const density = Math.max(...parts.flatMap((part) => occurrences.map(({ degree }) =>
     part.events.filter((event) => event.group === degree).length)))

@@ -1,3 +1,5 @@
+import { ticksPerQuarter } from './timing.js'
+
 function escape(text) {
   return text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')
 }
@@ -50,8 +52,9 @@ function noteXML(pitch, index, event, type, phase, layout) {
 }
 
 export function musicXML(score) {
+  if (score.instrument === 'snare') return percussionXML(score)
   if (score.parts) return partsXML(score)
-  const { exercise, events, fifths, bar, ticksPerQuarter } = score
+  const { exercise, events, fifths, bar } = score
   const {
     title,
     bpm,
@@ -71,7 +74,7 @@ export function musicXML(score) {
       lines.push(`    <measure number="${1 + e.onset / bar}"${partial ? ' implicit="yes"' : ''}>`)
       if (!i)
         lines.push(
-          `      <attributes><divisions>${ticksPerQuarter}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>`,
+          `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>`,
           `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
         )
     }
@@ -95,11 +98,20 @@ const beamXML = (beams = []) =>
   beams.map((type, i) => `<beam number="${i + 1}">${type}</beam>`).join('')
 
 // Join consecutive attacks shorter than a quarter within each beat.
-export function beamGroups(events, [, unit]) {
-  const beat = unit === 8 ? 18 : 12
-  const levels = (e) =>
-    !e?.pitches.length ? 0 : e.value.startsWith('16th') ? 2 : /^(dotted-)?eighth$|^swing-short$/.test(e.value) ? 1 : 0
-  const sameBeat = (a, b) => a && b && Math.floor(a.onset / beat) === Math.floor(b.onset / beat)
+export function beamGroups(events, [beats, unit], score = {}) {
+  const resolution = ticksPerQuarter(score)
+  const beat = unit === 8 ? resolution * 1.5 : resolution
+  const bar = beats * 4 * resolution / unit
+  const levels = (e) => {
+    if (!e?.pitches.length && !e?.hand) return 0
+    if (!e.hand)
+      return e.value.startsWith('16th') ? 2 : /^(dotted-)?eighth$|^swing-short$/.test(e.value) ? 1 : 0
+    const value = e.value.replace(/^dotted-/, '').replace(/-triplet$/, '')
+    return { '32nd': 3, '16th': 2, eighth: 1, 'swing-short': 1 }[value] ?? 0
+  }
+  // Legacy parts are passed one measure at a time, with their original beat grid.
+  const position = (e) => score.resolution ? e.onset % bar : e.onset
+  const sameBeat = (a, b) => a && b && Math.floor(position(a) / beat) === Math.floor(position(b) / beat)
   return events.map((e, i) => {
     const [before, after] = [events[i - 1], events[i + 1]].map((n) => (sameBeat(e, n) ? levels(n) : 0))
     if (!before && !after) return []
@@ -114,7 +126,55 @@ export function beamGroups(events, [, unit]) {
   })
 }
 
-function partsXML({ exercise, parts, instrument, events, occurrences, bar, ticksPerQuarter, fifths }) {
+const snare = '<unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched>'
+const sticking = (hand) => `<technical><fingering placement="below">${hand}</fingering></technical>`
+
+function percussionNote(event, beams) {
+  const { hand, duration, value, accent, buzz, tuplet } = event
+  const name = value.replace('dotted-', '').replace('-triplet', '')
+  const marks = (tuplet ? `<tuplet type="${tuplet}"${tuplet === 'start' ? ' bracket="yes"' : ''}/>` : '') +
+    (accent ? '<articulations><accent/></articulations>' : '') +
+    (buzz ? '<ornaments><tremolo type="unmeasured">0</tremolo></ornaments>' : '') +
+    (hand ? sticking(hand) : '')
+  const type = `<type>${name}</type>${value.startsWith('dotted-') ? '<dot/>' : ''}`
+  const triple = value.endsWith('-triplet')
+    ? '<time-modification><actual-notes>3</actual-notes><normal-notes>2</normal-notes></time-modification>' : ''
+  return `<note>${hand ? snare : '<rest/>'}<duration>${duration}</duration>${type}${triple}${hand ? '<stem>up</stem>' : ''}${beamXML(beams)}${marks ? `<notations>${marks}</notations>` : ''}</note>`
+}
+
+function percussionXML(score) {
+  const { exercise, events, bar } = score
+  const { title, bpm, meter: [beats, unit] } = exercise
+  const lines = [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<score-partwise version="4.0">',
+    `  <work><work-title>${escape(title)}</work-title></work>`,
+    '  <part-list><score-part id="P1"><part-name>Snare</part-name></score-part></part-list>',
+    '  <part id="P1">',
+  ]
+  let beams
+  let first
+  for (const [i, event] of events.entries()) {
+    if (event.onset % bar === 0) {
+      first = i
+      const next = events.findIndex(e => e.onset === event.onset + bar)
+      beams = beamGroups(events.slice(i, next < 0 ? events.length : next), exercise.meter, score)
+      lines.push(`    <measure number="${1 + event.onset / bar}">`)
+      if (i === 0) lines.push(
+        `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time><clef><sign>percussion</sign><line>1</line></clef><staff-details><staff-lines>1</staff-lines></staff-details></attributes>`,
+        `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
+      )
+    }
+    for (const grace of event.graces ?? [])
+      lines.push(`      <note><grace slash="yes"/>${snare}<type size="cue">eighth</type><stem>up</stem><notations>${sticking(grace.hand)}</notations></note>`)
+    lines.push('      ' + percussionNote(event, beams[i - first]))
+    if ((event.onset + event.duration) % bar === 0) lines.push('    </measure>')
+  }
+  return [...lines, '  </part>', '</score-partwise>', ''].join('\n')
+}
+
+function partsXML(score) {
+  const { exercise, parts, instrument, events, occurrences, bar, fifths } = score
   const { title, bpm, meter: [beats, unit] } = exercise
   const piano = instrument === 'piano'
   const grandStaff = piano && parts.length === 2
@@ -134,7 +194,7 @@ function partsXML({ exercise, parts, instrument, events, occurrences, bar, ticks
   for (const [i, { onset, degree }] of occurrences.entries()) {
     lines.push(`    <measure number="${i + 1}">`)
     if (i === 0) lines.push(
-      `      <attributes><divisions>${ticksPerQuarter}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${grandStaff ? '<staves>2</staves>' : ''}${clefs}</attributes>`,
+      `      <attributes><divisions>${ticksPerQuarter(score)}</divisions><key><fifths>${fifths}</fifths></key><time><beats>${beats}</beats><beat-type>${unit}</beat-type></time>${grandStaff ? '<staves>2</staves>' : ''}${clefs}</attributes>`,
       `      <direction><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${bpm}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`,
     )
     lines.push('      ' + harmonyXML(events.find((event) => event.onset === onset).harmony))
@@ -143,7 +203,7 @@ function partsXML({ exercise, parts, instrument, events, occurrences, bar, ticks
       const layout = { voice: grandStaff ? 1 : j + 1, staff: grandStaff ? j + 1 : undefined,
         stem: instrument === 'guitar' && voices.length === 2 ? (j ? 'down' : 'up') : undefined }
       const measure = part.events.filter((event) => event.group === degree)
-      const beams = beamGroups(measure, exercise.meter)
+      const beams = beamGroups(measure, exercise.meter, score)
       for (const [k, event] of measure.entries()) {
         const notes = event.pitches.length ? event.pitches : [null]
         notes.forEach((pitch, index) => lines.push('      ' + noteXML(pitch, index, event, null, null, { ...layout, beams: beams[k] })))
@@ -170,7 +230,10 @@ export function staticTilePreview(score) {
   return tileDocument(score, true)
 }
 
-function tileDocument({ events, exercise, root, ticksPerQuarter, parts, instrument }, visualOnly) {
+function tileDocument(score, visualOnly) {
+  const { exercise, root, parts, instrument } = score
+  let { events } = score
+  if (instrument === 'snare') throw new UnsupportedTilesError('Tiles cannot show unpitched percussion sticking')
   if (parts) {
     if (instrument === 'guitar') throw new UnsupportedTilesError('Tiles cannot show guitar technique')
     if (parts.length !== 1 || parts[0].events.some((event) => event.pitches.length > 1))
@@ -179,7 +242,7 @@ function tileDocument({ events, exercise, root, ticksPerQuarter, parts, instrume
   }
   if (!visualOnly && events.some((e) => e.duration !== events[0].duration || e.tie || e.accent))
     throw new UnsupportedTilesError('Native tiles cannot preserve mixed durations, ties or accents')
-  const bpm = visualOnly ? exercise.bpm : (exercise.bpm * ticksPerQuarter) / events[0].duration
+  const bpm = visualOnly ? exercise.bpm : (exercise.bpm * ticksPerQuarter(score)) / events[0].duration
   if (!Number.isInteger(bpm) || bpm < 20 || bpm > 300)
     throw new UnsupportedTilesError('Unsupported tile tempo')
   const items = []

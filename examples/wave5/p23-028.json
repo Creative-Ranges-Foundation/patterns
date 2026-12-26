@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-028",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "eighth-triplet",
+        "hand": "R",
+        "accent": true,
+        "grace": 1
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E240",
+    "title": "Swiss army triplet",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

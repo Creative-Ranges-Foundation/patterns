@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-002",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "eighth-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "quarter",
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E214",
+    "title": "Single stroke four",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-027",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "accent": true,
+        "grace": 1
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "accent": true,
+        "grace": 1
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E239",
+    "title": "Pataflafla",
+    "bpm": 48,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

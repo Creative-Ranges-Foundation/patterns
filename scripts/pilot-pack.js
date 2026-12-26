@@ -1,10 +1,10 @@
 import { mkdirSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { pilot, wave1, wave1Additions, wave2, wave3, wave4 } from '../catalogue/index.js'
+import { pilot, wave1, wave1Additions, wave2, wave3, wave4, wave5 } from '../catalogue/index.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 const [group = 'pilot', destination] = process.argv.slice(2)
-const packs = { pilot, wave1, added: wave1Additions, wave2, wave3, wave4 }
+const packs = { pilot, wave1, added: wave1Additions, wave2, wave3, wave4, wave5 }
 if (!Object.hasOwn(packs, group)) throw new Error('Unknown collection ' + group)
 const rows = packs[group]
 const dest = destination ?? join('out', group)
@@ -34,7 +34,10 @@ for (const row of rows) {
     '',
     'Suggested instruments · ' + row.instruments.join(', '),
     '',
-    ...(row.reference.parts
+    ...(row.reference.strokes
+      ? ['Expected first figure · ' + row.reference.strokes.join(' '),
+          row.reference.alternate ? 'Swap hands on every second figure.' : 'Keep the same lead each figure.']
+      : row.reference.parts
       ? row.reference.parts.map((part) =>
           'Expected ' + part.name + ' · ' + part.bars.map((bar) => bar.join(' ')).join(' | '))
       : ['Expected pulses · ' + row.reference.notes.join(' ')]),

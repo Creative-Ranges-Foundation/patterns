@@ -92,3 +92,16 @@ test('all Wave 4 keys load and mirror each part through Explorer settings', () =
   }
   assert.equal(patternsChecked, 54)
 })
+
+test('Wave 5 links use the written tempo and restore reversed sticking', () => {
+  const settings = normalize({ pattern: 'p23-007' })
+  assert.equal(settings.tempo, 44)
+  assert.ok(choices(settings).sticking)
+  const state = normalize({ ...settings, reverse: true, tempo: 50 })
+  assert.deepEqual(normalize(Object.fromEntries(new URLSearchParams(state))), state)
+  const { score, reason } = build(state)
+  assert.equal(score.exercise.bpm, 50)
+  assert.equal(score.events[0].hand, 'L')
+  assert.equal(score.events[0].accent, true)
+  assert.match(reason, /unpitched percussion/)
+})

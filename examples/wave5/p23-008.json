@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-008",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "eighth",
+        "hand": "L",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E220",
+    "title": "Six stroke roll",
+    "bpm": 44,
+    "meter": [
+      6,
+      8
+    ],
+    "repeats": 4
+  }
+}

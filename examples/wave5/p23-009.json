@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-009",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "accent": true
+      },
+      {
+        "value": "quarter",
+        "rest": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E221",
+    "title": "Seven stroke roll",
+    "bpm": 44,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

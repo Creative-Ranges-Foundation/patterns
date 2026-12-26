@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-021",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true,
+        "grace": 1
+      },
+      {
+        "value": "eighth",
+        "hand": "L"
+      },
+      {
+        "value": "eighth",
+        "hand": "R"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E233",
+    "title": "Flam accent",
+    "bpm": 58,
+    "meter": [
+      6,
+      8
+    ],
+    "repeats": 4
+  }
+}

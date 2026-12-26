@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-023",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "grace": 1
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "accent": true
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "quarter",
+        "hand": "R",
+        "grace": 1
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E235",
+    "title": "Flamacue",
+    "bpm": 52,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

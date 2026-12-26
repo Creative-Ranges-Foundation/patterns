@@ -23,7 +23,7 @@ Supply an ID, title, quarter-note bpm, meter pair, duration and texture. Use sci
 
 Use broken to play tones in order and block for simultaneous notes. For a standalone rhythm, choose a pitch and cycle count. To combine patterns, supply a rhythm rule in exercise.rhythm as in [E012](examples/with-rests.json). Each hit consumes one attack. Repeat complete cells within each group. A cell must include a hit and fit without splitting across groups. The group starts on its first pulse, including any leading rest.
 
-The time unit is 12 ticks per quarter note. Uniform pulses may be half, quarter, eighth, 16th or eighth-triplet. Timed cells override the uniform grid. Pulses must divide the bar and triplets must be complete. A short final measure ends with the exercise. A note or tuplet must fit within a measure. Use a progression rule for independent parts.
+The time unit for the pitched and timed rhythm rules is 12 ticks per quarter note. Uniform pulses may be half, quarter, eighth, 16th or eighth-triplet. Timed cells override the uniform grid. Pulses must divide the bar and triplets must be complete. A short final measure ends with the exercise. A note or tuplet must fit within a measure. Use a progression rule for independent parts.
 
 ## Read the result
 
@@ -88,3 +88,17 @@ Explorer transposition shifts the entire progression by one spelled interval. If
 Catalogue parts references list events in bar order. `12:C4+E4` is a quarter-note dyad, `6:-` is an eighth rest and `6:E4@1/0/a` is string 1, fret 0, played with the ring finger. `:D` and `:U` label strokes, `x` marks a mute, and `>` marks an accent.
 
 Progression scores write the key signature from the exercise tonic, using minor when the tonic chord is minor. Short notes are beamed within each beat. In a two-voice guitar part the fingers are voice 1 with stems up and the thumb is voice 2 with stems down.
+
+## Wave 5 sticking
+
+Set `input: "sticking"`, `operation: "rudiment"` and `alternate` on the pattern. Each step carries a written `value` and a `hand` of `R` or `L`. A rest carries only `value` and `rest: true`. The exercise takes an ID, title, quarter-note bpm, meter, repeat count and optional reverse. Each repeat is a group. The passage must fill whole bars and written strokes and tuplets must fit inside the bar.
+
+- `accent: true` makes a stroke louder. `buzz: true` adds a short sequence of rebounds.
+- `double: true` splits the written value into two equal attacks of the same hand. An accent on the double belongs to its first attack. A doubled sixteenth writes two 32nds and a doubled eighth writes two sixteenths.
+- `grace: 1` writes a flam and `grace: 2` writes a drag. The opposite hand plays each grace. Graces share the main stroke's tick with zero duration. The playback offsets them in real time with a short lead-in at the start and closer spacing when the preceding stroke is near.
+- `alternate: true` swaps both main and grace hands on every second repeat. A reversed exercise mirrors all timed strokes and rests across the passage. Hands, accents and buzzes stay attached. Grace strokes remain just before their main strokes in both directions.
+- Each main and grace stroke has a `voice` of `snare`. Pitch arrays are empty and there are no chord occurrences. MusicXML uses a single unpitched percussion line with hand letters. Native Tiles reports unpitched percussion as unsupported.
+
+New results carry `resolution: 840` ticks per quarter. The timing helper defaults to 12 when `resolution` is absent. Older results retain their existing fields. Resolution 840 provides exact integer ticks for 32nds and subdivisions by three, five and seven.
+
+Catalogue references describe one figure in `onset:duration:sticking` tokens using the 840-tick grid. For example, `420:210:>llR` is a right-hand accent at tick 420 with two left-hand graces at that tick, each of zero duration. A dash denotes a rest and `z` denotes a buzz. The independent reference also declares whether the repeat swaps hands.

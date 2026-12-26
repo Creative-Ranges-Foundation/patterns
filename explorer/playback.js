@@ -1,3 +1,5 @@
+import { ticksPerQuarter } from '../src/timing.js'
+import { playSnare, snareBuffer, snareCues } from './snare.js'
 import { useRef, useState, useEffect } from 'react'
 
 // Schedule each pass on the audio clock. The UI cursor follows the same clock.
@@ -9,6 +11,7 @@ export function usePlayback(score) {
   const active = useRef(null)
   const context = useRef(null)
   const click = useRef(null)
+  const snare = useRef(null)
   const [clock] = useState(() => {
     const listeners = new Set()
     return {
@@ -55,19 +58,30 @@ export function usePlayback(score) {
       if (active.current !== run) return
       const events = score.events.filter((e) => !group || e.group === group)
       const parts = score.parts?.map((part) => part.events.filter((e) => !group || e.group === group))
-      const seconds = 60 / (score.ticksPerQuarter * score.exercise.bpm)
+      const seconds = 60 / (ticksPerQuarter(score) * score.exercise.bpm)
       const offset = events[0].onset
       const length = (events.at(-1).onset + events.at(-1).duration - offset) * seconds
-      const start = ctx.currentTime + 0.035
+      const percussion = score.instrument === 'snare'
+      const start = ctx.currentTime + (percussion ? 0.15 : 0.035)
+      let cues = []
+      let previousStroke
+      let percussionStart = start
+      let nextPercussionStart = start
       let next = start
       const first = score.events.indexOf(events[0])
-      run.seconds = () => offset * seconds + (Math.max(0, ctx.currentTime - start) % length)
-      function sound(voice, peak, when, pulse, attack) {
+      function elapsed(now) {
+        if (!percussion) return Math.max(0, now - start) % length
+        return Math.min(length, Math.max(0, now - percussionStart))
+      }
+      run.seconds = () => offset * seconds + elapsed(ctx.currentTime)
+      function sound(voice, peak, when, pulse, attack, pan) {
         const amp = ctx.createGain()
         amp.gain.setValueAtTime(0, when)
         amp.gain.linearRampToValueAtTime(peak, when + attack)
         amp.gain.exponentialRampToValueAtTime(0.0001, when + pulse * 0.98)
-        voice.connect(amp).connect(run.bus)
+        voice.connect(amp)
+        if (pan) amp.connect(pan).connect(run.bus)
+        else amp.connect(run.bus)
         run.voices.add(voice)
         voice.onended = () => run.voices.delete(voice)
         voice.start(when)
@@ -84,6 +98,17 @@ export function usePlayback(score) {
         sound(voice, accent ? 0.3 : 0.18, when, 0.03, 0.002)
       }
       function schedule() {
+        if (percussion) {
+          nextPercussionStart = next
+          const batch = snareCues(events, seconds, next, previousStroke)
+          if (!snare.current) snare.current = snareBuffer(ctx)
+          for (const cue of batch)
+            if (cue.hand) playSnare(ctx, snare.current, cue, sound)
+          previousStroke = batch.findLast(cue => cue.hand)?.when ?? previousStroke
+          cues.push(...batch)
+          next += length
+          return
+        }
         for (const line of parts ?? [events]) {
           for (const [i, event] of line.entries()) {
             if (event.tie === 'stop') continue
@@ -111,18 +136,32 @@ export function usePlayback(score) {
       schedule()
       clock.notify('play')
       let last = -1
+      let lastCue = null
       function tick() {
         if (active.current !== run) return
         const now = ctx.currentTime
         if (now >= next && !repeat.current) return stop()
-        if (repeat.current && now >= next - 0.06) {
-          if (now > next) next = now
+        if (percussion && now >= nextPercussionStart) percussionStart = nextPercussionStart
+        if (repeat.current && now >= next - (percussion ? 0.15 : 0.06)) {
+          next = Math.max(next, now + (percussion ? 0.075 : 0))
           schedule()
         }
         const index = events.findLastIndex(
-          (e) => (e.onset - offset) * seconds <= Math.max(0, now - start) % length,
+          (e) => (e.onset - offset) * seconds <= elapsed(now),
         )
-        if (last !== index) {
+        if (percussion) {
+          const played = cues.findLastIndex(cue => cue.when <= now)
+          const cue = cues[played] ?? null
+          if (played > 0) cues = cues.slice(played)
+          if (index < last) clock.notify('seek')
+          if (cue !== lastCue || last < 0) {
+            const current = cue?.index ?? 0
+            setPosition({ group: events[current].group, index: current + 1, total: events.length,
+              event: cue?.hand ? first + current : null, grace: cue?.grace })
+            lastCue = cue
+          }
+          last = index
+        } else if (last !== index) {
           if (last > index) clock.notify('seek')
           setPosition({
             group: events[index].group,

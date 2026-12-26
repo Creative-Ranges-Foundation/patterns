@@ -4,7 +4,8 @@ import original from './pilot.json' with {type:'json'}
 import second from './wave2.json' with {type:'json'}
 import third from './wave3.json' with {type:'json'}
 import fourth from './wave4.json' with {type:'json'}
-const records = [...original,...added,...second,...third,...fourth]
+import fifth from './wave5.json' with {type:'json'}
+const records = [...original,...added,...second,...third,...fourth,...fifth]
 import example0 from '../examples/triads.json' with {type:'json'}
 import example1 from '../examples/arpeggio.json' with {type:'json'}
 import example2 from '../examples/minor-arpeggio.json' with {type:'json'}
@@ -210,11 +211,52 @@ import example201 from '../examples/wave4/p17-012.json' with {type:'json'}
 import example202 from '../examples/wave4/p17-014.json' with {type:'json'}
 import example203 from '../examples/wave4/p17-019.json' with {type:'json'}
 import example204 from '../examples/wave4/p17-030.json' with {type:'json'}
-const examples = [example0, example1, example2, example3, example4, example5, example6, example7, example8, example9, example10, example11, example12, example13, example14, example15, example16, example17, example18, example19, example20, example21, example22, example23, example24, example25, example26, example27, example28, example29, example30, example31, example32, example33, example34, example35, example36, example37, example38, example39, example40, example41, example42, example43, example44, example45, example46, example47, example48, example49, example50, example51, example52, example53, example54, example55, example56, example57, example58, example59, example60, example61, example62, example63, example64, example65, example66, example67, example68, example69, example70, example71, example72, example73, example74, example75, example76, example77, example78, example79, example80, example81, example82, example83, example84, example85, example86, example87, example88, example89, example90, example91, example92, example93, example94, example95, example96, example97, example98, example99, example100, example101, example102, example103, example104, example105, example106, example107, example108, example109, example110, example111, example112, example113, example114, example115, example116, example117, example118, example119, example120, example121, example122, example123, example124, example125, example126, example127, example128, example129, example130, example131, example132, example133, example134, example135, example136, example137, example138, example139, example140, example141, example142, example143, example144, example145, example146, example147, example148, example149, example150, example151, example152, example153, example154, example155, example156, example157, example158, example159, example160, example161, example162, example163, example164, example165, example166, example167, example168, example169, example170, example171, example172, example173, example174, example175, example176, example177, example178, example179, example180, example181, example182, example183, example184, example185, example186, example187, example188, example189, example190, example191, example192, example193, example194, example195, example196, example197, example198, example199, example200, example201, example202, example203, example204]
+import example205 from '../examples/wave5/p23-001.json' with {type:'json'}
+import example206 from '../examples/wave5/p23-002.json' with {type:'json'}
+import example207 from '../examples/wave5/p23-003.json' with {type:'json'}
+import example208 from '../examples/wave5/p23-004.json' with {type:'json'}
+import example209 from '../examples/wave5/p23-005.json' with {type:'json'}
+import example210 from '../examples/wave5/p23-006.json' with {type:'json'}
+import example211 from '../examples/wave5/p23-007.json' with {type:'json'}
+import example212 from '../examples/wave5/p23-008.json' with {type:'json'}
+import example213 from '../examples/wave5/p23-009.json' with {type:'json'}
+import example214 from '../examples/wave5/p23-010.json' with {type:'json'}
+import example215 from '../examples/wave5/p23-011.json' with {type:'json'}
+import example216 from '../examples/wave5/p23-012.json' with {type:'json'}
+import example217 from '../examples/wave5/p23-013.json' with {type:'json'}
+import example218 from '../examples/wave5/p23-014.json' with {type:'json'}
+import example219 from '../examples/wave5/p23-015.json' with {type:'json'}
+import example220 from '../examples/wave5/p23-016.json' with {type:'json'}
+import example221 from '../examples/wave5/p23-017.json' with {type:'json'}
+import example222 from '../examples/wave5/p23-018.json' with {type:'json'}
+import example223 from '../examples/wave5/p23-019.json' with {type:'json'}
+import example224 from '../examples/wave5/p23-020.json' with {type:'json'}
+import example225 from '../examples/wave5/p23-021.json' with {type:'json'}
+import example226 from '../examples/wave5/p23-022.json' with {type:'json'}
+import example227 from '../examples/wave5/p23-023.json' with {type:'json'}
+import example228 from '../examples/wave5/p23-024.json' with {type:'json'}
+import example229 from '../examples/wave5/p23-025.json' with {type:'json'}
+import example230 from '../examples/wave5/p23-026.json' with {type:'json'}
+import example231 from '../examples/wave5/p23-027.json' with {type:'json'}
+import example232 from '../examples/wave5/p23-028.json' with {type:'json'}
+import example233 from '../examples/wave5/p23-029.json' with {type:'json'}
+import example234 from '../examples/wave5/p23-030.json' with {type:'json'}
+import example235 from '../examples/wave5/p23-031.json' with {type:'json'}
+import example236 from '../examples/wave5/p23-032.json' with {type:'json'}
+import example237 from '../examples/wave5/p23-033.json' with {type:'json'}
+import example238 from '../examples/wave5/p23-034.json' with {type:'json'}
+import example239 from '../examples/wave5/p23-035.json' with {type:'json'}
+import example240 from '../examples/wave5/p23-036.json' with {type:'json'}
+import example241 from '../examples/wave5/p23-037.json' with {type:'json'}
+import example242 from '../examples/wave5/p23-038.json' with {type:'json'}
+import example243 from '../examples/wave5/p23-039.json' with {type:'json'}
+import example244 from '../examples/wave5/p23-040.json' with {type:'json'}
+const examples = [example0, example1, example2, example3, example4, example5, example6, example7, example8, example9, example10, example11, example12, example13, example14, example15, example16, example17, example18, example19, example20, example21, example22, example23, example24, example25, example26, example27, example28, example29, example30, example31, example32, example33, example34, example35, example36, example37, example38, example39, example40, example41, example42, example43, example44, example45, example46, example47, example48, example49, example50, example51, example52, example53, example54, example55, example56, example57, example58, example59, example60, example61, example62, example63, example64, example65, example66, example67, example68, example69, example70, example71, example72, example73, example74, example75, example76, example77, example78, example79, example80, example81, example82, example83, example84, example85, example86, example87, example88, example89, example90, example91, example92, example93, example94, example95, example96, example97, example98, example99, example100, example101, example102, example103, example104, example105, example106, example107, example108, example109, example110, example111, example112, example113, example114, example115, example116, example117, example118, example119, example120, example121, example122, example123, example124, example125, example126, example127, example128, example129, example130, example131, example132, example133, example134, example135, example136, example137, example138, example139, example140, example141, example142, example143, example144, example145, example146, example147, example148, example149, example150, example151, example152, example153, example154, example155, example156, example157, example158, example159, example160, example161, example162, example163, example164, example165, example166, example167, example168, example169, example170, example171, example172, example173, example174, example175, example176, example177, example178, example179, example180, example181, example182, example183, example184, example185, example186, example187, example188, example189, example190, example191, example192, example193, example194, example195, example196, example197, example198, example199, example200, example201, example202, example203, example204, example205, example206, example207, example208, example209, example210, example211, example212, example213, example214, example215, example216, example217, example218, example219, example220, example221, example222, example223, example224, example225, example226, example227, example228, example229, example230, example231, example232, example233, example234, example235, example236, example237, example238, example239, example240, example241, example242, example243, example244]
 export const catalogue = records.map((row,i)=>({...row,document:examples[i]}))
 export const pilot = catalogue.slice(0,original.length)
 export const wave1Additions = catalogue.slice(original.length, original.length + added.length)
 export const wave2 = catalogue.slice(original.length + added.length, original.length + added.length + second.length)
-export const wave4 = catalogue.slice(-fourth.length)
+export const wave4 = catalogue.slice(-fourth.length - fifth.length, -fifth.length)
+export const wave5 = catalogue.slice(-fifth.length)
 export const wave3 = catalogue.filter(row=>row.id.startsWith('P22-'))
 export const wave1 = catalogue.filter(row=>/^P0[1-6]-/.test(row.id))

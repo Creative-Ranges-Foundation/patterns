@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-005",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "eighth-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "R"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "L"
+      },
+      {
+        "value": "eighth-triplet",
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E217",
+    "title": "Triple stroke roll",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 4
+  }
+}

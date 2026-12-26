@@ -1,18 +1,4 @@
-// Durations in twelfths of a quarter. A swing pair spans one beat.
-const values = {
-  whole: 48,
-  half: 24,
-  quarter: 12,
-  eighth: 6,
-  '16th': 3,
-  'dotted-eighth': 9,
-  'dotted-quarter': 18,
-  'dotted-half': 36,
-  'quarter-triplet': 8,
-  '16th-triplet': 2,
-  'swing-long': 8,
-  'swing-short': 4,
-}
+import { noteTicks } from './timing.js'
 
 export function timedCell(steps, reverse) {
   const cell = steps.map((step, i) => {
@@ -26,7 +12,7 @@ export function timedCell(steps, reverse) {
       throw new Error('Invalid tie or accent in rhythm')
     return {
       value: step.value,
-      duration: values[step.value],
+      duration: noteTicks(step.value),
       ...(step.rest && { rest: true }),
       ...(step.accent && { accent: true }),
       ...(step.tie && { tie: 'start' }),

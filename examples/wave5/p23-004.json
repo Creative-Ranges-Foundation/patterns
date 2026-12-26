@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-004",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": false,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "buzz": true
+      },
+      {
+        "value": "eighth",
+        "hand": "L",
+        "buzz": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E216",
+    "title": "Multiple bounce roll",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

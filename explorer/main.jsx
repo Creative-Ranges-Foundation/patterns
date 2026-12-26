@@ -1,3 +1,5 @@
+import { StickingGuide } from './StickingGuide.jsx'
+import { stickingText } from './sticking.js'
 import { PlayingGuide, groupSummary } from './PlayingGuide.jsx'
 import React, { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
@@ -40,6 +42,7 @@ import { usePlayback } from './playback.js'
 const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.PepperScore })))
 const CrfTiles = lazy(() => import('crftiles').then((m) => ({ default: m.CrfTiles })))
 const engrave = { barsPerLine: 4, chordSymbols: true, noteNames: false }
+const percussionEngrave = { ...engrave, barsPerLine: 1 }
 const verovioBaseUrl = new URL('verovio/', location.href).href
 const initial = normalize(Object.fromEntries(new URLSearchParams(location.search)))
 
@@ -116,7 +119,8 @@ function Preview({ result, player }) {
   const [failure, setFailure] = useState('')
   const { xml, reason } = result
   const sheet = result.sheet ?? result.preview
-  const guide = result.score.parts && !sheet
+  const sticking = result.score.instrument === 'snare'
+  const guide = sticking || (result.score.parts && !sheet)
   const tilesPane = useRef(null)
   const event = player.position?.event
   useEffect(() => {
@@ -146,7 +150,7 @@ function Preview({ result, player }) {
               chrome="none"
               persist={false}
               audio={false}
-              settings={engrave}
+              settings={sticking ? percussionEngrave : engrave}
               verovioBaseUrl={verovioBaseUrl}
               onError={() => setFailure('score')}
             />
@@ -166,7 +170,8 @@ function Preview({ result, player }) {
             Pitch guide only. Playback follows the score. {reason}. Tile export is unavailable.
           </p>
         )}
-        {guide ? <PlayingGuide score={result.score} position={player.position} /> : sheet ? (
+        {sticking ? <StickingGuide score={result.score} position={player.position} /> :
+          guide ? <PlayingGuide score={result.score} position={player.position} /> : sheet ? (
           <Suspense fallback={<p>Loading tiles…</p>}>
             {failure === 'tiles' ? (
               <p role="alert">Unable to load this tile sheet.</p>
@@ -269,17 +274,17 @@ function App() {
         </div>
         <section aria-label="Exercise settings" className="settings">
           {field('Pattern', 'pattern', patterns)}
-          {field(
+          {!options.sticking && field(
             options.chord || options.pulse ? 'Root' : 'Key',
             'key',
             Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
           )}
-          {options.progression || options.pulse || options.tonic
+          {options.sticking || options.progression || options.pulse || options.tonic
             ? null
             : options.chord
               ? field('Chord', 'chord', options.quality)
               : field('Scale', 'scale', options.scale)}
-          {!options.progression && field('Rhythm', 'rhythm', options.rhythm)}
+          {!options.progression && !options.sticking && field('Rhythm', 'rhythm', options.rhythm)}
           {options.stack && (
             <Field
               label="Texture"
@@ -368,7 +373,8 @@ function App() {
                 {groups.map((g) => {
                   const events = result.score.events.filter((e) => e.group === g)
                   const harmony = events[0].harmony
-                  const notes = result.score.parts ? groupSummary(result.score, g) : events
+                  const notes = options.sticking ? events.map(stickingText).join(' ')
+                    : result.score.parts ? groupSummary(result.score, g) : events
                     .flatMap((e) => (e.pitches.length ? e.pitches.map((n) => pretty(n.name)) : ['–']))
                     .join(' ')
                   return (
@@ -376,9 +382,9 @@ function App() {
                       key={g}
                       className={position?.group === g ? 'current' : ''}
                       onClick={() => player.play(g)}
-                      title={'Play group ' + g}
+                      title={(options.sticking ? 'Play figure ' : 'Play group ') + g}
                     >
-                      <strong>{harmony ? pretty(harmony.symbol) : 'Group ' + g}</strong>
+                      <strong>{harmony ? pretty(harmony.symbol) : (options.sticking ? 'Figure ' : 'Group ') + g}</strong>
                       <span>{notes}</span>
                     </button>
                   )

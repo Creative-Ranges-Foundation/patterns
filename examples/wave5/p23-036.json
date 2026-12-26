@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-036",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E248",
+    "title": "Drag paradiddle 1",
+    "bpm": 50,
+    "meter": [
+      6,
+      8
+    ],
+    "repeats": 4
+  }
+}

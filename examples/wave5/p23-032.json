@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-032",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "grace": 2
+      },
+      {
+        "value": "eighth",
+        "hand": "L",
+        "accent": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E244",
+    "title": "Single drag tap",
+    "bpm": 56,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

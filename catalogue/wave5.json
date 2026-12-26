@@ -1,0 +1,1193 @@
+[
+  {
+    "id": "P23-001",
+    "slug": "p23-001",
+    "example": "wave5/p23-001",
+    "name": "Single stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Even eighth notes with both hands.",
+    "objective": "Keep four alternating sixteenths equally spaced and equally loud.",
+    "instruction": "Count four subdivisions per click and watch that both sticks rise to the same height.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:R",
+        "210:210:L",
+        "420:210:R",
+        "630:210:L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-002",
+    "slug": "p23-002",
+    "example": "wave5/p23-002",
+    "name": "Single stroke four",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Beginner",
+    "prerequisite": "An even single stroke roll and an eighth-note triplet.",
+    "objective": "Land the fourth alternating stroke on the next beat.",
+    "instruction": "Say ONE-trip-let TWO, then keep counting through the held beat before starting again.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:280:R",
+        "280:280:L",
+        "560:280:R",
+        "840:840:L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-003",
+    "slug": "p23-003",
+    "example": "wave5/p23-003",
+    "name": "Single stroke seven",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Three even sixteenth-note triplets on each lead.",
+    "objective": "Fit six equal strokes in a beat and land the seventh on the next click.",
+    "instruction": "Count two triplet clusters inside the first beat and let the last stroke settle before changing lead.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:140:R",
+        "140:140:L",
+        "280:140:R",
+        "420:140:L",
+        "560:140:R",
+        "700:140:L",
+        "840:840:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-004",
+    "slug": "p23-004",
+    "example": "wave5/p23-004",
+    "name": "Multiple bounce roll",
+    "aliases": [
+      "roll rudiment",
+      "buzz roll"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Relaxed individual strokes and a free rebound.",
+    "objective": "Join successive buzzes into a continuous texture.",
+    "instruction": "Let each stick rebound against light pressure and release as the other hand takes over.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:Rz",
+        "420:420:Lz"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-005",
+    "slug": "p23-005",
+    "example": "wave5/p23-005",
+    "name": "Triple stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Three relaxed strokes from either hand.",
+    "objective": "Match the spacing at the hand change to the spacing within each triple.",
+    "instruction": "Count aloud through the third stroke and begin the other hand at the next click.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:280:R",
+        "280:280:R",
+        "560:280:R",
+        "840:280:L",
+        "1120:280:L",
+        "1400:280:L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-006",
+    "slug": "p23-006",
+    "example": "wave5/p23-006",
+    "name": "Double stroke open roll",
+    "aliases": [
+      "roll rudiment",
+      "open double stroke roll"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Two controlled rebounds with either hand.",
+    "objective": "Give both strokes in each pair the same volume.",
+    "instruction": "Practise two strokes per hand with matching stick heights before joining the pairs.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:R",
+        "210:210:R",
+        "420:210:L",
+        "630:210:L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-007",
+    "slug": "p23-007",
+    "example": "wave5/p23-007",
+    "name": "Five stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "An even two-hand double stroke roll.",
+    "objective": "Resolve four soft strokes into one clear accent on either lead.",
+    "instruction": "Keep the two doubles low, then lift only the hand that plays the final eighth.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:420:>R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-008",
+    "slug": "p23-008",
+    "example": "wave5/p23-008",
+    "name": "Six stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Open doubles and counted dotted-quarter beats.",
+    "objective": "Place two accents around four quiet strokes.",
+    "instruction": "Count three eighths per beat and let the middle two pairs fit between the accented singles.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:>R",
+        "420:105:L",
+        "525:105:L",
+        "630:105:R",
+        "735:105:R",
+        "840:420:>L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-009",
+    "slug": "p23-009",
+    "example": "wave5/p23-009",
+    "name": "Seven stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Five stroke roll with a clear final note.",
+    "objective": "Keep three doubles even and count the full beat of silence after the accent.",
+    "instruction": "Play six low strokes, land on the accented sixteenth and count the next click silently.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:105:R",
+        "525:105:R",
+        "630:210:>L",
+        "840:840:-"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-010",
+    "slug": "p23-010",
+    "example": "wave5/p23-010",
+    "name": "Nine stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Five stroke roll on both leads.",
+    "objective": "Keep all eight roll strokes inside one beat before the accented single.",
+    "instruction": "Hear the second beat as a landing point, then begin the next figure with the other hand.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:105:R",
+        "525:105:R",
+        "630:105:L",
+        "735:105:L",
+        "840:840:>R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-011",
+    "slug": "p23-011",
+    "example": "wave5/p23-011",
+    "name": "Ten stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Nine stroke roll with controlled doubles.",
+    "objective": "Separate the two closing accents without slowing the roll.",
+    "instruction": "Count the closing eighths aloud and lift both sticks in turn after the last double.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:105:R",
+        "525:105:R",
+        "630:105:L",
+        "735:105:L",
+        "840:420:>R",
+        "1260:420:>L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-012",
+    "slug": "p23-012",
+    "example": "wave5/p23-012",
+    "name": "Eleven stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Controlled ten-stroke roll and dotted-eighth counting.",
+    "objective": "Keep the fifth double quiet before an opposite-hand accent.",
+    "instruction": "Feel the accent on the second subdivision of the closing beat and count all the way to the next figure.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:105:R",
+        "525:105:R",
+        "630:105:L",
+        "735:105:L",
+        "840:105:R",
+        "945:105:R",
+        "1050:630:>L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-013",
+    "slug": "p23-013",
+    "example": "wave5/p23-013",
+    "name": "Thirteen stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Even alternation through five doubles.",
+    "objective": "Place the sixth double before the accent without clipping its second stroke.",
+    "instruction": "Mark the second eighth of beat two with a foot tap and land the accent there.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:105:R",
+        "525:105:R",
+        "630:105:L",
+        "735:105:L",
+        "840:105:R",
+        "945:105:R",
+        "1050:105:L",
+        "1155:105:L",
+        "1260:420:>R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-014",
+    "slug": "p23-014",
+    "example": "wave5/p23-014",
+    "name": "Fifteen stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Six doubles at the assigned slow tempo.",
+    "objective": "Finish seven balanced doubles with a single left-hand accent.",
+    "instruction": "Count the four sixteenths of beat two and place the accent on its final subdivision.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:105:R",
+        "525:105:R",
+        "630:105:L",
+        "735:105:L",
+        "840:105:R",
+        "945:105:R",
+        "1050:105:L",
+        "1155:105:L",
+        "1260:105:R",
+        "1365:105:R",
+        "1470:210:>L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-015",
+    "slug": "p23-015",
+    "example": "wave5/p23-015",
+    "name": "Seventeen stroke roll",
+    "aliases": [
+      "roll rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "An even thirteen stroke roll and a counted rest.",
+    "objective": "Sustain doubles for two beats before a clear accent and a silent beat.",
+    "instruction": "Relax the fingers through the second beat, accent beat three and count beat four before the lead swaps.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:R",
+        "105:105:R",
+        "210:105:L",
+        "315:105:L",
+        "420:105:R",
+        "525:105:R",
+        "630:105:L",
+        "735:105:L",
+        "840:105:R",
+        "945:105:R",
+        "1050:105:L",
+        "1155:105:L",
+        "1260:105:R",
+        "1365:105:R",
+        "1470:105:L",
+        "1575:105:L",
+        "1680:840:>R",
+        "2520:840:-"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-016",
+    "slug": "p23-016",
+    "example": "wave5/p23-016",
+    "name": "Single paradiddle",
+    "aliases": [
+      "diddle rudiment"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Even alternating singles and two taps on each hand.",
+    "objective": "Use the final pair to prepare the opposite lead.",
+    "instruction": "Play the first stroke high and let the two closing taps stay low.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>R",
+        "210:210:L",
+        "420:210:R",
+        "630:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-017",
+    "slug": "p23-017",
+    "example": "wave5/p23-017",
+    "name": "Double paradiddle",
+    "aliases": [
+      "diddle rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Single paradiddle with alternating accents.",
+    "objective": "Fit the two extra singles and the final pair in one dotted beat.",
+    "instruction": "Count six equal slots under the click and change lead after the last pair.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>R",
+        "210:210:L",
+        "420:210:R",
+        "630:210:L",
+        "840:210:R",
+        "1050:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-018",
+    "slug": "p23-018",
+    "example": "wave5/p23-018",
+    "name": "Triple paradiddle",
+    "aliases": [
+      "diddle rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Double paradiddle without a gap at the lead change.",
+    "objective": "Keep six alternating singles and the ending double on the grid.",
+    "instruction": "Count two groups of four and keep the pair at the end of the second group.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>R",
+        "210:210:L",
+        "420:210:R",
+        "630:210:L",
+        "840:210:R",
+        "1050:210:L",
+        "1260:210:R",
+        "1470:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-019",
+    "slug": "p23-019",
+    "example": "wave5/p23-019",
+    "name": "Single paradiddle-diddle",
+    "aliases": [
+      "diddle rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Single paradiddle and balanced doubles.",
+    "objective": "Play two different-hand pairs after the opening singles while keeping one lead.",
+    "instruction": "Say the hands through the last pair and start each new figure with the same right-hand accent.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>R",
+        "210:210:L",
+        "420:210:R",
+        "630:210:R",
+        "840:210:L",
+        "1050:210:L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-020",
+    "slug": "p23-020",
+    "example": "wave5/p23-020",
+    "name": "Flam",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Beginner",
+    "prerequisite": "A quiet tap and a strong full stroke in either hand.",
+    "objective": "Make one compact flam with a clear main stroke.",
+    "instruction": "Start one stick low, then put the high stick on the click and switch heights for the next beat.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:840:lR"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-021",
+    "slug": "p23-021",
+    "example": "wave5/p23-021",
+    "name": "Flam accent",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Even 6/8 eighths and alternating flams.",
+    "objective": "Keep the two taps even after an accented flam on each lead.",
+    "instruction": "Count ONE-two-three and put the soft grace before ONE on either side.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:>lR",
+        "420:420:L",
+        "840:420:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-022",
+    "slug": "p23-022",
+    "example": "wave5/p23-022",
+    "name": "Flam tap",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "A compact flam and repeated taps.",
+    "objective": "Follow each flam with a lower tap in the same hand.",
+    "instruction": "Let the main stick rebound only far enough for a quiet tap, then set up the other hand.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:>lR",
+        "420:420:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-023",
+    "slug": "p23-023",
+    "example": "wave5/p23-023",
+    "name": "Flamacue",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Flams with a quiet main stroke and a separate accent.",
+    "objective": "Place the accent on the sixteenth after the opening flam.",
+    "instruction": "Keep both flams low and practise lifting the second hand while the first plays its main stroke.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:lR",
+        "210:210:>L",
+        "420:210:R",
+        "630:210:L",
+        "840:840:lR"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-024",
+    "slug": "p23-024",
+    "example": "wave5/p23-024",
+    "name": "Flam paradiddle",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Single paradiddle and a controlled flam.",
+    "objective": "Flam the first stroke while keeping the final pair light.",
+    "instruction": "Practise the sticking without the grace, then add the low opposite-hand stroke before the accent.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>lR",
+        "210:210:L",
+        "420:210:R",
+        "630:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-025",
+    "slug": "p23-025",
+    "example": "wave5/p23-025",
+    "name": "Single flammed mill",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Flam tap and a reversed paradiddle sticking.",
+    "objective": "Start with a flam and repeat its main hand before the two singles.",
+    "instruction": "Isolate the first two strokes, then add the two singles and swap lead.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>lR",
+        "210:210:R",
+        "420:210:L",
+        "630:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-026",
+    "slug": "p23-026",
+    "example": "wave5/p23-026",
+    "name": "Flam paradiddle-diddle",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Single paradiddle-diddle in compound time.",
+    "objective": "Fit the flammed opening and both closing doubles in a dotted beat.",
+    "instruction": "Count six even notes and keep the last double low enough to prepare the opposite flam.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>lR",
+        "210:210:L",
+        "420:210:R",
+        "630:210:R",
+        "840:210:L",
+        "1050:210:L"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-027",
+    "slug": "p23-027",
+    "example": "wave5/p23-027",
+    "name": "Pataflafla",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Flams with both hands and even sixteenths.",
+    "objective": "Separate the end flam from the next opening flam without stretching the grid.",
+    "instruction": "Practise crossing the figure boundary slowly, changing stick heights between its two adjacent flams.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>lR",
+        "210:210:L",
+        "420:210:R",
+        "630:210:>rL"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-028",
+    "slug": "p23-028",
+    "example": "wave5/p23-028",
+    "name": "Swiss army triplet",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Flam tap and even eighth-note triplets.",
+    "objective": "Keep the middle tap with the hand that played the accented flam.",
+    "instruction": "Count three equal positions per beat and keep the third stroke low before the next flam.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:280:>lR",
+        "280:280:R",
+        "560:280:L"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-029",
+    "slug": "p23-029",
+    "example": "wave5/p23-029",
+    "name": "Inverted flam tap",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Short alternating flams and quiet single taps.",
+    "objective": "Play a tap on the opposite hand directly after each flam.",
+    "instruction": "Start with the two-note unit and check the shoulders stay loose when the left and right units meet.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:>lR",
+        "210:210:L",
+        "420:210:>rL",
+        "630:210:R"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-030",
+    "slug": "p23-030",
+    "example": "wave5/p23-030",
+    "name": "Flam drag",
+    "aliases": [
+      "flam rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Flam tap and an even low double on each side.",
+    "objective": "Fit a double into the middle eighth of a dotted beat.",
+    "instruction": "Count the three eighths and use two low rebounds on count two, then one quiet stroke on count three.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:>lR",
+        "420:210:L",
+        "630:210:L",
+        "840:420:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-031",
+    "slug": "p23-031",
+    "example": "wave5/p23-031",
+    "name": "Drag",
+    "aliases": [
+      "drag rudiment",
+      "ruff"
+    ],
+    "level": "Beginner",
+    "prerequisite": "A relaxed two-stroke rebound from either hand.",
+    "objective": "Put two low grace strokes just before a clear primary stroke.",
+    "instruction": "Use the click for the primary stroke and keep both grace notes close to the pad.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:840:llR"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-032",
+    "slug": "p23-032",
+    "example": "wave5/p23-032",
+    "name": "Single drag tap",
+    "aliases": [
+      "drag rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "A compact unaccented drag on either hand.",
+    "objective": "Make the following opposite-hand tap the loudest note.",
+    "instruction": "Keep the drag low so the raised stick is free to accent the next eighth.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:llR",
+        "420:420:>L"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-033",
+    "slug": "p23-033",
+    "example": "wave5/p23-033",
+    "name": "Double drag tap",
+    "aliases": [
+      "drag rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Single drag tap in 6/8.",
+    "objective": "Sound two matching drags before the opposite-hand accent.",
+    "instruction": "Compare the spacing and height of both grace pairs before adding the third eighth.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:llR",
+        "420:420:llR",
+        "840:420:>L"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-034",
+    "slug": "p23-034",
+    "example": "wave5/p23-034",
+    "name": "Lesson 25",
+    "aliases": [
+      "drag rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Drag and even alternate sixteenths.",
+    "objective": "Land the final accented eighth after two quick main strokes.",
+    "instruction": "Say the three main strokes first, then add the low grace pair before the opening stroke.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:210:llR",
+        "210:210:L",
+        "420:420:>R"
+      ],
+      "alternate": false
+    }
+  },
+  {
+    "id": "P23-035",
+    "slug": "p23-035",
+    "example": "wave5/p23-035",
+    "name": "Single dragadiddle",
+    "aliases": [
+      "drag rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "An open double and a single paradiddle.",
+    "objective": "Fit an accented diddle into the first sixteenth, followed by three even singles.",
+    "instruction": "Speak the two opening strokes separately and let the second bounce stay below the first.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:105:>R",
+        "105:105:R",
+        "210:210:L",
+        "420:210:R",
+        "630:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-036",
+    "slug": "p23-036",
+    "example": "wave5/p23-036",
+    "name": "Drag paradiddle 1",
+    "aliases": [
+      "drag rudiment",
+      "drag paradiddle #1"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "An alternating drag and a single paradiddle.",
+    "objective": "Follow a leading accent with an unaccented drag on the same main hand.",
+    "instruction": "Count the opening eighth as two sixteenths, then begin the dragged paradiddle on count three.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:>R",
+        "420:210:llR",
+        "630:210:L",
+        "840:210:R",
+        "1050:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-037",
+    "slug": "p23-037",
+    "example": "wave5/p23-037",
+    "name": "Drag paradiddle 2",
+    "aliases": [
+      "drag rudiment",
+      "drag paradiddle #2"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Drag paradiddle 1 with clear low graces.",
+    "objective": "Separate the two consecutive drags while preserving the final diddle.",
+    "instruction": "Practise the first accent and two drag placements before adding the last three taps.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:>R",
+        "420:420:llR",
+        "840:210:llR",
+        "1050:210:L",
+        "1260:210:R",
+        "1470:210:R"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-038",
+    "slug": "p23-038",
+    "example": "wave5/p23-038",
+    "name": "Single ratamacue",
+    "aliases": [
+      "drag rudiment"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "A low drag and a clean sixteenth-note triplet.",
+    "objective": "Carry a quiet dragged triplet into one accented eighth.",
+    "instruction": "Count two equal halves of the beat and place the accent as the second half begins.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:140:llR",
+        "140:140:L",
+        "280:140:R",
+        "420:420:>L"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-039",
+    "slug": "p23-039",
+    "example": "wave5/p23-039",
+    "name": "Double ratamacue",
+    "aliases": [
+      "drag rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Single ratamacue on both leads.",
+    "objective": "Place one eighth-note drag before the triplet and its closing accent.",
+    "instruction": "Count the first drag for a full eighth, then begin the three short strokes without rushing.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:llR",
+        "420:140:llR",
+        "560:140:L",
+        "700:140:R",
+        "840:420:>L"
+      ],
+      "alternate": true
+    }
+  },
+  {
+    "id": "P23-040",
+    "slug": "p23-040",
+    "example": "wave5/p23-040",
+    "name": "Triple ratamacue",
+    "aliases": [
+      "drag rudiment"
+    ],
+    "level": "Advanced",
+    "prerequisite": "Double ratamacue with distinct grace pairs.",
+    "objective": "Keep two spaced drags even before a shorter dragged triplet and accent.",
+    "instruction": "Tap the two opening eighths with a foot and keep the grace pair on the triplet as quiet as the others.",
+    "instruments": [
+      "Snare drum",
+      "Practice pad"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "chords": [],
+      "strokes": [
+        "0:420:llR",
+        "420:420:llR",
+        "840:140:llR",
+        "980:140:L",
+        "1120:140:R",
+        "1260:420:>L"
+      ],
+      "alternate": true
+    }
+  }
+]

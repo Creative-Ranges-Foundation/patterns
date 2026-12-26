@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-016",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "accent": true
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E228",
+    "title": "Single paradiddle",
+    "bpm": 56,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 8
+  }
+}

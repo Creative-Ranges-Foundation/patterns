@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-015",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "R",
+        "double": true
+      },
+      {
+        "value": "16th",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "quarter",
+        "hand": "R",
+        "accent": true
+      },
+      {
+        "value": "quarter",
+        "rest": true
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E227",
+    "title": "Seventeen stroke roll",
+    "bpm": 40,
+    "meter": [
+      4,
+      4
+    ],
+    "repeats": 2
+  }
+}

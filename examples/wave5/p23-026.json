@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-026",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "16th",
+        "hand": "R",
+        "accent": true,
+        "grace": 1
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "R"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      },
+      {
+        "value": "16th",
+        "hand": "L"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E238",
+    "title": "Flam paradiddle-diddle",
+    "bpm": 50,
+    "meter": [
+      6,
+      8
+    ],
+    "repeats": 4
+  }
+}

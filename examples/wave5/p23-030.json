@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P23-030",
+    "input": "sticking",
+    "operation": "rudiment",
+    "alternate": true,
+    "steps": [
+      {
+        "value": "eighth",
+        "hand": "R",
+        "accent": true,
+        "grace": 1
+      },
+      {
+        "value": "eighth",
+        "hand": "L",
+        "double": true
+      },
+      {
+        "value": "eighth",
+        "hand": "R"
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E242",
+    "title": "Flam drag",
+    "bpm": 48,
+    "meter": [
+      6,
+      8
+    ],
+    "repeats": 4
+  }
+}
