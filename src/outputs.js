@@ -126,7 +126,8 @@ export function beamGroups(events, [beats, unit], score = {}) {
   })
 }
 
-const snare = '<unpitched><display-step>B</display-step><display-octave>4</display-octave></unpitched>'
+// E4 places the unpitched stroke on the single percussion staff line.
+const snare = '<unpitched><display-step>E</display-step><display-octave>4</display-octave></unpitched>'
 const sticking = (hand) => `<technical><fingering placement="below">${hand}</fingering></technical>`
 
 function percussionNote(event, beams) {

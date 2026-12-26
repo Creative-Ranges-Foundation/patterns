@@ -79,3 +79,9 @@
   background: var(--purple);
   color: white;
 }
+
+.sticking-guide__stroke[aria-current='step'] b {
+  color: var(--purple);
+  background: white;
+  border-radius: 0.15rem;
+}

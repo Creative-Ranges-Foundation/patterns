@@ -4,15 +4,18 @@ import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot, wave1Additions, wave2, wave3, wave4 } from '../catalogue/index.js'
+import { pilot, wave1Additions, wave2, wave3, wave4, wave5 } from '../catalogue/index.js'
+import { checkStrokeReference } from './stroke-references.js'
+import { ticksPerQuarter } from '../src/timing.js'
 import { checkPartReference } from './part-references.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 const [, , first, second] = process.argv
 const onlyWave4 = first === '--wave4'
-const verovioDist = onlyWave4 ? 'node_modules/pepperscore/dist/verovio' : second
+const onlyWave5 = first === '--wave5'
+const verovioDist = onlyWave4 || onlyWave5 ? 'node_modules/pepperscore/dist/verovio' : second
 if (!verovioDist)
-  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4 [pack directory]')
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4 or --wave5 [pack directory]')
 const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
 const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
 const toolkit = new VerovioToolkit(await create())
@@ -202,5 +205,79 @@ function checkWave4(pack) {
   console.log({ wave4Rendered: scores, wave4Playable: tileCount, visibleFingerings: fingerCount, visibleStrokes: strokes })
 }
 
-if (!onlyWave4) checkLegacy(first)
-checkWave4(onlyWave4 ? second : undefined)
+function checkWave5(pack) {
+  let scores = 0
+  let visibleSticking = 0
+  let graceCount = 0
+  let accentCount = 0
+  let tupletCount = 0
+  let buzzCount = 0
+  const read = (file) => readFileSync(file, 'utf8')
+  const count = (text, regex) => (text.match(regex) ?? []).length
+  for (const row of wave5) {
+    for (const reverse of [false, true]) {
+      const { exercise } = row.document
+      const base = pack && resolve(pack, row.id + '-' + row.slug, exercise.id + (reverse ? '_rev' : ''))
+      const input = base ? JSON.parse(read(base + '.json')) : {
+        ...row.document, exercise: { ...exercise, reverse },
+      }
+      assert.equal(Boolean(input.exercise.reverse), reverse, row.id)
+      const score = generate(input)
+      checkStrokeReference(score, row.reference)
+      const xml = base ? read(base + '.musicxml') : musicXML(score)
+      assert.equal(xml, musicXML(score))
+      if (base) assert.deepEqual(JSON.parse(read(base + '.events.json')), score, row.id)
+      assert.match(xml, new RegExp('<divisions>' + ticksPerQuarter(score) + '</divisions>'))
+      assert.match(xml, /<sign>percussion<\/sign>/)
+      assert.doesNotMatch(xml, /<key>|<pitch>/)
+      const notes = Array.from(xml.matchAll(/<note>(.*?)<\/note>/g), ([, note]) => note)
+      assert.deepEqual(notes.map(note => ({
+        hand: note.match(/<fingering placement="below">([RL])<\/fingering>/)?.[1],
+        duration: Number(note.match(/<duration>(\d+)<\/duration>/)?.[1] ?? 0),
+        grace: note.includes('<grace slash="yes"/>'),
+        accent: note.includes('<accent/>'),
+        rest: note.includes('<rest/>'),
+      })), score.events.flatMap(event => [
+        ...(event.graces ?? []).map(g => ({ hand: g.hand, duration: 0, grace: true, accent: false, rest: false })),
+        { hand: event.hand, duration: event.duration, grace: false, accent: !!event.accent, rest: !!event.rest },
+      ]), row.id)
+      assert.ok(toolkit.loadData(xml), row.id)
+      const pages = toolkit.getPageCount()
+      assert.ok(pages > 0)
+      const svg = Array.from({ length: pages }, (_, i) => toolkit.renderToSVG(i + 1)).join('')
+      const hands = score.events.flatMap(e => e.hand ? [...(e.graces ?? []).map(g => g.hand), e.hand] : [])
+      const sticking = Array.from(svg.matchAll(/<tspan font-size="[^"]+">([RL])<\/tspan>/g), ([, hand]) => hand)
+      const graces = score.events.reduce((sum, e) => sum + (e.graces?.length ?? 0), 0)
+      const accents = score.events.filter(e => e.accent).length
+      const tuplets = score.events.filter(e => e.tuplet === 'start').length
+      const buzzes = score.events.filter(e => e.buzz).length
+      assert.deepEqual(sticking, hands, row.id)
+      assert.equal(count(svg, /class="note"/g), hands.length, row.id)
+      assert.equal(count(svg, /class="notehead">\s*<use [^>]*scale\(0\.54, 0\.54\)"/g), graces, row.id)
+      assert.equal(count(svg, /class="artic"/g), accents, row.id)
+      assert.equal(count(svg, /class="tupletBracket"/g), tuplets, row.id)
+      assert.equal(count(svg, /<use xlink:href="#E22A-/g), buzzes, row.id)
+      assert.doesNotMatch(svg, /-214748\d+|class="ledgerLines/, row.id)
+      assert.throws(() => tiles(score), (error) => {
+        assert.ok(error instanceof UnsupportedTilesError)
+        assert.match(error.message, /unpitched percussion sticking/)
+        if (base) assert.equal(read(base + '.tiles-unavailable.txt').trim(), error.message)
+        return true
+      })
+      scores++
+      visibleSticking += sticking.length
+      graceCount += graces
+      accentCount += accents
+      tupletCount += tuplets
+      buzzCount += buzzes
+    }
+  }
+  assert.equal(scores, 80)
+  console.log({ wave5Rendered: scores, wave5Playable: 0, visibleSticking, graceCount, accentCount, tupletCount, buzzCount })
+}
+
+if (onlyWave5) checkWave5(second)
+else {
+  if (!onlyWave4) checkLegacy(first)
+  checkWave4(onlyWave4 ? second : undefined)
+}

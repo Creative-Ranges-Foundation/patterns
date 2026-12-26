@@ -1,3 +1,4 @@
+import { checkRudiments } from './explorer-rudiments.js'
 import { build, preset } from '../explorer/model.js'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
@@ -5,6 +6,12 @@ import { mkdir, readFile } from 'node:fs/promises'
 import { pilot, catalogue, wave4 } from '../catalogue/index.js'
 import { generate } from '../src/index.js'
 const url = process.argv[2] ?? 'http://127.0.0.1:4173'
+const mode = process.argv[3]
+const widths = process.env.EXPLORER_WIDTH ? [Number(process.env.EXPLORER_WIDTH)] : [1366, 390]
+assert.ok(widths.every(width => [1366, 390].includes(width)), 'Explorer widths are 390 and 1366')
+const [start, end] = (process.env.EXPLORER_RANGE ?? '1-54').split('-').map(Number)
+assert.ok(Number.isInteger(start) && Number.isInteger(end) && start >= 1 && start <= end && end <= 54)
+const range = [start - 1, end]
 const shotFolder = process.env.PATTERN_SCREENSHOTS
 if (shotFolder) await mkdir(shotFolder, { recursive: true })
 const shotNames = {
@@ -15,7 +22,7 @@ const shotNames = {
 }
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM })
 try {
-  await Promise.all([1366, 390].map(async (width) => {
+  const legacy = async (width) => {
     const p = await browser.newPage({ viewport: { width, height: 930 }, deviceScaleFactor: 2 })
     const errors = []
     p.on('pageerror', (e) => errors.push(e.message))
@@ -214,7 +221,7 @@ try {
     await choose('Collection', 'wave4')
     await search.fill('')
     assert.equal(await results.count(), 54)
-    for (const [i, row] of wave4.entries()) {
+    for (const [i, row] of wave4.slice(...range).entries()) {
       if (i) await open()
       await search.fill(row.id)
       assert.equal(await results.count(), 1)
@@ -263,9 +270,13 @@ try {
       }
     }
     assert.deepEqual(errors, [])
-    console.log(width, 'passed')
+    console.log(width, 'passed for the legacy checks and Wave 4 entries', start, 'through', Math.min(end, 54))
     await p.close()
-  }))
+  }
+  await Promise.all(widths.flatMap(width => [
+    ...(mode === '--wave5' ? [] : [legacy(width)]),
+    ...(mode === '--legacy' ? [] : [checkRudiments(browser, url, width, range)]),
+  ]))
 } finally {
   await browser.close()
 }

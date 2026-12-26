@@ -38,16 +38,19 @@ The following IDs stay proposed. Ranges use the family prefix named in each row.
 
 ## Wave 5 progress
 
-[40 snare rudiments](LEDGER.md#wave-5) bring the library to 245 patterns. P23-041 onward remains proposed. Each new exercise uses two bars. Its sticking and accent design was checked against public descriptions of the rudiments. The practice figures use the brief's timing and lead choices. [PAS rudiment index](https://pas.org/rudiments/) · [MuseScore sticking chart](https://musescore.com/articles/materials/drums/drum-rudiments) · [Guitar Composers ToolBox chart](https://guitarcomposerstoolbox.com/drum-rudiments/)
+[40 snare rudiments](LEDGER.md#wave-5) bring the library to 245 patterns. P23-041 onward remains proposed. Each new exercise uses two bars. Its sticking and accent design was checked against public descriptions of the rudiments. The practice figures use the brief's timing and lead choices. [PAS rudiment index](https://pas.org/rudiments/) · [MuseScore sticking chart](https://musescore.com/articles/materials/drums/drum-rudiments) · [MetronoTuner accent chart](https://metronotuner.com/en/drums/rudiments/) · [Guitar Composers ToolBox chart](https://guitarcomposerstoolbox.com/drum-rudiments/)
 
 | IDs | Reference differences and practice choices |
 |---|---|
+| 002–003 | Published single stroke four examples use a faster triplet and an offbeat landing. The practice version gives the triplet and its landing one beat each. The single stroke seven writes the six quick notes as two sixteenth-note triplets. |
 | 008, 009, 011, 012, 014 | Published charts show or specify opposite-lead versions of these rolls. This set uses the brief's fixed lead. The first figure has the same stroke count, sticking and finishing accents. |
+| 011–012 | Some teaching versions add a rest after the accent or accents. The brief fills the second beat with the finishing strokes and starts the next figure immediately. |
+| 022 | Some flam tap examples use sixteenths. This practice version uses eighths. |
 | 023 | The sticking chart permits either lead. This exercise alternates successive figures and gives each closing flam a full quarter. |
 | 028 | The Swiss army triplet can be studied as two figures per lead. This exercise keeps one lead throughout to isolate its same-hand tap. |
 | 030 | The middle diddle divides an eighth into two written sixteenths. Diddles occupying a sixteenth write as two 32nds. |
 | 034 | Lesson 25 is also taught with alternating leads. This exercise keeps one lead and accents the last stroke. |
-| 036–037 | Accent practice varies between sources. These exercises mark the opening stroke and keep the dragged strokes low, as in the brief. [Metronotuner drag paradiddle 1](https://metronotuner.com/en/drums/rudiments/drag-paradiddle-1/) · [Drumeo drag paradiddle 1](https://www.drumeo.com/beat/?p=9435) |
+| 036–037 | Accent practice varies between sources. These exercises mark the opening stroke and keep the dragged strokes low, as in the brief. [MetronoTuner drag paradiddle 1](https://metronotuner.com/en/drums/rudiments/drag-paradiddle-1/) · [MetronoTuner drag paradiddle 2](https://metronotuner.com/en/drums/rudiments/drag-paradiddle-2/) · [Drumeo drag paradiddle 1](https://www.drumeo.com/beat/?p=9435) |
 
 ## Work through the queue
 
