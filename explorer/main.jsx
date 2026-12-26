@@ -1,3 +1,4 @@
+import { PlayingGuide, groupSummary } from './PlayingGuide.jsx'
 import React, { useState, useEffect, useMemo, useRef, lazy, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import {
@@ -115,6 +116,7 @@ function Preview({ result, player }) {
   const [failure, setFailure] = useState('')
   const { xml, reason } = result
   const sheet = result.sheet ?? result.preview
+  const guide = result.score.parts && !sheet
   const tilesPane = useRef(null)
   const event = player.position?.event
   useEffect(() => {
@@ -154,9 +156,9 @@ function Preview({ result, player }) {
       <section className="panel" ref={tilesPane}>
         <h2>
           <LayoutGrid />
-          Note·Tiles{' '}
+          {guide ? 'Playing guide' : 'Note·Tiles'}{' '}
           <small>
-            {result.preview ? 'Visual guide' : sheet ? sheet.bpm + ' pulses/min' : 'Unavailable'}
+            {guide ? null : result.preview ? 'Visual guide' : sheet ? sheet.bpm + ' pulses/min' : 'Unavailable'}
           </small>
         </h2>
         {result.preview && (
@@ -164,7 +166,7 @@ function Preview({ result, player }) {
             Pitch guide only. Playback follows the score. {reason}. Tile export is unavailable.
           </p>
         )}
-        {sheet ? (
+        {guide ? <PlayingGuide score={result.score} position={player.position} /> : sheet ? (
           <Suspense fallback={<p>Loading tiles…</p>}>
             {failure === 'tiles' ? (
               <p role="alert">Unable to load this tile sheet.</p>
@@ -272,12 +274,12 @@ function App() {
             'key',
             Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
           )}
-          {options.pulse || options.tonic
+          {options.progression || options.pulse || options.tonic
             ? null
             : options.chord
               ? field('Chord', 'chord', options.quality)
               : field('Scale', 'scale', options.scale)}
-          {field('Rhythm', 'rhythm', options.rhythm)}
+          {!options.progression && field('Rhythm', 'rhythm', options.rhythm)}
           {options.stack && (
             <Field
               label="Texture"
@@ -366,7 +368,7 @@ function App() {
                 {groups.map((g) => {
                   const events = result.score.events.filter((e) => e.group === g)
                   const harmony = events[0].harmony
-                  const notes = events
+                  const notes = result.score.parts ? groupSummary(result.score, g) : events
                     .flatMap((e) => (e.pitches.length ? e.pitches.map((n) => pretty(n.name)) : ['–']))
                     .join(' ')
                   return (

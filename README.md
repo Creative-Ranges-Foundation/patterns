@@ -8,6 +8,19 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 - [Collection design](COLLECTION.md) explains relationships, search, variants and storage.
 - [Output formats](FORMATS.md) covers PepperScore, Note·Tiles, Dottl and ABC.
 
+## Wave 4
+
+Choose **Pattern library → Wave 4** for 54 accompaniment exercises in the 205-pattern library. Each has a key selector, tempo, loop and reverse. Chord buttons play one bar. The playing guide shows stroke directions, picking fingers or keyboard hands on a beat grid. Guitar guides also show the fretted shapes. Bass uses the pitch guide where possible.
+
+| Family | Count | Try this |
+|---|---:|---|
+| Bass | 15 | [Lead into each new root from below](examples/wave4/p14-019.json) |
+| Keyboard | 15 | [Hold a chord while the bass climbs](examples/wave4/p15-006.json) |
+| Strumming | 12 | [Add a muted backbeat on two and four](examples/wave4/p16-007.json) |
+| Fingerpicking | 12 | [Keep a Travis thumb pulse under the treble](examples/wave4/p17-014.json) |
+
+Run `npm run wave4` for the review pack in `out/wave4`, or pass a new directory after `--`. Its 108 versions include MusicXML, exercises and timed parts. None of the default forward or reverse exercises qualify for native Note·Tiles export. Verify the pack with `node scripts/check-outputs.js --wave4 out/wave4`. The [reference performances](catalogue/wave4.json) await teacher review.
+
 ## Wave 3
 
 Choose **Pattern library → Wave 3 · Rhythm** for 25 rhythm exercises. The [23 additions](LEDGER.md#wave-3-additions) and two pilot rhythms bring the library to 151 patterns. Try [swung eighths](examples/wave3/p22-014.json), [ties across the beat](examples/wave3/p22-029.json) or [3+3+2 accents](examples/wave3/p22-040.json). Flip the passage to hear the durations and attacks in reverse.

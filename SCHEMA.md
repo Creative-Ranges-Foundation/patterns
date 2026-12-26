@@ -23,7 +23,7 @@ Supply an ID, title, quarter-note bpm, meter pair, duration and texture. Use sci
 
 Use broken to play tones in order and block for simultaneous notes. For a standalone rhythm, choose a pitch and cycle count. To combine patterns, supply a rhythm rule in exercise.rhythm as in [E012](examples/with-rests.json). Each hit consumes one attack. Repeat complete cells within each group. A cell must include a hit and fit without splitting across groups. The group starts on its first pulse, including any leading rest.
 
-The time unit is 12 ticks per quarter note. Uniform pulses may be half, quarter, eighth, 16th or eighth-triplet. Timed cells override the uniform grid. Pulses must divide the bar and triplets must be complete. A short final measure ends with the exercise. A note or tuplet must fit within a measure. Independent parts remain out of scope.
+The time unit is 12 ticks per quarter note. Uniform pulses may be half, quarter, eighth, 16th or eighth-triplet. Timed cells override the uniform grid. Pulses must divide the bar and triplets must be complete. A short final measure ends with the exercise. A note or tuplet must fit within a measure. Use a progression rule for independent parts.
 
 ## Read the result
 
@@ -34,7 +34,7 @@ The time unit is 12 ticks per quarter note. Uniform pulses may be half, quarter,
 
 ## Export
 
-Use musicXML(result) for a single treble staff in concert pitch, with a piano part, tempo, optional harmony and exact pulse durations. Use tiles(result) for native SheetDoc JSON. Tile bpm is pulses per minute. Playback requires a starting pitch in C4–B4, all pitches within C3–C6, steps no larger than an octave, a supported accidental style and integral pulse tempo from 20 to 300. Note labels use native pitch classes. Meter, chord annotations and group boundaries stay in the score and event data.
+Use `musicXML(result)` to export tempo, harmony and written durations. Pitched rules from the first three waves use one treble staff in concert pitch. Use tiles(result) for native SheetDoc JSON. Tile bpm is pulses per minute. Playback requires a starting pitch in C4–B4, all pitches within C3–C6, steps no larger than an octave, a supported accidental style and integral pulse tempo from 20 to 300. Note labels use native pitch classes. Meter, chord annotations and group boundaries stay in the score and event data.
 
 An UnsupportedTilesError indicates that a sheet would be misleading. The CLI writes the reason beside the other outputs. Other errors fail the command. No files are sent to a server.
 
@@ -66,3 +66,23 @@ Use `operation: "timed"` with a quarter-note unit in `exercise.duration`. Each s
 A step can set `rest`, `accent` or `tie` to true. A tie joins two unaccented pitched steps within a cell. The second step continues the same pitch without another attack. The score includes both written notes. Reversal swaps tie starts and stops and carries accents with their notes.
 
 Copy the pattern object into a pitched exercise's `rhythm` to reuse it. The number of new attacks in a cell must divide the group length. For example, [P22-029](examples/wave3/p22-029.json) takes three attacks and writes four eighth notes. A C major triad becomes C, E tied to E, G. Onsets and harmony spans use the actual duration of each event. Native tile export requires equal durations and no accents or ties.
+
+
+## Wave 4 progression parts
+
+Set `input: "progression"` and `operation: "parts"`. Choose `instrument` as `bass`, `piano` or `guitar`. Each named part has a clef (`F` or `G`), one or more written `bars` and an optional `ending` bar. Each bar fills the meter exactly. The bars cycle over the exercise's ordered `progression`, and the ending replaces the final bar. Use one spelled root with octave and chord quality per bar, a spelled `tonic`, `duration: "quarter"` and `texture: "broken"`. In two-hand piano name the parts `left` and `right`.
+
+Steps use the Wave 3 values, rests, ties and accents, plus dotted quarters (18 ticks) and dotted halves (36 ticks). Ties join matching attacks within a bar. Pitched steps use `play` with an array of tones:
+
+- `1`, `3`, `5`, `7` follow the chord spelling. The requested degree must exist in the quality.
+- `2`, `4`, `6` and `b7` always mean a major second, perfect fourth, major sixth and minor seventh.
+- Append apostrophes to raise a tone by octaves or commas to lower it.
+- `n-` uses the letter and semitone below the next root, and `n+` uses the letter and semitone above it. Supply a final bar without approach tones, since playback and reversal use the written progression.
+
+Guitar uses standard tuning from string 6 (low E) to string 1 (high E). A `strum: "D"` attacks every sounded string and a `strum: "U"` attacks the top four. Set `mute: true` to replace the pitched playback with a click and write x noteheads. Use `bass: "root"` or `"alt"` for a single bass attack. A `pick` lists pairs of `finger` (`p`, `i`, `m`, `a`) and `string` (`1`–`6`, `"bass"` or `"alt"`). The shape supplies the string, fret and spelling for major, minor, dominant and minor-seventh chords. The alternate bass can use a string omitted from the strum.
+
+Each bar has one group and chord occurrence. The merged `events` array carries new pitches at each onset, with empty pitch lists at rest, mute or continuation steps that have no new pitched attacks. The `parts` array preserves written durations and individual notes with their guitar techniques. MusicXML uses two staves for two-hand piano, one for single hands and two voices on one staff for Travis picking. Bass and guitar use octave-transposing clefs with sounding pitches. Native Tiles requires a single line in one part and applies the existing register and timing limits.
+
+Explorer transposition shifts the entire progression by one spelled interval. If needed the generator moves all played notes together by octaves to fit bass E1–G4 or piano A0–C8. Guitar chooses shapes for the new chords. Reverse mirrors each written note or rest over the full passage, swaps tie starts and stops, and keeps the string, fret and finger at the mirrored onset. A `strokes: "pendulum"` rule exchanges D and U while retaining the written notes and mute. A `"fixed"` rule keeps the direction.
+
+Catalogue parts references list events in bar order. `12:C4+E4` is a quarter-note dyad, `6:-` is an eighth rest and `6:E4@1/0/a` is string 1, fret 0, played with the ring finger. `:D` and `:U` label strokes, `x` marks a mute, and `>` marks an accent.

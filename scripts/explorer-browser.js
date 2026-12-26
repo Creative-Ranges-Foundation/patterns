@@ -1,10 +1,18 @@
 import { build, preset } from '../explorer/model.js'
 import assert from 'node:assert/strict'
 import { chromium } from 'playwright'
-import { readFile } from 'node:fs/promises'
-import { pilot, catalogue } from '../catalogue/index.js'
+import { mkdir, readFile } from 'node:fs/promises'
+import { pilot, catalogue, wave4 } from '../catalogue/index.js'
 import { generate } from '../src/index.js'
 const url = process.argv[2] ?? 'http://127.0.0.1:4173'
+const shotFolder = process.env.PATTERN_SCREENSHOTS
+if (shotFolder) await mkdir(shotFolder, { recursive: true })
+const shotNames = {
+  'P14-005': 'bass',
+  'P15-006': 'keyboard',
+  'P16-007': 'strumming',
+  'P17-014': 'fingerpicking',
+}
 const browser = await chromium.launch({ executablePath: process.env.CHROMIUM })
 try {
   for (const width of [1366, 390]) {
@@ -113,6 +121,12 @@ try {
     assert.equal(await results.count(), 89)
     for (const [name, count] of Object.entries({
       P22: 25,
+      wave3: 25,
+      wave4: 54,
+      P14: 15,
+      P15: 15,
+      P16: 12,
+      P17: 12,
       wave2: 36,
       P08: 8,
       P09: 8,
@@ -197,7 +211,56 @@ try {
       }
       await open()
     }
-    await button('Close library').click()
+    await choose('Collection', 'wave4')
+    await search.fill('')
+    assert.equal(await results.count(), 54)
+    for (const [i, row] of wave4.entries()) {
+      if (i) await open()
+      await search.fill(row.id)
+      assert.equal(await results.count(), 1)
+      await results.first().click()
+      assert.equal(await p.getByRole('combobox', { name: 'Key' }).locator('option').count(), 12)
+      for (const name of ['Chord', 'Scale', 'Rhythm'])
+        assert.equal(await p.getByRole('combobox', { name }).count(), 0)
+      const count = row.reference.parts.flatMap((part) => part.bars.flat())
+        .reduce((n, e) => n + (e.endsWith(':-') ? 0 : e.split(':')[1].split('+').length), 0)
+      const groups = p.locator('.groups strong')
+      const bass = row.id.startsWith('P14')
+      const screenshot = async (direction) => {
+        if (shotFolder && shotNames[row.id])
+          await p.screenshot({ path: shotFolder + '/' + shotNames[row.id] + '-' + direction + '-' + width + '.png',
+            fullPage: true, scale: 'device' })
+      }
+      for (const reverse of [false, true]) {
+        if (reverse) await flip.click()
+        await ready(count)
+        assert.equal(await p.locator('.track').textContent().then((t) => t.includes(row.id)), true)
+        const { score } = build({ ...preset(row), reverse })
+        assert.deepEqual(await groups.allTextContents(), score.occurrences.map((o) =>
+          o.chord.replaceAll('#', '♯').replace(/([A-G])b/g, '$1♭')), row.id)
+        if (bass) await p.waitForSelector('.tile-guide')
+        else {
+          assert.equal(await p.locator('.playing-guide__bar').count(), score.occurrences.length)
+          assert.equal(await p.locator('.chord-shape').count(), score.instrument === 'guitar' ? score.occurrences.length : 0)
+        }
+        assert.equal(await p.locator('.notice, main [role="alert"]').count(), 0)
+        assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width, row.id)
+        if (!reverse || row.id === 'P16-007') await screenshot(reverse ? 'reverse' : 'forward')
+        if (shotNames[row.id] && (!reverse || row.id === 'P16-007')) {
+          await p.locator('.groups button').first().click()
+          if (bass) await p.waitForSelector('.pulse-now')
+          else {
+            await p.waitForSelector('.playing-guide__step[aria-current=step]')
+            const first = await p.evaluate(() =>
+              document.querySelector('.playing-guide__step[aria-current=step]').style.gridColumn)
+            await p.waitForFunction((column) =>
+              document.querySelector('.playing-guide__step[aria-current=step]')?.style.gridColumn !== column &&
+              Boolean(document.querySelector('.playing-guide__step[aria-current=step]')), first)
+          }
+          await button('Stop').click()
+        }
+      }
+    }
     assert.deepEqual(errors, [])
     console.log(width, 'passed')
     await p.close()

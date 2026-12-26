@@ -69,3 +69,26 @@ test('transposing repeated blues triplets preserves four beats and four groups',
     ],
   )
 })
+
+test('all Wave 4 keys load and mirror each part through Explorer settings', () => {
+  let patternsChecked = 0
+  for (const pattern of Object.keys(patterns).filter((slug) => /^p1[4-7]-/.test(slug))) {
+    const settings = normalize({ pattern })
+    const keys = keysFor(settings)
+    assert.equal(keys.length, 12)
+    for (const key of keys) {
+      const config = normalize({ ...settings, key })
+      assert.deepEqual(normalize(Object.fromEntries(new URLSearchParams(config))), config)
+      const { score } = build(config)
+      const { score: reverse } = build({ ...config, reverse: true })
+      const total = score.bar * score.occurrences.length
+      assert.equal(score.root.name, key)
+      assert.deepEqual(reverse.occurrences.map((o) => o.chord), score.occurrences.map((o) => o.chord).reverse())
+      for (const [i, part] of score.parts.entries())
+        assert.deepEqual(reverse.parts[i].events.map((e) => [e.onset, e.pitches]),
+          [...part.events].reverse().map((e) => [total - e.onset - e.duration, e.pitches]), pattern + ' ' + key)
+    }
+    patternsChecked++
+  }
+  assert.equal(patternsChecked, 54)
+})

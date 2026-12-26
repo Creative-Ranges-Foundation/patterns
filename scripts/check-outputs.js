@@ -1,107 +1,206 @@
-// Optional integration check using external copies of Note·Tiles and Verovio.
+// Integration checks for rendered scores and native Note·Tiles.
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { resolve } from 'node:path'
 import { pathToFileURL } from 'node:url'
-import { pilot, wave1Additions, wave2, wave3 } from '../catalogue/index.js'
+import { pilot, wave1Additions, wave2, wave3, wave4 } from '../catalogue/index.js'
+import { checkPartReference } from './part-references.js'
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
-const [, , tileBuild, verovioDist] = process.argv
-if (!tileBuild || !verovioDist)
-  throw new Error('Supply compiled Tiles directory and Verovio dist directory')
-const require = createRequire(import.meta.url)
-const { parseSheetJson, deriveMidi } = require(resolve(tileBuild, 'designer/json.js'))
-const { itemsToPlayback } = require(resolve(tileBuild, 'audio/pitch.js'))
+const [, , first, second] = process.argv
+const onlyWave4 = first === '--wave4'
+const verovioDist = onlyWave4 ? 'node_modules/pepperscore/dist/verovio' : second
+if (!verovioDist)
+  throw new Error('Supply compiled Tiles directory and Verovio dist directory, or run with --wave4 [pack directory]')
 const { default: create } = await import(pathToFileURL(resolve(verovioDist, 'verovio-module.mjs')))
 const { VerovioToolkit } = await import(pathToFileURL(resolve(verovioDist, 'verovio.mjs')))
 const toolkit = new VerovioToolkit(await create())
-let rendered = 0
-let playable = 0
-const skipped = new Map()
-
-function check(name, exercise = {}, pattern = {}) {
-  const doc = JSON.parse(readFileSync(new URL('../examples/' + name + '.json', import.meta.url)))
-  Object.assign(doc.exercise, exercise)
-  Object.assign(doc.pattern, pattern)
-  const score = generate(doc)
-  assert.ok(toolkit.loadData(musicXML(score)))
-  const pages = Array.from({ length: toolkit.getPageCount() }, (_, i) => toolkit.renderToSVG(i + 1))
-  assert.equal(
-    (pages.join('').match(/class="note"/g) || []).length,
-    score.events.flatMap((e) => e.pitches).length,
-  )
-  rendered++
-  try {
-    const sheet = tiles(score)
-    const parsed = parseSheetJson(JSON.stringify(sheet))
-    assert.deepEqual(deriveMidi(parsed), sheet.midi)
-    assert.deepEqual(
-      itemsToPlayback(parsed.items).map((e) => e.midi),
-      score.events.map((e) => e.pitches[0]?.midi ?? null),
+function checkLegacy(tileBuild) {
+  let rendered = 0
+  let playable = 0
+  const skipped = new Map()
+  const require = createRequire(import.meta.url)
+  const { parseSheetJson, deriveMidi } = require(resolve(tileBuild, 'designer/json.js'))
+  const { itemsToPlayback } = require(resolve(tileBuild, 'audio/pitch.js'))
+  function check(name, exercise = {}, pattern = {}) {
+    const doc = JSON.parse(readFileSync(new URL('../examples/' + name + '.json', import.meta.url)))
+    Object.assign(doc.exercise, exercise)
+    Object.assign(doc.pattern, pattern)
+    const score = generate(doc)
+    assert.ok(toolkit.loadData(musicXML(score)))
+    const pages = Array.from({ length: toolkit.getPageCount() }, (_, i) => toolkit.renderToSVG(i + 1))
+    assert.equal(
+      (pages.join('').match(/class="note"/g) || []).length,
+      score.events.flatMap((e) => e.pitches).length,
     )
-    playable++
-  } catch (error) {
-    if (!(error instanceof UnsupportedTilesError)) throw error
-    const reason = error.message.split(' at ')[0]
-    skipped.set(reason, (skipped.get(reason) ?? 0) + 1)
+    rendered++
+    try {
+      const sheet = tiles(score)
+      const parsed = parseSheetJson(JSON.stringify(sheet))
+      assert.deepEqual(deriveMidi(parsed), sheet.midi)
+      assert.deepEqual(
+        itemsToPlayback(parsed.items).map((e) => e.midi),
+        score.events.map((e) => e.pitches[0]?.midi ?? null),
+      )
+      playable++
+    } catch (error) {
+      if (!(error instanceof UnsupportedTilesError)) throw error
+      const reason = error.message.split(' at ')[0]
+      skipped.set(reason, (skipped.get(reason) ?? 0) + 1)
+    }
   }
-}
 
-for (const name of ['arpeggio', 'triads', 'block', 'alberti', 'thirds', 'rhythm', 'with-rests'])
-  check(name)
-check('triads', { duration: 'eighth-triplet' })
-for (const tonic of 'C Db D Eb E F F# G Ab A Bb B'.split(' ')) {
-  for (const scale of ['major', 'natural-minor', 'melodic-minor', 'harmonic-minor']) {
-    const key = scale !== 'major' && tonic === 'Db' ? 'C#' : tonic
-    for (const offsets of [
-      [0, 2, 4],
-      [0, 2, 4, 6],
-    ])
-      check('triads', { tonic: key + '4', scale }, { offsets })
+  for (const name of ['arpeggio', 'triads', 'block', 'alberti', 'thirds', 'rhythm', 'with-rests'])
+    check(name)
+  check('triads', { duration: 'eighth-triplet' })
+  for (const tonic of 'C Db D Eb E F F# G Ab A Bb B'.split(' ')) {
+    for (const scale of ['major', 'natural-minor', 'melodic-minor', 'harmonic-minor']) {
+      const key = scale !== 'major' && tonic === 'Db' ? 'C#' : tonic
+      for (const offsets of [
+        [0, 2, 4],
+        [0, 2, 4, 6],
+      ])
+        check('triads', { tonic: key + '4', scale }, { offsets })
+    }
   }
+
+  assert.equal(rendered, 104)
+  assert.ok(playable >= 42, 'Fewer compatible sheets than the v1 baseline')
+
+  const baseline = playable
+  for (const row of pilot) {
+    const before = playable
+    check(row.example)
+    assert.equal(playable, before + 1, row.name)
+    check(row.example, { reverse: true })
+  }
+  console.log({
+    rendered,
+    playable,
+    skipped,
+    pilotRendered: rendered - 104,
+    pilotPlayable: playable - baseline,
+  })
+
+  const beforeWave = playable
+  for (const row of wave1Additions) {
+    check(row.example)
+    check(row.example, { reverse: true })
+  }
+  assert.equal(rendered - 128, 160)
+  assert.equal(playable - beforeWave, 113)
+  console.log({ addedScores: rendered - 128, addedPlayable: playable - beforeWave, skipped })
+
+  const beforeSecond = playable
+  for (const row of wave2) {
+    check(row.example)
+    check(row.example, { reverse: true })
+  }
+  assert.equal(rendered, 360)
+  assert.equal(playable - beforeSecond, 61)
+  console.log({ rendered, wave2Playable: playable - beforeSecond })
+  const beforeThird = playable
+  for (const row of wave3) {
+    check(row.example)
+    check(row.example, { reverse: true })
+  }
+  assert.equal(rendered, 410)
+  assert.equal(playable - beforeThird, 22)
+  console.log({ rendered, wave3Playable: playable - beforeThird })
 }
 
-assert.equal(rendered, 104)
-assert.ok(playable >= 42, 'Fewer compatible sheets than the v1 baseline')
+function checkWave4(pack) {
+  let scores = 0
+  let tileCount = 0
+  let fingerCount = 0
+  let strokes = 0
+  const read = (file) => readFileSync(file, 'utf8')
+  for (const row of wave4) {
+    for (const reverse of [false, true]) {
+      const { pattern, exercise } = row.document
+      const base = pack && resolve(pack, row.id + '-' + row.slug, exercise.id + (reverse ? '_rev' : ''))
+      const input = base ? JSON.parse(read(base + '.json')) : {
+        ...row.document, exercise: { ...exercise, reverse },
+      }
+      assert.equal(Boolean(input.exercise.reverse), reverse)
+      const score = generate(input)
+      checkPartReference(score, row.reference, pattern.strokes === 'pendulum')
+      const xml = base ? read(base + '.musicxml') : musicXML(score)
+      if (base) {
+        assert.equal(xml, musicXML(score))
+        assert.deepEqual(JSON.parse(read(base + '.events.json')), score)
+      }
+      assert.ok(toolkit.loadData(xml), row.id)
+      assert.ok(toolkit.getPageCount() > 0)
+      const svg = Array.from({ length: toolkit.getPageCount() }, (_, i) => toolkit.renderToSVG(i + 1)).join('')
+      const events = score.parts.flatMap((part) => part.events)
+      const notes = events.flatMap((e) => e.pitches)
+      assert.equal((svg.match(/class="note"/g) ?? []).length, notes.length, row.id)
+      assert.equal((svg.match(/class="staff"/g) ?? []).length,
+        score.occurrences.length * (score.instrument === 'piano' ? score.parts.length : 1), row.id)
+      const visibleFingers = Array.from(svg.matchAll(/<tspan[^>]*>([pima])<\/tspan>/g), ([_, finger]) => finger)
+      const fingers = notes.flatMap((note) => note.finger ? [note.finger] : [])
+      assert.deepEqual(visibleFingers.sort(), fingers.sort(), row.id)
+      fingerCount += fingers.length
+      for (const [stroke, glyph] of [['D', 'E610'], ['U', 'E612']]) {
+        const count = events.filter((e) => e.stroke === stroke).length
+        assert.equal((svg.match(new RegExp('<use xlink:href="#' + glyph + '-', 'g')) ?? []).length,
+          count, row.id)
+        strokes += count
+      }
+      // Inspect the encoded notes and rests after checking the parts against the hand-written fixtures.
+      const noteXMLs = Array.from(xml.matchAll(/<note>(.*?)<\/note>/g), ([_, note]) => note)
+      const tag = (fragment, name) => fragment.match(new RegExp('<' + name + '>([^<]+)</' + name + '>'))?.[1]
+      const parts = score.instrument === 'piano' && score.parts.length === 2
+        ? ['right', 'left'].map((name) => score.parts.find((part) => part.name === name)) : score.parts
+      const expectedNotes = score.occurrences.flatMap(({ degree }) => parts.flatMap((part) =>
+        part.events.filter((event) => event.group === degree).flatMap((event) =>
+          (event.pitches.length ? event.pitches : [null]).map((pitch) => ({
+            duration: event.duration,
+            pitch: pitch?.pitch,
+            ...(pitch?.string && { string: pitch.string, fret: pitch.fret }),
+            finger: pitch?.finger,
+          })),
+        ),
+      ))
+      assert.deepEqual(noteXMLs.map((note) => {
+        const step = tag(note, 'step')
+        const alter = Number(tag(note, 'alter') ?? 0)
+        const string = tag(note, 'string')
+        return {
+          duration: Number(tag(note, 'duration')),
+          pitch: step && step + (alter < 0 ? 'b' : '#').repeat(Math.abs(alter)) + tag(note, 'octave'),
+          ...(string && { string: Number(string), fret: Number(tag(note, 'fret')) }),
+          finger: tag(note, 'fingering'),
+        }
+      }), expectedNotes, row.id)
+      const xmlCounts = (selector) => xml.split(selector).length - 1
+      const mutedHeads = events.filter((e) => e.mute).reduce((sum, e) => sum + e.pitches.length, 0)
+      assert.equal(xmlCounts('<notehead>x</notehead>'), mutedHeads)
+      assert.equal((svg.match(/<use xlink:href="#E0A9-/g) ?? []).length, mutedHeads, row.id)
+      if (score.instrument === 'guitar') {
+        assert.equal(xmlCounts('<string>'), notes.length)
+        assert.equal(xmlCounts('<fret>'), notes.length)
+        if (score.parts.length === 2) {
+          assert.equal((svg.match(/class="layer"/g) ?? []).length, score.occurrences.length * 2)
+          assert.ok(xmlCounts('<stem>up</stem>') && xmlCounts('<stem>down</stem>'))
+        }
+      }
+      scores++
+      try {
+        const sheet = tiles(score)
+        if (base) assert.deepEqual(JSON.parse(read(base + '.tiles.json')), sheet)
+        tileCount++
+      } catch (error) {
+        if (!(error instanceof UnsupportedTilesError)) throw error
+        if (base) assert.equal(read(base + '.tiles-unavailable.txt').trim(), error.message)
+      }
+    }
+  }
+  assert.equal(scores, 108)
+  console.log({ wave4Rendered: scores, wave4Playable: tileCount, visibleFingerings: fingerCount, visibleStrokes: strokes })
+}
 
-const baseline = playable
-for (const row of pilot) {
-  const before = playable
-  check(row.example)
-  assert.equal(playable, before + 1, row.name)
-  check(row.example, { reverse: true })
-}
-console.log({
-  rendered,
-  playable,
-  skipped,
-  pilotRendered: rendered - 104,
-  pilotPlayable: playable - baseline,
-})
-
-const beforeWave = playable
-for (const row of wave1Additions) {
-  check(row.example)
-  check(row.example, { reverse: true })
-}
-assert.equal(rendered - 128, 160)
-assert.equal(playable - beforeWave, 113)
-console.log({ addedScores: rendered - 128, addedPlayable: playable - beforeWave, skipped })
-
-const beforeSecond = playable
-for (const row of wave2) {
-  check(row.example)
-  check(row.example, { reverse: true })
-}
-assert.equal(rendered, 360)
-assert.equal(playable - beforeSecond, 61)
-console.log({ rendered, wave2Playable: playable - beforeSecond })
-const beforeThird = playable
-for (const row of wave3) {
-  check(row.example)
-  check(row.example, { reverse: true })
-}
-assert.equal(rendered, 410)
-assert.equal(playable - beforeThird, 22)
-console.log({ rendered, wave3Playable: playable - beforeThird })
+if (!onlyWave4) checkLegacy(first)
+checkWave4(onlyWave4 ? second : undefined)

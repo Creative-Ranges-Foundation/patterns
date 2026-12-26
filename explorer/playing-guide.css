@@ -1,0 +1,103 @@
+.playing-guide {
+  min-width: 0;
+  font-size: 0.85rem;
+}
+
+.playing-guide p {
+  margin: 0 0 0.65rem;
+}
+
+.playing-guide__scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 0 0 0.65rem;
+}
+
+.playing-guide__bars {
+  display: flex;
+  gap: 0.65rem;
+  width: max-content;
+}
+
+.playing-guide__bar {
+  min-width: var(--guide-min);
+  border: 1px solid var(--line);
+  border-radius: 0.65rem;
+  padding: 0.55rem;
+}
+
+.playing-guide__bar h3 {
+  margin: 0 0 0.5rem;
+  color: var(--purple);
+  font-size: 1rem;
+}
+
+.playing-guide__row {
+  display: grid;
+  grid-template-columns: 3.4rem minmax(0, 1fr);
+  align-items: center;
+  min-height: 1.85rem;
+  border-top: 1px solid var(--line);
+}
+
+.playing-guide__count {
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.playing-guide__grid {
+  display: grid;
+  grid-template-columns: repeat(var(--guide-ticks), minmax(0, 1fr));
+  align-items: center;
+  background: repeating-linear-gradient(to right, var(--line) 0 1px, transparent 1px var(--guide-beat, 25%));
+}
+
+.playing-guide__grid > span {
+  grid-row: 1;
+  padding-inline: 0.15rem;
+  white-space: nowrap;
+  text-align: center;
+}
+
+.playing-guide__step {
+  border: 1px solid var(--line);
+  background: white;
+  border-radius: 0.2rem;
+  font-weight: 600;
+  line-height: 1.4rem;
+}
+
+.playing-guide__step[aria-current='step'] {
+  border-color: var(--purple);
+  background: var(--purple);
+  color: white;
+}
+
+.chord-shape {
+  margin: 0 auto 0.6rem;
+  width: max-content;
+  text-align: center;
+}
+
+.chord-shape__diagram {
+  display: grid;
+  grid-template-columns: 1.3rem repeat(6, 1rem);
+  grid-auto-rows: 1rem;
+  line-height: 1rem;
+}
+
+.chord-shape__fret,
+.chord-shape figcaption {
+  font-size: 0.68rem;
+}
+
+.chord-shape__string {
+  border-top: 1px solid var(--line);
+  background: linear-gradient(to right, transparent 46%, var(--line) 46% 54%, transparent 54%);
+  color: var(--purple);
+  font-size: 0.7rem;
+}
+
+.chord-shape figcaption {
+  margin-top: 0.25rem;
+}

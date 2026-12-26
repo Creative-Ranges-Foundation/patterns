@@ -1,6 +1,7 @@
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
 import { catalogue } from '../catalogue/index.js'
+import { transposeProgression } from '../src/parts.js'
 import { staticTilePreview } from '../src/outputs.js'
 
 export const defaults = {
@@ -70,6 +71,8 @@ export const rhythms = {
 export const pretty = (name) => name.replace(/([A-G])b/g, '$1♭').replaceAll('#', '♯')
 export function choices(s) {
   const rule = entries[s.pattern]?.document.pattern
+  if (rule?.operation === 'parts')
+    return { progression: true, stack: false, scale: {}, quality: {}, rhythm: {} }
   const stack = rule?.operation === 'stack'
   const chord = rule?.input === 'chord'
   const pulse = rule?.input === 'rhythm'
@@ -158,13 +161,26 @@ const enharmonics = [
   ['B', 'Cb'],
 ]
 export function keysFor(s) {
-  const { chord, pulse } = choices(s)
+  const { chord, pulse, progression } = choices(s)
+  if (progression) return enharmonics.map(([key]) => key)
   const minor = chord ? s.chord.includes('minor') : !pulse && s.scale.includes('minor')
   return enharmonics.map((names, i) => names[Number(minor && [1, 8].includes(i))])
 }
 
 export function build(s) {
-  const { chord, pulse } = choices(s)
+  const { chord, pulse, progression } = choices(s)
+  const source = entries[s.pattern].document
+  if (progression) {
+    const input = transposeProgression(source, s.key)
+    input.exercise.bpm = s.tempo
+    if (source.exercise.tonic !== input.exercise.tonic)
+      input.exercise.title += ' · ' + pretty(s.key)
+    if (s.reverse) {
+      input.exercise.reverse = true
+      input.exercise.title += ' · Reverse'
+    }
+    return prepare(input)
+  }
   const root = s.key + '4'
   const exercise = {
     id: 'explorer',
@@ -174,7 +190,6 @@ export function build(s) {
     duration: s.rhythm === 'rests' ? 'eighth' : s.rhythm,
     texture: s.block ? 'block' : 'broken',
   }
-  const source = entries[s.pattern].document
   const pattern = source.pattern
   if (pulse) {
     Object.assign(exercise, {
@@ -235,7 +250,11 @@ export function build(s) {
     exercise.reverse = true
     exercise.title += ' · Reverse'
   }
-  const input = { version: 1, pattern, exercise }
+  return prepare({ version: 1, pattern, exercise })
+}
+
+function prepare(input) {
+  const { pattern, exercise } = input
   const score = generate(input)
   const result = { input, score, xml: musicXML(score) }
   try {
@@ -244,9 +263,9 @@ export function build(s) {
     if (!(error instanceof UnsupportedTilesError)) throw error
     result.reason = error.message
     if (
-      /register|leap/.test(error.message) ||
-      pattern.operation === 'timed' ||
-      exercise.rhythm?.operation === 'timed'
+      score.parts ? score.instrument === 'bass'
+        : /register|leap/.test(error.message) || pattern.operation === 'timed' ||
+          exercise.rhythm?.operation === 'timed'
     ) {
       try {
         result.preview = staticTilePreview(score)
