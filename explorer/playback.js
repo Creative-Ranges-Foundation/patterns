@@ -139,8 +139,14 @@ export function usePlayback(score) {
         }
         for (const line of parts ?? [events]) {
           for (const [i, event] of line.entries()) {
-            if (event.tie === 'stop') continue
-            const pulse = (event.duration + (event.tie === 'start' ? line[i + 1].duration : 0)) * seconds
+            if (event.tie === 'stop' || event.tie === 'continue') continue
+            let duration = event.duration
+            if (event.tie === 'start')
+              for (let j = i + 1; line[j]?.tie; j++) {
+                duration += line[j].duration
+                if (line[j].tie === 'stop') break
+              }
+            const pulse = duration * seconds
             const when = next + (event.onset - offset) * seconds
             if (event.mute) {
               mutedStroke(when, event.accent)

@@ -31,6 +31,19 @@ export const chords = {
   'add-nine': ['add9', [0, 4, 7, 14], [0, 2, 4, 8]],
   'minor-add-nine': ['madd9', [0, 3, 7, 14], [0, 2, 4, 8]],
   'major-ninth': ['maj9', [0, 4, 7, 11, 14]],
+  'dominant-ninth': ['9', [0, 4, 7, 10, 14]],
+  'minor-ninth': ['m9', [0, 3, 7, 10, 14]],
+  'minor-major-ninth': ['mMaj9', [0, 3, 7, 11, 14]],
+  'dominant-11th': ['11', [0, 4, 7, 10, 14, 17]],
+  'minor-11th': ['m11', [0, 3, 7, 10, 14, 17]],
+  'major-sharp-eleventh': ['maj7#11', [0, 4, 7, 11, 18], [0, 2, 4, 6, 10]],
+  'major-13th': ['maj13', [0, 4, 7, 11, 14, 21], [0, 2, 4, 6, 8, 12]],
+  'dominant-13th': ['13', [0, 4, 7, 10, 14, 21], [0, 2, 4, 6, 8, 12]],
+  'minor-13th': ['m13', [0, 3, 7, 10, 14, 17, 21]],
+  'dominant-flat-ninth': ['7b9', [0, 4, 7, 10, 13]],
+  'dominant-sharp-ninth': ['7#9', [0, 4, 7, 10, 15]],
+  'dominant-flat-thirteenth': ['7b13', [0, 4, 7, 10, 20], [0, 2, 4, 6, 12]],
+  'dominant-sharp-eleventh': ['7#11', [0, 4, 7, 10, 18], [0, 2, 4, 6, 10]],
   minor: ['m', [0, 3, 7]],
   diminished: ['dim', [0, 3, 6]],
   augmented: ['aug', [0, 4, 8]],
@@ -61,9 +74,9 @@ export function parsePitch(text) {
   return note(index, octave, 12 * (octave + 1) + natural[index] + alter)
 }
 
-function transpose(root, steps, semitones) {
+export function transpose(root, steps, semitones) {
   const index = letters.indexOf(root.step) + steps
-  return note(index % 7, root.octave + Math.floor(index / 7), root.midi + semitones)
+  return note((index % 7 + 7) % 7, root.octave + Math.floor(index / 7), root.midi + semitones)
 }
 
 export function harmony(root, kind) {
@@ -165,3 +178,14 @@ export function material(pattern, exercise) {
   })
   return { root, fifths, groups }
 }
+
+export function degreeOffset(token) {
+  const [, accidental, numeral, marks] = /^([b#]*)([0-9]+)([',]*)$/.exec(token)
+  const degree = Number(numeral) - 1
+  const octaves = Math.floor(degree / 7) + marks.length * (marks.startsWith(',') ? -1 : 1)
+  return [degree % 7 + 7 * octaves,
+    major[degree % 7] + 12 * octaves + accidental.length * (accidental.startsWith('b') ? -1 : 1)]
+}
+
+export const keyFifths = (root, mode) =>
+  [0, 2, 4, -1, 1, 3, 5][letters.indexOf(root.step)] + root.alter * 7 - (mode === 'minor' ? 3 : 0)

@@ -21,6 +21,12 @@
   "oneOf": [
     {
       "properties": {
+        "pattern": { "type": "object", "properties": { "operation": { "const": "score" } } },
+        "exercise": { "$ref": "#/definitions/scoreExercise" }
+      }
+    },
+    {
+      "properties": {
         "pattern": { "type": "object", "properties": { "input": { "const": "percussion" } } },
         "exercise": { "$ref": "#/definitions/voiceExercise" }
       }
@@ -108,6 +114,528 @@
     }
   ],
   "definitions": {
+    "scoreSound": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "tones"
+          ],
+          "properties": {
+            "tones": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^(?:bb|##|b|#)?(?:[1-9]|1[0-9]|2[0-1])(?:'{1,3}|,{1,3})?$"
+              },
+              "maxItems": 8
+            },
+            "accent": {
+              "const": true
+            },
+            "tie": {
+              "const": true
+            },
+            "slur": {
+              "enum": [
+                "start",
+                "stop",
+                "stop-start"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "pattern": "\\S"
+            },
+            "articulation": {
+              "enum": [
+                "staccato",
+                "tenuto"
+              ]
+            },
+            "finger": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "string": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 6
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 6
+                  },
+                  "maxItems": 8
+                }
+              ]
+            },
+            "fret": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 24
+                  },
+                  "maxItems": 8
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "rest"
+          ],
+          "properties": {
+            "rest": {
+              "const": true
+            }
+          }
+        }
+      ]
+    },
+    "scoreStep": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "group",
+            "value",
+            "tones"
+          ],
+          "properties": {
+            "group": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "value": {
+              "enum": [
+                "whole",
+                "half",
+                "dotted-half",
+                "quarter",
+                "dotted-quarter",
+                "eighth",
+                "dotted-eighth",
+                "16th",
+                "32nd",
+                "quarter-triplet",
+                "eighth-triplet",
+                "16th-triplet",
+                "swing-long",
+                "swing-short"
+              ]
+            },
+            "tones": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "string",
+                "pattern": "^(?:bb|##|b|#)?(?:[1-9]|1[0-9]|2[0-1])(?:'{1,3}|,{1,3})?$"
+              },
+              "maxItems": 8
+            },
+            "accent": {
+              "const": true
+            },
+            "tie": {
+              "const": true
+            },
+            "slur": {
+              "enum": [
+                "start",
+                "stop",
+                "stop-start"
+              ]
+            },
+            "text": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80,
+              "pattern": "\\S"
+            },
+            "articulation": {
+              "enum": [
+                "staccato",
+                "tenuto"
+              ]
+            },
+            "finger": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 5
+            },
+            "string": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 6
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 1,
+                    "maximum": 6
+                  },
+                  "maxItems": 8
+                }
+              ]
+            },
+            "fret": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": 0,
+                  "maximum": 24
+                },
+                {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 24
+                  },
+                  "maxItems": 8
+                }
+              ]
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "group",
+            "value",
+            "rest"
+          ],
+          "properties": {
+            "group": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "value": {
+              "enum": [
+                "whole",
+                "half",
+                "dotted-half",
+                "quarter",
+                "dotted-quarter",
+                "eighth",
+                "dotted-eighth",
+                "16th",
+                "32nd",
+                "quarter-triplet",
+                "eighth-triplet",
+                "16th-triplet",
+                "swing-long",
+                "swing-short"
+              ]
+            },
+            "rest": {
+              "const": true
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "group",
+            "tuplet",
+            "steps"
+          ],
+          "properties": {
+            "group": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 128
+            },
+            "tuplet": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "count",
+                "inTimeOf",
+                "value"
+              ],
+              "properties": {
+                "count": {
+                  "type": "integer",
+                  "minimum": 2,
+                  "maximum": 12
+                },
+                "inTimeOf": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 8
+                },
+                "value": {
+                  "enum": [
+                    "whole",
+                    "half",
+                    "dotted-half",
+                    "quarter",
+                    "dotted-quarter",
+                    "eighth",
+                    "dotted-eighth",
+                    "16th",
+                    "32nd"
+                  ]
+                }
+              }
+            },
+            "steps": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "$ref": "#/definitions/scoreSound"
+              },
+              "maxItems": 12
+            }
+          }
+        }
+      ]
+    },
+    "scoreRule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "input",
+        "operation",
+        "mode",
+        "groups",
+        "parts"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "input": {
+          "const": "tonic"
+        },
+        "operation": {
+          "const": "score"
+        },
+        "mode": {
+          "enum": [
+            "major",
+            "minor"
+          ]
+        },
+        "instrument": {
+          "enum": [
+            "guitar",
+            "piano",
+            "bass"
+          ]
+        },
+        "fretTonic": { "$ref": "#/definitions/scoreExercise/properties/tonic" },
+        "range": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 127
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "groups": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "label"
+            ],
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "pattern": "\\S"
+              },
+              "chord": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "root",
+                  "quality"
+                ],
+                "properties": {
+                  "root": {
+                    "type": "string",
+                    "pattern": "^(?:bb|##|b|#)?(?:[1-9]|1[0-9]|2[0-1])(?:'{1,3}|,{1,3})?$"
+                  },
+                  "quality": {
+                    "enum": [
+                      "major",
+                      "minor",
+                      "diminished",
+                      "augmented",
+                      "major-seventh",
+                      "dominant",
+                      "minor-seventh",
+                      "half-diminished",
+                      "diminished-seventh",
+                      "major-minor",
+                      "augmented-major-seventh",
+                      "augmented-seventh",
+                      "suspended-second",
+                      "suspended-fourth",
+                      "major-flat-five",
+                      "power",
+                      "dominant-sus4",
+                      "dominant-flat-five",
+                      "major-sixth",
+                      "minor-sixth",
+                      "six-nine",
+                      "minor-six-nine",
+                      "add-nine",
+                      "minor-add-nine",
+                      "major-ninth",
+                      "dominant-ninth",
+                      "minor-ninth",
+                      "minor-major-ninth",
+                      "dominant-11th",
+                      "minor-11th",
+                      "major-sharp-eleventh",
+                      "major-13th",
+                      "dominant-13th",
+                      "minor-13th",
+                      "dominant-flat-ninth",
+                      "dominant-sharp-ninth",
+                      "dominant-flat-thirteenth",
+                      "dominant-sharp-eleventh"
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "maxItems": 128
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "clef",
+              "steps"
+            ],
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80,
+                "pattern": "\\S"
+              },
+              "clef": {
+                "enum": [
+                  "G",
+                  "F",
+                  "C"
+                ]
+              },
+              "steps": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/definitions/scoreStep"
+                },
+                "maxItems": 512
+              }
+            }
+          },
+          "maxItems": 8
+        }
+      }
+    },
+    "scoreExercise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "bpm",
+        "meter",
+        "tonic"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/definitions/id"
+        },
+        "title": {
+          "$ref": "#/definitions/title"
+        },
+        "bpm": {
+          "$ref": "#/definitions/bpm"
+        },
+        "meter": {
+          "$ref": "#/definitions/meter"
+        },
+        "tonic": {
+          "type": "string",
+          "pattern": "^[A-G][b#]?[0-8]$"
+        },
+        "reverse": {
+          "type": "boolean"
+        },
+        "pickup": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": [
+              "whole",
+              "half",
+              "dotted-half",
+              "quarter",
+              "dotted-quarter",
+              "eighth",
+              "dotted-eighth",
+              "16th",
+              "32nd"
+            ]
+          },
+          "maxItems": 8
+        }
+      }
+    },
     "voiceRule": {
       "type": "object", "additionalProperties": false,
       "required": ["id", "input", "operation", "voices"],
@@ -602,7 +1130,20 @@
             "minor-six-nine",
             "add-nine",
             "minor-add-nine",
-            "major-ninth"
+            "major-ninth",
+            "dominant-ninth",
+            "minor-ninth",
+            "minor-major-ninth",
+            "dominant-11th",
+            "minor-11th",
+            "major-sharp-eleventh",
+            "major-13th",
+            "dominant-13th",
+            "minor-13th",
+            "dominant-flat-ninth",
+            "dominant-sharp-ninth",
+            "dominant-flat-thirteenth",
+            "dominant-sharp-eleventh"
           ]
         },
         "positions": {
@@ -610,7 +1151,7 @@
           "items": {
             "type": "integer",
             "minimum": 1,
-            "maximum": 5
+            "maximum": 7
           },
           "minItems": 1,
           "maxItems": 32
@@ -750,7 +1291,7 @@
         },
         "chord": {
           "type": "string",
-          "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7|sus2|sus4|majb5|5|7sus4|7b5|6|m6|6/9|m6/9|add9|madd9|maj9)?$"
+          "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7|sus2|sus4|majb5|5|7sus4|7b5|6|m6|6/9|m6/9|add9|madd9|maj9|9|m9|mMaj9|11|m11|maj7#11|maj13|13|m13|7b9|7#9|7b13|7#11)?$"
         },
         "rhythm": {
           "$ref": "#/definitions/rhythmRule"
@@ -917,7 +1458,7 @@
       "type": "array",
       "items": {
         "type": "string",
-        "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7|sus2|sus4|majb5|5|7sus4|7b5|6|m6|6/9|m6/9|add9|madd9|maj9)?$"
+        "pattern": "^[A-G][b#]?(m|dim|aug|maj7|7|m7|m7b5|dim7|mMaj7|aug7|augMaj7|sus2|sus4|majb5|5|7sus4|7b5|6|m6|6/9|m6/9|add9|madd9|maj9|9|m9|mMaj9|11|m11|maj7#11|maj13|13|m13|7b9|7#9|7b13|7#11)?$"
       },
       "minItems": 1,
       "maxItems": 32
@@ -926,6 +1467,7 @@
       "oneOf": [
         { "$ref": "#/definitions/rudimentRule" },
         { "$ref": "#/definitions/voiceRule" },
+        { "$ref": "#/definitions/scoreRule" },
         {
           "$ref": "#/definitions/chordRule"
         },

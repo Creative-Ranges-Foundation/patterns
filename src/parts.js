@@ -80,35 +80,40 @@ function fitRange(parts, [low, high]) {
       event.pitches = event.pitches.map((p) => spell(p.letter + shift * 7, p.midi + shift * 12))
 }
 
-function mirror(event, total, pendulum) {
+const reverseEnd = type => type === 'start' ? 'stop' : 'start'
+
+export function mirror(event, total, pendulum) {
   return {
     ...event,
     onset: total - event.onset - event.duration,
-    ...(event.tie && { tie: event.tie === 'start' ? 'stop' : 'start' }),
-    ...(event.tuplet && { tuplet: event.tuplet === 'start' ? 'stop' : 'start' }),
+    ...(event.tie && { tie: event.tie === 'continue' ? 'continue' : reverseEnd(event.tie) }),
+    ...(event.tuplet && { tuplet: reverseEnd(event.tuplet) }),
+    ...(event.slur && { slur: event.slur === 'stop-start' ? event.slur : reverseEnd(event.slur) }),
     ...(pendulum && event.stroke && { stroke: event.stroke === 'D' ? 'U' : 'D' }),
   }
 }
 
-function merge(parts, groups, bar) {
+export function mergeParts(parts, groups, total) {
   const events = []
   const onsets = new Map()
   for (const part of parts) {
     for (const event of part.events) {
       if (!onsets.has(event.onset)) onsets.set(event.onset, [])
-      if (event.tie !== 'stop' && !event.mute) onsets.get(event.onset).push(...event.pitches)
+      if (event.tie !== 'stop' && event.tie !== 'continue' && !event.mute) onsets.get(event.onset).push(...event.pitches)
     }
   }
   const ticks = [...onsets.keys()].sort((a, b) => a - b)
+  let group = 0
   for (const [i, onset] of ticks.entries()) {
-    const entry = groups[Math.floor(onset / bar)]
+    if (groups[group + 1]?.onset === onset) group++
+    const entry = groups[group]
     const attacks = new Map(onsets.get(onset).map(({ string, fret, finger, ...pitch }) => [pitch.midi, pitch]))
     events.push({
       group: entry.group,
       onset,
-      duration: (ticks[i + 1] ?? groups.length * bar) - onset,
+      duration: (ticks[i + 1] ?? total) - onset,
       pitches: [...attacks.values()],
-      ...(onset % bar === 0 && { harmony: entry.harmony }),
+      ...(onset === entry.onset && entry.harmony && { harmony: entry.harmony }),
     })
   }
   return events
@@ -176,7 +181,7 @@ export function generateParts(pattern, exercise) {
   return {
     patternId: pattern.id, exercise: { ...exercise }, ticksPerQuarter: ticksPerQuarter(),
     bar, fifths: signature(parsePitch(exercise.tonic), groups), root: parsePitch(exercise.tonic), instrument, parts,
-    events: merge(parts, groups, bar),
+    events: mergeParts(parts, groups.map((group, i) => ({ ...group, onset: i * bar })), groups.length * bar),
     occurrences: groups.map((entry, i) => ({
       degree: entry.group, chord: entry.harmony.symbol, onset: i * bar, duration: bar,
       ...(entry.shape && { shape: entry.shape }),

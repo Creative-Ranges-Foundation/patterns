@@ -2,6 +2,7 @@ import { timedCell, timedEvents } from './rhythm.js'
 import Ajv from 'ajv'
 import schema from '../pattern.schema.json' with { type: 'json' }
 import { material } from './music.js'
+import { generateScore } from './score.js'
 import { generateParts } from './parts.js'
 import { generatePercussion } from './voices.js'
 import { generateRudiment } from './rudiments.js'
@@ -34,6 +35,7 @@ export function generate(document) {
   if (pattern.operation === 'voices') return generatePercussion(pattern, exercise)
   if (pattern.operation === 'rudiment') return generateRudiment(pattern, exercise)
   if (pattern.operation === 'parts') return generateParts(pattern, exercise)
+  if (pattern.operation === 'score') return generateScore(pattern, exercise)
   const { root, fifths, groups } = material(pattern, exercise)
   const rhythm = pattern.input === 'rhythm' ? pattern : exercise.rhythm
   const cell = rhythm?.operation === 'timed' ? timedCell(rhythm.steps, exercise.reverse) : null

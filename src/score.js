@@ -1,0 +1,187 @@
+import { degreeOffset, harmony, keyFifths, letters, note, parsePitch, transpose } from './music.js'
+import { mergeParts, mirror } from './parts.js'
+import { barTicks, noteTicks, ticksPerQuarter } from './timing.js'
+
+const tuning = [64, 59, 55, 50, 45, 40]
+const pitchClasses = ['C', 'C#', 'D', 'Eb', 'E', 'F', 'F#', 'G', 'Ab', 'A', 'Bb', 'B']
+const gcd = (a, b) => b ? gcd(b, a % b) : a
+const durationOf = (step, timing, ratio = [1, 1]) => noteTicks(step.value, timing) * ratio[1] / ratio[0]
+
+function cells(steps) {
+  const result = []
+  for (let i = 0; i < steps.length; i++) {
+    const step = steps[i]
+    if (step.tuplet) {
+      const { count, inTimeOf, value } = step.tuplet
+      if (count !== step.steps.length) throw new Error('Tuplet count must match its steps')
+      result.push({ ratio: [count, inTimeOf], steps: step.steps.map(hit => ({ ...hit, group: step.group, value })) })
+      continue
+    }
+    const swing = step.value.startsWith('swing')
+    const length = swing ? 2 : step.value.endsWith('triplet') ? 3 : 1
+    const group = steps.slice(i, i + length)
+    if (length > 1 && (group.length !== length || group.some(hit => hit.group !== step.group) ||
+        (swing ? group[1].value !== 'swing-short' || step.value !== 'swing-long'
+          : group.some(hit => hit.value !== step.value))))
+      throw new Error('Incomplete pitched tuplet')
+    result.push({ steps: group })
+    i += length - 1
+  }
+  return result
+}
+
+function resolution(lines, pickup) {
+  const base = { resolution: 840 }
+  let divisor = 1
+  for (const { steps, ratio } of [...lines.flat(), { steps: pickup.map(value => ({ value })) }]) {
+    for (const step of steps) {
+      const multiple = (ratio?.[0] ?? 1) / gcd(ratio?.[0] ?? 1,
+        noteTicks(step.value, base) * (ratio?.[1] ?? 1))
+      divisor *= multiple / gcd(divisor, multiple)
+    }
+  }
+  if (divisor * 840 > 1_000_000) throw new Error('Score subdivisions require too many ticks per quarter')
+  if (divisor === 1 && pickup.every(value => Number.isInteger(noteTicks(value))) && lines.flat().every(({ steps, ratio }) =>
+    steps.every(step => Number.isInteger(durationOf(step, {}, ratio)))))
+    return {}
+  return { resolution: 840 * divisor }
+}
+
+function tonicFor(tonic, mode) {
+  const root = parsePitch(tonic)
+  if (Math.abs(keyFifths(root, mode)) <= 7) return root
+  const index = root.midi % 12
+  const name = mode === 'minor' && index === 8 ? 'G#' : pitchClasses[index]
+  const candidate = parsePitch(name + root.octave)
+  return note(letters.indexOf(candidate.step), candidate.octave + (root.midi - candidate.midi) / 12, root.midi)
+}
+
+function register(root, pattern) {
+  const offsets = pattern.parts.flatMap(part => part.steps.flatMap(step =>
+    (step.steps ?? [step]).flatMap(hit => hit.tones?.map(degreeOffset) ?? [])))
+  if (!offsets.length) throw new Error('A score requires at least one pitch')
+  const frets = pattern.parts.flatMap(part => part.steps.flatMap(step => (step.steps ?? [step]).flatMap(hit =>
+    hit.string == null ? [] : hit.tones.map((tone, i) => ({
+      offset: degreeOffset(tone)[1], open: tuning[(Array.isArray(hit.string) ? hit.string[i] : hit.string) - 1],
+    })))))
+  const [low, high] = pattern.range ?? (pattern.instrument === 'guitar' ? [40, 88] : [21, 108])
+  const differences = offsets.map(([, semitones]) => semitones)
+  const min = Math.ceil(Math.max(low - Math.min(...differences), ...frets.map(fret => fret.open - fret.offset)) / 12 - root.midi / 12)
+  const max = Math.floor(Math.min(high - Math.max(...differences), ...frets.map(fret => fret.open + 24 - fret.offset)) / 12 - root.midi / 12)
+  if (min > max || low > high) throw new RangeError('Score does not fit the declared pitch range')
+  // Hold the written octave unless it exceeds the requested range.
+  const octave = Math.max(min, Math.min(0, max))
+  return transpose(root, octave * 7, octave * 12)
+}
+
+function pitchesFor(step, root, source) {
+  if (step.rest) return []
+  const at = (value, i) => Array.isArray(value) ? value[i] : value
+  const pitches = step.tones.map((token, i) => {
+    const [letter, distance] = degreeOffset(token)
+    const pitch = transpose(root, letter, distance)
+    const string = at(step.string, i)
+    const fret = at(step.fret, i)
+    if ((string == null) !== (fret == null)) throw new Error('Each fretted tone needs a string and fret')
+    if (string == null) return { ...pitch, ...(step.finger != null && { finger: step.finger }) }
+    if (source.midi + distance !== tuning[string - 1] + fret) throw new Error('Fret does not sound the written reference tone')
+    return { ...pitch, string, fret: pitch.midi - tuning[string - 1], ...(step.finger != null && { finger: step.finger }) }
+  })
+  if (new Set(pitches.map(pitch => pitch.midi)).size !== pitches.length) throw new Error('Duplicate pitches in score step')
+  if (pitches.some(pitch => pitch.fret < 0 || pitch.fret > 24)) throw new RangeError('Score is outside the guitar position')
+  const strings = pitches.filter(pitch => pitch.string).map(pitch => pitch.string)
+  if (new Set(strings).size !== strings.length) throw new Error('A step cannot play the same string twice')
+  return pitches
+}
+
+function lineEvents(line, timing, root, source) {
+  let onset = 0
+  let continuation
+  let slur = false
+  const events = line.flatMap(({ steps, ratio }, id) => steps.map((step, i) => {
+    const pitches = pitchesFor(step, root, source)
+    const { value, group, rest, accent, tie, articulation, text } = step
+    const duration = durationOf(step, timing, ratio)
+    if (continuation && (!pitches.length || pitches.map(p => p.pitch).join() !== continuation ||
+      accent || articulation)) throw new Error('Tied pitches must match without a new attack')
+    if (step.slur) {
+      if (slur === (step.slur === 'start') || (step.slur === 'stop-start' && !slur))
+        throw new Error('Unmatched slur endpoint')
+      slur = step.slur !== 'stop'
+    }
+    const event = { group, onset, duration, value, pitches,
+      ...(rest && { rest }), ...(accent && { accent }), ...(step.slur && { slur: step.slur }),
+      ...(articulation && { articulation }), ...(text && { text }),
+      ...(continuation || tie ? { tie: continuation ? tie ? 'continue' : 'stop' : 'start' } : {}),
+      ...(ratio && { ratio, tupletId: id }),
+      ...(steps.length > 1 && (i === 0 || i === steps.length - 1) &&
+        { tuplet: i === 0 ? 'start' : 'stop' }),
+    }
+    onset += duration
+    continuation = tie ? pitches.map(p => p.pitch).join() : undefined
+    return event
+  }))
+  if (continuation || slur) throw new Error('Unfinished tie or slur')
+  return events
+}
+
+const end = event => event.onset + event.duration
+function boundaries(events, groups) {
+  const starts = events.filter((event, i) => events[i - 1]?.group !== event.group)
+  if (starts.length !== groups.length || starts.some((event, i) => event.group !== i + 1))
+    throw new Error('Every score part must play its groups in order')
+  return [...starts.map(event => event.onset), end(events.at(-1))]
+}
+
+export function generateScore(pattern, exercise) {
+  const source = parsePitch(pattern.fretTonic ?? exercise.tonic)
+  const tonic = tonicFor(exercise.tonic, pattern.mode)
+  const root = register(tonic, pattern)
+  const pickup = exercise.pickup ?? []
+  const lines = pattern.parts.map(part => cells(part.steps))
+  const timing = resolution(lines, pickup)
+  const parts = pattern.parts.map(({ name, clef }, i) => ({
+    name, clef, events: lineEvents(lines[i], timing, root, source),
+  }))
+  if (new Set(parts.map(part => part.name)).size !== parts.length) throw new Error('Duplicate score part name')
+  const starts = boundaries(parts[0].events, pattern.groups)
+  if (parts.some(part => boundaries(part.events, pattern.groups).join() !== starts.join()))
+    throw new Error('Score parts must have the same length and group boundaries')
+  const total = starts.at(-1)
+  const bar = barTicks(exercise.meter, timing)
+  const opening = pickup.reduce((sum, value) => sum + noteTicks(value, timing), 0)
+  if (opening >= bar || opening > total || (total - opening) % bar)
+    throw new Error('Score must fill whole bars after the pickup')
+  const measures = [
+    ...(opening ? [{ onset: 0, duration: opening, implicit: true }] : []),
+    ...Array.from({ length: (total - opening) / bar }, (_, i) => ({ onset: opening + i * bar, duration: bar })),
+  ]
+  for (const part of parts) {
+    let i = 0
+    for (const event of part.events) {
+      if (event.onset === end(measures[i])) i++
+      if (end(event) > end(measures[i]) ||
+        (event.onset === measures[i].onset && event.tupletId !== undefined && event.tuplet !== 'start') ||
+        (event.onset === measures[i].onset && event.value.includes('triplet') && event.tuplet !== 'start') ||
+        (event.onset === measures[i].onset && event.value === 'swing-short'))
+        throw new Error('Score note or tuplet crosses a barline')
+    }
+  }
+  let groups = pattern.groups.map(({ label, chord }, i) => ({
+    group: i + 1, onset: starts[i], duration: starts[i + 1] - starts[i], label,
+    ...(chord && { harmony: harmony(transpose(root, ...degreeOffset(chord.root)), chord.quality) }),
+  }))
+  if (exercise.reverse) {
+    groups = groups.toReversed().map(group => ({ ...group, onset: total - end(group) }))
+    measures.reverse()
+    for (const measure of measures) measure.onset = total - end(measure)
+    for (const part of parts) part.events = part.events.toReversed().map(event => mirror(event, total))
+  }
+  return { patternId: pattern.id, exercise: { ...exercise }, ...timing, ticksPerQuarter: ticksPerQuarter(timing),
+    bar, mode: pattern.mode, measures, groups, fifths: keyFifths(tonic, pattern.mode), root,
+    instrument: pattern.instrument ?? 'pitched', parts, events: mergeParts(parts, groups, total),
+    occurrences: groups.filter(group => group.harmony).map(({ group, harmony, onset, duration }) =>
+      ({ degree: group, chord: harmony.symbol, onset, duration })),
+    focusChords: groups.length === 1 && groups[0].harmony ? [groups[0].harmony.symbol] : [],
+  }
+}
