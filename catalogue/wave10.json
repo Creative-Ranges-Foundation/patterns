@@ -1896,5 +1896,473 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P18-037",
+    "slug": "p18-037",
+    "example": "wave10/p18-037",
+    "name": "Strict alternate picking",
+    "aliases": [
+      "P18-037"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Continue down–up through even and odd groups on a string.",
+    "instruction": "Say down–up as you play. The first string change is an upstroke and the second is a downstroke.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:G#3@4/6/2",
+              "6:A3@4/7/3",
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1",
+              "6:E4@2/5/1",
+              "6:F4@2/6/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-038",
+    "slug": "p18-038",
+    "example": "wave10/p18-038",
+    "name": "Inside picking",
+    "aliases": [
+      "P18-038"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Cross with both strokes travelling from between the two strings.",
+    "instruction": "Start up on the D string and down on G. Leave just enough room to return between them before each new stroke.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:C4@3/5/1",
+              "6:A3@4/7/3",
+              "6:D4@3/7/3",
+              "6:Bb3@4/8/4",
+              "6:Eb4@3/8/4",
+              "6:A3@4/7/3",
+              "6:C4@3/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-039",
+    "slug": "p18-039",
+    "example": "wave10/p18-039",
+    "name": "Outside picking",
+    "aliases": [
+      "P18-039"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Approach both strings from the outer edges of the pair.",
+    "instruction": "Start down on the D string and up on G. Move around the outside of the next string without lifting the pick high.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:C4@3/5/1",
+              "6:A3@4/7/3",
+              "6:D4@3/7/3",
+              "6:Bb3@4/8/4",
+              "6:Eb4@3/8/4",
+              "6:A3@4/7/3",
+              "6:C4@3/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-040",
+    "slug": "p18-040",
+    "example": "wave10/p18-040",
+    "name": "Economy picking across three strings",
+    "aliases": [
+      "P18-040"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Carry the same stroke direction through string changes.",
+    "instruction": "Play down–up–down on each three-note ascent and carry the last downstroke into the next string. On the return, use up–down–up.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:G#3@4/6/2",
+              "6:A3@4/7/3",
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:Eb4@3/8/4",
+              "6:E4@2/5/1",
+              "6:F4@2/6/2",
+              "6:G4@2/8/4",
+              "6:F4@2/6/2"
+            ],
+            [
+              "6:Eb4@3/8/4",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1",
+              "6:A3@4/7/3",
+              "6:G#3@4/6/2",
+              "6:G3@4/5/1",
+              "6:G#3@4/6/2",
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:Eb4@3/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-041",
+    "slug": "p18-041",
+    "example": "wave10/p18-041",
+    "name": "A minor three-string sweep",
+    "aliases": [
+      "P18-041"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Sweep down across three strings and return with upstrokes.",
+    "instruction": "Let each finger release after its note. Pick high E twice to turn the sweep around without letting the notes ring as a chord.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:A3@3/2/2",
+              "6:C4@2/1/1",
+              "6:E4@1/0/0",
+              "6:E4@1/0/0",
+              "6:C4@2/1/1",
+              "6:A3@3/2/2"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-042",
+    "slug": "p18-042",
+    "example": "wave10/p18-042",
+    "name": "Hybrid picking with middle and ring",
+    "aliases": [
+      "P18-042"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Move freely between pick, middle and ring finger.",
+    "instruction": "Use the pick for the lower note, then m on B and a on high E. Quiet the pick hand after each bass note so the fingers can work independently.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:E4@2/5/1",
+              "6:A4@1/5/1",
+              "6:D4@3/7/3",
+              "6:E4@2/5/1",
+              "6:A4@1/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-043",
+    "slug": "p18-043",
+    "example": "wave10/p18-043",
+    "name": "Paired hammer-ons",
+    "aliases": [
+      "P18-043"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Sound the second note of each pair with the fretting hand.",
+    "instruction": "Pick fret five and drop the next finger just behind its fret. Listen for the same volume on both notes.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:A3@4/7/3",
+              "6:C4@3/5/1",
+              "6:Eb4@3/8/4",
+              "6:E4@2/5/1",
+              "6:F#4@2/7/3",
+              "6:A4@1/5/1",
+              "6:C5@1/8/4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-044",
+    "slug": "p18-044",
+    "example": "wave10/p18-044",
+    "name": "Paired pull-offs",
+    "aliases": [
+      "P18-044"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Sound an even lower note without a fresh pick stroke.",
+    "instruction": "Set the index behind fret five before picking the high note. Release from the fingertip so the open motion is small and controlled.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C5@1/8/4",
+              "6:A4@1/5/1",
+              "6:F#4@2/7/3",
+              "6:E4@2/5/1",
+              "6:Eb4@3/8/4",
+              "6:C4@3/5/1",
+              "6:A3@4/7/3",
+              "6:G3@4/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-045",
+    "slug": "p18-045",
+    "example": "wave10/p18-045",
+    "name": "Hammer-on and pull-off pairs",
+    "aliases": [
+      "P18-045"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep the same base finger under a two-way slur.",
+    "instruction": "Keep 1 in place while 3 hammers and pulls. Change strings only after the final picked note has sounded.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C4@3/5/1",
+              "6:D4@3/7/3",
+              "6:C4@3/5/1",
+              "6:C4@3/5/1",
+              "6:E4@2/5/1",
+              "6:F#4@2/7/3",
+              "6:E4@2/5/1",
+              "6:E4@2/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-046",
+    "slug": "p18-046",
+    "example": "wave10/p18-046",
+    "name": "Three-note legato groups",
+    "aliases": [
+      "P18-046"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Give each three-note group just one pick attack.",
+    "instruction": "Count three even notes. Pick the first only, then hammer twice on the way up or pull off twice on the way down.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:G3@4/5/1",
+              "6:A3@4/7/3",
+              "6:Bb3@4/8/4",
+              "6:C4@3/5/1",
+              "6:C#4@3/6/2",
+              "6:Eb4@3/8/4"
+            ],
+            [
+              "6:G4@2/8/4",
+              "6:F4@2/6/2",
+              "6:E4@2/5/1",
+              "6:C5@1/8/4",
+              "6:B4@1/7/3",
+              "6:A4@1/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-047",
+    "slug": "p18-047",
+    "example": "wave10/p18-047",
+    "name": "Written sixteenth-note trill",
+    "aliases": [
+      "P18-047"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep a repeated hammer and pull fixed to a sixteenth-note grid.",
+    "instruction": "Pick once on beat one. Count four notes to each beat and stop the trill after the fourth beat.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3",
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3",
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3",
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3",
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3",
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3",
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3",
+              "3:E4@2/5/1",
+              "3:F#4@2/7/3"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P18-048",
+    "slug": "p18-048",
+    "example": "wave10/p18-048",
+    "name": "Slides up and back",
+    "aliases": [
+      "P18-048"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Fret a note cleanly without squeezing",
+    "objective": "Keep contact through a shift in either direction.",
+    "instruction": "Pick the first note of each pair, then let the same finger slide. Listen for the arrival on the second eighth.",
+    "instruments": [
+      "guitar"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "guitar",
+          "bars": [
+            [
+              "6:C4@3/5/1",
+              "6:D4@3/7/1",
+              "6:D4@3/7/1",
+              "6:C4@3/5/1",
+              "6:E4@2/5/1",
+              "6:G4@2/8/1",
+              "6:G4@2/8/1",
+              "6:E4@2/5/1"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
   }
 ]

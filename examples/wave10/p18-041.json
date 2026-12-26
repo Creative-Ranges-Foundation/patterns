@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-041",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "minor",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 2, "left": 2},
+          {"group": 1, "value": "eighth", "tones": [ "b3" ], "string": 2, "fret": 1, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "5" ], "string": 1, "fret": 0, "left": 0},
+          {"group": 1, "value": "eighth", "tones": [ "5" ], "string": 1, "fret": 0, "left": 0},
+          {"group": 1, "value": "eighth", "tones": [ "b3" ], "string": 2, "fret": 1, "left": 1},
+          {"group": 1, "value": "eighth", "tones": [ "1" ], "string": 3, "fret": 2, "left": 2}
+        ]
+      }
+    ],
+    "fretTonic": "A3",
+    "picking": "economy"
+  },
+  "exercise": {
+    "id": "E627",
+    "title": "A minor three-string sweep",
+    "bpm": 56,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "A3"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-042",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": [ "5," ], "string": 4, "fret": 5, "left": 1},
+          {
+            "fingers": [
+              "m"
+            ],
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "fingers": [
+              "a"
+            ],
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ],
+            "string": 1,
+            "fret": 5,
+            "left": 1
+          },
+          {"group": 1, "value": "eighth", "tones": [ "2" ], "string": 3, "fret": 7, "left": 3},
+          {
+            "fingers": [
+              "m"
+            ],
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "fingers": [
+              "a"
+            ],
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ],
+            "string": 1,
+            "fret": 5,
+            "left": 1
+          }
+        ]
+      }
+    ],
+    "fretTonic": "C4",
+    "picking": "hybrid"
+  },
+  "exercise": {
+    "id": "E628",
+    "title": "Hybrid picking with middle and ring",
+    "bpm": 57,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

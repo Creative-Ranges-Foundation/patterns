@@ -1,0 +1,201 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-047",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "16th", "tones": [ "3" ], "string": 2, "fret": 5, "left": 1},
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          },
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {
+            "link": "hammer",
+            "group": 1,
+            "value": "16th",
+            "tones": [
+              "#4"
+            ],
+            "string": 2,
+            "fret": 7,
+            "left": 3
+          }
+        ]
+      }
+    ],
+    "fretTonic": "C4",
+    "picking": "alternate"
+  },
+  "exercise": {
+    "id": "E633",
+    "title": "Written sixteenth-note trill",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

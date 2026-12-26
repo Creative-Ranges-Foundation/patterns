@@ -636,18 +636,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-034 | Four per string |  | [example](examples/wave10/p18-034.json) |
 | P18-035 | Crossing |  | [example](examples/wave10/p18-035.json) |
 | P18-036 | Skipping |  | [example](examples/wave10/p18-036.json) |
-| P18-037 | Alternate picking |  | proposed |
-| P18-038 | Inside picking |  | proposed |
-| P18-039 | Outside picking |  | proposed |
-| P18-040 | Economy picking |  | proposed |
-| P18-041 | Sweep |  | proposed |
-| P18-042 | Hybrid |  | proposed |
-| P18-043 | Hammer-ons |  | proposed |
-| P18-044 | Pull-offs |  | proposed |
-| P18-045 | Hammer and pull |  | proposed |
-| P18-046 | Legato groups |  | proposed |
-| P18-047 | Trills |  | proposed |
-| P18-048 | Slides |  | proposed |
+| P18-037 | Alternate picking |  | [example](examples/wave10/p18-037.json) |
+| P18-038 | Inside picking |  | [example](examples/wave10/p18-038.json) |
+| P18-039 | Outside picking |  | [example](examples/wave10/p18-039.json) |
+| P18-040 | Economy picking |  | [example](examples/wave10/p18-040.json) |
+| P18-041 | Sweep |  | [example](examples/wave10/p18-041.json) |
+| P18-042 | Hybrid |  | [example](examples/wave10/p18-042.json) |
+| P18-043 | Hammer-ons |  | [example](examples/wave10/p18-043.json) |
+| P18-044 | Pull-offs |  | [example](examples/wave10/p18-044.json) |
+| P18-045 | Hammer and pull |  | [example](examples/wave10/p18-045.json) |
+| P18-046 | Legato groups |  | [example](examples/wave10/p18-046.json) |
+| P18-047 | Trills |  | [example](examples/wave10/p18-047.json) |
+| P18-048 | Slides |  | [example](examples/wave10/p18-048.json) |
 | P18-049 | Bend release |  | proposed |
 | P18-050 | Pre-bends |  | proposed |
 | P18-051 | Unison bends |  | proposed |
@@ -1645,4 +1645,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P18-034 · Chromatic sixteenths four per string | [E620 · Chromatic sixteenths four per string](examples/wave10/p18-034.json) | Intermediate | Awaiting teacher |
 | P18-035 · Adjacent string crossings | [E621 · Adjacent string crossings](examples/wave10/p18-035.json) | Intermediate | Awaiting teacher |
 | P18-036 · Skipping a string | [E622 · Skipping a string](examples/wave10/p18-036.json) | Intermediate | Awaiting teacher |
+| P18-037 · Strict alternate picking | [E623 · Strict alternate picking](examples/wave10/p18-037.json) | Intermediate | Awaiting teacher |
+| P18-038 · Inside picking | [E624 · Inside picking](examples/wave10/p18-038.json) | Intermediate | Awaiting teacher |
+| P18-039 · Outside picking | [E625 · Outside picking](examples/wave10/p18-039.json) | Intermediate | Awaiting teacher |
+| P18-040 · Economy picking across three strings | [E626 · Economy picking across three strings](examples/wave10/p18-040.json) | Intermediate | Awaiting teacher |
+| P18-041 · A minor three-string sweep | [E627 · A minor three-string sweep](examples/wave10/p18-041.json) | Intermediate | Awaiting teacher |
+| P18-042 · Hybrid picking with middle and ring | [E628 · Hybrid picking with middle and ring](examples/wave10/p18-042.json) | Intermediate | Awaiting teacher |
+| P18-043 · Paired hammer-ons | [E629 · Paired hammer-ons](examples/wave10/p18-043.json) | Intermediate | Awaiting teacher |
+| P18-044 · Paired pull-offs | [E630 · Paired pull-offs](examples/wave10/p18-044.json) | Intermediate | Awaiting teacher |
+| P18-045 · Hammer-on and pull-off pairs | [E631 · Hammer-on and pull-off pairs](examples/wave10/p18-045.json) | Intermediate | Awaiting teacher |
+| P18-046 · Three-note legato groups | [E632 · Three-note legato groups](examples/wave10/p18-046.json) | Intermediate | Awaiting teacher |
+| P18-047 · Written sixteenth-note trill | [E633 · Written sixteenth-note trill](examples/wave10/p18-047.json) | Intermediate | Awaiting teacher |
+| P18-048 · Slides up and back | [E634 · Slides up and back](examples/wave10/p18-048.json) | Intermediate | Awaiting teacher |
 <!-- /pilot -->

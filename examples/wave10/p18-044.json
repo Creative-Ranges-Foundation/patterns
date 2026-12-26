@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P18-044",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "instrument": "guitar",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      }
+    ],
+    "parts": [
+      {
+        "name": "guitar",
+        "clef": "G",
+        "steps": [
+          {"group": 1, "value": "eighth", "tones": [ "1'" ], "string": 1, "fret": 8, "left": 4},
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "6"
+            ],
+            "string": 1,
+            "fret": 5,
+            "left": 1
+          },
+          {"group": 1, "value": "eighth", "tones": [ "#4" ], "string": 2, "fret": 7, "left": 3},
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ],
+            "string": 2,
+            "fret": 5,
+            "left": 1
+          },
+          {"group": 1, "value": "eighth", "tones": [ "b3" ], "string": 3, "fret": 8, "left": 4},
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ],
+            "string": 3,
+            "fret": 5,
+            "left": 1
+          },
+          {"group": 1, "value": "eighth", "tones": [ "6," ], "string": 4, "fret": 7, "left": 3},
+          {
+            "link": "pull",
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "5,"
+            ],
+            "string": 4,
+            "fret": 5,
+            "left": 1
+          }
+        ]
+      }
+    ],
+    "fretTonic": "C4",
+    "picking": "alternate"
+  },
+  "exercise": {
+    "id": "E630",
+    "title": "Paired pull-offs",
+    "bpm": 54,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}
