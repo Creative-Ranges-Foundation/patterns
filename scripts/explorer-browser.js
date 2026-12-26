@@ -45,14 +45,11 @@ try {
       .evaluateAll((nodes) => nodes.map((n) => n.getBoundingClientRect()))
     assert.equal(sizes[0].top === sizes[1].top, width > 1000)
     assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width)
+    const overlap = p.waitForFunction(() =>
+      document.querySelector('.pulse-now')?.textContent === 'E' &&
+      document.querySelectorAll('.note')[1]?.classList.contains('is-playing'))
     await button('Play exercise').click()
-    await p.waitForSelector('.pulse-now')
-    await p.waitForFunction(() => document.querySelector('.pulse-now')?.textContent === 'E')
-    await p.waitForFunction(
-      () =>
-        document.querySelector('.pulse-now')?.textContent === 'E' &&
-        document.querySelectorAll('.note')[1].classList.contains('is-playing'),
-    )
+    await overlap
     await button('Stop').click()
     assert.equal(await p.locator('.pulse-now').count(), 0)
     await p.locator('.groups button').nth(1).click()
