@@ -357,7 +357,7 @@
     "level": "Intermediate",
     "prerequisite": "Shell voicings with a separate bass",
     "objective": "Build an upper voicing in third–seventh–ninth order.",
-    "instruction": "Listen for the ninth at the top, especially the leap from E up to A on G9.",
+    "instruction": "Follow E–A–D on top. Hear F hold into G9 while C slips to B below it, then let all three voices settle into Cmaj9.",
     "instruments": [
       "piano"
     ],
@@ -371,7 +371,7 @@
               "48:F4+C5+E5"
             ],
             [
-              "48:B4+F5+A5"
+              "48:B3+F4+A4"
             ],
             [
               "48:E4+B4+D5"
@@ -1902,7 +1902,7 @@
             ],
             [
               "6:C5",
-              "6:Bb4",
+              "6:B4",
               "6:A4",
               "6:G4",
               "6:F4",
@@ -2114,7 +2114,7 @@
     "level": "Advanced",
     "prerequisite": "G7 with a flat ninth",
     "objective": "Make a tense flat ninth lead through the dominant fifth into a tonic chord tone.",
-    "instruction": "Place the A-flat on beat four with intention. Drop to D on the offbeat and step up to E when C arrives.",
+    "instruction": "Pass through A natural early in the bar, then lean on A-flat on beat four. Drop to D and step up to E when C arrives.",
     "instruments": [
       "piano",
       "guitar"
@@ -2158,7 +2158,7 @@
     "level": "Advanced",
     "prerequisite": "Guide-tone shells in C",
     "objective": "Connect landmark guide tones with eighth-note motion across ii–V–I.",
-    "instruction": "Listen across the changes for C to B and F to E.",
+    "instruction": "Hear C drop to B at the first change and F drop to E at the second. E-flat is a brief upper neighbour to D over G7.",
     "instruments": [
       "piano",
       "guitar"
@@ -2268,7 +2268,7 @@
     "level": "Advanced",
     "prerequisite": "Half-diminished arpeggios",
     "objective": "Resolve a two-bar half-diminished and dominant line into a minor tonic third.",
-    "instruction": "Give the Dm7b5 line a dark colour and let D rise a semitone to E-flat over Cm6.",
+    "instruction": "Hear E as the natural ninth of Dm7b5. Over G7, pass through B-flat into B, then let D rise to E-flat over Cm6.",
     "instruments": [
       "piano",
       "guitar"
@@ -2323,7 +2323,7 @@
     "level": "Advanced",
     "prerequisite": "Major ii–V guide tones",
     "objective": "Transpose one ii–V cell to three descending tonal centres.",
-    "instruction": "Keep the same third–step–fifth–seventh shape as each pair of chords moves down a whole step.",
+    "instruction": "Play third–second–fifth–seventh over ii, then third–second–root–fifth over V. Move the whole eight-note cell down a whole step each time.",
     "instruments": [
       "piano",
       "guitar"
@@ -2717,7 +2717,7 @@
     "level": "Advanced",
     "prerequisite": "Major and dominant 1–2–3–5 patterns",
     "objective": "Play the same digital cell through a major-third harmonic cycle.",
-    "instruction": "Keep 1–2–3–5 intact as the major centres move C, A-flat, E and back to C. The ninth passes on the offbeat.",
+    "instruction": "Drop into the low A-flat at the start of bar two. Keep the 1–2–3–5 cell even as the major centres move from C to A-flat to E and back to C.",
     "instruments": [
       "piano",
       "guitar"
@@ -2739,31 +2739,31 @@
               "6:Bb4"
             ],
             [
-              "6:Ab4",
-              "6:Bb4",
-              "6:C5",
-              "6:Eb5",
+              "6:Ab3",
+              "6:Bb3",
+              "6:C4",
+              "6:Eb4",
+              "6:B3",
+              "6:C#4",
+              "6:D#4",
+              "6:F#4"
+            ],
+            [
+              "6:E4",
+              "6:F#4",
+              "6:G#4",
               "6:B4",
-              "6:C#5",
-              "6:D#5",
-              "6:F#5"
+              "6:G4",
+              "6:A4",
+              "6:B4",
+              "6:D5"
             ],
             [
+              "6:C5",
+              "6:D5",
               "6:E5",
-              "6:F#5",
-              "6:G#5",
-              "6:B5",
               "6:G5",
-              "6:A5",
-              "6:B5",
-              "6:D6"
-            ],
-            [
-              "6:C6",
-              "6:D6",
-              "6:E6",
-              "6:G6",
-              "24:C6"
+              "24:C5"
             ]
           ]
         }
@@ -2790,7 +2790,7 @@
     "level": "Advanced",
     "prerequisite": "Chromatic approach tones",
     "objective": "Compare above–below, below–above, rising chromatic and double descending approaches.",
-    "instruction": "Treat F, D-sharp, D and G-flat as accents of tension on the beats, then compare the order of notes before each E.",
+    "instruction": "Place F, D-sharp, D and G-flat on the beats. Hear D-sharp lead up to E in the first bar and compare the order of the neighbours.",
     "instruments": [
       "piano",
       "guitar"
@@ -2803,7 +2803,7 @@
           "bars": [
             [
               "6:F4",
-              "6:Eb4",
+              "6:D#4",
               "6:E4",
               "6:G4",
               "6:D#4",
@@ -3335,7 +3335,7 @@
     "level": "Intermediate",
     "prerequisite": "Hold a key while the other hand changes",
     "objective": "Hear the changing function of a single note above I–IV–V–I.",
-    "instruction": "Keep G ringing as the fourth goes by underneath. Listen to that added ninth against F.",
+    "instruction": "Hold G as the fifth of C, the added ninth of F and the root of G. Listen to its role change while the pitch stays put.",
     "instruments": [
       "piano"
     ],
