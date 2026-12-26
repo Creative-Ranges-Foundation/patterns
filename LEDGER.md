@@ -154,16 +154,16 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P04-016 | Contracting |  | [example](examples/wave7/p04-016.json) |
 | P04-017 | Thirds and fourths |  | [example](examples/wave7/p04-017.json) |
 | P04-018 | Thirds and fifths |  | [example](examples/wave7/p04-018.json) |
-| P04-019 | Fourths and fifths |  | proposed |
-| P04-020 | Seconds and thirds |  | proposed |
-| P04-021 | Interval chains |  | proposed |
-| P04-022 | Inversion pairs |  | proposed |
-| P04-023 | Fixed chromatic intervals |  | proposed |
-| P04-024 | Major third cycle |  | proposed |
-| P04-025 | Minor third cycle |  | proposed |
-| P04-026 | Fourth cycle |  | proposed |
-| P04-027 | Fifth cycle |  | proposed |
-| P04-028 | Tritone cycle |  | proposed |
+| P04-019 | Fourths and fifths |  | [example](examples/wave7/p04-019.json) |
+| P04-020 | Seconds and thirds |  | [example](examples/wave7/p04-020.json) |
+| P04-021 | Interval chains |  | [example](examples/wave7/p04-021.json) |
+| P04-022 | Inversion pairs |  | [example](examples/wave7/p04-022.json) |
+| P04-023 | Fixed chromatic intervals |  | [example](examples/wave7/p04-023.json) |
+| P04-024 | Major third cycle |  | [example](examples/wave7/p04-024.json) |
+| P04-025 | Minor third cycle |  | [example](examples/wave7/p04-025.json) |
+| P04-026 | Fourth cycle |  | [example](examples/wave7/p04-026.json) |
+| P04-027 | Fifth cycle |  | [example](examples/wave7/p04-027.json) |
+| P04-028 | Tritone cycle |  | [example](examples/wave7/p04-028.json) |
 
 ## 5 Five-finger foundations
 
@@ -181,14 +181,14 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P05-010 | Independence | `132435` | [example](examples/wave1/p05-010.json) |
 | P05-011 | Lower anchor | `12131415` | [example](examples/wave1/p05-011.json) |
 | P05-012 | Upper anchor | `54535251` | [example](examples/wave1/p05-012.json) |
-| P05-013 | Middle anchor | `31323435` | proposed |
-| P05-014 | Repeated pairs | `11 22 33 44 55` | proposed |
-| P05-015 | Repeated triples | `111 222 333` | proposed |
-| P05-016 | Outside in | `15243` | proposed |
-| P05-017 | Inside out | `32415` | proposed |
-| P05-018 | Pyramid | `1 12 123 1234 12345` | proposed |
-| P05-019 | Major five-note |  | proposed |
-| P05-020 | Minor five-note |  | proposed |
+| P05-013 | Middle anchor | `31323435` | [example](examples/wave7/p05-013.json) |
+| P05-014 | Repeated pairs | `11 22 33 44 55` | [example](examples/wave7/p05-014.json) |
+| P05-015 | Repeated triples | `111 222 333` | [example](examples/wave7/p05-015.json) |
+| P05-016 | Outside in | `15243` | [example](examples/wave7/p05-016.json) |
+| P05-017 | Inside out | `32415` | [example](examples/wave7/p05-017.json) |
+| P05-018 | Pyramid | `1 12 123 1234 12345` | [example](examples/wave7/p05-018.json) |
+| P05-019 | Major five-note |  | alias of P05-003 |
+| P05-020 | Minor five-note |  | [example](examples/wave7/p05-020.json) |
 
 ## 6 Triads
 
@@ -1340,4 +1340,21 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | P04-016 · Interval study · Contracting | [E330 · Interval study · Contracting](examples/wave7/p04-016.json) | Intermediate | Awaiting teacher |
 | P04-017 · Interval study · Thirds and fourths | [E331 · Interval study · Thirds and fourths](examples/wave7/p04-017.json) | Intermediate | Awaiting teacher |
 | P04-018 · Interval study · Thirds and fifths | [E332 · Interval study · Thirds and fifths](examples/wave7/p04-018.json) | Intermediate | Awaiting teacher |
+| P04-019 · Interval study · Fourths and fifths | [E333 · Interval study · Fourths and fifths](examples/wave7/p04-019.json) | Intermediate | Awaiting teacher |
+| P04-020 · Interval study · Seconds and thirds | [E334 · Interval study · Seconds and thirds](examples/wave7/p04-020.json) | Intermediate | Awaiting teacher |
+| P04-021 · Interval study · Interval chains | [E335 · Interval study · Interval chains](examples/wave7/p04-021.json) | Intermediate | Awaiting teacher |
+| P04-022 · Interval study · Inversion pairs | [E336 · Interval study · Inversion pairs](examples/wave7/p04-022.json) | Intermediate | Awaiting teacher |
+| P04-023 · Interval study · Fixed chromatic intervals | [E337 · Interval study · Fixed chromatic intervals](examples/wave7/p04-023.json) | Intermediate | Awaiting teacher |
+| P04-024 · Interval study · Major third cycle | [E338 · Interval study · Major third cycle](examples/wave7/p04-024.json) | Intermediate | Awaiting teacher |
+| P04-025 · Interval study · Minor third cycle | [E339 · Interval study · Minor third cycle](examples/wave7/p04-025.json) | Intermediate | Awaiting teacher |
+| P04-026 · Interval study · Fourth cycle | [E340 · Interval study · Fourth cycle](examples/wave7/p04-026.json) | Intermediate | Awaiting teacher |
+| P04-027 · Interval study · Fifth cycle | [E341 · Interval study · Fifth cycle](examples/wave7/p04-027.json) | Intermediate | Awaiting teacher |
+| P04-028 · Interval study · Tritone cycle | [E342 · Interval study · Tritone cycle](examples/wave7/p04-028.json) | Intermediate | Awaiting teacher |
+| P05-013 · Five-finger study · Middle anchor | [E343 · Five-finger study · Middle anchor](examples/wave7/p05-013.json) | Beginner | Awaiting teacher |
+| P05-014 · Five-finger study · Repeated pairs | [E344 · Five-finger study · Repeated pairs](examples/wave7/p05-014.json) | Beginner | Awaiting teacher |
+| P05-015 · Five-finger study · Repeated triples | [E345 · Five-finger study · Repeated triples](examples/wave7/p05-015.json) | Beginner | Awaiting teacher |
+| P05-016 · Five-finger study · Outside in | [E346 · Five-finger study · Outside in](examples/wave7/p05-016.json) | Beginner | Awaiting teacher |
+| P05-017 · Five-finger study · Inside out | [E347 · Five-finger study · Inside out](examples/wave7/p05-017.json) | Beginner | Awaiting teacher |
+| P05-018 · Five-finger study · Pyramid | [E348 · Five-finger study · Pyramid](examples/wave7/p05-018.json) | Beginner | Awaiting teacher |
+| P05-020 · Five-finger study · Minor five-note | [E349 · Five-finger study · Minor five-note](examples/wave7/p05-020.json) | Beginner | Awaiting teacher |
 <!-- /pilot -->

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-018",
+    "input": "tonic",
+    "operation": "score",
+    "mode": "major",
+    "groups": [
+      {
+        "label": "Phrase 1"
+      },
+      {
+        "label": "Phrase 2"
+      },
+      {
+        "label": "Phrase 3"
+      },
+      {
+        "label": "Phrase 4"
+      },
+      {
+        "label": "Phrase 5"
+      }
+    ],
+    "parts": [
+      {
+        "name": "line",
+        "clef": "G",
+        "steps": [
+          {
+            "group": 1,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 1,
+            "value": "half",
+            "rest": true
+          },
+          {
+            "group": 1,
+            "value": "dotted-quarter",
+            "rest": true
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 2,
+            "value": "half",
+            "rest": true
+          },
+          {
+            "group": 2,
+            "value": "quarter",
+            "rest": true
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 3,
+            "value": "half",
+            "rest": true
+          },
+          {
+            "group": 3,
+            "value": "eighth",
+            "rest": true
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 4,
+            "value": "half",
+            "rest": true
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "1"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "2"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "3"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "4"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "eighth",
+            "tones": [
+              "5"
+            ]
+          },
+          {
+            "group": 5,
+            "value": "dotted-quarter",
+            "rest": true
+          }
+        ]
+      }
+    ]
+  },
+  "exercise": {
+    "id": "E348",
+    "title": "Five-finger study · Pyramid",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4"
+  }
+}

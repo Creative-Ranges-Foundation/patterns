@@ -1375,5 +1375,708 @@
       ],
       "chords": []
     }
+  },
+  {
+    "id": "P04-019",
+    "slug": "p04-019",
+    "example": "wave7/p04-019",
+    "name": "Interval study · Fourths and fifths",
+    "aliases": [
+      "Fourths and fifths"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Distinguish fourths from fifths by ear.",
+    "instruction": "Say the interval before each pair and keep moving up by step.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:F4"
+            ],
+            [
+              "12:D4",
+              "12:A4"
+            ],
+            [
+              "12:E4",
+              "12:A4"
+            ],
+            [
+              "12:F4",
+              "12:C5"
+            ],
+            [
+              "12:G4",
+              "12:C5"
+            ],
+            [
+              "12:A4",
+              "12:E5"
+            ],
+            [
+              "12:B4",
+              "12:E5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-020",
+    "slug": "p04-020",
+    "example": "wave7/p04-020",
+    "name": "Interval study · Seconds and thirds",
+    "aliases": [
+      "Seconds and thirds"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Alternate neighbour motion with a skip.",
+    "instruction": "Listen to the semitone pairs E–F and B–C without separating their pulse.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:D4"
+            ],
+            [
+              "12:D4",
+              "12:F4"
+            ],
+            [
+              "12:E4",
+              "12:F4"
+            ],
+            [
+              "12:F4",
+              "12:A4"
+            ],
+            [
+              "12:G4",
+              "12:A4"
+            ],
+            [
+              "12:A4",
+              "12:C5"
+            ],
+            [
+              "12:B4",
+              "12:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-021",
+    "slug": "p04-021",
+    "example": "wave7/p04-021",
+    "name": "Interval study · Interval chains",
+    "aliases": [
+      "Interval chains"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Hear a chain of thirds and its stepwise release.",
+    "instruction": "Give the high ninth a full count before turning down.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:E4",
+              "12:G4",
+              "12:B4"
+            ],
+            [
+              "12:D5",
+              "12:C5",
+              "12:B4",
+              "12:A4"
+            ],
+            [
+              "12:G4",
+              "12:F4",
+              "12:E4",
+              "12:D4"
+            ],
+            [
+              "48:C4"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-022",
+    "slug": "p04-022",
+    "example": "wave7/p04-022",
+    "name": "Interval study · Inversion pairs",
+    "aliases": [
+      "Inversion pairs"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Identify interval pairs that complete an octave.",
+    "instruction": "Pause at the middle note and name the second span.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "6:E4",
+              "6:E4",
+              "6:C5"
+            ],
+            [
+              "6:C4",
+              "6:F4",
+              "6:F4",
+              "6:C5"
+            ],
+            [
+              "6:C4",
+              "6:G4",
+              "6:G4",
+              "6:C5"
+            ],
+            [
+              "6:C4",
+              "6:A4",
+              "6:A4",
+              "6:C5"
+            ],
+            [
+              "6:C4",
+              "6:B4",
+              "6:B4",
+              "6:C5"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:D4",
+              "6:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-023",
+    "slug": "p04-023",
+    "example": "wave7/p04-023",
+    "name": "Interval study · Fixed chromatic intervals",
+    "aliases": [
+      "Fixed chromatic intervals"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Hear the same major third above a moving root.",
+    "instruction": "Keep both attacks together through the chromatic rise.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4+E4",
+              "12:C#4+E#4",
+              "12:D4+F#4",
+              "12:Eb4+G4"
+            ],
+            [
+              "12:E4+G#4",
+              "12:F4+A4",
+              "24:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-024",
+    "slug": "p04-024",
+    "example": "wave7/p04-024",
+    "name": "Interval study · Major third cycle",
+    "aliases": [
+      "Major third cycle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Divide the octave into three equal major thirds.",
+    "instruction": "Play the high C against a low C and check the return.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "E4",
+        "G#4",
+        "C5"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-025",
+    "slug": "p04-025",
+    "example": "wave7/p04-025",
+    "name": "Interval study · Minor third cycle",
+    "aliases": [
+      "Minor third cycle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Divide the octave into four equal minor thirds.",
+    "instruction": "Count three semitones per leap and match the last C to the first.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:Eb4",
+              "12:Gb4",
+              "12:Bbb4",
+              "12:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-026",
+    "slug": "p04-026",
+    "example": "wave7/p04-026",
+    "name": "Interval study · Fourth cycle",
+    "aliases": [
+      "Fourth cycle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Trace the full cycle of fourths without climbing out of reach.",
+    "instruction": "Hear the fourth by pitch class even where the next note drops.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:F4",
+              "12:Bb4",
+              "12:Eb4"
+            ],
+            [
+              "12:Ab4",
+              "12:Db4",
+              "12:Gb4",
+              "12:B4"
+            ],
+            [
+              "12:E4",
+              "12:A4",
+              "12:D4",
+              "12:G4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-027",
+    "slug": "p04-027",
+    "example": "wave7/p04-027",
+    "name": "Interval study · Fifth cycle",
+    "aliases": [
+      "Fifth cycle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Trace the full cycle of fifths in a narrow register.",
+    "instruction": "Sing an upward fifth before playing the next pitch where the written line drops.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "12:C4",
+              "12:G4",
+              "12:D4",
+              "12:A4"
+            ],
+            [
+              "12:E4",
+              "12:B4",
+              "12:F#4",
+              "12:C#4"
+            ],
+            [
+              "12:G#4",
+              "12:D#4",
+              "12:A#4",
+              "12:F4"
+            ],
+            [
+              "48:C5"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P04-028",
+    "slug": "p04-028",
+    "example": "wave7/p04-028",
+    "name": "Interval study · Tritone cycle",
+    "aliases": [
+      "Tritone cycle"
+    ],
+    "level": "Intermediate",
+    "prerequisite": "Identify interval numbers by counting letter names.",
+    "objective": "Split an octave into two tritones.",
+    "instruction": "Play each span against a tonic drone and listen for the midpoint.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "F#4",
+        "C5"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P05-013",
+    "slug": "p05-013",
+    "example": "wave7/p05-013",
+    "name": "Five-finger study · Middle anchor",
+    "aliases": [
+      "Middle anchor"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the first five notes in one hand position.",
+    "objective": "Use the middle finger as a pitch and hand anchor.",
+    "instruction": "Keep finger three close to its key while alternating sides.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "C4",
+        "E4",
+        "D4",
+        "E4",
+        "F4",
+        "E4",
+        "G4"
+      ],
+      "ticks": 6,
+      "chords": []
+    }
+  },
+  {
+    "id": "P05-014",
+    "slug": "p05-014",
+    "example": "wave7/p05-014",
+    "name": "Five-finger study · Repeated pairs",
+    "aliases": [
+      "Repeated pairs"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the first five notes in one hand position.",
+    "objective": "Repeat a note cleanly before shifting fingers.",
+    "instruction": "Release each key fully between the two attacks.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "D4",
+        "D4",
+        "E4",
+        "E4",
+        "F4",
+        "F4",
+        "G4",
+        "G4"
+      ],
+      "ticks": 6,
+      "chords": []
+    }
+  },
+  {
+    "id": "P05-015",
+    "slug": "p05-015",
+    "example": "wave7/p05-015",
+    "name": "Five-finger study · Repeated triples",
+    "aliases": [
+      "Repeated triples"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the first five notes in one hand position.",
+    "objective": "Repeat three times with a single finger at a steady rate.",
+    "instruction": "Check the third tap is as light as the first.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "C4",
+        "C4",
+        "D4",
+        "D4",
+        "D4",
+        "E4",
+        "E4",
+        "E4"
+      ],
+      "ticks": 6,
+      "chords": []
+    }
+  },
+  {
+    "id": "P05-016",
+    "slug": "p05-016",
+    "example": "wave7/p05-016",
+    "name": "Five-finger study · Outside in",
+    "aliases": [
+      "Outside in"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the first five notes in one hand position.",
+    "objective": "Move from outside fingers toward the centre.",
+    "instruction": "Leave the fingers hovering over their keys during each leap.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "G4",
+        "D4",
+        "F4",
+        "E4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P05-017",
+    "slug": "p05-017",
+    "example": "wave7/p05-017",
+    "name": "Five-finger study · Inside out",
+    "aliases": [
+      "Inside out"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the first five notes in one hand position.",
+    "objective": "Expand the finger reach from the middle.",
+    "instruction": "Keep the wrist loose as the alternating notes move farther apart.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "E4",
+        "D4",
+        "F4",
+        "C4",
+        "G4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
+  },
+  {
+    "id": "P05-018",
+    "slug": "p05-018",
+    "example": "wave7/p05-018",
+    "name": "Five-finger study · Pyramid",
+    "aliases": [
+      "Pyramid"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the first five notes in one hand position.",
+    "objective": "Add one finger per repetition while keeping the same starting point.",
+    "instruction": "Count through the rests before restarting each figure.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "parts": [
+        {
+          "name": "line",
+          "bars": [
+            [
+              "6:C4",
+              "24:-",
+              "18:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "24:-",
+              "12:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "24:-",
+              "6:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "24:-"
+            ],
+            [
+              "6:C4",
+              "6:D4",
+              "6:E4",
+              "6:F4",
+              "6:G4",
+              "18:-"
+            ]
+          ]
+        }
+      ],
+      "chords": []
+    }
+  },
+  {
+    "id": "P05-020",
+    "slug": "p05-020",
+    "example": "wave7/p05-020",
+    "name": "Five-finger study · Minor five-note",
+    "aliases": [
+      "Minor five-note"
+    ],
+    "level": "Beginner",
+    "prerequisite": "Find the first five notes in one hand position.",
+    "objective": "Recognise the minor third inside a five-finger walk.",
+    "instruction": "Compare E flat with E natural, then play without changing hand position.",
+    "instruments": [
+      "piano",
+      "keyboard"
+    ],
+    "status": "awaiting-teacher",
+    "reference": {
+      "notes": [
+        "C4",
+        "D4",
+        "Eb4",
+        "F4",
+        "G4",
+        "F4",
+        "Eb4",
+        "D4",
+        "C4"
+      ],
+      "ticks": 12,
+      "chords": []
+    }
   }
 ]

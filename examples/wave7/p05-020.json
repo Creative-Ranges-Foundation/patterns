@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-020",
+    "input": "scale",
+    "operation": "sequence",
+    "starts": "tonic-only",
+    "offsets": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      3,
+      2,
+      1,
+      0
+    ],
+    "overflow": "continue-up"
+  },
+  "exercise": {
+    "id": "E349",
+    "title": "Five-finger study · Minor five-note",
+    "bpm": 66,
+    "meter": [
+      3,
+      4
+    ],
+    "tonic": "C4",
+    "scale": "natural-minor",
+    "duration": "quarter",
+    "texture": "broken"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-013",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "3",
+      "1",
+      "3",
+      "2",
+      "3",
+      "4",
+      "3",
+      "5"
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E343",
+    "title": "Five-finger study · Middle anchor",
+    "bpm": 66,
+    "meter": [
+      4,
+      4
+    ],
+    "tonic": "C4",
+    "duration": "eighth",
+    "texture": "broken"
+  }
+}

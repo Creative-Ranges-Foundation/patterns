@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "pattern": {
+    "id": "P05-015",
+    "input": "tonic",
+    "operation": "degrees",
+    "degrees": [
+      "1",
+      "1",
+      "1",
+      "2",
+      "2",
+      "2",
+      "3",
+      "3",
+      "3"
+    ],
+    "octaveOffsets": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "exercise": {
+    "id": "E345",
+    "title": "Five-finger study · Repeated triples",
+    "bpm": 66,
+    "meter": [
+      9,
+      8
+    ],
+    "tonic": "C4",
+    "duration": "eighth",
+    "texture": "broken"
+  }
+}
