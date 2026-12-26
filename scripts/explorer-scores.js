@@ -27,9 +27,12 @@ try {
     page.on('response', response => { if (response.status() >= 400) errors.push(response.url()) })
     const options = page.getByRole('combobox', { name: 'Pattern', exact: true })
     const flip = page.getByRole('button', { name: 'Reverse passage' })
-    const ready = heads => page.waitForFunction(count =>
-      document.querySelector('.panel[aria-busy=false]') && !document.querySelector('.score-loading-spinner') &&
-      document.querySelectorAll('.panel svg .notehead').length === count, heads)
+    const ready = (heads, accidentals = 0) => page.waitForFunction(({ heads, accidentals }) => {
+      const panel = document.querySelector('.panel[aria-busy=false]')
+      return panel && !panel.querySelector('.score-loading-spinner') &&
+        panel.querySelectorAll('svg .notehead').length === heads &&
+        panel.querySelectorAll('svg .accid use').length === accidentals
+    }, { heads, accidentals })
     let scenario = 'initial load'
     try {
       const start = performance.now()
@@ -68,9 +71,7 @@ try {
           const { score, sheet, preview, xml } = build({ ...preset(row), reverse })
           const heads = (score.parts?.flatMap(part => part.events) ?? score.events)
             .reduce((total, event) => total + event.pitches.length, 0)
-          await ready(heads)
-          assert.equal(await page.locator('.panel svg .accid use').count(),
-            (xml.match(/<accidental>/g) ?? []).length, row.id + ' drawn accidentals')
+          await ready(heads, (xml.match(/<accidental>/g) ?? []).length)
           if (!reverse) switches.push(performance.now() - begin)
           if (sheet || preview) await page.locator('.tile-slot').first().waitFor()
           else if (score.parts) await page.locator('.playing-guide__step').first().waitFor()
