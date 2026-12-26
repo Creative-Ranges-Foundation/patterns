@@ -140,7 +140,7 @@ export function beamGroups(events, [beats, unit], score = {}, measure) {
 
 // E4 places the unpitched stroke on the single percussion staff line.
 const snare = '<unpitched><display-step>E</display-step><display-octave>4</display-octave></unpitched>'
-const sticking = (hand) => `<technical><fingering placement="below">${hand}</fingering></technical>`
+const sticking = (hand, placement = 'below') => `<technical><fingering placement="${placement}">${hand}</fingering></technical>`
 
 function percussionNote(event, beams) {
   const { hand, duration, value, accent, buzz, tuplet } = event
@@ -185,11 +185,11 @@ function percussionXML(score) {
   return [...lines, '  </part>', '</score-partwise>', ''].join('\n')
 }
 
-function graceXML(event, unpitched, stem, voice = '', head = '') {
+function graceXML(event, unpitched, stem, voice = '', head = '', placement) {
   return (event.graces ?? []).map((grace, i) => {
     const drag = event.graces.length === 2
     const beams = drag ? beamXML(Array(2).fill(i ? 'end' : 'begin')) : ''
-    return `      <note><grace slash="${drag ? 'no' : 'yes'}"/>${unpitched}${voice}<type size="cue">${drag ? '16th' : 'eighth'}</type><stem>${stem}</stem>${head}${beams}<notations>${sticking(grace.hand)}</notations></note>`
+    return `      <note><grace slash="${drag ? 'no' : 'yes'}"/>${unpitched}${voice}<type size="cue">${drag ? '16th' : 'eighth'}</type><stem>${stem}</stem>${head}${beams}<notations>${sticking(grace.hand, placement)}</notations></note>`
   })
 }
 
@@ -227,6 +227,8 @@ function voicesXML(score) {
       const head = shape === 'normal' ? '' : `<notehead>${shape}</notehead>`
       const events = measure.filter(event => event.voice === name)
       const kit = !['clap', 'pulse', 'right', 'left'].includes(name)
+      const splitHands = definitions.some(voice => voice.stem === 'down')
+      const placement = splitHands && stem === 'up' ? 'above' : 'below'
       const otherAttacks = kit && measure.filter(event => event.voice !== name && !event.rest)
       const beams = beamGroups(events, bar.meter, score, bar)
       for (const [k, event] of events.entries()) {
@@ -240,11 +242,12 @@ function voicesXML(score) {
           (tuplet ? `<tuplet type="${tuplet}"${tuplet === 'start' ? ' bracket="yes" show-number="actual"' : ''}/>` : '') +
           (accent ? '<articulations><accent placement="above"/></articulations>' : '') +
           (buzz ? '<ornaments><tremolo type="unmeasured">0</tremolo></ornaments>' : '') +
-          (hand ? sticking(hand) : '')
-        lines.push(...graceXML(event, sound, stem, instrument + voice, head))
+          (hand ? sticking(hand, placement) : '')
+        lines.push(...graceXML(event, sound, stem, instrument + voice, head, placement))
         // Silent kit layers keep their duration without obscuring other voices.
-        const hidden = rest && otherAttacks && otherAttacks.some(other =>
-          event.onset <= other.onset && other.onset < event.onset + duration)
+        const hidden = rest && ((otherAttacks && otherAttacks.some(other =>
+          event.onset <= other.onset && other.onset < event.onset + duration)) ||
+          (score.patternId === 'P22-060' && stem === 'down'))
         lines.push(`      <note${hidden ? ' print-object="no"' : ''}>${rest ? `<rest>${coordinate}</rest>` : sound}<duration>${duration}</duration>${tags('tie')}${rest ? '' : instrument}${voice}<type>${unit}</type>${dots}${timing}${rest ? '' : `<stem>${stem}</stem>${head}`}${beamXML(beams[k])}${marks ? `<notations>${marks}</notations>` : ''}</note>`)
       }
     }

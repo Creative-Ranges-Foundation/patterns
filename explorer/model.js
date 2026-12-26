@@ -1,6 +1,6 @@
 import { generate, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
 
-import { catalogue } from '../catalogue/index.js'
+import { catalogue, catalogueAliases, wave6 } from '../catalogue/index.js'
 import { transposeProgression } from '../src/parts.js'
 import { staticTilePreview } from '../src/outputs.js'
 
@@ -16,6 +16,22 @@ export const defaults = {
 }
 export const entries = Object.fromEntries(catalogue.map((row) => [row.slug, row]))
 export const patterns = Object.fromEntries(catalogue.map((row) => [row.slug, row.name]))
+const patternLinks = new Map([
+  ...catalogue.map(row => [row.id.toLowerCase(), row]),
+  ...catalogueAliases.map(({ id, target }) => [id.toLowerCase(), entries[target.toLowerCase()] ??
+    catalogue.find(row => row.id === target)]),
+  ...wave6.flatMap(row => row.aliases.filter(alias => /^[a-z0-9-]+$/.test(alias)).map(alias => [alias, row])),
+])
+
+export function linkedSettings(input) {
+  const { pattern } = input
+  const row = pattern && (Object.hasOwn(entries, pattern) ? entries[pattern] : patternLinks.get(pattern.toLowerCase()))
+  return {
+    settings: normalize(row ? { ...preset(row), ...input, pattern: row.slug } : input),
+    unknown: Boolean(pattern && !row && pattern !== 'other'),
+  }
+}
+
 const arpeggios = catalogue.filter((row) => row.id.startsWith('P01-'))
 export function preset(row) {
   const { pattern, exercise } = row.document

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { mkdir } from 'node:fs/promises'
 import { kit, wave6, catalogue, catalogueAliases } from '../catalogue/index.js'
+import { captureScore } from './capture-score.js'
 import { build, preset } from '../explorer/model.js'
 
 const shots = process.env.WAVE6_SCREENSHOTS
@@ -72,9 +73,7 @@ export async function checkVoices(browser, url, width, range) {
         if (width === 390) assert.ok(await guide.evaluate(el =>
           el.scrollWidth > el.clientWidth && getComputedStyle(el).overflowX === 'auto'))
         if (shots && shotIds.includes(row.id)) {
-          await p.getByText('Rendering score', { exact: false }).first().waitFor({ state: 'hidden' })
-          await p.screenshot({ path: shots + '/' + row.id + (reverse ? '-reverse-' : '-forward-') + width + '.png',
-            fullPage: true, scale: 'device' })
+          await captureScore(p, shots + '/' + row.id + (reverse ? '-reverse-' : '-forward-') + width + '.png', heads)
         }
         if (row.id === 'P22-058' || row.id === 'P23-054') {
           await button('Loop').click()

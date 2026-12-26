@@ -31,6 +31,7 @@ import {
   entries,
   preset,
   patterns,
+  linkedSettings,
   choices,
   defaults,
   normalize,
@@ -45,7 +46,7 @@ const CrfTiles = lazy(() => import('crftiles').then((m) => ({ default: m.CrfTile
 const engrave = { barsPerLine: 4, chordSymbols: true, noteNames: false }
 const percussionEngrave = { ...engrave, barsPerLine: 1 }
 const verovioBaseUrl = new URL('verovio/', location.href).href
-const initial = normalize(Object.fromEntries(new URLSearchParams(location.search)))
+const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
 
 function Field({ label, value, options, onChange }) {
   return (
@@ -205,7 +206,8 @@ function Preview({ result, player }) {
 }
 
 function App() {
-  const [s, set] = useState(initial)
+  const [s, set] = useState(initial.settings)
+  const [unknown, setUnknown] = useState(initial.unknown)
   const [copied, copy] = useState(false)
   const { result, error } = useMemo(() => {
     try {
@@ -224,6 +226,7 @@ function App() {
     url.search = new URLSearchParams(next)
     history.replaceState(null, '', url)
     set(next)
+    setUnknown(false)
     copy(false)
   }
   async function share() {
@@ -273,6 +276,7 @@ function App() {
             <RotateCcw size={15} /> Reset
           </button>
         </div>
+        {unknown && <p className="notice" role="status">Pattern not found. Showing Diatonic triads.</p>}
         <section aria-label="Exercise settings" className="settings">
           {field('Pattern', 'pattern', patterns)}
           {!options.sticking && field(

@@ -1,11 +1,12 @@
 [
   {
     "id": "P22-006",
-    "slug": "thirty-second-bursts",
+    "slug": "p22-006",
     "example": "wave6/p22-006",
     "name": "Thirty-second bursts",
     "aliases": [
-      "thirty-second bursts practice"
+      "thirty-second bursts practice",
+      "thirty-second-bursts"
     ],
     "level": "Advanced",
     "prerequisite": "Even sixteenths at a slow tempo.",
@@ -37,11 +38,12 @@
   },
   {
     "id": "P22-010",
-    "slug": "quintuplets",
+    "slug": "p22-010",
     "example": "wave6/p22-010",
     "name": "Quintuplets",
     "aliases": [
-      "quintuplets practice"
+      "quintuplets practice",
+      "quintuplets"
     ],
     "level": "Advanced",
     "prerequisite": "Five even taps without a click.",
@@ -73,11 +75,12 @@
   },
   {
     "id": "P22-011",
-    "slug": "sextuplets",
+    "slug": "p22-011",
     "example": "wave6/p22-011",
     "name": "Sextuplets",
     "aliases": [
-      "sextuplets practice"
+      "sextuplets practice",
+      "sextuplets"
     ],
     "level": "Advanced",
     "prerequisite": "Two even triplet groups in a beat.",
@@ -109,11 +112,12 @@
   },
   {
     "id": "P22-012",
-    "slug": "septuplets",
+    "slug": "p22-012",
     "example": "wave6/p22-012",
     "name": "Septuplets",
     "aliases": [
-      "septuplets practice"
+      "septuplets practice",
+      "septuplets"
     ],
     "level": "Advanced",
     "prerequisite": "Comfortable quintuplets at a slow tempo.",
@@ -145,11 +149,12 @@
   },
   {
     "id": "P22-016",
-    "slug": "compound-long-short",
+    "slug": "p22-016",
     "example": "wave6/p22-016",
     "name": "Compound long short",
     "aliases": [
-      "compound long short practice"
+      "compound long short practice",
+      "compound-long-short"
     ],
     "level": "Intermediate",
     "prerequisite": "Count two dotted-quarter beats in 6/8.",
@@ -181,11 +186,12 @@
   },
   {
     "id": "P22-017",
-    "slug": "compound-short-long",
+    "slug": "p22-017",
     "example": "wave6/p22-017",
     "name": "Compound short long",
     "aliases": [
-      "compound short long practice"
+      "compound short long practice",
+      "compound-short-long"
     ],
     "level": "Intermediate",
     "prerequisite": "Count compound beats in three subdivisions.",
@@ -217,11 +223,12 @@
   },
   {
     "id": "P22-032",
-    "slug": "barline-anticipation",
+    "slug": "p22-032",
     "example": "wave6/p22-032",
     "name": "Barline anticipation",
     "aliases": [
-      "barline anticipation practice"
+      "barline anticipation practice",
+      "barline-anticipation"
     ],
     "level": "Intermediate",
     "prerequisite": "Locate the “and” of four.",
@@ -253,11 +260,12 @@
   },
   {
     "id": "P22-033",
-    "slug": "delayed-attacks",
+    "slug": "p22-033",
     "example": "wave6/p22-033",
     "name": "Delayed attacks",
     "aliases": [
-      "delayed attacks practice"
+      "delayed attacks practice",
+      "delayed-attacks"
     ],
     "level": "Intermediate",
     "prerequisite": "Count eighth-note offbeats.",
@@ -289,11 +297,12 @@
   },
   {
     "id": "P22-035",
-    "slug": "accents-in-twos",
+    "slug": "p22-035",
     "example": "wave6/p22-035",
     "name": "Accents in twos",
     "aliases": [
-      "accents in twos practice"
+      "accents in twos practice",
+      "accents-in-twos"
     ],
     "level": "Intermediate",
     "prerequisite": "Count straight sixteenths.",
@@ -325,11 +334,12 @@
   },
   {
     "id": "P22-036",
-    "slug": "accents-in-threes",
+    "slug": "p22-036",
     "example": "wave6/p22-036",
     "name": "Accents in threes",
     "aliases": [
-      "accents in threes practice"
+      "accents in threes practice",
+      "accents-in-threes"
     ],
     "level": "Advanced",
     "prerequisite": "Play unaccented sixteenths continuously.",
@@ -363,11 +373,12 @@
   },
   {
     "id": "P22-037",
-    "slug": "accents-in-fours",
+    "slug": "p22-037",
     "example": "wave6/p22-037",
     "name": "Accents in fours",
     "aliases": [
-      "accents in fours practice"
+      "accents in fours practice",
+      "accents-in-fours"
     ],
     "level": "Intermediate",
     "prerequisite": "Play four even taps per beat.",
@@ -399,11 +410,12 @@
   },
   {
     "id": "P22-038",
-    "slug": "accents-in-fives",
+    "slug": "p22-038",
     "example": "wave6/p22-038",
     "name": "Accents in fives",
     "aliases": [
-      "accents in fives practice"
+      "accents in fives practice",
+      "accents-in-fives"
     ],
     "level": "Advanced",
     "prerequisite": "Maintain an even sixteenth-note stream.",
@@ -441,11 +453,12 @@
   },
   {
     "id": "P22-039",
-    "slug": "accents-in-sevens",
+    "slug": "p22-039",
     "example": "wave6/p22-039",
     "name": "Accents in sevens",
     "aliases": [
-      "accents in sevens practice"
+      "accents in sevens practice",
+      "accents-in-sevens"
     ],
     "level": "Advanced",
     "prerequisite": "Play eight steady taps per bar.",
@@ -487,11 +500,12 @@
   },
   {
     "id": "P22-042",
-    "slug": "two-three-three",
+    "slug": "p22-042",
     "example": "wave6/p22-042",
     "name": "Two three three",
     "aliases": [
-      "two three three practice"
+      "two three three practice",
+      "two-three-three"
     ],
     "level": "Intermediate",
     "prerequisite": "Keep eight eighth notes even.",
@@ -523,11 +537,12 @@
   },
   {
     "id": "P22-043",
-    "slug": "two-two-three",
+    "slug": "p22-043",
     "example": "wave6/p22-043",
     "name": "Two two three",
     "aliases": [
-      "two two three practice"
+      "two two three practice",
+      "two-two-three"
     ],
     "level": "Intermediate",
     "prerequisite": "Count seven even eighths.",
@@ -559,11 +574,12 @@
   },
   {
     "id": "P22-044",
-    "slug": "three-two-two",
+    "slug": "p22-044",
     "example": "wave6/p22-044",
     "name": "Three two two",
     "aliases": [
-      "three two two practice"
+      "three two two practice",
+      "three-two-two"
     ],
     "level": "Intermediate",
     "prerequisite": "Play a steady 7/8 pulse.",
@@ -595,11 +611,12 @@
   },
   {
     "id": "P22-045",
-    "slug": "two-three-two",
+    "slug": "p22-045",
     "example": "wave6/p22-045",
     "name": "Two three two",
     "aliases": [
-      "two three two practice"
+      "two three two practice",
+      "two-three-two"
     ],
     "level": "Intermediate",
     "prerequisite": "Count short and long groups in 7/8.",
@@ -631,11 +648,12 @@
   },
   {
     "id": "P22-046",
-    "slug": "four-threes-and-a-four",
+    "slug": "p22-046",
     "example": "wave6/p22-046",
     "name": "Four threes and a four",
     "aliases": [
-      "four threes and a four practice"
+      "four threes and a four practice",
+      "four-threes-and-a-four"
     ],
     "level": "Intermediate",
     "prerequisite": "Count four sixteenths in a beat.",
@@ -667,11 +685,12 @@
   },
   {
     "id": "P22-047",
-    "slug": "tresillo",
+    "slug": "p22-047",
     "example": "wave6/p22-047",
     "name": "Tresillo rhythm",
     "aliases": [
-      "tresillo practice"
+      "tresillo practice",
+      "tresillo"
     ],
     "level": "Intermediate",
     "prerequisite": "Count eight eighth notes.",
@@ -703,11 +722,12 @@
   },
   {
     "id": "P22-048",
-    "slug": "cinquillo",
+    "slug": "p22-048",
     "example": "wave6/p22-048",
     "name": "Cinquillo",
     "aliases": [
-      "cinquillo practice"
+      "cinquillo practice",
+      "cinquillo"
     ],
     "level": "Intermediate",
     "prerequisite": "Play tresillo over quarters.",
@@ -739,11 +759,12 @@
   },
   {
     "id": "P22-049",
-    "slug": "two-bar-hemiola",
+    "slug": "p22-049",
     "example": "wave6/p22-049",
     "name": "Two-bar hemiola",
     "aliases": [
-      "two-bar hemiola practice"
+      "two-bar hemiola practice",
+      "two-bar-hemiola"
     ],
     "level": "Intermediate",
     "prerequisite": "Count two bars of 3/4 without hesitation.",
@@ -775,11 +796,12 @@
   },
   {
     "id": "P22-050",
-    "slug": "displaced-accents",
+    "slug": "p22-050",
     "example": "wave6/p22-050",
     "name": "Displaced accents",
     "aliases": [
-      "displaced accents practice"
+      "displaced accents practice",
+      "displaced-accents"
     ],
     "level": "Intermediate",
     "prerequisite": "Keep four sixteenths under each click.",
@@ -811,11 +833,12 @@
   },
   {
     "id": "P22-051",
-    "slug": "rotating-accents",
+    "slug": "p22-051",
     "example": "wave6/p22-051",
     "name": "Rotating accents",
     "aliases": [
-      "rotating accents practice"
+      "rotating accents practice",
+      "rotating-accents"
     ],
     "level": "Intermediate",
     "prerequisite": "Clap each sixteenth subdivision on demand.",
@@ -847,11 +870,12 @@
   },
   {
     "id": "P22-052",
-    "slug": "additive-note-groups",
+    "slug": "p22-052",
     "example": "wave6/p22-052",
     "name": "Additive note groups",
     "aliases": [
-      "additive note groups practice"
+      "additive note groups practice",
+      "additive-note-groups"
     ],
     "level": "Intermediate",
     "prerequisite": "Count four sixteenth positions in each beat.",
@@ -887,11 +911,12 @@
   },
   {
     "id": "P22-053",
-    "slug": "subtractive-note-groups",
+    "slug": "p22-053",
     "example": "wave6/p22-053",
     "name": "Subtractive note groups",
     "aliases": [
-      "subtractive note groups practice"
+      "subtractive note groups practice",
+      "subtractive-note-groups"
     ],
     "level": "Intermediate",
     "prerequisite": "Play the four-beat additive phrase.",
@@ -927,11 +952,12 @@
   },
   {
     "id": "P22-054",
-    "slug": "ratio-2-against-3",
+    "slug": "p22-054",
     "example": "wave6/p22-054",
     "name": "2 against 3",
     "aliases": [
-      "2 against 3 practice"
+      "2 against 3 practice",
+      "ratio-2-against-3"
     ],
     "level": "Advanced",
     "prerequisite": "Play each hand separately at an even rate.",
@@ -963,11 +989,12 @@
   },
   {
     "id": "P22-055",
-    "slug": "ratio-3-against-2",
+    "slug": "p22-055",
     "example": "wave6/p22-055",
     "name": "3 against 2",
     "aliases": [
-      "3 against 2 practice"
+      "3 against 2 practice",
+      "ratio-3-against-2"
     ],
     "level": "Advanced",
     "prerequisite": "Play each hand separately at an even rate.",
@@ -999,11 +1026,12 @@
   },
   {
     "id": "P22-056",
-    "slug": "ratio-3-against-4",
+    "slug": "p22-056",
     "example": "wave6/p22-056",
     "name": "3 against 4",
     "aliases": [
-      "3 against 4 practice"
+      "3 against 4 practice",
+      "ratio-3-against-4"
     ],
     "level": "Advanced",
     "prerequisite": "Play each hand separately at an even rate.",
@@ -1035,11 +1063,12 @@
   },
   {
     "id": "P22-057",
-    "slug": "ratio-4-against-3",
+    "slug": "p22-057",
     "example": "wave6/p22-057",
     "name": "4 against 3",
     "aliases": [
-      "4 against 3 practice"
+      "4 against 3 practice",
+      "ratio-4-against-3"
     ],
     "level": "Advanced",
     "prerequisite": "Play each hand separately at an even rate.",
@@ -1071,11 +1100,12 @@
   },
   {
     "id": "P22-058",
-    "slug": "ratio-5-against-4",
+    "slug": "p22-058",
     "example": "wave6/p22-058",
     "name": "5 against 4",
     "aliases": [
-      "5 against 4 practice"
+      "5 against 4 practice",
+      "ratio-5-against-4"
     ],
     "level": "Advanced",
     "prerequisite": "Play each hand separately at an even rate.",
@@ -1107,11 +1137,12 @@
   },
   {
     "id": "P22-059",
-    "slug": "dotted-eighth-cross-rhythm",
+    "slug": "p22-059",
     "example": "wave6/p22-059",
     "name": "Dotted eighth cross-rhythm",
     "aliases": [
-      "dotted eighth cross-rhythm practice"
+      "dotted eighth cross-rhythm practice",
+      "dotted-eighth-cross-rhythm"
     ],
     "level": "Advanced",
     "prerequisite": "Count sixteenths under a quarter-note pulse.",
@@ -1145,11 +1176,12 @@
   },
   {
     "id": "P22-060",
-    "slug": "three-and-four-eighth-note-loops",
+    "slug": "p22-060",
     "example": "wave6/p22-060",
     "name": "Three and four eighth-note loops",
     "aliases": [
-      "three and four eighth-note loops practice"
+      "three and four eighth-note loops practice",
+      "three-and-four-eighth-note-loops"
     ],
     "level": "Advanced",
     "prerequisite": "Count an even stream of twelve eighths.",
@@ -1181,11 +1213,12 @@
   },
   {
     "id": "P22-061",
-    "slug": "subdivision-pyramid",
+    "slug": "p22-061",
     "example": "wave6/p22-061",
     "name": "Subdivision pyramid",
     "aliases": [
-      "subdivision pyramid practice"
+      "subdivision pyramid practice",
+      "subdivision-pyramid"
     ],
     "level": "Advanced",
     "prerequisite": "Switch between duplets and triplets on the beat.",
@@ -1217,11 +1250,12 @@
   },
   {
     "id": "P22-062",
-    "slug": "subdivision-ladder",
+    "slug": "p22-062",
     "example": "wave6/p22-062",
     "name": "Subdivision ladder",
     "aliases": [
-      "subdivision ladder practice"
+      "subdivision ladder practice",
+      "subdivision-ladder"
     ],
     "level": "Advanced",
     "prerequisite": "Clap subdivisions one through four at a steady tempo.",
@@ -1253,11 +1287,12 @@
   },
   {
     "id": "P22-063",
-    "slug": "dotted-eighth-metric-modulation",
+    "slug": "p22-063",
     "example": "wave6/p22-063",
     "name": "Dotted eighth metric modulation",
     "aliases": [
-      "dotted eighth metric modulation practice"
+      "dotted eighth metric modulation practice",
+      "dotted-eighth-metric-modulation"
     ],
     "level": "Advanced",
     "prerequisite": "Maintain three-sixteenth accents over quarter notes.",
@@ -1289,11 +1324,12 @@
   },
   {
     "id": "P23-044",
-    "slug": "inverted-paradiddles",
+    "slug": "p23-044",
     "example": "wave6/p23-044",
     "name": "Inverted paradiddles",
     "aliases": [
-      "inverted paradiddles practice"
+      "inverted paradiddles practice",
+      "inverted-paradiddles"
     ],
     "level": "Intermediate",
     "prerequisite": "Play an even single paradiddle.",
@@ -1318,11 +1354,12 @@
   },
   {
     "id": "P23-045",
-    "slug": "reverse-paradiddles",
+    "slug": "p23-045",
     "example": "wave6/p23-045",
     "name": "Reverse paradiddles",
     "aliases": [
-      "reverse paradiddles practice"
+      "reverse paradiddles practice",
+      "reverse-paradiddles"
     ],
     "level": "Intermediate",
     "prerequisite": "Play a controlled double with either hand.",
@@ -1347,11 +1384,12 @@
   },
   {
     "id": "P23-046",
-    "slug": "paradiddle-permutations",
+    "slug": "p23-046",
     "example": "wave6/p23-046",
     "name": "Paradiddle permutations",
     "aliases": [
-      "paradiddle permutations practice"
+      "paradiddle permutations practice",
+      "paradiddle-permutations"
     ],
     "level": "Intermediate",
     "prerequisite": "Know the single, inverted and reverse stickings.",
@@ -1378,11 +1416,12 @@
   },
   {
     "id": "P23-047",
-    "slug": "accented-singles",
+    "slug": "p23-047",
     "example": "wave6/p23-047",
     "name": "Accented singles",
     "aliases": [
-      "accented singles practice"
+      "accented singles practice",
+      "accented-singles"
     ],
     "level": "Intermediate",
     "prerequisite": "Play relaxed alternating sixteenths.",
@@ -1407,11 +1446,12 @@
   },
   {
     "id": "P23-048",
-    "slug": "accented-doubles",
+    "slug": "p23-048",
     "example": "wave6/p23-048",
     "name": "Accented doubles",
     "aliases": [
-      "accented doubles practice"
+      "accented doubles practice",
+      "accented-doubles"
     ],
     "level": "Intermediate",
     "prerequisite": "Play a double stroke with each hand.",
@@ -1436,11 +1476,12 @@
   },
   {
     "id": "P23-049",
-    "slug": "right-hand-lead",
+    "slug": "p23-049",
     "example": "wave6/p23-049",
     "name": "Right hand lead",
     "aliases": [
-      "right hand lead practice"
+      "right hand lead practice",
+      "right-hand-lead"
     ],
     "level": "Intermediate",
     "prerequisite": "Count eighth plus two sixteenths.",
@@ -1465,11 +1506,12 @@
   },
   {
     "id": "P23-050",
-    "slug": "left-hand-lead",
+    "slug": "p23-050",
     "example": "wave6/p23-050",
     "name": "Left hand lead",
     "aliases": [
-      "left hand lead practice"
+      "left hand lead practice",
+      "left-hand-lead"
     ],
     "level": "Intermediate",
     "prerequisite": "Count eighth plus two sixteenths.",
@@ -1494,11 +1536,12 @@
   },
   {
     "id": "P23-051",
-    "slug": "hands-to-foot",
+    "slug": "p23-051",
     "example": "wave6/p23-051",
     "name": "Hands to foot",
     "aliases": [
-      "hands to foot practice"
+      "hands to foot practice",
+      "hands-to-foot"
     ],
     "level": "Intermediate",
     "prerequisite": "Play isolated kick doubles at a slow tempo.",
@@ -1530,11 +1573,12 @@
   },
   {
     "id": "P23-052",
-    "slug": "linear-kit-groove",
+    "slug": "p23-052",
     "example": "wave6/p23-052",
     "name": "Linear kit groove",
     "aliases": [
-      "linear kit groove practice"
+      "linear kit groove practice",
+      "linear-kit-groove"
     ],
     "level": "Intermediate",
     "prerequisite": "Strike hat, snare and kick individually on cue.",
@@ -1573,11 +1617,12 @@
   },
   {
     "id": "P23-053",
-    "slug": "kick-and-hand",
+    "slug": "p23-053",
     "example": "wave6/p23-053",
     "name": "Kick and hand",
     "aliases": [
-      "kick and hand practice"
+      "kick and hand practice",
+      "kick-and-hand"
     ],
     "level": "Intermediate",
     "prerequisite": "Keep an eighth-note snare roll steady.",
@@ -1609,11 +1654,12 @@
   },
   {
     "id": "P23-054",
-    "slug": "four-limb-coordination",
+    "slug": "p23-054",
     "example": "wave6/p23-054",
     "name": "Four limb coordination",
     "aliases": [
-      "four limb coordination practice"
+      "four limb coordination practice",
+      "four-limb-coordination"
     ],
     "level": "Intermediate",
     "prerequisite": "Play ride quarters with a kick on one and three.",
@@ -1659,11 +1705,12 @@
   },
   {
     "id": "P23-055",
-    "slug": "around-the-kit",
+    "slug": "p23-055",
     "example": "wave6/p23-055",
     "name": "Around the kit",
     "aliases": [
-      "around the kit practice"
+      "around the kit practice",
+      "around-the-kit"
     ],
     "level": "Intermediate",
     "prerequisite": "Alternate hands cleanly on a single drum.",
@@ -1709,11 +1756,12 @@
   },
   {
     "id": "P23-056",
-    "slug": "paradiddles-over-feet",
+    "slug": "p23-056",
     "example": "wave6/p23-056",
     "name": "Paradiddles over feet",
     "aliases": [
-      "paradiddles over feet practice"
+      "paradiddles over feet practice",
+      "paradiddles-over-feet"
     ],
     "level": "Intermediate",
     "prerequisite": "Play a single paradiddle without the feet.",
