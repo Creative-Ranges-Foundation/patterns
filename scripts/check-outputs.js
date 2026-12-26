@@ -351,6 +351,10 @@ function checkWave6(pack) {
           tupletNumbers += digits.length
         }
       }
+      if (row.id === 'P23-054') {
+        assert.equal([...xml.matchAll(/print-object="no"/g)].length, 12)
+        assert.doesNotMatch(svg, /class="rest"/, 'Inactive kit voices must not obscure sounding notes')
+      }
       const visibleTies = [...svg.matchAll(/class="tie(?: [^"]*)?"/g)].length
       assert.ok(visibleTies >= score.events.filter(e => e.tie === 'start' || e.tie === 'continue').length, row.id + ' visible ties')
       ties += visibleTies

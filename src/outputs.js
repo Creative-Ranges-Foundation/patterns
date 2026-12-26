@@ -216,6 +216,7 @@ function voicesXML(score) {
       const modulation = tempoRatio ? `<direction-type><words>${tempoRatio.join(':')} tempo</words></direction-type>` : ''
       lines.push(`      <direction placement="above">${modulation}<direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>${Number(bpm.toFixed(5))}</per-minute></metronome></direction-type><sound tempo="${bpm}"/></direction>`)
     }
+    const measure = score.events.filter(event => event.group === i + 1)
     for (const [j, name] of score.voices.entries()) {
       if (j) lines.push(`      <backup><duration>${bar.duration}</duration></backup>`)
       const { position: [step, octave], stem, head: shape } = definitions[j]
@@ -224,7 +225,9 @@ function voicesXML(score) {
       const instrument = `<instrument id="I${j + 1}"/>`
       const voice = `<voice>${j + 1}</voice>`
       const head = shape === 'normal' ? '' : `<notehead>${shape}</notehead>`
-      const events = score.events.filter(e => e.group === i + 1 && e.voice === name)
+      const events = measure.filter(event => event.voice === name)
+      const kit = !['clap', 'pulse', 'right', 'left'].includes(name)
+      const otherAttacks = kit && measure.filter(event => event.voice !== name && !event.rest)
       const beams = beamGroups(events, bar.meter, score, bar)
       for (const [k, event] of events.entries()) {
         const { rest, value, duration, hand, tie, ratio, tuplet, accent, buzz } = event
@@ -239,7 +242,10 @@ function voicesXML(score) {
           (buzz ? '<ornaments><tremolo type="unmeasured">0</tremolo></ornaments>' : '') +
           (hand ? sticking(hand) : '')
         lines.push(...graceXML(event, sound, stem, instrument + voice, head))
-        lines.push(`      <note>${rest ? `<rest>${coordinate}</rest>` : sound}<duration>${duration}</duration>${tags('tie')}${rest ? '' : instrument}${voice}<type>${unit}</type>${dots}${timing}${rest ? '' : `<stem>${stem}</stem>${head}`}${beamXML(beams[k])}${marks ? `<notations>${marks}</notations>` : ''}</note>`)
+        // Silent kit layers keep their duration without obscuring other voices.
+        const hidden = rest && otherAttacks && otherAttacks.some(other =>
+          event.onset <= other.onset && other.onset < event.onset + duration)
+        lines.push(`      <note${hidden ? ' print-object="no"' : ''}>${rest ? `<rest>${coordinate}</rest>` : sound}<duration>${duration}</duration>${tags('tie')}${rest ? '' : instrument}${voice}<type>${unit}</type>${dots}${timing}${rest ? '' : `<stem>${stem}</stem>${head}`}${beamXML(beams[k])}${marks ? `<notations>${marks}</notations>` : ''}</note>`)
       }
     }
     lines.push('    </measure>')
