@@ -3274,7 +3274,7 @@
     "level": "Intermediate",
     "prerequisite": "Play a pentatonic scale ascending and descending.",
     "objective": "Use fixed fourths above major-pentatonic starting notes.",
-    "instruction": "Hear the upper F as the fourth over C before continuing.",
+    "instruction": "Hear the upper note of each pair as a fourth above the lower one.",
     "instruments": [
       "piano",
       "keyboard"

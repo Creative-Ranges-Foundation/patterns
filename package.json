@@ -11,7 +11,7 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "test": "node scripts/catalogue.js && node --test",
+    "test": "node scripts/catalogue.js && npm run stories:check && node --test",
     "generate": "node cli.js",
     "dev": "node scripts/assets.js && vite explorer",
     "build": "node scripts/catalogue.js && node scripts/assets.js && vite build explorer",
