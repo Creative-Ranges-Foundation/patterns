@@ -2,6 +2,7 @@ import { checkVoices } from './explorer-voices.js'
 import { checkRudiments } from './explorer-rudiments.js'
 import { build, preset } from '../explorer/model.js'
 import assert from 'node:assert/strict'
+import { openPattern, searchLibrary, setKey, setOption } from './explorer-page.js'
 import { chromium } from 'playwright'
 import { mkdir, readFile } from 'node:fs/promises'
 import { pilot, catalogue, wave4 } from '../catalogue/index.js'
@@ -32,7 +33,8 @@ try {
     })
     p.setDefaultTimeout(30000)
     await p.goto(url)
-    const choose = (label, value) => p.getByRole('combobox', { name: label }).selectOption(value)
+    const choose = (label, value) => p.getByRole('dialog').getByRole('combobox', { name: label }).selectOption(value)
+    const shows = id => p.locator(`.explorer[data-pattern="${id}"]`).waitFor()
     const button = (name) => p.getByRole('button', { name, exact: true })
     const ready = async (n) =>
       p.waitForFunction((count) => document.querySelectorAll('.panel .note').length === count, n)
@@ -70,26 +72,25 @@ try {
     await flip.click()
     await ready(21)
     assert.match(await p.locator('.groups button').first().textContent(), /CC E G/)
-    await choose('Key', 'G')
+    await setKey(p, 'G')
     await ready(21)
     assert.match(await p.locator('.groups').textContent(), /F♯dim/)
     assert.equal(await button('Play exercise').count(), 1)
-    await choose('Texture', 'block')
+    await setOption(p, 'Texture', 'block')
     await p.waitForSelector('.notice')
     assert.equal(await p.locator('.tile-slot').count(), 0)
     await p.locator('header summary').click()
     assert.ok(await button('Note·Tiles').isDisabled())
     await p.locator('header summary').click()
-    await choose('Pattern', 'alberti')
-    await choose('Root', 'D')
-    await choose('Chord', 'minor')
-    await choose('Rhythm', 'p22-014')
+    await openPattern(p, 'alberti')
+    await setKey(p, 'D')
+    await setOption(p, 'Rhythm', 'p22-014')
     await p.waitForSelector('.tile-guide')
     await ready(4)
     await button('Play exercise').click()
     await p.waitForSelector('.pulse-now')
     await button('Stop').click()
-    await choose('Rhythm', 'rests')
+    await setOption(p, 'Rhythm', 'rests')
     await button('Faster').click()
     await ready(4)
     await p.reload()
@@ -110,8 +111,12 @@ try {
       if (label === 'Timed events') assert.equal(JSON.parse(data).focusChords[0], 'Dm')
     }
     await button('Reset').click()
+    await ready(4)
+    assert.equal(await button('Reset').count(), 0)
+    assert.equal(await p.getByRole('spinbutton').inputValue(), '80')
+    await openPattern(p, 'triads')
     await ready(21)
-    await choose('Rhythm', 'eighth-triplet')
+    await setOption(p, 'Rhythm', 'eighth-triplet')
     await button('Loop').click()
     await p.locator('.groups button').first().click()
     await p.waitForSelector('.current')
@@ -122,44 +127,40 @@ try {
     await open()
     const results = p.locator('.results button')
     assert.equal(await results.count(), catalogue.length)
-    await choose('Collection', 'wave1')
-    assert.equal(await results.count(), 89)
     for (const [name, count] of Object.entries({
       P22: 60,
-      wave3: 25,
-      wave4: 54,
       P14: 49,
       P15: 40,
       P16: 30,
       P17: 32,
-      wave2: 36,
       P08: 22,
       P09: 23,
       P10: 25,
       P11: 15,
     })) {
-      await choose('Collection', name)
+      await choose('Family', name)
       assert.equal(await results.count(), count)
     }
-    await choose('Collection', 'P06')
+    await choose('Family', 'P06')
     assert.equal(await results.count(), 26)
-    await choose('Collection', 'P01')
+    await choose('Family', 'P01')
     assert.equal(await results.count(), 42)
-    await choose('Collection', 'pilot')
-    assert.equal(await results.count(), 12)
+    await choose('Family', '')
+    await p.getByText('Find by chord').click()
+    const byChord = scope => catalogue.filter(row => row[scope].includes('Dm')).length
     await choose('Reference chord', 'Dm')
-    assert.equal(await results.count(), 3)
+    assert.equal(await results.count(), byChord('contains'))
     await choose('Chord relationship', 'focus')
-    assert.equal(await results.count(), 2)
-    assert.doesNotMatch(await p.locator('.results').textContent(), /Diatonic triads/)
-    await choose('Reference chord', '')
+    assert.equal(await results.count(), byChord('focus'))
+    await button('Clear filters').click()
+    assert.equal(await results.count(), catalogue.length)
     const search = p.getByRole('searchbox')
     await search.fill('five fingers')
-    assert.equal(await results.count(), 1)
-    await search.fill('')
-    for (const [i, row] of pilot.entries()) {
-      if (i) await open()
-      await results.nth(i).click()
+    assert.ok(await results.count() > 0)
+    for (const row of pilot) {
+      await searchLibrary(p, row.id)
+      assert.equal(await results.count(), 1, row.id)
+      await results.click()
       const expectedSlots = (reverse) => {
         const { sheet, preview } = build({ ...preset(row), reverse })
         return (sheet ?? preview).items.length
@@ -168,7 +169,7 @@ try {
       await ready(count)
       await p.waitForSelector('.tile-slot')
       assert.equal(await p.locator('.tile-slot').count(), expectedSlots(false), row.name)
-      assert.ok((await p.locator('.track').textContent()).includes(row.id))
+      await shows(row.id)
       assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width)
       await flip.click()
       await ready(count)
@@ -176,7 +177,6 @@ try {
       assert.equal(await p.locator('.tile-slot').count(), expectedSlots(true), row.name)
     }
     await open()
-    await choose('Collection', '')
     for (const id of [
       'P01-021',
       'P02-012',
@@ -202,7 +202,7 @@ try {
       const row = catalogue.find((item) => item.id === id)
       await ready(row.reference.notes.length)
       await p.waitForSelector('.tile-slot')
-      assert.ok((await p.locator('.track').textContent()).includes(id))
+      await shows(id)
       assert.equal(await p.evaluate(() => document.documentElement.scrollWidth), width)
       await flip.click()
       await ready(row.reference.notes.length)
@@ -216,15 +216,12 @@ try {
       }
       await open()
     }
-    await choose('Collection', 'wave4')
-    await search.fill('')
-    assert.equal(await results.count(), 54)
     for (const [i, row] of wave4.slice(...range).entries()) {
       if (i) await open()
       await search.fill(row.id)
       assert.equal(await results.count(), 1)
       await results.first().click()
-      assert.equal(await p.getByRole('combobox', { name: 'Key' }).locator('option').count(), 12)
+      assert.equal(await p.locator('.key-stepper').count(), 1)
       for (const name of ['Chord', 'Scale', 'Rhythm'])
         assert.equal(await p.getByRole('combobox', { name }).count(), 0)
       const count = row.reference.parts.flatMap((part) => part.bars.flat())
@@ -239,7 +236,7 @@ try {
       for (const reverse of [false, true]) {
         if (reverse) await flip.click()
         await ready(count)
-        assert.equal(await p.locator('.track').textContent().then((t) => t.includes(row.id)), true)
+        await shows(row.id)
         const { score } = build({ ...preset(row), reverse })
         assert.deepEqual(await groups.allTextContents(), score.occurrences.map((o) =>
           o.chord.replaceAll('#', '♯').replace(/([A-G])b/g, '$1♭')), row.id)

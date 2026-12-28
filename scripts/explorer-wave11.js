@@ -3,6 +3,7 @@ import { mkdir } from 'node:fs/promises'
 import { chromium } from 'playwright'
 import { wave11 } from '../catalogue/index.js'
 import { build, preset } from '../explorer/model.js'
+import { openPattern, setOption } from './explorer-page.js'
 import { captureScore } from './capture-score.js'
 
 const base = process.argv[2] ?? 'http://127.0.0.1:5318'
@@ -21,21 +22,14 @@ try {
     const page = await browser.newPage({ viewport: { width, height: 930 }, deviceScaleFactor: 2 })
     const errors = []
     page.on('pageerror', error => errors.push(error.message))
-    const picker = page.getByRole('combobox', { name: 'Pattern', exact: true })
     const reverseButton = page.getByRole('button', { name: 'Reverse passage' })
     const panel = page.locator('.panel[aria-busy=false]')
     let scenario
     let count = 0
     try {
       await page.goto(new URL('?pattern=' + wave11[first - 1].slug, base).href)
-      if (first === 1) {
-        await page.locator('.browse').click()
-        await page.getByRole('combobox', { name: 'Collection' }).selectOption('wave11')
-        assert.equal(await page.locator('.results button').count(), 79)
-        await page.getByRole('button', { name: 'Close library' }).click()
-      }
       for (const row of wave11.slice(first - 1, last)) {
-        await picker.selectOption(row.slug)
+        await openPattern(page, row.slug)
         const state = preset(row)
         const voice = row.instruments[0] === 'voice'
         const variants = voice ? ['high', 'low'] : state.instrument ? row.instruments : [undefined]
@@ -43,7 +37,7 @@ try {
         assert.equal(await reverseButton.isDisabled(), Boolean(reason), row.id)
         if (reason) assert.equal(await reverseButton.getAttribute('title'), reason)
         for (const instrument of variants) {
-          if (instrument) await page.getByRole('combobox', { name: voice ? 'Voice' : 'Instrument', exact: true }).selectOption(instrument)
+          if (instrument) await setOption(page, voice ? 'Voice' : 'Instrument', instrument)
           for (const reverse of reason ? [false] : [false, true]) {
             scenario = [row.id, instrument, reverse ? 'reverse' : 'forward'].filter(Boolean).join(' ')
             if (((await reverseButton.getAttribute('aria-pressed')) === 'true') !== reverse) await reverseButton.click()

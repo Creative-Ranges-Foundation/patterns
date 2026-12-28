@@ -1,9 +1,11 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react'
 import { musicXML } from '../src/index.js'
+import { Play, Square, FlipHorizontal2, Check } from 'lucide-react'
 import { build } from './model.js'
+import { Tempo } from './Controls.jsx'
 import { usePlayback } from './playback.js'
 
-export function Task({ document, settings, onReverse, Notation }) {
+export function Task({ document, settings, change, onReveal, Notation }) {
   const [variant, setVariant] = useState(0)
   const [selection, select] = useState('')
   const [stage, setStage] = useState(0)
@@ -31,6 +33,7 @@ export function Task({ document, settings, onReverse, Notation }) {
     setPlayed(false)
     setNotationError(false)
     select('')
+    onReveal(false)
     prompt.current?.focus()
   }
   function download(answer) {
@@ -42,41 +45,43 @@ export function Task({ document, settings, onReverse, Notation }) {
     link.click()
     setTimeout(() => URL.revokeObjectURL(url), 1000)
   }
+  const another = document.exercise.task.variants.length > 0
   return <section className="task" aria-labelledby="task-title">
-    <h2 id="task-title" ref={prompt} tabIndex={-1}>{document.exercise.title}</h2>
-    <p>{task.prompt}</p>
-    {task.set && <p>{task.set}</p>}
-    <div className="task-controls">
-      <button className="btn" onClick={() => {
-        if (player.position) {
-          player.stop()
-          return
-        }
-        solution.stop()
-        setPlayed(true)
-        player.play(undefined, task.timing)
-      }}>{player.position ? 'Stop' : played ? 'Replay' : 'Play'}</button>
-      {!task.reverseReason && <button className="btn" aria-pressed={settings.reverse} onClick={onReverse}>Reverse</button>}
-      <button className="btn" onClick={() => download(false)}>Download learner sheet</button>
+    <div className="transport task-listen">
+      <h2 id="task-title" ref={prompt} tabIndex={-1}>{task.prompt}</h2>
+      {task.set && <p className="task-set">{task.set}</p>}
+      <div className="playrow">
+        <button className="play" onClick={() => {
+          if (player.position) {
+            player.stop()
+            return
+          }
+          solution.stop()
+          setPlayed(true)
+          player.play(undefined, task.timing)
+        }}>
+          {player.position ? <Square fill="currentColor" /> : <Play fill="currentColor" />}
+          {player.position ? 'Stop' : played ? 'Replay' : 'Play'}
+        </button>
+        <p className="task-phase" role="status">{player.position ? player.position.phase ?? 'Listen' : ''}</p>
+        <div className="play-options">
+          <Tempo value={settings.tempo} onChange={tempo => change({ tempo })} />
+          {!task.reverseReason && <button className="loop" aria-pressed={settings.reverse}
+            onClick={() => change({ reverse: !settings.reverse })}><FlipHorizontal2 size={19} /> Reverse</button>}
+        </div>
+      </div>
     </div>
-    <p role="status">{player.position ? player.position.phase ?? 'Listen' : ''}</p>
     {(player.error || solution.error) && <p role="alert">{player.error || solution.error}</p>}
-    {!revealed && (task.choices ? <fieldset>
+    {!revealed && (task.choices ? <fieldset className="answers">
       <legend>Your answer</legend>
-      {task.choices.map(choice => <label key={choice}>
+      {task.choices.map(choice => <label key={choice} className="answer">
         <input type="radio" name="task-choice" checked={selection === choice} onChange={() => select(choice)} />
-        {choice}
+        <span>{choice}</span>
+        <Check aria-hidden="true" />
       </label>)}
-    </fieldset> : <button className="btn" aria-pressed={Boolean(selection)} onClick={() => select('answered')}>I’ve answered</button>)}
-    <div className="task-controls">
-      {!final && <button className="btn" disabled={!selection} onClick={() => {
-        player.stop()
-        setStage(stage + 1)
-      }}>{revealed ? 'Reveal more' : 'Reveal'}</button>}
-      <button className="btn" onClick={() => reset(variant)}>Retry</button>
-      {document.exercise.task.variants.length > 0 && <button className="btn"
-        onClick={() => reset((variant + 1) % (document.exercise.task.variants.length + 1))}>Another</button>}
-    </div>
+    </fieldset> : <button className="answered" aria-pressed={Boolean(selection)} onClick={() => select('answered')}>
+      I’ve answered {selection && <Check size={20} />}
+    </button>)}
     {revealed && <div className="task-result" ref={result} tabIndex={-1} role="status" aria-atomic="true">
       {final ? <>
         {task.choices && <strong className={selection === task.answer.choice ? 'task-correct' : 'task-incorrect'}>
@@ -87,17 +92,27 @@ export function Task({ document, settings, onReverse, Notation }) {
         {task.answer.criteria && <p>{task.answer.criteria}</p>}
       </> : <p>Answer stage {stage} of {stages + 1}</p>}
     </div>}
-    {final && <div className="task-controls">
-      <button className="btn" onClick={() => {
+    <div className="task-actions">
+      {!final && <button className="btn" disabled={!selection} onClick={() => {
+        player.stop()
+        setStage(stage + 1)
+        onReveal(stage + 1 > stages)
+      }}>{revealed ? 'Reveal more' : 'Reveal'}</button>}
+      {another && <button className={final ? 'btn' : 'btn btn-quiet'}
+        onClick={() => reset((variant + 1) % (document.exercise.task.variants.length + 1))}>Another</button>}
+      {final && <button className="btn btn-quiet" onClick={() => {
         player.stop()
         if (solution.position) solution.stop()
         else solution.play()
-      }}>{solution.position ? 'Stop answer' : 'Play answer'}</button>
-      <button className="btn" onClick={() => download(true)}>Download answer sheet</button>
-    </div>}
+      }}>{solution.position ? 'Stop answer' : 'Play answer'}</button>}
+      {revealed && <button className={final && !another ? 'btn' : 'btn btn-quiet'} onClick={() => reset(variant)}>Retry</button>}
+    </div>
     {notationError && <p role="alert">Could not render the notation.</p>}
-    {(task.notation || revealed) && <Notation key={variant + '-' + stage} xml={xml} player={final ? solution : player}
-      onRender={() => setNotationError(false)} onError={() => setNotationError(true)} />}
-    {task.reverseReason && <p className="reverse-reason">Forward only. {task.reverseReason}</p>}
+    {(task.notation || revealed) && <div className="task-notation"><Notation key={variant + '-' + stage} xml={xml} player={final ? solution : player}
+      onRender={() => setNotationError(false)} onError={() => setNotationError(true)} /></div>}
+    <p className="task-sheets">
+      <button onClick={() => download(false)}>Download learner sheet</button>
+      {final && <button onClick={() => download(true)}>Download answer sheet</button>}
+    </p>
   </section>
 }

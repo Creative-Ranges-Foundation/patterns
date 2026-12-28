@@ -21,11 +21,11 @@ try {
     let count = 0
     for (const row of wave12.slice(first - 1, last)) {
       await page.goto(new URL('?pattern=' + row.slug, base).href)
-      await panel.getByRole('heading', { name: row.name, exact: true }).waitFor()
+      await page.getByRole('heading', { name: row.name, exact: true, level: 1 }).waitFor()
       if (row === wave12[0]) {
         await page.locator('.browse').press('Enter')
         const library = page.getByRole('dialog')
-        await library.getByRole('combobox', { name: 'Collection' }).selectOption('wave12')
+        await library.getByRole('combobox', { name: 'Family' }).selectOption('P24')
         assert.equal(await library.locator('.results button').count(), 54)
         const cards = await library.locator('.results').innerHTML()
         for (const { document } of wave12) {
@@ -51,7 +51,8 @@ try {
         if (task.answer.criteria) assert.ok(!before.includes(task.answer.criteria), problem)
         assert.equal(await panel.getByRole('button', { name: 'Download answer sheet' }).count(), 0, problem)
         assert.ok(!new URL(page.url()).search.includes(task.answer.choice ?? '##'), problem)
-        if (!task.notation) assert.equal(await panel.locator('svg').count(), 0, problem)
+        if (!task.notation) assert.equal(await panel.locator('.notation-scroll').count(), 0, problem)
+        assert.equal(await page.locator('.story, .shape').count(), 0, problem)
         assert.equal(await panel.getByRole('button', { name: 'Reveal', exact: true }).isDisabled(), true)
         const downloading = page.waitForEvent('download')
         await panel.getByRole('button', { name: 'Download learner sheet' }).press('Enter')

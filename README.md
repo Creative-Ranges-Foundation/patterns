@@ -12,7 +12,7 @@ A public working catalogue for Creative Ranges Foundation teachers. A **pattern*
 
 The catalogue accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example awaits teacher review.
 
-Choose **Pattern library → Wave 12** for 54 listening, singing, writing and performance tasks. Play the prompt, answer, then reveal the score and explanation. Use Another when the exercise offers variants. `npm run wave12` writes `out/wave-12.zip`. `npm run review` writes `out/patterns-teacher-review.zip` with all wave packs and an instrument-grouped teacher checklist.
+In the Explorer, choose **Browse all** and the **Musicianship and ear training** family for 54 listening, singing, writing and performance tasks. Play the prompt, answer, then reveal the score and explanation. Use Another when the exercise offers variants. `npm run wave12` writes `out/wave-12.zip`. `npm run review` writes `out/patterns-teacher-review.zip` with all wave packs and an instrument-grouped teacher checklist.
 
 Synthesized notes and percussion illustrate pitch, timing and articulation. Teacher review still covers how the examples feel on real instruments or voices, practical range and breath, notation and the level of each task.
 
@@ -20,7 +20,7 @@ The branches build on each other. Merge `feat/pattern-wave-one` through `feat/pa
 
 ## Wave 9
 
-**Pattern library → Wave 9** contains 97 bass, keyboard, strumming and fingerpicking exercises.
+Wave 9 contains 97 bass, keyboard, strumming and fingerpicking exercises.
 
 Try [slap and pop octaves](examples/wave9/p14-048.json), [a two-bar montuno](examples/wave9/p15-037.json), [island strumming](examples/wave9/p16-021.json), [a forward banjo roll](examples/wave9/p17-022.json) or [fret-12 harmonics](examples/wave9/p17-032.json). Compatible strums offer Guitar and Ukulele. The island strum opens on Ukulele.
 
@@ -28,7 +28,7 @@ Run `npm run wave9` to write `out/wave9`, and `node scripts/check-outputs.js --w
 
 ## Wave 8
 
-**Pattern library → Wave 8** contains 75 studies in extended harmony, jazz and bebop, and pedals and ostinatos. Wave 8 brought the library to 482 examples and 17 aliases. All await teacher review.
+Wave 8 contains 75 studies in extended harmony, jazz and bebop, and pedals and ostinatos. Wave 8 brought the library to 482 examples and 17 aliases. All await teacher review.
 
 Try [drop 2 voicings](examples/wave8/p07-013.json), [a minor ii–V–i line](examples/wave8/p12-018.json) or [the three-layer ostinato](examples/wave8/p13-019.json). Chord symbols carry slash basses where the written bass differs from the root. Tied pedals sustain through chord changes.
 
@@ -36,7 +36,7 @@ Run `npm run wave8` to write `out/wave8`. Run `node scripts/check-outputs.js --w
 
 ## Wave 7
 
-**Pattern library → Wave 7** contains 114 pitched studies. Eleven aliases lead to existing exercises. Wave 7 brought the library to 407 examples. Filter by family or search by name, alias or ID. A pattern ID in a link works in any case.
+Wave 7 contains 114 pitched studies. Eleven aliases lead to existing exercises. Wave 7 brought the library to 407 examples. Filter by family or search by name, alias or ID. A pattern ID in a link works in any case.
 
 Try [the contrary-motion duet](examples/wave7/p04-014.json), [minor pentatonic box sequences](examples/wave7/p08-013.json), [twelve-bar walking blues](examples/wave7/p09-014.json) or [the major thirteenth arpeggio](examples/wave7/p01-032.json). The playing guide shows simultaneous parts and guitar frets. Single-line exercises support native Note·Tiles where the sheet can preserve the notes and timing.
 
@@ -44,19 +44,19 @@ Run `npm run wave7` for the review pack in `out/wave7`. Check all 228 scores and
 
 ## Wave 6
 
-Choose **Pattern library → Wave 6** for 48 rhythm, sticking and kit exercises. **Kit** collects the six drum-kit exercises. Try [quintuplets](examples/wave6/p22-010.json), [five against four](examples/wave6/p22-058.json) or [paradiddles over feet](examples/wave6/p23-056.json). Search an alias name or ID to find its original exercise. Use Tempo, Reverse and Loop with the beat grid, or play a bar on its own.
+Wave 6 has 48 rhythm, sticking and kit exercises. Search for “drum kit” to find the six kit exercises. Try [quintuplets](examples/wave6/p22-010.json), [five against four](examples/wave6/p22-058.json) or [paradiddles over feet](examples/wave6/p23-056.json). Search an alias name or ID to find its original exercise. Use Tempo, Reverse and Loop with the beat grid, or play a bar on its own.
 
 Run `npm run wave6` to write the teacher review pack to `out/wave6`, or supply a new destination after `--`. Run `node scripts/check-outputs.js --wave6 out/wave6` to render the 96 scores and check the [independent references](catalogue/wave6.json). The pack includes exercise JSON, timed events and MusicXML in both directions. Teacher review is pending.
 
 ## Wave 5
 
-Choose **Pattern library → Wave 5** or **Rudiments** for 40 snare exercises from Wave 5. Try the [five stroke roll](examples/wave5/p23-007.json), [flamacue](examples/wave5/p23-023.json) or [triple ratamacue](examples/wave5/p23-040.json). Figure buttons play the displayed sticking. Use Tempo, Reverse and Loop to practise with the two-hand guide.
+Wave 5 has 40 snare exercises, in the **Rudiments** family. Try the [five stroke roll](examples/wave5/p23-007.json), [flamacue](examples/wave5/p23-023.json) or [triple ratamacue](examples/wave5/p23-040.json). Figure buttons play the displayed sticking. Use Tempo, Reverse and Loop to practise with the two-hand guide.
 
 Run `npm run wave5` to write a review pack to `out/wave5`, or pass a new folder after `--`. Run `node scripts/check-outputs.js --wave5 out/wave5` to compare both directions with [hand-written references](catalogue/wave5.json) and render all 80 MusicXML scores. The scores and guides include accents, buzzes, flams and drags. Teacher review is pending.
 
 ## Wave 4
 
-Choose **Pattern library → Wave 4** for 54 accompaniment exercises. Each has a key selector, tempo, loop and reverse. Chord buttons play one bar. The playing guide shows stroke directions, picking fingers or keyboard hands on a beat grid. Guitar guides also show the fretted shapes. Bass uses the pitch guide where possible.
+Wave 4 has 54 accompaniment exercises. Each has a key stepper, tempo, loop and reverse. Chord buttons play one bar. The playing guide shows stroke directions, picking fingers or keyboard hands on a beat grid. Guitar guides also show the fretted shapes. Bass uses the pitch guide where possible.
 
 | Family | Count | Try this |
 |---|---:|---|
@@ -69,7 +69,7 @@ Run `npm run wave4` for the review pack in `out/wave4`, or pass a new directory 
 
 ## Wave 3
 
-Choose **Pattern library → Wave 3 · Rhythm** for 25 rhythm exercises. The [23 additions](LEDGER.md#wave-3-additions) and two pilot rhythms bring the library to 151 patterns. Try [swung eighths](examples/wave3/p22-014.json), [ties across the beat](examples/wave3/p22-029.json) or [3+3+2 accents](examples/wave3/p22-040.json). Flip the passage to hear the durations and attacks in reverse.
+Wave 3 completes 25 rhythm exercises. The [23 additions](LEDGER.md#wave-3-additions) and two pilot rhythms bring the library to 151 patterns. Try [swung eighths](examples/wave3/p22-014.json), [ties across the beat](examples/wave3/p22-029.json) or [3+3+2 accents](examples/wave3/p22-040.json). Flip the passage to hear the durations and attacks in reverse.
 
 To practise a melody with a different rhythm, select a major arpeggio and choose **Swung eighths** under **Rhythm**. Try **Tied eighths across the beat** on diatonic triads. The menu lists cells that fit each group of notes.
 
@@ -77,7 +77,7 @@ Run `npm run wave3` for the 25-pattern review pack. All 50 versions have MusicXM
 
 ## Wave 2
 
-Open **Pattern library → Wave 2** to browse [36 new exercises](LEDGER.md#wave-2) in the 128-pattern library. Choose a family or search for a formula such as `1235`. Use the flip button to practise the passage backwards.
+Wave 2 has [36 exercises](LEDGER.md#wave-2) in the 128-pattern library. Choose a family or search for a formula such as `1235`. Use the flip button to practise the passage backwards.
 
 | Family | Count | Try this |
 |---|---:|---|
@@ -90,7 +90,7 @@ Run `npm run wave2` to create a teacher review pack in `out/wave2`, or supply a 
 
 ## Wave 1
 
-Open **Pattern library** and choose Wave 1, an individual family or Original pilot. The [80 additions](LEDGER.md#wave-1-additions) join nine Wave 1 pilot entries. The other three pilot entries are diatonic sevenths and two rhythm exercises.
+The [80 additions](LEDGER.md#wave-1-additions) join nine Wave 1 pilot entries. The other three pilot entries are diatonic sevenths and two rhythm exercises.
 
 | Family | Pilot | Added | Available | Target |
 |---|---:|---:|---:|---:|
@@ -106,7 +106,7 @@ The [new records](catalogue/wave1.json) include concert-pitch reference notes, t
 
 ## Twelve-pattern pilot
 
-Choose **Original pilot** under **Pattern library** in the Explorer to load any of the [12 reference exercises](LEDGER.md#twelve-pattern-pilot). Search by name, alias, level or instrument. The chord filter uses the starting exercise. **Contains Dm** finds the C major triads, D minor arpeggio and D minor Alberti bass. **Practises Dm** finds the latter two. Expand the teaching objective for a cue, prerequisite and a link back to the original settings.
+The pilot set up [12 reference exercises](LEDGER.md#twelve-pattern-pilot). Search by name, alias, level or instrument. The chord filter uses the starting exercise. **Contains Dm** finds the C major triads, D minor arpeggio and D minor Alberti bass. **Practises Dm** finds the latter two. **How to practise** gives a cue and a prerequisite. **Reset** restores the original settings.
 
 The [catalogue](catalogue/pilot.json) contains the teaching metadata and independent expected performances. Each example supplies the rule, input and starting settings. Use `npm run catalogue` after editing to validate the records and refresh the browser index and ledger. Both tests and production builds check for drift. Run `npm run pilot` to create a fresh review pack in `out/pilot`, or pass a new directory after `--`. Each folder includes forward and reverse files. Eight reversed references cannot preserve the starting octave in native Tiles and include a notice instead.
 
@@ -116,9 +116,18 @@ All 12 are awaiting teacher review. Suggested levels and instruments are startin
 
 Run `npm ci` and `npm run dev` with Node 22.12 or newer. Open the local URL Vite prints. For a static build, run `npm run build` and serve `explorer/dist` at the site root. Use `npm run preview` to check it locally.
 
-Start with the seven diatonic triads of C major. Select a different key or scale to see the derived chords. Click a chord to hear its group, or press Play for the whole exercise. Loop repeats the current selection. Playback uses a browser synthesizer shared by the PepperScore and Note·Tiles highlights. Changing a setting stops playback.
+Press **Try me** to land on a surprise pattern, or **Browse all** to search the index. Each pattern shows its title, a player, its story, how to practise it, and a score beside a tile sheet or playing guide.
 
-- Use the flip icon beside Loop to reverse the entire passage. Flip again to restore it. A reversed link keeps the direction. Reversed downloads use the `_rev` suffix before the format extension.
+- The **Key** arrows move a semitone at a time. Patterns with a fixed key or no key leave them out. The **Related** arrows step through the patterns that share a story.
+- **Score** and **Tiles** hide or show each pane. The choice is remembered on the device.
+- **More options** holds the scale, chord, rhythm, texture and instrument choices that suit the pattern.
+- Listening tasks show their story after Reveal.
+
+[Stories](catalogue/stories.json) explain one idea shared by related patterns, in learning order. The [design](docs/explorer-discover.md) lists the writing rules. `npm test` checks the stories that exist, and `npm run stories:check` also requires every pattern to have one. Pass draft files to check them together, e.g. `npm run stories:check -- a.json b.json`. Every story awaits teacher review.
+
+The Explorer opens on the seven diatonic triads of C major. Select a different key or scale to see the derived chords. Click a chord to hear its group, or press Play for the whole exercise. Loop repeats the current selection. Playback uses a browser synthesizer shared by the PepperScore and Note·Tiles highlights. Changing a setting stops playback.
+
+- Use **Reverse** beside Loop to reverse the entire passage. Flip again to restore it. A reversed link keeps the direction. Reversed downloads use the `_rev` suffix before the format extension.
 - Choose triads, sevenths, arpeggios, Alberti bass, thirds, fourths, groups of three or four, a five-note walk, triplets or a pattern of notes and rests. The selectors offer compatible settings from the v1 rules. Starting pitches use octave 4.
 - Block chords, certain accidentals, high registers and some tempos cannot be reproduced in Note·Tiles. The page explains the restriction and keeps the score available.
 - Copy link stores the settings in the URL. On browsers without clipboard access, copy from the prompt. Links require access to the same running site.
@@ -126,7 +135,7 @@ Start with the seven diatonic triads of C major. Select a different key or scale
 
 ### Explorer verification
 
-Run `npm test` for generator and selector tests. After building, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`. In another terminal run `npx playwright install chromium` if needed and `npm run test:explorer`. Set CHROMIUM to a local executable to use an installed browser, or pass another preview URL after `--`. The browser test checks both viewers, playback highlights, looping, unavailable sheets, downloads and URL restoration at desktop and phone widths. Run `node scripts/check-rhythm-playback.js` with the same optional URL to check Web Audio attack times for swing, ties, graces, polyrhythm and metric modulation. These checks do not assess physical audio quality.
+Run `npm test` for generator, selector and story tests. `npm run test:explorer:discover` checks Try me, the key and related arrows, stories, the score and tile toggles, listening tasks and the index at 320, 390 and 1366 px. It uses port 5318, or the URL you pass after `--`. After building, start `npm run preview -- --host 127.0.0.1 --port 4173 --strictPort`. In another terminal run `npx playwright install chromium` if needed and `npm run test:explorer`. Set CHROMIUM to a local executable to use an installed browser, or pass another preview URL after `--`. The browser test checks both viewers, playback highlights, looping, unavailable sheets, downloads and URL restoration at desktop and phone widths. Run `node scripts/check-rhythm-playback.js` with the same optional URL to check Web Audio attack times for swing, ties, graces, polyrhythm and metric modulation. These checks do not assess physical audio quality.
 
 ## Generate an exercise
 
@@ -172,12 +181,12 @@ Download the raw MusicXML for a score reader or import the raw tiles JSON into N
 
 ## Wave 10
 
-**Pattern library → Wave 10** contains 60 fretted technique and 32 bowed string examples. The library has 671 examples and 17 aliases. Wave 10 awaits teacher review. The **Finger orders** collection groups all 24 permutations. Bowed studies offer Violin, Viola and Cello with instrument-specific clefs and fingerings.
+Wave 10 contains 60 fretted technique and 32 bowed string examples. The library has 671 examples and 17 aliases. Wave 10 awaits teacher review. Search for “finger order” to find all 24 permutations. Bowed studies offer Violin, Viola and Cello with instrument-specific clefs and fingerings.
 
 Run `npm run wave10` to write the teacher pack in `out/wave10`. The review archive is `out/wave-10.zip`. Run `node scripts/check-outputs.js --wave10 out/wave10` to check the pack against the reference and render each score. Use `node scripts/explorer-wave10.js` against the built Explorer, optionally with `EXPLORER_RANGE=25-48`. `node scripts/check-string-playback.js` checks the Web Audio pitch curves and attacks.
 
 ## Wave 11
 
-**Pattern library → Wave 11** has 37 keyboard studies and 42 voice, wind and brass studies. The library has 750 examples and 17 existing aliases. All 79 new studies await teacher review.
+Wave 11 has 37 keyboard studies and 42 voice, wind and brass studies. The library has 750 examples and 17 existing aliases. All 79 new studies await teacher review.
 
 Run `npm run wave11` to write the pack to `out/wave11`. Run `node scripts/check-outputs.js --wave11 out/wave11` to check its reference performances and render the scores. Run `node scripts/explorer-wave11.js` against the built Explorer and `node scripts/check-study-playback.js` to check its playback. The [Wave 11 report](out/wave-11-report.md) links the local review archive and screenshots.

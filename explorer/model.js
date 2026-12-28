@@ -201,15 +201,21 @@ const enharmonics = [
   ['Bb', 'A#'],
   ['B', 'Cb'],
 ]
-export function keysFor(s) {
-  const { chord, pulse, progression, pitchedScore, fixedKey } = choices(s)
-  if (fixedKey) return [entries[s.pattern].document.exercise.tonic.slice(0, -1)]
+export function isMinor(s) {
+  const { chord, pulse, progression, pitchedScore } = choices(s)
   const home = progression && entries[s.pattern].document.exercise
-  const minor = pitchedScore ? entries[s.pattern].document.pattern.mode === 'minor' : home
+  return pitchedScore ? entries[s.pattern].document.pattern.mode === 'minor' : home
     ? home.tonic[0] === home.progression[0].root[0] && home.progression[0].quality.startsWith('minor')
     : chord ? s.chord.includes('minor') : !pulse && s.scale.includes('minor')
+}
+export function keysFor(s) {
+  if (choices(s).fixedKey) return [entries[s.pattern].document.exercise.tonic.slice(0, -1)]
+  const minor = isMinor(s)
   return enharmonics.map((names, i) => names[Number(minor && [1, 8].includes(i))])
 }
+// The five black keys have two everyday names. Fb, E# and B# are spellings, not names a learner needs.
+export const otherName = key =>
+  enharmonics.find(names => names.includes(key) && names.every(name => name.length === 2))?.find(name => name !== key)
 
 export function build(s, variant = 0) {
   const { chord, pulse, progression, sticking, pitchedScore } = choices(s)

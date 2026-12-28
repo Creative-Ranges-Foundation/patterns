@@ -16,6 +16,8 @@
     "dev": "node scripts/assets.js && vite explorer",
     "build": "node scripts/catalogue.js && node scripts/assets.js && vite build explorer",
     "preview": "vite preview explorer",
+    "stories:check": "node scripts/stories-check.js",
+    "test:explorer:discover": "node scripts/explorer-discover.js",
     "test:explorer": "node scripts/explorer-browser.js",
     "test:explorer:wave7": "node scripts/explorer-scores.js",
     "catalogue": "node scripts/catalogue.js --write",

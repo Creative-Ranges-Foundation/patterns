@@ -4,6 +4,7 @@ import { chromium } from 'playwright'
 import { catalogue, wave9 } from '../catalogue/index.js'
 import { build, preset } from '../explorer/model.js'
 import { isUnpitched, techniqueLabels, techniqueMarks } from '../src/fretted.js'
+import { openPattern, setOption } from './explorer-page.js'
 import { captureScore } from './capture-score.js'
 
 const base = process.argv[2] ?? 'http://127.0.0.1:5318'
@@ -25,28 +26,19 @@ try {
     const errors = []
     page.on('pageerror', error => errors.push(error.message))
     page.on('response', response => { if (response.status() >= 400) errors.push(response.url()) })
-    const pattern = page.getByRole('combobox', { name: 'Pattern', exact: true })
-    const instrument = page.getByRole('combobox', { name: 'Instrument', exact: true })
     const flip = page.getByRole('button', { name: 'Reverse passage' })
     const staffSizes = []
     let count = 0
     let scenario = 'loading'
     try {
       await page.goto(new URL('?pattern=' + rows[0].slug, base).href)
-      if (!staffAudit && start === 1) {
-        await page.locator('.browse').click()
-        await page.getByRole('combobox', { name: 'Collection' }).selectOption('wave9')
-        assert.equal(await page.locator('.results button').count(), 97)
-        await page.getByRole('button', { name: 'Close library' }).click()
-      }
       for (const row of rows) {
-        await pattern.selectOption(row.slug)
+        await openPattern(page, row.slug)
         const state = preset(row)
         const variants = staffAudit || !row.instruments.includes('ukulele')
           ? [state.instrument] : [state.instrument, state.instrument === 'ukulele' ? 'guitar' : 'ukulele']
         for (const choice of variants) {
-          if (choice && await instrument.count() && await instrument.inputValue() !== choice)
-            await instrument.selectOption(choice)
+          if (choice && choice !== state.instrument) await setOption(page, 'Instrument', choice)
           for (const reverse of staffAudit ? [false] : [false, true]) {
             scenario = [row.id, choice, reverse ? 'reverse' : 'forward'].filter(Boolean).join(' ')
             if ((await flip.getAttribute('aria-pressed') === 'true') !== reverse) await flip.click()

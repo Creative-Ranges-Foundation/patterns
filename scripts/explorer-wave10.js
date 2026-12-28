@@ -3,6 +3,7 @@ import { mkdir } from 'node:fs/promises'
 import { chromium } from 'playwright'
 import { wave10 } from '../catalogue/index.js'
 import { build, preset } from '../explorer/model.js'
+import { openPattern, searchLibrary, setOption } from './explorer-page.js'
 import { captureScore } from './capture-score.js'
 
 const base = process.argv[2] ?? 'http://127.0.0.1:5318'
@@ -24,8 +25,6 @@ try {
     const page = await browser.newPage({ viewport: { width, height: 930 }, deviceScaleFactor: 2 })
     const errors = []
     page.on('pageerror', error => errors.push(error.message))
-    const picker = page.getByRole('combobox', { name: 'Pattern', exact: true })
-    const instruments = page.getByRole('combobox', { name: 'Instrument', exact: true })
     const flip = page.getByRole('button', { name: 'Reverse passage' })
     const panel = page.locator('.panel[aria-busy=false]')
     let scenario
@@ -33,24 +32,19 @@ try {
     try {
       await page.goto(new URL('?pattern=p18-001', base).href)
       if (start === 1) {
-        assert.equal(await picker.locator('optgroup[label="Finger orders"] option').count(), 24)
-        await page.locator('.browse').click()
-        const collection = page.getByRole('combobox', { name: 'Collection' })
-        for (const [value, count] of [['wave10', 92], ['fingers', 24]]) {
-          await collection.selectOption(value)
-          assert.equal(await page.locator('.results button').count(), count)
-        }
+        const results = await searchLibrary(page, 'finger order')
+        assert.ok(await results.count() >= 24)
         await page.getByRole('button', { name: 'Close library' }).click()
       }
       for (const row of wave10.slice(start - 1, end)) {
-        await picker.selectOption(row.slug)
+        await openPattern(page, row.slug)
         const state = preset(row)
         const variants = row.id.startsWith('P21-') ? ['violin', 'viola', 'cello'] : [row.instruments[0]]
         const reason = row.document.pattern.reverseReason
         assert.equal(await flip.isDisabled(), Boolean(reason), row.id)
         if (reason) assert.equal(await flip.getAttribute('title'), reason)
         for (const instrument of variants) {
-          if (state.instrument) await instruments.selectOption(instrument)
+          if (state.instrument) await setOption(page, 'Instrument', instrument)
           for (const reverse of reason ? [false] : [false, true]) {
             scenario = [row.id, instrument, reverse ? 'reverse' : 'forward'].join(' ')
             if ((await flip.getAttribute('aria-pressed')) === 'true' !== reverse) await flip.click()

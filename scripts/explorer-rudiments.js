@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { mkdir } from 'node:fs/promises'
 import { wave5 } from '../catalogue/index.js'
+import { openPattern, searchLibrary } from './explorer-page.js'
 import { build, preset } from '../explorer/model.js'
 import { stickingText } from '../explorer/sticking.js'
 
@@ -18,30 +19,23 @@ export async function checkRudiments(browser, url, width, range) {
     if (response.status() >= 400) errors.push(response.url())
   })
   try {
-    const open = () => p.locator('.browse').click()
     const button = (name) => p.getByRole('button', { name, exact: true })
     const flip = button('Reverse passage')
-    const collection = p.getByRole('combobox', { name: 'Collection' })
     const results = p.locator('.results button')
-    const search = p.getByRole('searchbox')
     await p.goto(url)
-    await open()
-    for (const key of ['P23', 'wave5']) {
-      await collection.selectOption(key)
-      assert.equal(await results.count(), key === 'P23' ? 53 : 40)
-    }
+    await p.locator('.browse').click()
+    await p.getByRole('combobox', { name: 'Family' }).selectOption('P23')
+    assert.equal(await results.count(), 53)
     const rows = wave5.slice(...range)
     assert.ok(rows.length)
-    await search.fill(rows[0].id)
+    await searchLibrary(p, rows[0].id)
     assert.equal(await results.count(), 1)
     await results.first().click()
-    const pattern = p.getByRole('combobox', { name: 'Pattern', exact: true })
     for (const [i, row] of rows.entries()) {
-      if (i) await pattern.selectOption(row.slug)
+      if (i) await openPattern(p, row.slug)
       const tempo = p.getByRole('spinbutton', { name: 'Tempo' })
       assert.equal(Number(await tempo.inputValue()), row.document.exercise.bpm)
-      for (const name of ['Key', 'Root', 'Chord', 'Scale', 'Rhythm'])
-        assert.equal(await p.getByRole('combobox', { name, exact: true }).count(), 0)
+      assert.equal(await p.locator('.key-stepper, .more').count(), 0)
 
       for (const reverse of [false, true]) {
         scenario = row.id + (reverse ? ' reversed' : ' forward')

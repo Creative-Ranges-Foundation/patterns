@@ -1,0 +1,127 @@
+[
+  {
+    "id": "alberti-bass",
+    "title": "Alberti bass",
+    "patterns": ["P02-005", "P02-006", "P15-008"],
+    "what": "Alberti bass takes the notes of a chord and plays them one at a time: low, high, middle, high.",
+    "why": "It keeps the harmony moving without getting loud. One hand sounds busy while the tune stays clear on top.",
+    "who": "It is named after Domenico Alberti, an Italian musician who used it a lot. He was not the first to play it.",
+    "when": "Alberti lived in the 1700s, and the pattern spread through Classical piano music.",
+    "where": "Mostly in the left hand of piano pieces. It also suits guitar.",
+    "hear": [{ "work": "Piano Sonata in C, K. 545, first movement", "by": "Mozart", "note": "Listen to the left hand at the opening." }],
+    "differences": {
+      "P02-006": "Starts on the top note and returns to the low note every second time.",
+      "P15-008": "Puts a tune in the right hand while the left hand keeps the pattern going."
+    },
+    "sources": [
+      { "title": "Alberti bass, Wikipedia", "url": "https://en.wikipedia.org/wiki/Alberti_bass", "supports": ["what", "who", "when", "where", "hear"] },
+      { "title": "Piano Sonata No. 16 (Mozart), Wikipedia", "url": "https://en.wikipedia.org/wiki/Piano_Sonata_No._16_(Mozart)", "supports": ["hear"] }
+    ],
+    "status": "awaiting-teacher"
+  },
+  {
+    "id": "diatonic-triads",
+    "title": "Triads up the scale",
+    "patterns": ["P06-001", "P06-002", "P06-003", "P06-004", "P06-005", "P06-017"],
+    "what": "A triad is a chord of three notes: a root, a third and a fifth. Here you build one on every note of the scale, using only notes from that scale.",
+    "why": "You meet all seven chords that belong to a key. In a major key three are major, three are minor and one is diminished, which sounds tense.",
+    "where": "Songs in many styles use chords from this set. Try finding them on piano, guitar or bass.",
+    "differences": {
+      "P06-002": "Plays each triad from the top note down.",
+      "P06-003": "Goes up one triad, then down the next.",
+      "P06-004": "Starts each triad on its third, so the root sounds last.",
+      "P06-005": "Starts each triad on its fifth, so the root sits in the middle.",
+      "P06-017": "Moves the third up an octave to spread the notes out."
+    },
+    "status": "awaiting-teacher"
+  },
+  {
+    "id": "boogie-bass",
+    "title": "Boogie bass lines",
+    "patterns": ["P15-011", "P14-029"],
+    "what": "Boogie-woogie is a lively way of playing the blues. A low pattern repeats under the tune and changes only when the chord does.",
+    "why": "The repeated pattern works like a small rhythm section. It keeps the beat strong and leaves the other hand free to play.",
+    "who": "African American musicians created the style. Clarence “Pinetop” Smith recorded “Pinetop’s Boogie Woogie” in Chicago.",
+    "when": "The style is older than the recording, which he made in December 1928.",
+    "where": "In blues piano, and in bass lines played by a band.",
+    "hear": [{ "work": "Pinetop’s Boogie Woogie", "by": "Clarence “Pinetop” Smith", "note": "Follow the low notes that keep repeating on the piano." }],
+    "differences": { "P14-029": "Turns the pattern into a single bass line in even eighth notes." },
+    "sources": [
+      { "title": "Pinetop’s Boogie Woogie, Wikipedia", "url": "https://en.wikipedia.org/wiki/Pinetop%27s_Boogie_Woogie", "supports": ["who", "when", "hear"] },
+      { "title": "Boogie-woogie, Wikipedia", "url": "https://en.wikipedia.org/wiki/Boogie-woogie", "supports": ["what", "who", "when", "where"] }
+    ],
+    "status": "awaiting-teacher"
+  },
+  {
+    "id": "finger-orders",
+    "title": "Fretting finger orders",
+    "patterns": ["P18-001", "P18-002", "P18-003", "P18-024"],
+    "what": "Your fretting fingers have numbers: index is 1, middle is 2, ring is 3 and little finger is 4. Each pattern plays them in a set order, then moves to the next string.",
+    "why": "Fingers often like to move together. Changing the order teaches each one to move by itself and land neatly.",
+    "where": "Guitar players use patterns like these to warm up. You stay in one place on the neck, so the key does not change.",
+    "differences": {
+      "P18-002": "Swaps the last two fingers, so 4 lands before 3.",
+      "P18-003": "Swaps the middle two fingers, so 3 lands before 2.",
+      "P18-024": "Runs backwards from the little finger to the index."
+    },
+    "status": "awaiting-teacher"
+  },
+  {
+    "id": "tresillo",
+    "title": "Tresillo",
+    "patterns": ["P22-047", "P14-042"],
+    "what": "Tresillo is a rhythm made of two long steps and a short one. Count eight quick pulses and play on 1, 4 and 7. That makes groups of 3, 3 and 2.",
+    "why": "The uneven groups push against a steady beat, and that makes people want to move.",
+    "who": "Enslaved Africans brought the rhythm to the Americas. It is common in music from Africa south of the Sahara.",
+    "when": "It crossed the Atlantic during the colonial period.",
+    "where": "In Latin American and Caribbean music, including Cuba’s contradanza, also called the habanera.",
+    "differences": { "P14-042": "Gives the rhythm to a bass line that follows the chords." },
+    "sources": [
+      { "title": "Tresillo (rhythm), Wikipedia", "url": "https://en.wikipedia.org/wiki/Tresillo_(rhythm)", "supports": ["what", "who", "when", "where"] }
+    ],
+    "status": "awaiting-teacher"
+  },
+  {
+    "id": "five-against-four",
+    "title": "Five against four",
+    "patterns": ["P22-058"],
+    "what": "One hand plays five even taps while the other plays four. Both hands start together, drift apart, and meet again at the next bar. Two rhythms at once like this are called a polyrhythm.",
+    "why": "It trains your hands to keep separate jobs. It also helps you feel one steady beat underneath a tricky rhythm.",
+    "where": "Try it on your knees or a table first, then share the two parts with a friend.",
+    "status": "awaiting-teacher"
+  },
+  {
+    "id": "paradiddles",
+    "title": "Paradiddles",
+    "patterns": ["P23-016", "P23-017", "P23-018", "P23-019"],
+    "what": "A paradiddle mixes single strokes with a double: right, left, right, right. Then it starts again with the left hand.",
+    "why": "The double lets your other hand lead next time, so both hands get equal practice at starting.",
+    "who": "The Percussive Arts Society includes paradiddles in its list of 40 rudiments, which are short sticking patterns for drummers.",
+    "when": "The society put that list together in 1984.",
+    "where": "On snare drum, practice pads and drum kit.",
+    "differences": {
+      "P23-017": "Adds two more single strokes before the double.",
+      "P23-018": "Adds four more single strokes before the double.",
+      "P23-019": "Ends with two doubles, so the same hand leads every time."
+    },
+    "sources": [
+      { "title": "Drum rudiment, Wikipedia", "url": "https://en.wikipedia.org/wiki/Drum_rudiment", "supports": ["what", "who", "when"] }
+    ],
+    "status": "awaiting-teacher"
+  },
+  {
+    "id": "hearing-cadences",
+    "title": "How a phrase ends",
+    "patterns": ["P24-031", "P24-032", "P24-033", "P24-034"],
+    "what": "A cadence is the pair of chords that ends a musical phrase. Some sound finished, like a full stop. Others leave you waiting, like a comma.",
+    "why": "Hearing cadences helps you follow a song, work out its chords and choose endings for your own tunes.",
+    "where": "At the ends of phrases in all sorts of songs and pieces. The plagal cadence often carries the word “Amen” in hymns.",
+    "differences": {
+      "P24-032": "Asks you to follow every chord change before you name the ending.",
+      "P24-033": "Asks you to hold the first chord in your ear and compare the ending with it.",
+      "P24-034": "Asks you to listen to the bass, the lowest line."
+    },
+    "sources": [{ "title": "Cadence, Wikipedia", "url": "https://en.wikipedia.org/wiki/Cadence", "supports": ["what", "where"] }],
+    "status": "awaiting-teacher"
+  }
+]

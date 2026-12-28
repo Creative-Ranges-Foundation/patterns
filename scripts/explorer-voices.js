@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict'
 import { mkdir } from 'node:fs/promises'
-import { kit, wave6, catalogue, catalogueAliases } from '../catalogue/index.js'
+import { wave6, catalogue, catalogueAliases } from '../catalogue/index.js'
+import { openPattern } from './explorer-page.js'
 import { captureScore } from './capture-score.js'
 import { build, preset } from '../explorer/model.js'
 
@@ -15,42 +16,33 @@ export async function checkVoices(browser, url, width, range) {
   p.on('pageerror', error => errors.push(error.message))
   p.on('response', response => { if (response.status() >= 400) errors.push(response.url()) })
   const button = name => p.getByRole('button', { name, exact: true })
-  const pattern = p.getByRole('combobox', { name: 'Pattern', exact: true })
   const guide = p.getByRole('region', { name: 'Percussion voices by bar' })
   const flip = button('Reverse passage')
   let scenario = 'Library'
   try {
     await p.goto(url)
     await p.locator('.browse').click()
-    const collection = p.getByRole('combobox', { name: 'Collection' })
     const results = p.locator('.results button')
     const search = p.getByRole('searchbox')
-    await collection.selectOption('wave6')
-    assert.equal(await results.count(), wave6.length)
-    await collection.selectOption('kit')
-    assert.equal(await results.count(), kit.length)
-    await collection.selectOption('')
     for (const { id, target, name } of catalogueAliases) {
       await search.fill(id)
       assert.equal(await results.count(), 1, id)
       const destination = catalogue.find(row => row.id === target)
       await results.first().click()
-      assert.equal(await pattern.inputValue(), destination.slug, id)
+      await p.locator(`.explorer[data-pattern="${destination.id}"]`).waitFor()
       await p.locator('.browse').click()
       await search.fill(name)
       assert.ok((await results.allTextContents()).some(text => text.startsWith(destination.name)), name)
     }
-    await collection.selectOption('wave6')
     const rows = wave6.slice(...range)
     assert.ok(rows.length)
     await search.fill(rows[0].id)
     await results.first().click()
     for (const [i, row] of rows.entries()) {
-      if (i) await pattern.selectOption(row.slug)
+      if (i) await openPattern(p, row.slug)
       const tempo = p.getByRole('spinbutton', { name: 'Tempo' })
       assert.equal(Number(await tempo.inputValue()), row.document.exercise.bpm)
-      for (const name of ['Key', 'Root', 'Chord', 'Scale', 'Rhythm'])
-        assert.equal(await p.getByRole('combobox', { name, exact: true }).count(), 0)
+      assert.equal(await p.locator('.key-stepper, .more').count(), 0)
       for (const reverse of [false, true]) {
         scenario = row.id + (reverse ? ' reversed' : ' forward')
         if (reverse) await flip.click()

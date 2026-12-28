@@ -16,30 +16,24 @@ import {
   FlipHorizontal2,
   Music2,
   LayoutGrid,
-  Minus,
-  Plus,
   AudioLines,
   CircleAlert,
   Check,
+  Eye,
+  EyeOff,
+  SlidersHorizontal,
 } from 'lucide-react'
 import '@fontsource-variable/dm-sans'
 import '@fontsource-variable/space-grotesk'
 import 'pepperscore/style.css'
 import 'crftiles/style.css'
 import './style.css'
-import { categories, fingerOrders, Pilot, TeachingNote } from './Pilot.jsx'
-import {
-  entries,
-  preset,
-  patterns,
-  linkedSettings,
-  choices,
-  defaults,
-  normalize,
-  build,
-  pretty,
-  keysFor,
-} from './model.js'
+import { Field, Tempo } from './Controls.jsx'
+import { Library } from './Library.jsx'
+import { Stage } from './Stage.jsx'
+import { Story, Practise } from './Story.jsx'
+import { entries, linkedSettings, choices, normalize, preset, build, pretty, keysFor } from './model.js'
+import { load, open, remember, save, storyFor, storyOf, surprise } from './discover.js'
 import { usePlayback } from './playback.js'
 
 const PepperScore = lazy(() => import('pepperscore').then((m) => ({ default: m.PepperScore })))
@@ -49,33 +43,16 @@ const wideBarEngrave = { ...engrave, barsPerLine: 1 }
 const percussionEngrave = { ...wideBarEngrave, zoom: 'fit' }
 const engravingXML = xml => xml.replaceAll('<kind>major-seventh</kind>', '<kind text="maj7">major-seventh</kind>')
 const verovioBaseUrl = new URL('verovio/', location.href).href
-const initial = linkedSettings(Object.fromEntries(new URLSearchParams(location.search)))
 
-const patternOptions = Object.entries(categories).map(([id, name]) =>
-  [name, Object.entries(entries).filter(([, row]) => (id === 'fingers' ? fingerOrders.some(order => order.id === row.id)
-    : row.id.startsWith(id) && !fingerOrders.some(order => order.id === row.id))).map(([slug]) => [slug, patterns[slug]])])
-
-function Field({ label, value, options, groups, onChange }) {
-  return (
-    <label className="field">
-      {label}
-      <span>
-        <select value={value} onChange={(e) => onChange(e.target.value)}>
-          {groups ? groups.map(([name, entries]) => (
-            <optgroup key={name} label={name}>
-              {entries.map(([id, text]) => <option key={id} value={id}>{text}</option>)}
-            </optgroup>
-          )) : Object.entries(options).map(([id, text]) => (
-            <option key={id} value={id}>
-              {text}
-            </option>
-          ))}
-        </select>
-        <ChevronDown size={16} />
-      </span>
-    </label>
-  )
+// The key a learner chose travels in history, so Back restores it along with the pattern.
+function linked(state) {
+  const params = Object.fromEntries(new URLSearchParams(location.search))
+  const { settings, unknown } = linkedSettings(params)
+  const own = preset(entries[settings.pattern]).key
+  return { settings, unknown, key: state?.key ?? (params.key && settings.key !== own ? settings.key : null) }
 }
+const initial = linked(history.state)
+const remembered = load()
 
 function Export({ result }) {
   const menu = useRef()
@@ -184,7 +161,7 @@ function Notation({ xml, sticking, player, onRender, onError }) {
   )
 }
 
-function Preview({ result, player }) {
+function Preview({ result, player, panes, toggle }) {
   const [failed, setFailed] = useState(null)
   const [renderedXml, setRenderedXml] = useState(null)
   const { xml, reason } = result
@@ -204,12 +181,19 @@ function Preview({ result, player }) {
     slot?.classList.add('pulse-now')
     return () => slot?.classList.remove('pulse-now')
   }, [event, sheet])
+  const second = guide ? 'Guide' : 'Tiles'
+  const eye = shown => shown ? <Eye size={20} /> : <EyeOff size={20} />
   return (
-    <div className="panes">
-      <section className="panel" aria-busy={renderedXml !== xml && failure !== 'score'}>
+    <section className="see" aria-label="Score and playing guide">
+      <div className="pane-toggles">
+        <button aria-pressed={panes.score} onClick={() => toggle('score')}>{eye(panes.score)} Score</button>
+        <button aria-pressed={panes.tiles} onClick={() => toggle('tiles')}>{eye(panes.tiles)} {second}</button>
+      </div>
+      {(panes.score || panes.tiles) && <div className={'panes' + (panes.score && panes.tiles ? '' : ' panes-single')}>
+      {panes.score && <section className="panel panel-score" aria-busy={renderedXml !== xml && failure !== 'score'}>
         <h2>
           <Music2 />
-          PepperScore <small>Notation</small>
+          Score
         </h2>
         <Suspense fallback={<p>Loading notation…</p>}>
           {failure === 'score' ? (
@@ -221,14 +205,12 @@ function Preview({ result, player }) {
             />
           )}
         </Suspense>
-      </section>
-      <section className="panel" ref={tilesPane}>
+      </section>}
+      {panes.tiles && <section className="panel panel-tiles" ref={tilesPane}>
         <h2>
           <LayoutGrid />
-          {guide ? 'Playing guide' : 'Note·Tiles'}{' '}
-          <small>
-            {guide ? null : result.preview ? 'Visual guide' : sheet ? sheet.bpm + ' pulses/min' : 'Unavailable'}
-          </small>
+          {guide ? 'Playing guide' : 'Note·Tiles'}
+          {!guide && !sheet && <small>Unavailable</small>}
         </h2>
         {result.preview && (
           <p className="tile-guide">
@@ -263,16 +245,21 @@ function Preview({ result, player }) {
             </span>
           </div>
         )}
-      </section>
-    </div>
+      </section>}
+      </div>}
+    </section>
   )
 }
 
 function App() {
   const [s, set] = useState(initial.settings)
+  const [chosenKey, setChosenKey] = useState(initial.key)
   const [unknown, setUnknown] = useState(initial.unknown)
+  const [revealed, reveal] = useState(null)
   const [copied, copy] = useState(false)
-  const document = entries[s.pattern].document
+  const [kept, keep] = useState(remembered)
+  const row = entries[s.pattern]
+  const { document } = row
   const isTask = Boolean(document.exercise.task)
   const { result, error } = useMemo(() => {
     try {
@@ -284,18 +271,48 @@ function App() {
   const player = usePlayback(result?.score)
   const { position } = player
   const options = choices(s)
-  function change(patch) {
+  const story = storyFor(row, { revealed: revealed === s.pattern })
+
+  function show(next, key, unknown = false) {
     player.stop()
-    const next = normalize({ ...s, ...patch })
-    const url = new URL(location.href)
-    const task = entries[next.pattern].document.exercise.task
-    url.search = new URLSearchParams(task ? { pattern: next.pattern, tempo: next.tempo,
-      ...(next.reverse && { reverse: 'true' }) } : next)
-    history.replaceState(null, '', url)
     set(next)
-    setUnknown(false)
+    setChosenKey(key)
+    setUnknown(unknown)
+    reveal(null)
     copy(false)
   }
+  function address(next) {
+    const url = new URL(location.href)
+    const { task } = entries[next.pattern].document.exercise
+    url.search = new URLSearchParams(task ? { pattern: next.pattern, tempo: next.tempo,
+      ...(next.reverse && { reverse: 'true' }) } : next)
+    return url
+  }
+  // A new setting rewrites this page's link. A new pattern adds a page for Back to leave.
+  function change(patch, key = chosenKey) {
+    const next = normalize({ ...s, ...patch })
+    history.replaceState({ key }, '', address(next))
+    show(next, key)
+  }
+  function go(next, key) {
+    history[next.pattern === s.pattern ? 'replaceState' : 'pushState']({ key }, '', address(next))
+    show(next, key)
+  }
+  const visit = (row, key = null) => go(open(row, key), key)
+  useEffect(() => {
+    const back = ({ state }) => {
+      const { settings, key, unknown } = linked(state)
+      show(settings, key, unknown)
+    }
+    addEventListener('popstate', back)
+    return () => removeEventListener('popstate', back)
+  }, [])
+  useEffect(() => {
+    window.document.title = row.name + ' · Pattern Explorer'
+    keep(kept => ({ ...kept, recent: remember(kept.recent, row) }))
+  }, [row])
+  useEffect(() => save(kept), [kept])
+
   async function share() {
     try {
       await navigator.clipboard.writeText(location.href)
@@ -307,14 +324,26 @@ function App() {
   }
   const groups = Array.from(new Set(result?.score.events.map((e) => e.group)))
   function choose(k, v) {
-    if (k === 'pattern' && entries[v]) return change(preset(entries[v]))
-    if (k === 'chord' && entries[s.pattern].id.startsWith('P01-'))
-      return change({ pattern: 'arpeggio', chord: v })
+    // Each arpeggio chord is a pattern of its own.
+    if (k === 'chord' && row.id.startsWith('P01-'))
+      return go(normalize({ ...s, pattern: 'arpeggio', chord: v }), chosenKey)
     change({ [k]: v })
   }
   const field = (label, k, items) => (
-    <Field label={label} value={s[k]} options={items} onChange={(v) => choose(k, v)} />
+    <Field key={k} label={label} value={s[k]} options={items} onChange={(v) => choose(k, v)} />
   )
+  const more = isTask ? [] : [
+    options.pulse && field('Note', 'key', Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)]))),
+    options.instruments && field(options.voice ? 'Voice' : 'Instrument', 'instrument', options.instruments),
+    !(options.sticking || options.progression || options.pitchedScore || options.pulse || options.tonic) &&
+      (options.chord ? field('Chord', 'chord', options.quality) : field('Scale', 'scale', options.scale)),
+    !(options.sticking || options.progression || options.pitchedScore) && field('Rhythm', 'rhythm', options.rhythm),
+    options.stack && <Field key="texture" label="Texture" options={{ broken: 'Broken', block: 'Block' }}
+      value={s.block ? 'block' : 'broken'} onChange={(v) => change({ block: v === 'block' })} />,
+  ].filter(Boolean)
+  const changed = !isTask && Object.entries(preset(row)).some(([name, value]) => s[name] !== value)
+  // These notes describe seven-note scales.
+  const practise = !(s.pattern === 'thirds' && s.scale.endsWith('pentatonic'))
   return (
     <>
       <header>
@@ -323,99 +352,35 @@ function App() {
             <span className="mark">
               <AudioLines />
             </span>
-            <strong>Creative Ranges</strong>
-            <span>Foundation</span>
+            <strong>Pattern Explorer</strong>
+            <span>Creative Ranges Foundation</span>
           </div>
           <div className="actions">
             <button className="btn link" onClick={share} aria-label="Copy link">
-              {copied ? <Check size={17} /> : <Link2 size={17} />}
+              {copied ? <Check size={18} /> : <Link2 size={18} />}
               <span>{copied ? 'Copied' : 'Copy link'}</span>
             </button>
             {!isTask && <Export result={result} />}
           </div>
         </div>
       </header>
-      <main className="wrap">
-        <div className="headline">
-          <h1>Pattern Explorer</h1>
-          <Pilot select={change} />
-          <button className="reset" onClick={() => change(defaults)}>
-            <RotateCcw size={15} /> Reset
-          </button>
-        </div>
-        {unknown && <p className="notice" role="status">Pattern not found. Showing Diatonic triads.</p>}
-        <section aria-label="Exercise settings" className="settings">
-          <Field label="Pattern" value={s.pattern} groups={patternOptions} onChange={value => choose('pattern', value)} />
-          {!isTask && !options.sticking && !options.fixedKey && field(
-            options.chord || options.pulse ? 'Root' : 'Key',
-            'key',
-            Object.fromEntries(keysFor(s).map((k) => [k, pretty(k)])),
-          )}
-          {!isTask && options.instruments && field(options.voice ? 'Voice' : 'Instrument', 'instrument', options.instruments)}
-          {isTask || options.sticking || options.progression || options.pitchedScore || options.pulse || options.tonic
-            ? null
-            : options.chord
-              ? field('Chord', 'chord', options.quality)
-              : field('Scale', 'scale', options.scale)}
-          {!isTask && !options.progression && !options.pitchedScore && !options.sticking && field('Rhythm', 'rhythm', options.rhythm)}
-          {options.stack && (
-            <Field
-              label="Texture"
-              options={{ broken: 'Broken', block: 'Block' }}
-              value={s.block ? 'block' : 'broken'}
-              onChange={(v) => change({ block: v === 'block' })}
-            />
-          )}
-          <div className="tempo">
-            Tempo
-            <div>
-              <button
-                aria-label="Slower"
-                disabled={s.tempo <= 40}
-                onClick={() => change({ tempo: Math.max(40, s.tempo - 5) })}
-              >
-                <Minus size={16} />
-              </button>
-              <label>
-                <input
-                  type="number"
-                  aria-label="Tempo"
-                  key={s.tempo}
-                  defaultValue={s.tempo}
-                  min={40}
-                  max={180}
-                  onKeyDown={(e) => {
-                    if (e.key === 'Enter') e.target.blur()
-                  }}
-                  onBlur={(e) => {
-                    const value = Math.max(40, Math.min(180, Math.round(+e.target.value || s.tempo)))
-                    e.target.value = value
-                    if (value !== s.tempo) change({ tempo: value })
-                  }}
-                />{' '}
-                bpm
-              </label>
-              <button
-                aria-label="Faster"
-                disabled={s.tempo >= 180}
-                onClick={() => change({ tempo: Math.min(180, s.tempo + 5) })}
-              >
-                <Plus size={16} />
-              </button>
-            </div>
-          </div>
-        </section>
-        {!isTask && <TeachingNote
-          row={s.pattern === 'thirds' && s.scale.endsWith('pentatonic') ? null : entries[s.pattern]}
-          restore={change}
-        />}
-        {isTask ? <Suspense fallback={<p role="status">Loading notation…</p>}>
-          <Task key={s.pattern + s.tempo + s.reverse} document={document} settings={s}
-            onReverse={() => change({ reverse: !s.reverse })} Notation={Notation} />
-        </Suspense> : error ? (
-          <p role="alert">{error}</p>
-        ) : (
-          <>
+      <main className="explorer" data-pattern={row.id} data-slug={s.pattern}>
+        <Stage settings={s} score={result?.score} position={position} unknown={unknown} stop={player.stop}
+          pick={() => surprise(row, kept.recent)}
+          land={row => visit(row)}
+          visit={row => visit(row, chosenKey)}
+          stepKeyTo={key => change({ key }, key)}
+          library={<Library current={row.id} select={row => {
+            visit(row)
+            scrollTo(0, 0)
+          }} />} />
+        <div className="wrap">
+          {isTask ? <Suspense fallback={<p role="status">Loading notation…</p>}>
+            <Task key={s.pattern + s.tempo + s.reverse} document={document} settings={s} change={change}
+              onReveal={done => reveal(done ? s.pattern : null)} Notation={Notation} />
+          </Suspense> : error ? (
+            <p role="alert">{error}</p>
+          ) : (
             <section className="transport" aria-label="Playback">
               <div className="playrow">
                 <button
@@ -424,27 +389,28 @@ function App() {
                   onClick={() => (position ? player.stop() : player.play())}
                 >
                   {position ? <Square fill="currentColor" /> : <Play fill="currentColor" />}
+                  {position ? 'Stop' : 'Play'}
                 </button>
-                <div className="track">
-                  <strong>{result.input.exercise.title}</strong>
-                  <span>
-                    {result.score.bars ? [...new Set(result.score.bars.map(bar => bar.meter.join('/')))].join(' → ') : result.score.exercise.meter.join('/')} time <b>·</b> {result.score.events.length}{' '}
-                    pulses <b>·</b> {result.input.pattern.id}
-                  </span>
+                <p className="track">
+                  {result.score.bars ? [...new Set(result.score.bars.map(bar => bar.meter.join('/')))].join(' → ')
+                    : result.score.exercise.meter.join('/')} time
+                </p>
+                <div className="play-options">
+                  <Tempo value={s.tempo} onChange={tempo => change({ tempo })} />
+                  <button
+                    className="loop flip"
+                    aria-label="Reverse passage"
+                    aria-pressed={s.reverse}
+                    disabled={Boolean(options.reverseReason)}
+                    title={options.reverseReason ?? (s.reverse ? 'Restore forward order' : 'Reverse passage')}
+                    onClick={() => change({ reverse: !s.reverse })}
+                  >
+                    <FlipHorizontal2 size={19} /> Reverse
+                  </button>
+                  <button className="loop" aria-pressed={player.loop} onClick={player.toggleLoop}>
+                    <Repeat2 size={19} /> Loop
+                  </button>
                 </div>
-                <button
-                  className="loop flip"
-                  aria-label="Reverse passage"
-                  aria-pressed={s.reverse}
-                  disabled={Boolean(options.reverseReason)}
-                  title={options.reverseReason ?? (s.reverse ? 'Restore forward order' : 'Reverse passage')}
-                  onClick={() => change({ reverse: !s.reverse })}
-                >
-                  <FlipHorizontal2 size={19} /> <span>Reverse</span>
-                </button>
-                <button className="loop" aria-pressed={player.loop} onClick={player.toggleLoop}>
-                  <Repeat2 size={19} /> Loop
-                </button>
               </div>
               {options.reverseReason && <p className="reverse-reason">{options.reverseReason}</p>}
               <div className="groups">
@@ -478,10 +444,25 @@ function App() {
                 style={{ width: position ? (100 * position.index) / position.total + '%' : '0%' }}
               />
             </section>
-            {player.error && <p role="alert">{player.error}</p>}
-            <Preview result={result} player={player} />
-          </>
-        )}
+          )}
+          {player.error && <p role="alert">{player.error}</p>}
+          <div className={'read' + (story ? '' : ' read-plain')}>
+            {story && <Story story={story} />}
+            {practise && <Practise row={row} />}
+            {isTask && !story && storyOf(row) && <p className="story-later">Reveal the answer to read more about this one.</p>}
+          </div>
+          {result && <Preview result={result} player={player} panes={kept}
+            toggle={pane => keep({ ...kept, [pane]: !kept[pane] })} />}
+          {(more.length > 0 || changed) && <div className="extras">
+            {more.length > 0 && <details className="more">
+              <summary><SlidersHorizontal size={19} /> More options <ChevronDown size={18} /></summary>
+              <div className="more-fields">{more}</div>
+            </details>}
+            {changed && <button className="reset" onClick={() => change(preset(row), null)}>
+              <RotateCcw size={17} /> Reset
+            </button>}
+          </div>}
+        </div>
       </main>
     </>
   )

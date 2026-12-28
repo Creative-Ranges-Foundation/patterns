@@ -6,6 +6,8 @@ import { generate, generateTask } from '../src/index.js'
 import { checkStrokeReference } from './stroke-references.js'
 import { checkVoiceReference } from './voice-references.js'
 import { checkPartReference } from './part-references.js'
+import { checkStories } from './stories.js'
+import stories from '../catalogue/stories.json' with { type: 'json' }
 
 import added from '../catalogue/wave1.json' with { type: 'json' }
 import second from '../catalogue/wave2.json' with { type: 'json' }
@@ -103,6 +105,7 @@ const validate = new Ajv().compile({
   items: { type: 'object', required: Object.keys(properties), additionalProperties: false, properties },
 })
 assert.ok(validate(records), JSON.stringify(validate.errors))
+checkStories(stories, records)
 const read = (file) => readFileSync(file, 'utf8')
 const write = process.argv.includes('--write')
 function sync(file, content) {
@@ -278,4 +281,4 @@ sync(
     ? ledger.replace(/<!-- pilot -->[\s\S]*?<!-- \/pilot -->/, block)
     : ledger.trimEnd() + '\n\n' + block + '\n',
 )
-console.log('Validated', records.length, 'records and reference performances')
+console.log('Validated', records.length, 'records and reference performances,', stories.length, 'stories')
