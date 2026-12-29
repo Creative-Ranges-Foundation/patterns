@@ -34,6 +34,18 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 | [Musicianship and ear training](#24-musicianship-and-ear-training) | 54 | — |
 | Total | 821 | 244 |
 
+## Planned
+
+**Play-along assessment** · soon, needs a spec · requested 2026-12-29
+
+The student plays a pattern and the app listens and decides whether it counts as mastered. Until then, **I've got it** is enough (becreative spec 0173, draft). Rules to define first:
+
+- What qualifies: notes only, notes and tempo, or notes, rhythm and tempo. This may vary by pattern or level.
+- How close is close enough: wrong or missed notes, timing and tuning.
+- Tempo: the pattern's own, one set by the teacher, or any steady tempo.
+- Input: microphone, MIDI or both, and what happens with chords, unpitched rhythm patterns and noisy rooms.
+- Whether it replaces **I've got it** or sits beside it, and whether patterns already mastered stay mastered.
+
 ## 1 Arpeggios
 
 | ID | Idea | Sketch | State |
