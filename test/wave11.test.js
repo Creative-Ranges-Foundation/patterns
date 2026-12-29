@@ -10,11 +10,11 @@ const rowFor = id => wave11.find(row => row.id === id)
 const forRow = (id, instrument, reverse = false) => build(linkedSettings({ pattern: id, instrument, reverse }).settings)
 const notes = score => score.parts.flatMap(part => part.events.flatMap(event => event.pitches))
 
-test('Wave 11 closes every keyboard and voice/wind/brass row with a separate awaiting-teacher example', () => {
+test('Wave 11 closes every keyboard and voice/wind/brass row with a separate approved example', () => {
   for (const [family, length] of [[19, 37], [20, 42]])
     assert.deepEqual(wave11.filter(row => row.id.startsWith('P' + family)).map(row => row.id),
       Array.from({ length }, (_, i) => 'P' + family + '-' + String(i + 1).padStart(3, '0')))
-  assert.ok(wave11.every(row => row.status === 'awaiting-teacher'))
+  assert.ok(wave11.every(row => row.status === 'approved'))
   assert.equal(new Set(wave11.map(row => row.instruction)).size, 79)
 })
 

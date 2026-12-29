@@ -620,7 +620,8 @@ input::-webkit-inner-spin-button {
 .practise dd {
   margin: 2px 0 0;
 }
-.practise .practise-for {
+.practise .practise-for,
+.story-review {
   margin-top: 18px;
   font-size: 15px;
   color: var(--soft);

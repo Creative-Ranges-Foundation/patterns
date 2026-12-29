@@ -1,6 +1,6 @@
 # Collection design
 
-The catalogue accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example awaits teacher review.
+The catalogue accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example was [approved](LEDGER.md#approval) on 2026-12-29.
 
 ## What belongs to what?
 

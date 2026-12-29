@@ -30,7 +30,7 @@ One story per idea, shared by its related patterns, stored as data beside the ca
 - Any named person, date, tradition or piece needs a source that was actually opened and that supports it. Disputed origins are described as uncertain.
 - Written for ages 9 to 14: short sentences, concrete, no filler, terms explained on first use. Total 50 to 110 words excluding differences. Australian spelling. Original wording.
 - Traditions are described respectfully and specifically (country or community, not "exotic" or "island").
-- Teacher review stays separate. Everything is `awaiting-teacher`.
+- Teacher review of stories stays separate from approval of patterns. Every story is `awaiting-teacher`.
 
 ## Screen
 Order from the top, on phone and desktop:

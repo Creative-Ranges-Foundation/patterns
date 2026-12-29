@@ -18,7 +18,7 @@ test('every ledger row resolves exactly once to an example or a documented alias
     if (examples.has(id)) {
       const { example, status: review } = examples.get(id)
       assert.equal(status, `[example](examples/${example}.json)`)
-      assert.equal(review, 'awaiting-teacher')
+      assert.equal(review, 'approved')
     } else {
       const { target } = aliases.get(id)
       assert.ok(examples.has(target), target)

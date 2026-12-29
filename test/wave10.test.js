@@ -12,7 +12,7 @@ const passes = row => row.document.pattern.reverseReason ? [false] : [false, tru
 
 test('Wave 10 closes all 92 rows and includes every finger order on six strings', () => {
   assert.deepEqual([18, 21].map(family => wave10.filter(row => row.id.startsWith('P' + family)).length), [60, 32])
-  assert.ok(wave10.every(row => row.status === 'awaiting-teacher'))
+  assert.ok(wave10.every(row => row.status === 'approved'))
   const orders = new Set()
   for (const row of wave10.slice(0, 24)) {
     const line = scoreFor(row, false).parts[0].events

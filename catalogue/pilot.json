@@ -19,7 +19,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",
@@ -76,7 +76,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",
@@ -110,7 +110,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "D4",
@@ -144,7 +144,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "G4",
@@ -174,7 +174,7 @@
       "Piano",
       "Guitar"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "D4",
@@ -208,7 +208,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",
@@ -257,7 +257,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",
@@ -313,7 +313,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "G4",
@@ -355,7 +355,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",
@@ -391,7 +391,7 @@
       "Voice",
       "Violin"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",
@@ -456,7 +456,7 @@
       "Violin",
       "Percussion"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",
@@ -497,7 +497,7 @@
       "Violin",
       "Percussion"
     ],
-    "status": "awaiting-teacher",
+    "status": "approved",
     "reference": {
       "notes": [
         "C4",

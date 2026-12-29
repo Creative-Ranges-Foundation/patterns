@@ -46,7 +46,7 @@ const properties = {
   objective: text,
   instruction: text,
   instruments: list,
-  status: { const: 'awaiting-teacher' },
+  status: { enum: ['awaiting-teacher', 'approved'] },
   reference: {
     type: 'object',
     additionalProperties: false,
@@ -228,7 +228,7 @@ for (const [i, row] of records.entries()) {
   if (third.includes(row)) assert.equal(onset, score.bar, row.id)
   imports.push(`import example${i} from '../${file}' with {type:'json'}`)
   summary.push(
-    `| ${row.id} · ${row.name} | [${doc.exercise.id} · ${doc.exercise.title}](${file}) | ${row.level} | Awaiting teacher |`,
+    `| ${row.id} · ${row.name} | [${doc.exercise.id} · ${doc.exercise.title}](${file}) | ${row.level} | ${row.status === 'approved' ? 'Approved' : 'Awaiting teacher'} |`,
   )
   const line = ledger.split('\n').find((s) => s.startsWith('| ' + row.id + ' |'))
   assert.ok(line, row.id)

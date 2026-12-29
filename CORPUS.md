@@ -1,6 +1,6 @@
 # Building the teaching corpus
 
-The [ledger](LEDGER.md) accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example awaits teacher review.
+The [ledger](LEDGER.md) accounts for **821 ledger IDs** with **804 examples** and **17 aliases**. Every example was [approved](LEDGER.md#approval) on 2026-12-29.
 
 ## Start with a pilot
 
@@ -14,11 +14,11 @@ All 89 planned Wave 1 examples are available for teacher review. The [80 additio
 
 ## Wave 2 progress
 
-The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs pending teacher review. The selection covers pentatonic groups and skips (P08-001–008), blues sequences, third inflections, a bass figure and triplets (P09-001–006, 015, 020), chromatic approaches and neighbours (P10-001–010) and digital cells (P11-001–006, 011–014). The last four digital cells add pentatonic, quartal and suspended sounds. Wave 7 links P11-007–010 to the matching arpeggios.
+The [36 references](LEDGER.md#wave-2) bring the library to 128 distinct IDs. The selection covers pentatonic groups and skips (P08-001–008), blues sequences, third inflections, a bass figure and triplets (P09-001–006, 015, 020), chromatic approaches and neighbours (P10-001–010) and digital cells (P11-001–006, 011–014). The last four digital cells add pentatonic, quartal and suspended sounds. Wave 7 links P11-007–010 to the matching arpeggios.
 
 ## Wave 3 progress
 
-The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LEDGER.md#wave-3-additions). There are 151 distinct patterns awaiting teacher review. P07-001 sits outside the five planned waves. Wave 4 adds the first 54 instrument patterns. Wave 5 introduces the finer timing grid needed for 32nds, quintuplets and septuplets.
+The 25 rhythm patterns include pilot P22-007 and P22-034 plus [23 additions](LEDGER.md#wave-3-additions). There are 151 distinct patterns. P07-001 sits outside the five planned waves. Wave 4 adds the first 54 instrument patterns. Wave 5 introduces the finer timing grid needed for 32nds, quintuplets and septuplets.
 
 ## Wave 4 progress
 
@@ -44,7 +44,7 @@ Waves 9 and 10 complete the instrument studies that followed this first selectio
 
 ## Wave 6 progress
 
-[48 new exercises](LEDGER.md#wave-6) bring the library to 293 patterns awaiting teacher review. Six aliases close the remaining rows in categories 22 and 23, for 299 accounted-for IDs across the full corpus. The rhythm and sticking categories have 113 distinct examples and six aliases between them.
+[48 new exercises](LEDGER.md#wave-6) bring the library to 293 patterns. Six aliases close the remaining rows in categories 22 and 23, for 299 accounted-for IDs across the full corpus. The rhythm and sticking categories have 113 distinct examples and six aliases between them.
 
 | IDs | Timing and alias choices |
 |---|---|
@@ -60,7 +60,7 @@ Waves 9 and 10 complete the instrument studies that followed this first selectio
 
 ## Wave 7 progress
 
-[114 pitched examples](LEDGER.md#wave-7) and [11 aliases with reasons](catalogue/wave7-aliases.json) close every row in categories 01–06 and 08–11. Wave 7 brought the library to 407 unique examples awaiting teacher review and 17 aliases.
+[114 pitched examples](LEDGER.md#wave-7) and [11 aliases with reasons](catalogue/wave7-aliases.json) close every row in categories 01–06 and 08–11. Wave 7 brought the library to 407 unique examples and 17 aliases.
 
 - P01-031 uses the major seventh named in the ledger. P01-038 uses the dominant seventh. Major and dominant thirteenths contain the ninth and leave out the eleventh. The minor thirteenth retains both.
 - P04-026, P04-027, P06-012 and P06-013 cross an enharmonic pivot during their full cycles. These spellings keep the player in a practical register and avoid a chain of double accidentals.
@@ -107,7 +107,7 @@ The corpus is accounted for when every ledger ID has a reviewed implementation, 
 
 ## Wave 8 progress
 
-[75 examples](LEDGER.md#wave-8) close the remaining rows in extended harmony, jazz and bebop, and pedals and ostinatos. The library has 482 examples awaiting teacher review and 17 aliases. Each example in the [Wave 8 catalogue](catalogue/wave8.json) has a concert-pitch reference by part, broken into bars.
+[75 examples](LEDGER.md#wave-8) close the remaining rows in extended harmony, jazz and bebop, and pedals and ostinatos. The library has 482 examples and 17 aliases. Each example in the [Wave 8 catalogue](catalogue/wave8.json) has a concert-pitch reference by part, broken into bars.
 
 | Study | Teaching decision |
 |---|---|
@@ -122,16 +122,16 @@ Wave 7 corrections cover bar length, accidental spacing and spelling, guitar cle
 
 ## Wave 9 progress
 
-[97 examples](LEDGER.md#wave-9) close the remaining rows in bass, keyboard, strumming and fingerpicking. They include 34 bass, 25 keyboard, 18 strumming and 20 fingerpicking examples. The [reference catalogue](catalogue/wave9.json) records pitches, durations, picking fingers and technique. Style studies are original teaching reductions. All examples await teacher review. Wave 10 covers fretted technique and bowed strings.
+[97 examples](LEDGER.md#wave-9) close the remaining rows in bass, keyboard, strumming and fingerpicking. They include 34 bass, 25 keyboard, 18 strumming and 20 fingerpicking examples. The [reference catalogue](catalogue/wave9.json) records pitches, durations, picking fingers and technique. Style studies are original teaching reductions. Wave 10 covers fretted technique and bowed strings.
 
 
 ## Wave 10
 
-[92 examples](LEDGER.md#wave-10) cover the fretted technique and bowed string families. The [reference catalogue](catalogue/wave10.json) records starting pitches, durations, string assignments and left-hand fingers. Bowed parts default to violin, and the Explorer keeps the same string numbers on viola and cello. All 92 examples await teacher review.
+[92 examples](LEDGER.md#wave-10) cover the fretted technique and bowed string families. The [reference catalogue](catalogue/wave10.json) records starting pitches, durations, string assignments and left-hand fingers. Bowed parts default to violin, and the Explorer keeps the same string numbers on viola and cello.
 
 ## Wave 11
 
-[79 examples](LEDGER.md#wave-11) cover keyboard fingering and coordination, vocal warmups and part singing, and wind and brass technique. Vocal patterns with new syllables, breathing or voice ranges remain distinct from earlier pitch studies. The D-based keyboard line connects the mirror and distance exercises. The full set awaits teacher review.
+[79 examples](LEDGER.md#wave-11) cover keyboard fingering and coordination, vocal warmups and part singing, and wind and brass technique. Vocal patterns with new syllables, breathing or voice ranges remain distinct from earlier pitch studies. The D-based keyboard line connects the mirror and distance exercises.
 
 
 ## Wave 12 and teacher review

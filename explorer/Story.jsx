@@ -8,7 +8,7 @@ const Part = ({ title, children, className = '' }) => (
 )
 
 export function Story({ story }) {
-  const { what, why, who, when, where, hear, difference, sources } = story
+  const { what, why, who, when, where, hear, difference, sources, status } = story
   return (
     <article className="story" aria-label="About this pattern">
       <Part title="What is it?" className="story-what">
@@ -33,12 +33,13 @@ export function Story({ story }) {
         <summary>Where we checked this</summary>
         <ul>{sources.map(({ title, url }) => <li key={url}><a href={url} target="_blank" rel="noreferrer">{title}</a></li>)}</ul>
       </details>}
+      {status !== 'approved' && <p className="story-review">A teacher hasn’t checked this write-up yet.</p>}
     </article>
   )
 }
 
 export function Practise({ row }) {
-  const { prerequisite, instruction, objective, instruments, document } = row
+  const { prerequisite, instruction, objective, instruments, document, status } = row
   // A listening task already shows its instruction as the question.
   const steps = [
     ['Before you start', prerequisite],
@@ -49,7 +50,7 @@ export function Practise({ row }) {
     <section className="practise" aria-labelledby="practise-title">
       <h2 id="practise-title">How to practise</h2>
       <dl>{steps.map(([term, text]) => <div key={term}><dt>{term}</dt><dd>{text}</dd></div>)}</dl>
-      <p className="practise-for">For {instruments.join(', ').toLowerCase()}. Awaiting teacher review.</p>
+      <p className="practise-for">For {instruments.join(', ').toLowerCase()}.{status !== 'approved' && ' Awaiting teacher review.'}</p>
     </section>
   )
 }

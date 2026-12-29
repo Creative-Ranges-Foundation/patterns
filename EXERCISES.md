@@ -24,7 +24,7 @@ Keep one ID per teaching scenario. Reference the [pattern ledger](LEDGER.md). Re
 | E018 | P07-001 | C major diatonic sevenths | Seven chords ending Bm7b5 | [Example](examples/sevenths.json) |
 | E019 | P22-007 | Four beats of eighth triplets | Twelve equal C4 attacks in one 4/4 bar | [Example](examples/triplets.json) |
 
-See the [pilot review list](LEDGER.md#twelve-pattern-pilot) for the examples awaiting a teacher check.
+See the [pilot review list](LEDGER.md#twelve-pattern-pilot) for the pilot examples.
 
 ## Wave 1 additions
 
@@ -55,11 +55,11 @@ Try E254 for five even taps to a beat, E282 for five right-hand taps over four l
 
 ## Wave 7
 
-[E301–E414](LEDGER.md#wave-7) cover 114 pitched examples in ten families. The [reference pitches, frets and durations](catalogue/wave7.json) use the written starting key. Eleven [aliases](catalogue/wave7-aliases.json) reuse existing exercises. The twelve-bar walk is a single forward and reverse exercise. Guitar boxes carry string and fret positions. Teacher review is pending.
+[E301–E414](LEDGER.md#wave-7) cover 114 pitched examples in ten families. The [reference pitches, frets and durations](catalogue/wave7.json) use the written starting key. Eleven [aliases](catalogue/wave7-aliases.json) reuse existing exercises. The twelve-bar walk is a single forward and reverse exercise. Guitar boxes carry string and fret positions.
 
 ## Wave 8
 
-[E415–E489](LEDGER.md#wave-8) cover 24 extended harmony studies, 29 original jazz lines and 22 pedals and ostinatos. The [references](catalogue/wave8.json) record pitches, chord symbols and durations. The jazz lines use straight written eighths and name accented tensions in the instructions. The pedal studies name each hand or layer and use ties for sustained notes across measures. Teacher review is pending.
+[E415–E489](LEDGER.md#wave-8) cover 24 extended harmony studies, 29 original jazz lines and 22 pedals and ostinatos. The [references](catalogue/wave8.json) record pitches, chord symbols and durations. The jazz lines use straight written eighths and name accented tensions in the instructions. The pedal studies name each hand or layer and use ties for sustained notes across measures.
 
 
 ## Wave 9
@@ -77,6 +77,6 @@ Try E254 for five even taps to a beat, E282 for five right-hand taps over four l
 
 ## Wave 12
 
-E758–E811 cover P24-001 through P24-054. Each listening task has a prompt and a separate answer. The worked scores show one possible response for the open-ended prompts. Teacher review is pending for every exercise.
+E758–E811 cover P24-001 through P24-054. Each listening task has a prompt and a separate answer. The worked scores show one possible response for the open-ended prompts.
 
 Use `npm run wave12` for the Wave 12 ZIP and `npm run review` for all packs and the teacher checklist. After building the Explorer, run `node scripts/explorer-wave12.js` at the running preview. `EXPLORER_RANGE` and `EXPLORER_WIDTH` split the browser walkthrough.
