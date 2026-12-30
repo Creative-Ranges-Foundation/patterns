@@ -1,7 +1,6 @@
 import { taskAttempt } from './task.js'
 import { timedCell, timedEvents } from './rhythm.js'
-import Ajv from 'ajv'
-import schema from '../pattern.schema.json' with { type: 'json' }
+import validate from '#validate'
 import { material } from './music.js'
 import { generateScore } from './score.js'
 import { generateParts } from './parts.js'
@@ -9,8 +8,6 @@ import { generatePercussion } from './voices.js'
 import { generateRudiment } from './rudiments.js'
 import { barTicks, noteTicks, ticksPerQuarter } from './timing.js'
 export { musicXML, tiles, UnsupportedTilesError } from './outputs.js'
-
-const validate = new Ajv({ strict: true }).compile(schema)
 
 // Apply whole cells inside each group so a rest cannot consume the next chord.
 function applyRhythm(attacks, rhythm) {

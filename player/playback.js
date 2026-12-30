@@ -29,6 +29,8 @@ function soundingPart(events, start, end) {
   })
 }
 
+let stopActive
+
 // Schedule each pass on the audio clock. The UI cursor follows the same clock.
 export function usePlayback(score) {
   const [position, setPosition] = useState(null)
@@ -60,6 +62,7 @@ export function usePlayback(score) {
     const run = active.current
     active.current = null
     if (run) {
+      if (stopActive === run.stop) stopActive = undefined
       clock.notify('pause')
       cancelAnimationFrame(run.frame)
       run.bus.disconnect()
@@ -76,11 +79,13 @@ export function usePlayback(score) {
   )
   async function play(group, task) {
     stop()
+    stopActive?.()
     setError('')
     try {
       const ctx = (context.current ??= new AudioContext())
-      const run = { voices: new Set(), bus: ctx.createGain() }
+      const run = { voices: new Set(), bus: ctx.createGain(), stop }
       active.current = run
+      stopActive = stop
       run.bus.connect(ctx.destination)
       await ctx.resume()
       if (active.current !== run) return

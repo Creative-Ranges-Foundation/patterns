@@ -1,26 +1,13 @@
-import React, { useEffect, useMemo, useRef, useState } from 'react'
+import React, { useEffect, useRef, useState } from 'react'
 import { ChevronLeft, ChevronRight, Dices } from 'lucide-react'
 import { catalogue } from '../catalogue/index.js'
-import { families, hasKey, keyName, related, shape, stepKey } from './discover.js'
+import { families, hasKey, keyName, related, stepKey } from './discover.js'
 import { entries } from './model.js'
+import { Shape } from '../player/Shape.jsx'
+import { KeyStepper } from '../player/Controls.jsx'
 
 const spinTime = 800
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches
-
-function KeyStepper({ settings, step }) {
-  const { name, other } = keyName(settings)
-  const to = by => keyName({ ...settings, key: stepKey(settings, by) }).name
-  return (
-    <div className="stepper key-stepper" role="group" aria-label="Key">
-      <button aria-label={'Key down to ' + to(-1)} onClick={() => step(stepKey(settings, -1))}><ChevronLeft /></button>
-      <p aria-live="polite">
-        <span className="stepper-label">Key</span>
-        <strong>{name}</strong>{other && <span className="key-other">, also called {other}</span>}
-      </p>
-      <button aria-label={'Key up to ' + to(1)} onClick={() => step(stepKey(settings, 1))}><ChevronRight /></button>
-    </div>
-  )
-}
 
 // At either end the button stays focusable, so stepping by keyboard never drops focus.
 function Neighbour({ row, direction, visit }) {
@@ -50,21 +37,7 @@ function RelatedStepper({ row, visit }) {
   )
 }
 
-// The pattern drawn as sound: time runs across, pitch runs up.
-function Shape({ score, position }) {
-  const marks = useMemo(() => shape(score), [score])
-  const now = position?.tick ?? score.events[position?.event]?.onset ?? -1
-  return (
-    <svg className="shape" aria-hidden="true">
-      {marks.map(({ onset, duration, x, width, y }, i) => (
-        <rect key={i} className={onset <= now && now < onset + duration ? 'shape-now' : undefined}
-          x={x * 100 + '%'} y={y * 86 + '%'} width={Math.max(0.8, width * 100 - 0.6) + '%'} height="12%" rx="5" />
-      ))}
-    </svg>
-  )
-}
-
-export function Stage({ settings, score, position, library, pick, stop, land, visit, stepKeyTo, unknown }) {
+export function Stage({ name, settings, score, position, library, pick, stop, land, visit, stepKeyTo, unknown }) {
   const row = entries[settings.pattern]
   const [spin, setSpin] = useState(null)
   const [landed, setLanded] = useState('')
@@ -103,7 +76,7 @@ export function Stage({ settings, score, position, library, pick, stop, land, vi
         </div>
         {unknown && <p className="unknown" role="status">Pattern not found. Showing Diatonic triads.</p>}
         <div className={'title' + (reel ? ' title-spinning' : '')}>
-          <h1>{row.name}</h1>
+          <h1>{name}</h1>
           {reel && <div className="reel" aria-hidden="true">
             <div style={{ '--reel-steps': reel.length - 1 }}>{reel.map((name, i) => <span key={i}>{name}</span>)}</div>
           </div>}
@@ -112,7 +85,8 @@ export function Stage({ settings, score, position, library, pick, stop, land, vi
         <p className="sr-only" role="status">{landed && 'You landed on ' + landed}</p>
         {score && <Shape score={score} position={position} />}
         <div className="steppers">
-          {hasKey(settings) && <KeyStepper settings={settings} step={stepKeyTo} />}
+          {hasKey(settings) && <KeyStepper value={settings.key} step={by => stepKey(settings, by)}
+            name={key => keyName({ ...settings, key })} onChange={stepKeyTo} />}
           <RelatedStepper row={row} visit={visit} />
         </div>
       </div>

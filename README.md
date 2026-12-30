@@ -112,6 +112,11 @@ The [catalogue](catalogue/pilot.json) contains the teaching metadata and indepen
 
 Suggested levels and instruments are starting points. Adapt the register to the learner. For each ID, check the objective, playability, notation and reverse order, then record the reviewer, date, revision and corrections before publication.
 
+## Pattern player and library
+
+Build the embeddable player with `npm run build:player` and export the approved library with
+`npm run export:library`. See [Player](docs/player.md) for the adapter example and verification.
+
 ## Pattern Explorer
 
 Run `npm ci` and `npm run dev` with Node 22.12 or newer. Open the local URL Vite prints. For a static build, run `npm run build` and serve `explorer/dist` at the site root. Use `npm run preview` to check it locally.

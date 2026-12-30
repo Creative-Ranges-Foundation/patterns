@@ -1,11 +1,10 @@
 import { studyVariant, winds } from '../src/study.js'
-import { generate, generateTask, musicXML, tiles, UnsupportedTilesError } from '../src/index.js'
-
+import { buildTask, prepare } from '../player/build.js'
+import { titleInKey, transposedName } from '../player/format.js'
 import { catalogue, catalogueAliases, wave6 } from '../catalogue/index.js'
 import { bowed, bowedVariant } from '../src/technique.js'
 import { strumVariant } from '../src/strum-shapes.js'
 import { transposeProgression } from '../src/parts.js'
-import { staticTilePreview } from '../src/outputs.js'
 
 export const defaults = {
   pattern: 'triads',
@@ -88,7 +87,7 @@ export const rhythms = {
   'eighth-triplet': 'Eighth triplets',
   rests: 'Eighths + rests',
 }
-export const pretty = (name) => name.replace(/([A-G])b/g, '$1♭').replaceAll('#', '♯')
+export { pretty } from '../player/format.js'
 export function choices(s) {
   if (entries[s.pattern]?.document.exercise.task) return { task: true,
     reverseReason: entries[s.pattern].document.exercise.task.reverseReason, stack: false, scale: {}, quality: {}, rhythm: {} }
@@ -223,9 +222,7 @@ export function build(s, variant = 0) {
   if (document.exercise.task) {
     const input = { ...document, exercise: { ...document.exercise, bpm: s.tempo,
       ...(s.reverse && { reverse: true }) } }
-    const task = generateTask(input, variant)
-    return { input, task, score: task.learner, xml: musicXML(task.learner),
-      reason: 'Use the learner and answer sheets for this task' }
+    return buildTask(input, variant)
   }
   const source = !s.instrument ? document : Object.hasOwn(bowed, s.instrument)
     ? bowedVariant(document, s.instrument)
@@ -234,8 +231,9 @@ export function build(s, variant = 0) {
   if (pitchedScore) {
     const tonic = Object.hasOwn(bowed, source.pattern.instrument) || source.pattern.instrument === 'voice' || winds[source.pattern.instrument] ? source.exercise.tonic
       : s.key + source.exercise.tonic.at(-1)
-    const title = source.exercise.title + (tonic === source.exercise.tonic ? '' : ' · ' + pretty(s.key)) +
-      (s.reverse ? ' · Reverse' : '')
+    const name = tonic === source.exercise.tonic ? source.exercise.title
+      : titleInKey(transposedName(patterns[s.pattern], source.pattern.id), s.key)
+    const title = name + (s.reverse ? ' · Reverse' : '')
     return prepare({ ...source, exercise: { ...source.exercise, tonic, title, bpm: s.tempo,
       ...(s.reverse && { reverse: true }) } })
   }
@@ -245,7 +243,7 @@ export function build(s, variant = 0) {
       : transposeProgression(source, s.key)
     input.exercise.bpm = s.tempo
     if (progression && source.exercise.tonic !== input.exercise.tonic)
-      input.exercise.title += ' · ' + pretty(s.key)
+      input.exercise.title = titleInKey(transposedName(patterns[s.pattern], source.pattern.id), s.key)
     if (s.reverse) {
       input.exercise.reverse = true
       input.exercise.title += ' · Reverse'
@@ -255,7 +253,7 @@ export function build(s, variant = 0) {
   const root = s.key + '4'
   const exercise = {
     id: 'explorer',
-    title: patterns[s.pattern] + ' · ' + pretty(s.key),
+    title: titleInKey(patterns[s.pattern], s.key),
     bpm: s.tempo,
     meter: [4, 4],
     duration: s.rhythm === 'rests' ? 'eighth' : s.rhythm,
@@ -322,29 +320,4 @@ export function build(s, variant = 0) {
     exercise.title += ' · Reverse'
   }
   return prepare({ version: 1, pattern, exercise })
-}
-
-function prepare(input) {
-  const { pattern, exercise } = input
-  const score = generate(input)
-  const result = { input, score, xml: musicXML(score) }
-  try {
-    result.sheet = tiles(score)
-  } catch (error) {
-    if (!(error instanceof UnsupportedTilesError)) throw error
-    result.reason = error.message
-    if (
-      score.parts ? score.instrument === 'bass' || (score.measures && score.instrument !== 'guitar')
-        : /register|leap/.test(error.message) || pattern.operation === 'timed' ||
-          exercise.rhythm?.operation === 'timed'
-    ) {
-      try {
-        result.preview = staticTilePreview(score)
-      } catch (previewError) {
-        if (!(previewError instanceof UnsupportedTilesError)) throw previewError
-        result.reason = previewError.message
-      }
-    }
-  }
-  return result
 }

@@ -1,0 +1,63 @@
+.pattern-player.pattern-embed {
+  --line: #d8d3dd;
+  --soft: #53505b;
+  --purple: #6343b7;
+  --lime: #cefa8e;
+  --ink: #252034;
+  --display: inherit;
+  --muted: var(--soft);
+  color-scheme: light;
+  color: var(--ink);
+  background: white;
+  min-width: 0;
+  display: grid;
+  gap: 12px;
+
+  & :is(button, summary, input) { font: inherit; color: inherit }
+  & :is(button, summary, .answer) { cursor: pointer }
+  & :is(button, summary, .tempo input, .answer) { min-height: 44px; box-sizing: border-box }
+  & button {
+    min-width: 44px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: transparent;
+    padding: 6px 10px;
+    display: inline-flex;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+  }
+  & button:disabled, & .tempo button[aria-disabled="true"] { opacity: .55; cursor: default }
+  & :focus-visible { outline: 3px solid var(--purple); outline-offset: 2px }
+  & :is(h2, h3, p) { margin: 0 }
+  & :is(h2, h3) { font-size: 1rem }
+  & summary { align-content: center }
+  & :is(.pane-toggles, .playrow, .play-options, .task-actions, .groups) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  & :is(.see, .task, .task-listen, .story, .panes, .panel) { display: grid; gap: 8px; min-width: 0 }
+  & .panel h2 { display: flex; align-items: center; gap: 6px }
+  & .panel h2 svg { width: 18px }
+  & :is(.notation-description, .task-notation) { min-width: 0 }
+  & .notation-scroll, & .panel-tiles { overflow-x: auto }
+  & .shape { display: block; width: 100%; height: 72px; fill: currentColor }
+  & .shape-now, & .pulse-now { fill: var(--purple); outline: 2px solid var(--purple) }
+  & .play { background: var(--ink); color: white }
+  & .play svg { width: 18px }
+  & :is(button[aria-pressed='true'], .groups .current) { border-color: var(--purple); box-shadow: inset 0 0 0 1px var(--purple) }
+  & .groups button { flex-wrap: wrap; text-align: start; max-width: 100%; overflow-wrap: anywhere }
+  & .progress { height: 3px; background: var(--purple); margin-top: 6px }
+  & .stepper { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  & .stepper-label { display: block; font-size: .875em }
+  & .tempo { display: inline-flex; gap: 4px; align-items: center }
+  & .tempo label { display: flex; gap: 3px; align-items: center }
+  & .tempo input { width: 4em; background: transparent; border: 1px solid var(--line); border-radius: 6px }
+  & .answer { display: flex; align-items: center; gap: 8px }
+  & .answer input { width: 20px; height: 20px }
+  & .answer svg { visibility: hidden; width: 18px }
+  & .answer input:checked ~ svg { visibility: visible }
+  & .answers { min-width: 0; border: 1px solid var(--line); border-radius: 8px; margin: 0 }
+}

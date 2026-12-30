@@ -5,6 +5,7 @@ import { catalogue } from '../catalogue/index.js'
 import stories from '../catalogue/stories.json' with { type: 'json' }
 import { hasKey, keyName } from '../explorer/discover.js'
 import { keysFor, preset } from '../explorer/model.js'
+import { sampleNotation } from '../player/notation-browser.js'
 import { generateTask } from '../src/index.js'
 import { openPattern, searchLibrary } from './explorer-page.js'
 
@@ -209,6 +210,18 @@ async function check(width) {
     await button('Guide').click()
     await page.locator('.sticking-guide').waitFor()
 
+    if (width <= 390) {
+      step = 'notation follows playback'
+      await go('?pattern=P23-016&tempo=180')
+      await button('Loop').click()
+      await page.locator('.panel-score[aria-busy="false"] .reader-note').first().waitFor({ state: 'attached' })
+      const stats = await sampleNotation(page, { loop: true })
+      assert.ok(stats.samples >= 10 && stats.wrapped, JSON.stringify(stats))
+      assert.equal(stats.hidden, 0)
+      assert.equal(stats.pageMoved, false)
+      await fits(step)
+    }
+
     step = 'listening'
     const tasks = patternsOf(listening)
     const { answer, choices } = generateTask(tasks[0].document)
@@ -242,6 +255,14 @@ async function check(width) {
     }
     await reveal()
     assert.equal(await page.locator('.task-result strong').textContent(), 'Correct.')
+    const faster = button('Faster')
+    await faster.press('Enter')
+    assert.ok(await faster.evaluate(node => node === document.activeElement))
+    assert.equal(await page.locator('.task-result').count(), 0)
+    assert.equal(await button('Reveal').isDisabled(), true)
+    await noStory()
+    await page.getByRole('radio').first().check()
+    await reveal()
     await fits(step + ' revealed')
     await picture('listening-after')
     await button('Another').click()
@@ -251,6 +272,15 @@ async function check(width) {
     await page.locator('.neighbour-next').click()
     assert.equal(await title(), tasks[1].name)
     await noStory()
+
+    step = 'transposed heading'
+    await go('?pattern=P12-004')
+    assert.equal(await title(), 'Passing tones through C7')
+    await button('Key up to D♭').click()
+    assert.equal(await title(), 'Pattern P12-004')
+    assert.equal(await page.title(), 'Pattern P12-004 · Pattern Explorer')
+    await button('Key down to C').click()
+    assert.equal(await title(), 'Passing tones through C7')
 
     step = 'index'
     await go('?pattern=triads')

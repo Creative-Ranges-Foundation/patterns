@@ -10,7 +10,7 @@ import { generate } from '../src/index.js'
 const url = process.argv[2] ?? 'http://127.0.0.1:4173'
 const mode = process.argv[3]
 const widths = process.env.EXPLORER_WIDTH ? [Number(process.env.EXPLORER_WIDTH)] : [1366, 390]
-assert.ok(widths.every(width => [1366, 390].includes(width)), 'Explorer widths are 390 and 1366')
+assert.ok(widths.every(width => [320, 390, 1280, 1366].includes(width)), 'Unsupported Explorer viewport width')
 const [start, end] = (process.env.EXPLORER_RANGE ?? '1-54').split('-').map(Number)
 assert.ok(Number.isInteger(start) && Number.isInteger(end) && start >= 1 && start <= end && end <= 54)
 const range = [start - 1, end]

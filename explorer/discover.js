@@ -1,6 +1,7 @@
 import written from '../catalogue/stories.json' with { type: 'json' }
+import { adjacentKey } from '../player/format.js'
 import { catalogue, catalogueAliases } from '../catalogue/index.js'
-import { isUnpitched } from '../src/fretted.js'
+export { shape } from '../player/shape.js'
 import { choices, entries, isMinor, keysFor, normalize, otherName, preset, pretty, qualities, scales } from './model.js'
 
 export const stories = written
@@ -58,8 +59,7 @@ export function hasKey(s) {
   return !task && !sticking && !pulse && !fixedKey
 }
 export function stepKey(s, by) {
-  const keys = keysFor(s)
-  return keys[(keys.indexOf(s.key) + by + keys.length) % keys.length]
+  return adjacentKey(keysFor(s), s.key, by)
 }
 function mode(s) {
   const { chord, tonic, progression, pitchedScore } = choices(s)
@@ -146,21 +146,3 @@ export function save(state, storage) {
 }
 
 // Where each sound falls in time and pitch, as fractions, for the drawing beside the title.
-export function shape(score) {
-  const events = score.parts?.flatMap(part => part.events) ?? score.events
-  const lane = score.voices ? event => -score.voices.indexOf(event.voice)
-    : score.instrument === 'snare' ? event => event.hand === 'R' ? 1 : 0 : null
-  const marks = events.flatMap(event => {
-    const heights = lane ? (event.rest || (!score.voices && !event.hand) ? [] : [lane(event)])
-      : event.pitches.length ? event.pitches.map(({ midi }) => midi)
-        : isUnpitched(event.technique) || event.percussionCue ? [null] : []
-    return heights.map(height => ({ onset: event.onset, duration: event.duration, height }))
-  })
-  const end = Math.max(...events.map(event => event.onset + event.duration))
-  const heights = marks.map(mark => mark.height).filter(height => height !== null)
-  const low = Math.min(...heights)
-  const span = Math.max(...heights) - low || 1
-  // Muted strums and taps have no pitch, so they sit along the bottom.
-  return marks.map(({ onset, duration, height }) => ({ onset, duration, x: onset / end, width: duration / end,
-    y: height === null ? 1 : 1 - (height - low) / span }))
-}

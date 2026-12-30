@@ -4,7 +4,7 @@ import { isUnpitched, techniqueLabels, tunings } from '../src/fretted.js'
 import { strumShape } from '../src/strum-shapes.js'
 import { ticksPerQuarter } from '../src/timing.js'
 import React, { useEffect, useRef } from 'react'
-import { pretty } from './model.js'
+import { pretty } from './format.js'
 import './playing-guide.css'
 
 const strokeText = { D: '↓', U: '↑' }
