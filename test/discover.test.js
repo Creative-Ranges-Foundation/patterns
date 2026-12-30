@@ -232,7 +232,7 @@ test('story checks accept the catalogue and name each kind of mistake', () => {
     [{ id: 'Not A Slug' }, /pattern/],
     [{ why: undefined }, /why/],
     [{ what: ' ' }, /what/],
-    [{ status: 'approved' }, /status/],
+    [{ status: 'draft' }, /status/],
     [{ extra: true }, /extra/],
     [{ patterns: [...good.patterns, 'P99-001'] }, /P99-001 is not a catalogue pattern/],
     [{ patterns: ['P02-009'], differences: {} }, /P02-009 is not a catalogue pattern/],

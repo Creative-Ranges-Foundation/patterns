@@ -38,7 +38,7 @@ Numbers in compact runs are single degrees, with spaces between groups. In space
 
 The owner approved all 804 examples together on 2026-12-29, at revision `b8c40aa`. This was one decision for the whole library. No per-pattern playing notes or corrections were recorded, so practical technique, level and range can still be corrected as teachers use them.
 
-The 169 [stories](catalogue/stories.json) are separate and still await teacher review. New examples start as `awaiting-teacher`.
+The owner approved all 169 [stories](catalogue/stories.json) together on 2026-12-30, also as one decision with no per-story notes. New examples and stories start as `awaiting-teacher`.
 
 ## Planned
 

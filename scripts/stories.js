@@ -19,7 +19,7 @@ const validate = new Ajv({ allErrors: true }).compile({ type: 'array', items: ob
       url: { type: 'string', pattern: '^https://[^\\s/]+\\.[^\\s]+$' },
       supports: { type: 'array', minItems: 1, uniqueItems: true, items: { enum: fields } },
     }) },
-    status: { const: 'awaiting-teacher' },
+    status: { enum: ['awaiting-teacher', 'approved'] },
   },
 ) })
 
